@@ -1,0 +1,264 @@
+{
+  "catalogue_sha256": "128504fd1476ded506855f595b5a998f47eb8f2e72c4021c806e5aff457eafdc",
+  "analysis_sha256": "a7e8448b2884f2ada26278b7577dcc7ecc7f3a8d70839a6b9ec2fb01c997c82d",
+  "pcb_sha256": "c562f113172c8df06733c5af8ba7e780da9ea8614f5f097b2a35551d0fc466d8",
+  "references": {
+    "#PWR0101": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "VDD",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "#PWR0102": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "GND",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "#PWR0103": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "GND",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "#PWR0104": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "GND",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "C101": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_capacitor_0402_10_nano_farad",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_capacitor_0402_10_nano_farad",
+      "inferred": {
+        "kind": "capacitor",
+        "package_size": "0402",
+        "value": "10nF",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "J101": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_2_pin",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_2_pin",
+      "inferred": {
+        "kind": "connector_header",
+        "package_size": null,
+        "value": "Conn_01x02",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "J102": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "connector",
+        "package_size": null,
+        "value": "SMA",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_connector_sma_edge_mount",
+          "score": 0.1734,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_rf_cable_assembly_ipx_to_sma_ipx_connector_with_sma",
+          "score": 0.1147,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic",
+          "score": 0.1064,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_jst_xh_2_5_mm_pitch_through_hole_12_pin_jst_b12b_xh_a",
+          "score": 0.0923,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_housing_12_pin_white_jst_phr_12",
+          "score": 0.0914,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    },
+    "L101": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": "0402",
+        "value": "27nH, 300mA",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "R101": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0402_33_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_0402_33_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "0402",
+        "value": "33",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "R102": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0402_33_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_0402_33_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "0402",
+        "value": "33",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "R103": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0402_10_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_0402_10_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "0402",
+        "value": "10",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "SW101": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "SW_Push_DPDT",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "U101": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "MAX-M10S",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    }
+  }
+}

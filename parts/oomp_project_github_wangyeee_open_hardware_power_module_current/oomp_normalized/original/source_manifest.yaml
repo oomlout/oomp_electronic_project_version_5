@@ -1,0 +1,23 @@
+format: eagle
+upstream_repository: https://github.com/wangyeee/OpenHardware.git
+upstream_commit: 4e725d69d7705a40a0cc4b638c63e90efd8188ed
+upstream_ref: 4e725d69d7705a40a0cc4b638c63e90efd8188ed
+upstream_design: PowerModule/PowerModule
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/wangyeee/OpenHardware/4e725d69d7705a40a0cc4b638c63e90efd8188ed/PowerModule/PowerModule.brd
+  sha256: 6ffd6c9a0c6cbb31d3cfcee27a0ccc8e8b545c9ae90c5b12387ea0baef03021d
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/wangyeee/OpenHardware/4e725d69d7705a40a0cc4b638c63e90efd8188ed/PowerModule/PowerModule.sch
+  sha256: 269d85e898a98bad7b5cb7240e90d9b1216244f8d9aaa17897192e1e25d439f5
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/wangyeee/OpenHardware/4e725d69d7705a40a0cc4b638c63e90efd8188ed/LICENSE
+  sha256: 1825f2a8642a74b7f23e6fc5a53aa8f60fb5a065c3129bb83567da12068b90b6
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/wangyeee/OpenHardware/4e725d69d7705a40a0cc4b638c63e90efd8188ed/PowerModule/README.md
+  sha256: ab4a49231cd168c24e109f13904c80f0a37cd609213d11e6e2c55376fc03e3f0
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/wangyeee/OpenHardware/4e725d69d7705a40a0cc4b638c63e90efd8188ed/README.md
+  sha256: 503683657e87851447b8495e3a58ea6aeab94d365cc9a7352f10d1c7d05f3d60
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

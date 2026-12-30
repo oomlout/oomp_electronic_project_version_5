@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/vul-os/sirboard.git
+upstream_commit: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_ref: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_design: Boards/Breakout/SOT6/SOT6
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Breakout/SOT6/SOT6.kicad_pcb
+  sha256: 37cba6658f7577f118b1126f76542d781173bcab4e302bbe8ab5c5d971884343
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Breakout/SOT6/SOT6.sch
+  sha256: 921a135e94164a1118158bff96f188e6a5b2cc26624782b65075989ea50882d5
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Breakout/SOT6/SOT6.pro
+  sha256: d18b3d7ab49b219878d40084f78bb60479095fa82f0ef4ac763ba187fd10b324
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Breakout/SOT6/SOT6-cache.lib
+  sha256: f1e9d6c4b5d4807e4abdaa6479ed57782811bd4c2347acdd5bd50e12d2e53aaf
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/README.md
+  sha256: f0eb2ee648e1b0fea2ce30bcec6e69e6304e52b4c245061c3c56df7ee219248e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

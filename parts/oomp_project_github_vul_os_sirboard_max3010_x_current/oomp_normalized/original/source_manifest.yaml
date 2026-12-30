@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/vul-os/sirboard.git
+upstream_commit: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_ref: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_design: Boards/Sensors/SirBlue/MAX3010X/MAX3010X
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/SirBlue/MAX3010X/MAX3010X.kicad_pcb
+  sha256: 209a1d9ec4027ad59e7eb57be1f7d831f33d4fce70290b63af764c44a21c5587
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/SirBlue/MAX3010X/MAX3010X.sch
+  sha256: 2edf4daded29ca7e501293b0de2ece629403885413b3c08ad6212d20f73bfe55
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/SirBlue/MAX3010X/MAX3010X.pro
+  sha256: 1b86a934b5bbbd5d326263722a508ccbae2b2ea554b15d8f50becc7349872a70
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/SirBlue/MAX3010X/MAX3010X-cache.lib
+  sha256: 8f1a7432bdd00ed91f9f1f7f8160e89c245bcd6a97de9000680a08f3f233fa50
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/SirBlue/README.md
+  sha256: 8cf2c4424e7710d6fbbbd4cef326ad2db84991d4c6b665a803c4ce6a86bfcf2a
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/README.md
+  sha256: f0eb2ee648e1b0fea2ce30bcec6e69e6304e52b4c245061c3c56df7ee219248e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

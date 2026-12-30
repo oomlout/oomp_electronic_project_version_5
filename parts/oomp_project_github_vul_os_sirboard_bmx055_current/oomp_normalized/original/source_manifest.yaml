@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/vul-os/sirboard.git
+upstream_commit: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_ref: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_design: Boards/Sensors/SirBlue/BMX055/BMX055
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/SirBlue/BMX055/BMX055.kicad_pcb
+  sha256: e3d1b902c8468b1f26a5845900a8a412db3ce1d1e673a97f5dd179915ec9ead7
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/SirBlue/BMX055/BMX055.sch
+  sha256: df51ed5afd1710b7ea1fa6fee405c43b55abe10875d52ea61837e6b378ef6891
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/SirBlue/BMX055/BMX055.pro
+  sha256: 1da2c6b0c2f160dc6a731d77ab5d730e488941f285fbb633e61097f03caf58b8
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/SirBlue/BMX055/BMX055-cache.lib
+  sha256: 6f4d6c573a96153275078a8ebcc29967fca45e540dced5f45083ec87596e5314
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/SirBlue/README.md
+  sha256: 8cf2c4424e7710d6fbbbd4cef326ad2db84991d4c6b665a803c4ce6a86bfcf2a
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/README.md
+  sha256: f0eb2ee648e1b0fea2ce30bcec6e69e6304e52b4c245061c3c56df7ee219248e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

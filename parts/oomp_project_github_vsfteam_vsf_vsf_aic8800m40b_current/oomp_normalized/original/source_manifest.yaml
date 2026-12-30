@@ -1,0 +1,23 @@
+format: kicad
+upstream_repository: https://github.com/vsfteam/vsf.git
+upstream_commit: 0fd46d09853052ce6ba3abfc030c851c5c21427d
+upstream_ref: 0fd46d09853052ce6ba3abfc030c851c5c21427d
+upstream_design: hardware/AIC8800M40B/vsf_aic8800m40b
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/vsfteam/vsf/0fd46d09853052ce6ba3abfc030c851c5c21427d/hardware/AIC8800M40B/vsf_aic8800m40b.kicad_pcb
+  sha256: 0f4411a6fcd24c28a20d476b79665f802d57e647a3ce5c9215984e114fdba7b0
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/vsfteam/vsf/0fd46d09853052ce6ba3abfc030c851c5c21427d/hardware/AIC8800M40B/vsf_aic8800m40b.kicad_sch
+  sha256: dbb7fe198c366e6fa6d8dac36956f185145a985e596afe060fd122ca20e9c249
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/vsfteam/vsf/0fd46d09853052ce6ba3abfc030c851c5c21427d/hardware/AIC8800M40B/vsf_aic8800m40b.kicad_pro
+  sha256: 3a47ec2b5cf871b65984eee8b992f4ecfbdcdda587066fce5e4737273fe5bdbd
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/vsfteam/vsf/0fd46d09853052ce6ba3abfc030c851c5c21427d/LICENSE
+  sha256: 1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/vsfteam/vsf/0fd46d09853052ce6ba3abfc030c851c5c21427d/README.md
+  sha256: 488cfbfe15d1c2cf2169e330120495a357181309f97e391a66aeca86fcd5f10a
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

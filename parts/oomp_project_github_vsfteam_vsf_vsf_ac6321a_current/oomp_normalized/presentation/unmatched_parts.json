@@ -1,0 +1,921 @@
+{
+  "count": 19,
+  "components": [
+    {
+      "reference": "AE1",
+      "fields": {
+        "reference": "AE1",
+        "value": "Antenna_Shield",
+        "footprint": "RF_Antenna:Texas_SWRA117D_2.4GHz_Right",
+        "library_id": "Device:Antenna_Shield",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "Antenna_Shield",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/AE1.yaml"
+    },
+    {
+      "reference": "BT1",
+      "fields": {
+        "reference": "BT1",
+        "value": "Battery",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+        "library_id": "Device:Battery_Cell",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "Battery",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/BT1.yaml"
+    },
+    {
+      "reference": "C10",
+      "fields": {
+        "reference": "C10",
+        "value": "NC",
+        "footprint": "Capacitor_SMD:C_0402_1005Metric",
+        "library_id": "Device:C",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "capacitor",
+          "package_size": "0402",
+          "value": "NC",
+          "mpn": null
+        },
+        "reasons": [
+          "The component value could not be normalized into an OOMP ID."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_capacitor_0402_1_nano_farad",
+            "score": 0.1532,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_0402_1_pico_farad",
+            "score": 0.1532,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_0402_2_pico_farad",
+            "score": 0.1532,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_0402_3_pico_farad",
+            "score": 0.1532,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_0402_4_pico_farad",
+            "score": 0.1532,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/C10.yaml"
+    },
+    {
+      "reference": "D1",
+      "fields": {
+        "reference": "D1",
+        "value": "LESD5Z5.0CT1G",
+        "footprint": "Diode_SMD:D_SOD-523",
+        "library_id": "Device:D_TVS",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_diode_tvs_sod_523",
+        "inferred": {
+          "kind": "diode",
+          "package_size": null,
+          "value": "LESD5Z5.0CT1G",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_diode_schottky_sod_523_1ss400",
+            "score": 0.4301,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_schottky_sod_123_ss14",
+            "score": 0.3652,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_schottky_sod_323_bat54w",
+            "score": 0.3574,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_tvs_smb_hongjiacheng_smbj6_5ca",
+            "score": 0.3262,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_switching_sod_523f_onsemi_1n4148wt",
+            "score": 0.3232,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/D1.yaml"
+    },
+    {
+      "reference": "J1",
+      "fields": {
+        "reference": "J1",
+        "value": "Conn_02x15_Odd_Even",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_2x15_P2.54mm_Horizontal",
+        "library_id": "Connector_Generic:Conn_02x15_Odd_Even",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_30_pin",
+        "inferred": {
+          "kind": "connector_header",
+          "package_size": null,
+          "value": "Conn_02x15_Odd_Even",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_80_pin",
+            "score": 0.4298,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin",
+            "score": 0.4272,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_header_2_mm_pitch_through_hole_dual_row_80_pin",
+            "score": 0.4259,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_12_pin",
+            "score": 0.4248,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_14_pin",
+            "score": 0.4248,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/J1.yaml"
+    },
+    {
+      "reference": "J2",
+      "fields": {
+        "reference": "J2",
+        "value": "USB_C_Receptacle_USB2.0",
+        "footprint": "VSF:USB_C_Receptacle_Palconn_UTC16-G_DOWN1.6",
+        "library_id": "Connector:USB_C_Receptacle_USB2.0",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_connector_usb_c_surface_mount_16_pin",
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "USB_C_Receptacle_USB2.0",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic",
+            "score": 0.3883,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
+            "score": 0.354,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073",
+            "score": 0.3501,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb",
+            "score": 0.3193,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+            "score": 0.3079,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/J2.yaml"
+    },
+    {
+      "reference": "J3",
+      "fields": {
+        "reference": "J3",
+        "value": "USB_C_Receptacle_USB2.0",
+        "footprint": "VSF:USB_C_Receptacle_Palconn_UTC16-G_DOWN1.6",
+        "library_id": "Connector:USB_C_Receptacle_USB2.0",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_connector_usb_c_surface_mount_16_pin",
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "USB_C_Receptacle_USB2.0",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic",
+            "score": 0.3883,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
+            "score": 0.354,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073",
+            "score": 0.3501,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb",
+            "score": 0.3193,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+            "score": 0.3079,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/J3.yaml"
+    },
+    {
+      "reference": "J4",
+      "fields": {
+        "reference": "J4",
+        "value": "USB_A",
+        "footprint": "VSF:USB-A-8.5_DOWN3.4",
+        "library_id": "Connector:USB_A",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "USB_A",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/J4.yaml"
+    },
+    {
+      "reference": "L1",
+      "fields": {
+        "reference": "L1",
+        "value": "L 10uH/100mA",
+        "footprint": "Inductor_SMD:L_0603_1608Metric",
+        "library_id": "Device:L",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": "0603",
+          "value": "L 10uH/100mA",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/L1.yaml"
+    },
+    {
+      "reference": "L2",
+      "fields": {
+        "reference": "L2",
+        "value": "2.7p",
+        "footprint": "Inductor_SMD:L_0603_1608Metric",
+        "library_id": "Device:L",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": "0603",
+          "value": "2.7p",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/L2.yaml"
+    },
+    {
+      "reference": "L3",
+      "fields": {
+        "reference": "L3",
+        "value": "NC",
+        "footprint": "Inductor_SMD:L_0603_1608Metric",
+        "library_id": "Device:L",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": "0603",
+          "value": "NC",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/L3.yaml"
+    },
+    {
+      "reference": "Q1",
+      "fields": {
+        "reference": "Q1",
+        "value": "S8050",
+        "footprint": "Package_TO_SOT_SMD:TSOT-23",
+        "library_id": "Transistor_BJT:Q_NPN_BEC",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "transistor",
+          "package_size": null,
+          "value": "S8050",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_transistor_sot_23_bipolar_npn",
+            "score": 0.2013,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_transistor_sot_23_bipolar_npn_25_volt_1_5_amp_jsmsemi_ss8050",
+            "score": 0.1699,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_transistor_sot_23_bipolar_pnp",
+            "score": 0.1456,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_transistor_sot_23_bipolar_npn_25_volt_500_milliamp_jiangsu_changjing_electronics_technology_co_ltd_s8050_j3y_range_200_350",
+            "score": 0.1414,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_transistor_to_204_bipolar_npn_250_volt_16_amp_onsemi_mj15024g",
+            "score": 0.1292,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/Q1.yaml"
+    },
+    {
+      "reference": "Q2",
+      "fields": {
+        "reference": "Q2",
+        "value": "LPM9013",
+        "footprint": "Package_TO_SOT_SMD:SOT-23",
+        "library_id": "Transistor_FET:Q_PMOS_GSD",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "transistor",
+          "package_size": null,
+          "value": "LPM9013",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_transistor_sot_23_bipolar_npn",
+            "score": 0.1691,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_transistor_sot_23_bipolar_pnp",
+            "score": 0.1691,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_transistor_sot_23_bipolar_pnp_40_volt_600_milliamp_onsemi_mmbt4403",
+            "score": 0.1392,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_bss138",
+            "score": 0.1392,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode",
+            "score": 0.135,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/Q2.yaml"
+    },
+    {
+      "reference": "Q3",
+      "fields": {
+        "reference": "Q3",
+        "value": "S8050",
+        "footprint": "Package_TO_SOT_SMD:TSOT-23",
+        "library_id": "Transistor_BJT:Q_NPN_BEC",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "transistor",
+          "package_size": null,
+          "value": "S8050",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_transistor_sot_23_bipolar_npn",
+            "score": 0.2013,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_transistor_sot_23_bipolar_npn_25_volt_1_5_amp_jsmsemi_ss8050",
+            "score": 0.1699,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_transistor_sot_23_bipolar_pnp",
+            "score": 0.1456,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_transistor_sot_23_bipolar_npn_25_volt_500_milliamp_jiangsu_changjing_electronics_technology_co_ltd_s8050_j3y_range_200_350",
+            "score": 0.1414,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_transistor_to_204_bipolar_npn_250_volt_16_amp_onsemi_mj15024g",
+            "score": 0.1292,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/Q3.yaml"
+    },
+    {
+      "reference": "Q4",
+      "fields": {
+        "reference": "Q4",
+        "value": "LPM9013",
+        "footprint": "Package_TO_SOT_SMD:SOT-23",
+        "library_id": "Transistor_FET:Q_PMOS_GSD",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "transistor",
+          "package_size": null,
+          "value": "LPM9013",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_transistor_sot_23_bipolar_npn",
+            "score": 0.1691,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_transistor_sot_23_bipolar_pnp",
+            "score": 0.1691,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_transistor_sot_23_bipolar_pnp_40_volt_600_milliamp_onsemi_mmbt4403",
+            "score": 0.1392,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_bss138",
+            "score": 0.1392,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode",
+            "score": 0.135,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/Q4.yaml"
+    },
+    {
+      "reference": "SW1",
+      "fields": {
+        "reference": "SW1",
+        "value": "SW_Push",
+        "footprint": "VSF:JHA004",
+        "library_id": "Switch:SW_Push",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "SW_Push",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/SW1.yaml"
+    },
+    {
+      "reference": "U1",
+      "fields": {
+        "reference": "U1",
+        "value": "~",
+        "footprint": "Package_DFN_QFN:QFN-32-1EP_4x4mm_P0.4mm_EP2.65x2.65mm",
+        "library_id": "VSF:AC6321A",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "~",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U1.yaml"
+    },
+    {
+      "reference": "U2",
+      "fields": {
+        "reference": "U2",
+        "value": "CH340N",
+        "footprint": "Package_SO:SOP-8_3.9x4.9mm_P1.27mm",
+        "library_id": "VSF:CH340N",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "CH340N",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U2.yaml"
+    },
+    {
+      "reference": "Y1",
+      "fields": {
+        "reference": "Y1",
+        "value": "24M, +-10PPM,12pF",
+        "footprint": "Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm",
+        "library_id": "Device:Crystal_GND24_Small",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "crystal",
+          "package_size": null,
+          "value": "24M, +-10PPM,12pF",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_crystal_3225_surface_mount_4_pin_3_579545_mhz_20_pf",
+            "score": 0.1257,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_3225_surface_mount_4_pin_12_mhz_20_pf",
+            "score": 0.116,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_3215_surface_mount_2_pin_32_768_khz_12_5_pf",
+            "score": 0.107,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_hc_49s_through_hole_2_pin_19_0699_mhz_20_pf",
+            "score": 0.107,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_3225_surface_mount_4_pin_16_mhz_20_pf",
+            "score": 0.106,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/Y1.yaml"
+    }
+  ]
+}

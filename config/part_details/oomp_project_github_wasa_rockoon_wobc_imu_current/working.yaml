@@ -89,3 +89,92 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: fdee616c9720ee74da6b2863bb31788c123b48580d2af093804e3df35dec1d80
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 8357d77fa6ac772366b6a917e0e262836c3ab3e8073a8509c340daf8bab79d1d
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R101
+    value: 4.7K
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  - reference: C107
+    value: 100nF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C106
+    value: 4.7μF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_4_7_micro_farad
+    candidate: null
+  - reference: C104
+    value: 10μF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_micro_farad
+    candidate: null
+  - reference: U101
+    value: BMI088
+    footprint: WOBClibraries:BMI088
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C102
+    value: 100nF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C105
+    value: 0.22μF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_220_nano_farad
+    candidate: null
+  - reference: C108
+    value: 10μF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_micro_farad
+    candidate: null
+  - reference: C101
+    value: 100nF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: U102
+    value: QMC5883L
+    footprint: WOBClibraries:_HMC5883L
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C103
+    value: 10μF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_micro_farad
+    candidate: null
+  status: missing_outline
+  reason: No supported Edge.Cuts graphics in PCB
+# END generated CAD

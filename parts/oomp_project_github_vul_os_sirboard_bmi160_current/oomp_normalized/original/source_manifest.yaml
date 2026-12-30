@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/vul-os/sirboard.git
+upstream_commit: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_ref: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_design: Boards/Sensors/SirBlue/BMI160/BMI160
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/SirBlue/BMI160/BMI160.kicad_pcb
+  sha256: f66f81a19e26232763abc1a4d917cd3ac92a12883b32c197c01ed97dd25570a6
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/SirBlue/BMI160/BMI160.sch
+  sha256: c7627a52c1cf95365059dd9f8aababf5125bf1b828d8ce6a65e285cd176d5e71
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/SirBlue/BMI160/BMI160.pro
+  sha256: 0b90d3c642a1c83c6f5dc92257726457585e526aa943b4a1eb7c4cccffb97e39
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/SirBlue/BMI160/BMI160-cache.lib
+  sha256: f6a19c8fd3308756a5c6d0bc6ac87465a91c74912eec23c8d92f66b844a47032
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/SirBlue/README.md
+  sha256: 8cf2c4424e7710d6fbbbd4cef326ad2db84991d4c6b665a803c4ce6a86bfcf2a
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/README.md
+  sha256: f0eb2ee648e1b0fea2ce30bcec6e69e6304e52b4c245061c3c56df7ee219248e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

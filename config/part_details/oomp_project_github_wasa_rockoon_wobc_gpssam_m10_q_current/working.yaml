@@ -57,3 +57,50 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 0cc8aa887ef003a107d6759c863198a684fda1908f0058361303dbca8e1f9891
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: b63412a78e45f68018b31ef6f8e16d733bef45094e2056896a5c2f676db81d59
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R101
+    value: '470'
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_470_ohm
+    candidate: null
+  - reference: U101
+    value: SAM-M10Q
+    footprint: RF_GPS:ublox_SAM-M8Q
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW101
+    value: SW_Push_DPDT
+    footprint: WOBCLibrary:IS-2245S-G
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J101
+    value: Conn_01x02
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: R102
+    value: '470'
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_470_ohm
+    candidate: null
+  status: missing_outline
+  reason: No supported Edge.Cuts graphics in PCB
+# END generated CAD

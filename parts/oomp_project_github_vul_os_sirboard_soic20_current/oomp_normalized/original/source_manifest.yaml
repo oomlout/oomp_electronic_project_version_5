@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/vul-os/sirboard.git
+upstream_commit: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_ref: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_design: Boards/Breakout/SOIC20/SOIC20
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Breakout/SOIC20/SOIC20.kicad_pcb
+  sha256: 4ca0d0cc02f922980bcbe1103f177a94c7589c55ac0dccb7fe53421656a95302
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Breakout/SOIC20/SOIC20.sch
+  sha256: 934aed91b81e947f4a20a59d4d3f0a606ee1199de3c981dd2af1f0942e52c3ac
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Breakout/SOIC20/SOIC20.pro
+  sha256: 0e49dbf9cddbfe729bab559104a4356485fb0e069a4656ad9040a48e2a406119
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Breakout/SOIC20/SOIC20-cache.lib
+  sha256: 6b8e962dfdb861fc4b27501db57c6400c1322f49e9607927c9b653d518e7a2d6
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/README.md
+  sha256: f0eb2ee648e1b0fea2ce30bcec6e69e6304e52b4c245061c3c56df7ee219248e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -1,0 +1,33 @@
+format: kicad
+upstream_repository: https://github.com/wasa-rockoon/WOBC.git
+upstream_commit: e37eb54752dffc7985eb5feebac38f91882f38e2
+upstream_ref: e37eb54752dffc7985eb5feebac38f91882f38e2
+upstream_design: hardware/components/Ignite/Ignite
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/components/Ignite/Ignite.kicad_pcb
+  sha256: d47f6c15a9a06f36875a512a054a3afe0ef6addf24696c5ebc41238c58e0ec00
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/components/Ignite/Ignite.kicad_sch
+  sha256: d746ff0e655daca273cc2f8da0329bf5300233fa1539e93a248070ff7dcec99b
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/components/Ignite/Ignite.kicad_pro
+  sha256: e0914574484f538d6a36e08b1c4850d24844327d183f03cf7661dc9413768d85
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/components/Ignite/fp-lib-table
+  sha256: bc751ba268ad8b68ea6b4d305349f375bc7a642fcab511cdfb921eb27e02ea93
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/LICENSE
+  sha256: ae9cc88a0a73856c6c03de28000c92870b3230f2b9691605be6e97dd0828b5bc
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/README.md
+  sha256: c403dcb066a23cf6d7cfb4f0b953a3c5f7d6f093df330eb27784312a6daa20db
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - hardware/components/Ignite/fp-lib-table
+  footprints: 22
+  symbols: 36
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

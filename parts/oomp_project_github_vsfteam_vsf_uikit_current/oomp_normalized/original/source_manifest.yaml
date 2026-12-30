@@ -1,0 +1,23 @@
+format: kicad
+upstream_repository: https://github.com/vsfteam/vsf.git
+upstream_commit: 0fd46d09853052ce6ba3abfc030c851c5c21427d
+upstream_ref: 0fd46d09853052ce6ba3abfc030c851c5c21427d
+upstream_design: hardware/AIC8800/uikit/uikit
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/vsfteam/vsf/0fd46d09853052ce6ba3abfc030c851c5c21427d/hardware/AIC8800/uikit/uikit.kicad_pcb
+  sha256: 185951c1c27b49bcb3c3c78336bb819fae5d25f4b44ef95b4df6ac8465c42151
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/vsfteam/vsf/0fd46d09853052ce6ba3abfc030c851c5c21427d/hardware/AIC8800/uikit/uikit.kicad_sch
+  sha256: 214830dbae9418f602ce50a4e7691014823e7cc678d02d810d0bdbd524a5153a
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/vsfteam/vsf/0fd46d09853052ce6ba3abfc030c851c5c21427d/hardware/AIC8800/uikit/uikit.kicad_pro
+  sha256: cfe09d093f1495797b406968f27f4648763d347050c30f0cd1fde1243634347c
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/vsfteam/vsf/0fd46d09853052ce6ba3abfc030c851c5c21427d/LICENSE
+  sha256: 1eb85fc97224598dad1852b5d6483bbcf0aa8608790dcc657a5a2a761ae9c8c6
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/vsfteam/vsf/0fd46d09853052ce6ba3abfc030c851c5c21427d/README.md
+  sha256: 488cfbfe15d1c2cf2169e330120495a357181309f97e391a66aeca86fcd5f10a
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

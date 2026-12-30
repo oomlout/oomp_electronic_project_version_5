@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/vul-os/sirboard.git
+upstream_commit: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_ref: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_design: Boards/Breakout/MiniUSB/MiniUSB
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Breakout/MiniUSB/MiniUSB.kicad_pcb
+  sha256: 8c0eb6669b101dd065dd5eb3850024e2ded5d5bd8445933daa382610f2364606
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Breakout/MiniUSB/MiniUSB.sch
+  sha256: 3267bdbbc5720f312fd9c6391140bcf1688de7b0d6ceb519f564d94b4cdfbf2c
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Breakout/MiniUSB/MiniUSB.pro
+  sha256: 937353f42e9ccc4c1c9968b8594d0520bfec975860ba63b1bdbeb191aed61ef2
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Breakout/MiniUSB/MiniUSB-cache.lib
+  sha256: 2e36b7904d68dd94e426d3f77099385e7d69fa799cc0e04390f68004f8460363
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/README.md
+  sha256: f0eb2ee648e1b0fea2ce30bcec6e69e6304e52b4c245061c3c56df7ee219248e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

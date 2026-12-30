@@ -57,3 +57,78 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 016845fe77ab682056c01b59d469b94985436a2a0e5539228adb705f77105c39
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: c562f113172c8df06733c5af8ba7e780da9ea8614f5f097b2a35551d0fc466d8
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J102
+    value: SMA
+    footprint: Connector_Coaxial:SMA_Amphenol_132203-12_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J101
+    value: Conn_01x02
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: R101
+    value: '33'
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_33_ohm
+    candidate: null
+  - reference: SW101
+    value: SW_Push_DPDT
+    footprint: WOBCLibrary:IS-2245S-G
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C101
+    value: 10nF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_10_nano_farad
+    candidate: null
+  - reference: R102
+    value: '33'
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_33_ohm
+    candidate: null
+  - reference: R103
+    value: '10'
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10_ohm
+    candidate: null
+  - reference: U101
+    value: MAX-M10S
+    footprint: RF_GPS:ublox_MAX
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: L101
+    value: 27nH, 300mA
+    footprint: Inductor_SMD:L_0402_1005Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: missing_outline
+  reason: No supported Edge.Cuts graphics in PCB
+# END generated CAD

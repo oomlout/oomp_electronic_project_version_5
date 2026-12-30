@@ -58,3 +58,340 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 37b42627f2846fc82bffe6e4beac07d3597d26147e8e86370338fc4adb8cd345
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: e3b08919075a81d443bd432ca463aca25e44c93b9c0bfe76946de607547bebec
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R2
+    value: 10K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: JP4
+    value: CON6P6P
+    footprint: working-import-fps:1.25T6P
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: X1
+    value: BU-SMA-V
+    footprint: working-import-fps:BU-SMA-V
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: M021X02_NO_SILK
+    footprint: working-import-fps:1X02_NO_SILK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: R3
+    value: 1K
+    footprint: working-import-fps:0603-RES
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: D2
+    value: ''
+    footprint: working-import-fps:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: U1
+    value: 100mW
+    footprint: working-import-fps:HM-TRP-SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: CON1
+    value: CON4P1.25TSWDWT
+    footprint: working-import-fps:1.25T4P
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D4
+    value: 3.3V
+    footprint: working-import-fps:SOD-323
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_zener_sod_323
+  - reference: D3
+    value: 3.3V
+    footprint: working-import-fps:SOD-323
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_zener_sod_323
+  - reference: PTC1
+    value: 0.5A
+    footprint: working-import-fps:PTC1812
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: working-import-fps:0805-CAP
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: D1
+    value: BA340A
+    footprint: working-import-fps:SMA-DIODE
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 10uF
+    footprint: working-import-fps:0603-CAP
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_micro_farad
+    candidate: null
+  - reference: U2
+    value: HC_05
+    footprint: working-import-fps:BLUETOOTH_SMD
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: IC1
+    value: ''
+    footprint: working-import-fps:SOT223
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 4.7K
+    footprint: working-import-fps:0603-RES
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  status: ready
+  width: 43.0
+  height: 45.0
+  thickness: 1.6
+  origin:
+  - 188.4945
+  - 126.0011
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 45.0
+  - - - 0.0
+      - 45.0
+    - - 43.0
+      - 45.0
+  - - - 43.0
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 43.0
+      - 45.0
+    - - 43.0
+      - 0.0
+  holes:
+  - reference: UNK_HOLE_1
+    role: mounting
+    x: 40.5
+    y: 42.5
+    drill_x: 3.1
+    drill_y: 3.1
+    plating: unplated
+  - reference: UNK_HOLE_0
+    role: mounting
+    x: 40.5
+    y: 2.5
+    drill_x: 3.1
+    drill_y: 3.1
+    plating: unplated
+  pins:
+  - reference: JP4
+    pin: '1'
+    name: PWR_IN
+    net: PWR_IN
+    description: PCB net, function unverified
+    side: front
+    x: 16.875
+    y: 39.2
+  - reference: JP4
+    pin: '2'
+    name: EXT_TX
+    net: EXT_TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 15.625
+    y: 39.2
+  - reference: JP4
+    pin: '3'
+    name: EXT_RX
+    net: EXT_RX
+    description: Serial receive (inferred)
+    side: front
+    x: 14.375
+    y: 39.2
+  - reference: JP4
+    pin: '4'
+    name: RF_EN
+    net: RF_EN
+    description: Enable (inferred)
+    side: front
+    x: 13.125
+    y: 39.2
+  - reference: JP4
+    pin: '5'
+    name: RF_CFG
+    net: RF_CFG
+    description: PCB net, function unverified
+    side: front
+    x: 11.875
+    y: 39.2
+  - reference: JP4
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 18.125
+    y: 39.2
+  - reference: JP4
+    pin: PAD1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 20.675
+    y: 42.4
+  - reference: JP4
+    pin: PAD2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.325
+    y: 42.4
+  - reference: X1
+    pin: '1'
+    name: N$1
+    net: N$1
+    description: PCB net, function unverified
+    side: front
+    x: 6.0
+    y: 6.0
+  - reference: X1
+    pin: '2'
+    name: ANT_GND
+    net: ANT_GND
+    description: PCB net, function unverified
+    side: front
+    x: 3.4501
+    y: 8.5499
+  - reference: X1
+    pin: '3'
+    name: ANT_GND
+    net: ANT_GND
+    description: PCB net, function unverified
+    side: front
+    x: 3.4501
+    y: 3.4501
+  - reference: X1
+    pin: '4'
+    name: ANT_GND
+    net: ANT_GND
+    description: PCB net, function unverified
+    side: front
+    x: 8.5499
+    y: 3.4501
+  - reference: X1
+    pin: '5'
+    name: ANT_GND
+    net: ANT_GND
+    description: PCB net, function unverified
+    side: front
+    x: 8.5499
+    y: 8.5499
+  - reference: JP1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.0
+    y: 41.5
+  - reference: JP1
+    pin: '2'
+    name: PWR_IN
+    net: PWR_IN
+    description: PCB net, function unverified
+    side: front
+    x: 5.54
+    y: 41.5
+  - reference: CON1
+    pin: '1'
+    name: PWR_IN
+    net: PWR_IN
+    description: PCB net, function unverified
+    side: front
+    x: 32.875
+    y: 39.2
+  - reference: CON1
+    pin: '2'
+    name: BT_TX
+    net: BT_TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 31.625
+    y: 39.2
+  - reference: CON1
+    pin: '3'
+    name: BT_RX
+    net: BT_RX
+    description: Serial receive (inferred)
+    side: front
+    x: 30.375
+    y: 39.2
+  - reference: CON1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 29.125
+    y: 39.2
+  - reference: CON1
+    pin: PAD1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 35.425
+    y: 42.4
+  - reference: CON1
+    pin: PAD2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 26.575
+    y: 42.4
+# END generated CAD

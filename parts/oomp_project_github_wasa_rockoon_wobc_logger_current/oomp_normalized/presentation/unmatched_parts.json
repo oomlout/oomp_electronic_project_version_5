@@ -1,0 +1,128 @@
+{
+  "count": 3,
+  "components": [
+    {
+      "reference": "MICRO_SD101",
+      "fields": {
+        "reference": "MICRO_SD101",
+        "value": "TF-01A",
+        "footprint": "WOBCLibrary:TF-01A",
+        "library_id": "WOBCLibrary:TF-01A",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "TF-01A",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/MICRO_SD101.yaml"
+    },
+    {
+      "reference": "U101",
+      "fields": {
+        "reference": "U101",
+        "value": "PCF8563T",
+        "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+        "library_id": "Timer_RTC:PCF8563T",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "PCF8563T",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U101.yaml"
+    },
+    {
+      "reference": "Y101",
+      "fields": {
+        "reference": "Y101",
+        "value": "Crystal",
+        "footprint": "Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm",
+        "library_id": "Device:Crystal",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "crystal",
+          "package_size": null,
+          "value": "Crystal",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_crystal_hc_49s_smd_surface_mount_2_pin_3_6864_mhz_20_pf_160_ohm_esr",
+            "score": 0.1463,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_hc_49s_smd_surface_mount_2_pin_3_579545_mhz_20_pf_160_ohm_esr",
+            "score": 0.145,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_3225_surface_mount_4_pin_3_579545_mhz_20_pf",
+            "score": 0.1432,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_3215_surface_mount_2_pin_32_768_khz_12_5_pf",
+            "score": 0.1394,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_hc_49s_smd_surface_mount_2_pin_5_mhz_20_pf_80_ohm_esr",
+            "score": 0.1211,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/Y101.yaml"
+    }
+  ]
+}

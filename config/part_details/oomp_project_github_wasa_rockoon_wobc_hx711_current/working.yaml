@@ -57,3 +57,99 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 2b3d248459ea4bf85a85bedd7de94ad1e77432f55040889f9768f26d3f570e62
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: e865eaa56d0d68589dfda654767598f8aa9f664092855c0642af2e7aa866747b
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C101
+    value: 10uF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_micro_farad
+    candidate: null
+  - reference: C104
+    value: 10uF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_micro_farad
+    candidate: null
+  - reference: R103
+    value: 22k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_22000_ohm
+    candidate: null
+  - reference: J101
+    value: Conn_01x04
+    footprint: Connector_JST:JST_PH_B4B-PH-K_1x04_P2.00mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R101
+    value: '100'
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_100_ohm
+    candidate: null
+  - reference: C103
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R102
+    value: '100'
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_100_ohm
+    candidate: null
+  - reference: C105
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C102
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R104
+    value: 10k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: Q101
+    value: PNP
+    footprint: Package_TO_SOT_SMD:SOT-23
+    side: front
+    status: matched
+    oomp_id: electronic_transistor_sot_23_bipolar_pnp
+    candidate: null
+  - reference: U101
+    value: HX711
+    footprint: Package_SO:SOP-16_3.9x9.9mm_P1.27mm
+    side: front
+    status: matched
+    oomp_id: electronic_ic_converter_load_cell_amplifier_sop_16_avia_semiconductor_hx711
+    candidate: null
+  status: missing_outline
+  reason: No supported Edge.Cuts graphics in PCB
+# END generated CAD

@@ -1,0 +1,29 @@
+format: kicad
+upstream_repository: https://github.com/Twisted-Fields/rp2040-motor-controller.git
+upstream_commit: d51dc5441ad7371df24abd6f7f8783ccf11461ff
+upstream_ref: d51dc5441ad7371df24abd6f7f8783ccf11461ff
+upstream_design: driver_module/driver_module
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Twisted-Fields/rp2040-motor-controller/d51dc5441ad7371df24abd6f7f8783ccf11461ff/driver_module/driver_module.kicad_pcb
+  sha256: 225b84c4850b20b98ac7e974240d3b11b3fe146ec7306237137b7db275f008b6
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/Twisted-Fields/rp2040-motor-controller/d51dc5441ad7371df24abd6f7f8783ccf11461ff/driver_module/driver_module.kicad_sch
+  sha256: 895b28eb9d7ec098c504da4cad5d4b1ca0956f5c624835cd2176051e8434f85f
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/Twisted-Fields/rp2040-motor-controller/d51dc5441ad7371df24abd6f7f8783ccf11461ff/driver_module/driver_module.kicad_pro
+  sha256: a1cf267d3aaeae13ef2a389396815cf1718f8cb2e96a2d2fa16450856c7062ff
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/Twisted-Fields/rp2040-motor-controller/d51dc5441ad7371df24abd6f7f8783ccf11461ff/driver_module/fp-lib-table
+  sha256: c2f3a0f3e34d35a20806989413b7a650deadaefcde78fb150a6e538b05bdeabc
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/Twisted-Fields/rp2040-motor-controller/d51dc5441ad7371df24abd6f7f8783ccf11461ff/driver_module/sym-lib-table
+  sha256: e4adf817af5d171056a646e6090ebf85c04d9571690aa6788689b7048890ff1b
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/Twisted-Fields/rp2040-motor-controller/d51dc5441ad7371df24abd6f7f8783ccf11461ff/LICENSE
+  sha256: 355b8f97186c0ad0d38deae7050275dec4588a487cf48ad553d4a1635f7656d5
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/Twisted-Fields/rp2040-motor-controller/d51dc5441ad7371df24abd6f7f8783ccf11461ff/README.md
+  sha256: e50eb055e74ba01dc9111eb58778e6fda66be1e28afabf1047c76567f469fd4a
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

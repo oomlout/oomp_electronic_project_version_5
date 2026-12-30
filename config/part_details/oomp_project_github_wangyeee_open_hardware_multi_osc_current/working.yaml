@@ -62,3 +62,304 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 448328b38b5227d57e6a7e0022de99f89440f2c79b68de5af2d528cc8e65cb26
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: cdd7ce2ed6ddf3cf5b8701d89fe72c865c9623b3be67be2ad2c3bad06b37f236
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 100nF
+    footprint: STD_SMD:C_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R1
+    value: '0'
+    footprint: STD_SMD:R_0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_0_ohm
+    candidate: null
+  - reference: U1
+    value: TPS79333
+    footprint: STD_SMD:SOT-23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: X1
+    value: CXO_DIP14
+    footprint: Oscillator:Oscillator_DIP-14
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 10nF
+    footprint: STD_SMD:C_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_nano_farad
+    candidate: null
+  - reference: J2
+    value: M03
+    footprint: ConnectorExt:M03
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: X2
+    value: CXO_DIP8
+    footprint: Oscillator:Oscillator_DIP-8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: X3
+    value: CXO_3225
+    footprint: Oscillator:Oscillator_SMD_SeikoEpson_SG8002CE-4Pin_3.2x2.5mm_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: SMA_EDGE
+    footprint: RF_Devices:SMA_EDGE
+    side: front
+    status: matched
+    oomp_id: electronic_connector_sma_edge_mount
+    candidate: null
+  - reference: C4
+    value: 100nF
+    footprint: STD_SMD:C_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C3
+    value: 2.2uF
+    footprint: STD_SMD:C_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_2_2_micro_farad
+    candidate: null
+  status: ready
+  width: 40.0
+  height: 20.0
+  thickness: 1.6
+  origin:
+  - 100.0
+  - 80.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 20.0
+  - - - 0.0
+      - 20.0
+    - - 40.0
+      - 20.0
+  - - - 40.0
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 40.0
+      - 20.0
+    - - 40.0
+      - 0.0
+  holes:
+  - reference: REF**
+    role: mounting
+    x: 2.0
+    y: 18.0
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: REF**
+    role: mounting
+    x: 38.0
+    y: 18.0
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: REF**
+    role: mounting
+    x: 38.0
+    y: 2.0
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: REF**
+    role: mounting
+    x: 2.0
+    y: 2.0
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  pins:
+  - reference: X1
+    pin: '1'
+    name: /CTRL
+    net: /CTRL
+    description: PCB net, function unverified
+    side: front
+    x: 13.0
+    y: 13.8
+  - reference: X1
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 28.24
+    y: 13.8
+  - reference: X1
+    pin: '8'
+    name: Net-(R1-Pad2)
+    net: Net-(R1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 28.24
+    y: 6.18
+  - reference: X1
+    pin: '14'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 13.0
+    y: 6.18
+  - reference: J2
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 2.0
+    y: 7.46
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.0
+    y: 10.0
+  - reference: J2
+    pin: '3'
+    name: /CTRL
+    net: /CTRL
+    description: PCB net, function unverified
+    side: front
+    x: 2.0
+    y: 12.54
+  - reference: X2
+    pin: '1'
+    name: /CTRL
+    net: /CTRL
+    description: PCB net, function unverified
+    side: front
+    x: 16.8
+    y: 13.8
+  - reference: X2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 24.42
+    y: 13.8
+  - reference: X2
+    pin: '5'
+    name: Net-(R1-Pad2)
+    net: Net-(R1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 24.42
+    y: 6.18
+  - reference: X2
+    pin: '8'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 16.8
+    y: 6.18
+  - reference: X3
+    pin: '1'
+    name: /CTRL
+    net: /CTRL
+    description: PCB net, function unverified
+    side: front
+    x: 19.07
+    y: 11.25
+  - reference: X3
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.17
+    y: 11.25
+  - reference: X3
+    pin: '3'
+    name: Net-(R1-Pad2)
+    net: Net-(R1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 22.17
+    y: 8.75
+  - reference: X3
+    pin: '4'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 19.07
+    y: 8.75
+  - reference: J1
+    pin: '1'
+    name: Net-(J1-Pad1)
+    net: Net-(J1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 37.25
+    y: 10.0
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 37.25
+    y: 12.54
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 37.25
+    y: 12.54
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 37.25
+    y: 7.46
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 37.25
+    y: 7.46
+# END generated CAD

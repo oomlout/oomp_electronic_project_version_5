@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/wangyeee/OpenHardware.git
+upstream_commit: 4e725d69d7705a40a0cc4b638c63e90efd8188ed
+upstream_ref: 4e725d69d7705a40a0cc4b638c63e90efd8188ed
+upstream_design: TinyBEC/TinyBEC
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/wangyeee/OpenHardware/4e725d69d7705a40a0cc4b638c63e90efd8188ed/TinyBEC/TinyBEC.kicad_pcb
+  sha256: 99167d560dd2eaeb43c29c81b008a9e67595bac642d4613e542d2292663858f1
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/wangyeee/OpenHardware/4e725d69d7705a40a0cc4b638c63e90efd8188ed/TinyBEC/TinyBEC.sch
+  sha256: 11fc24c628a27b086ab025a1ab47584af8a55facfc8d601cea7f0737c9dfd438
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/wangyeee/OpenHardware/4e725d69d7705a40a0cc4b638c63e90efd8188ed/TinyBEC/TinyBEC.pro
+  sha256: 4ae5468e0bb953e9262b31ab5ac62a66ef1e1c2e3e87472ff04cb558fcd3eb45
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/wangyeee/OpenHardware/4e725d69d7705a40a0cc4b638c63e90efd8188ed/TinyBEC/TinyBEC-cache.lib
+  sha256: a3f12f3978b7fd8b943f2130ee04dd88bc0f470cde683eb01b3793b43d0d4c51
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/wangyeee/OpenHardware/4e725d69d7705a40a0cc4b638c63e90efd8188ed/LICENSE
+  sha256: 1825f2a8642a74b7f23e6fc5a53aa8f60fb5a065c3129bb83567da12068b90b6
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/wangyeee/OpenHardware/4e725d69d7705a40a0cc4b638c63e90efd8188ed/README.md
+  sha256: 503683657e87851447b8495e3a58ea6aeab94d365cc9a7352f10d1c7d05f3d60
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/wangyeee/OpenHardware/4e725d69d7705a40a0cc4b638c63e90efd8188ed/TinyBEC/README.md
+  sha256: 535c7dcfd73dc59d6546645cb34b1d345d7c1d8b0b273bb68116dfc9bd16d866
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -62,3 +62,379 @@ hardware_intake:
   notices: 4
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 0c6f3d9583e932f5a50a37ba6197bb4963b3c3ee7b9b28ab85a839fe35b539cf
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 1225177e8d2673344fbc72a532cb0583a3089d95afbce4309d5217d0835dd341
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J3
+    value: Screen_EXP1
+    footprint: Library:Shrouded_2x5_pin_header
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: Screen_EXP2
+    footprint: Library:Shrouded_2x5_pin_header
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Board_EXP1
+    footprint: Connector_PinSocket_2.54mm:PinSocket_2x05_P2.54mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Board_SPI
+    footprint: Connector_PinSocket_2.54mm:PinSocket_2x04_P2.54mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 22.86
+  height: 43.18
+  thickness: 1.6
+  origin:
+  - 123.19
+  - 85.09
+  outline:
+  - - - 22.86
+      - 0.0
+    - - 22.86
+      - 43.18
+  - - - 7.62
+      - 43.18
+    - - 0.0
+      - 35.56
+  - - - 0.0
+      - 7.62
+    - - 0.0
+      - 35.56
+  - - - 22.86
+      - 0.0
+    - - 7.62
+      - 0.0
+  - - - 22.86
+      - 43.18
+    - - 7.62
+      - 43.18
+  - - - 7.62
+      - 0.0
+    - - 0.0
+      - 7.62
+  holes: []
+  pins:
+  - reference: J3
+    pin: '1'
+    name: /Beep
+    net: /Beep
+    description: PCB net, function unverified
+    side: front
+    x: 13.97
+    y: 27.305
+  - reference: J3
+    pin: '2'
+    name: /PB5
+    net: /PB5
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 27.305
+  - reference: J3
+    pin: '3'
+    name: /PB8
+    net: /PB8
+    description: PCB net, function unverified
+    side: front
+    x: 13.97
+    y: 29.845
+  - reference: J3
+    pin: '4'
+    name: /PB15
+    net: /PB15
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 29.845
+  - reference: J3
+    pin: '5'
+    name: /PB9
+    net: /PB9
+    description: PCB net, function unverified
+    side: front
+    x: 13.97
+    y: 32.385
+  - reference: J3
+    pin: '6'
+    name: /PA15
+    net: /PA15
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 32.385
+  - reference: J3
+    pin: '7'
+    name: unconnected-(J3-Pad7)
+    net: unconnected-(J3-Pad7)
+    description: No named connection in PCB
+    side: front
+    x: 13.97
+    y: 34.925
+  - reference: J3
+    pin: '8'
+    name: unconnected-(J3-Pad8)
+    net: unconnected-(J3-Pad8)
+    description: No named connection in PCB
+    side: front
+    x: 16.51
+    y: 34.925
+  - reference: J3
+    pin: '9'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 13.97
+    y: 37.465
+  - reference: J3
+    pin: '10'
+    name: /+5V
+    net: /+5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 16.51
+    y: 37.465
+  - reference: J4
+    pin: '1'
+    name: /MISO
+    net: /MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 13.97
+    y: 5.715
+  - reference: J4
+    pin: '2'
+    name: /SCK
+    net: /SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 16.51
+    y: 5.715
+  - reference: J4
+    pin: '3'
+    name: /PA10
+    net: /PA10
+    description: PCB net, function unverified
+    side: front
+    x: 13.97
+    y: 8.255
+  - reference: J4
+    pin: '4'
+    name: unconnected-(J4-Pad4)
+    net: unconnected-(J4-Pad4)
+    description: No named connection in PCB
+    side: front
+    x: 16.51
+    y: 8.255
+  - reference: J4
+    pin: '5'
+    name: /PA9
+    net: /PA9
+    description: PCB net, function unverified
+    side: front
+    x: 13.97
+    y: 10.795
+  - reference: J4
+    pin: '6'
+    name: /MOSI
+    net: /MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 16.51
+    y: 10.795
+  - reference: J4
+    pin: '7'
+    name: unconnected-(J4-Pad7)
+    net: unconnected-(J4-Pad7)
+    description: No named connection in PCB
+    side: front
+    x: 13.97
+    y: 13.335
+  - reference: J4
+    pin: '8'
+    name: unconnected-(J4-Pad8)
+    net: unconnected-(J4-Pad8)
+    description: No named connection in PCB
+    side: front
+    x: 16.51
+    y: 13.335
+  - reference: J4
+    pin: '9'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 13.97
+    y: 15.875
+  - reference: J4
+    pin: '10'
+    name: /Kill
+    net: /Kill
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 15.875
+  - reference: J1
+    pin: '1'
+    name: /PB5
+    net: /PB5
+    description: PCB net, function unverified
+    side: back
+    x: 2.54
+    y: 21.59
+  - reference: J1
+    pin: '2'
+    name: /PA15
+    net: /PA15
+    description: PCB net, function unverified
+    side: back
+    x: 5.08
+    y: 21.59
+  - reference: J1
+    pin: '3'
+    name: /PA9
+    net: /PA9
+    description: PCB net, function unverified
+    side: back
+    x: 2.54
+    y: 24.13
+  - reference: J1
+    pin: '4'
+    name: /RST
+    net: /RST
+    description: Reset (inferred)
+    side: back
+    x: 5.08
+    y: 24.13
+  - reference: J1
+    pin: '5'
+    name: /PA10
+    net: /PA10
+    description: PCB net, function unverified
+    side: back
+    x: 2.54
+    y: 26.67
+  - reference: J1
+    pin: '6'
+    name: /PB9
+    net: /PB9
+    description: PCB net, function unverified
+    side: back
+    x: 5.08
+    y: 26.67
+  - reference: J1
+    pin: '7'
+    name: /PB8
+    net: /PB8
+    description: PCB net, function unverified
+    side: back
+    x: 2.54
+    y: 29.21
+  - reference: J1
+    pin: '8'
+    name: /PB15
+    net: /PB15
+    description: PCB net, function unverified
+    side: back
+    x: 5.08
+    y: 29.21
+  - reference: J1
+    pin: '9'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: back
+    x: 2.54
+    y: 31.75
+  - reference: J1
+    pin: '10'
+    name: /+5V
+    net: /+5V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 5.08
+    y: 31.75
+  - reference: J2
+    pin: '1'
+    name: /+5V
+    net: /+5V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 3.988
+    y: 7.202
+  - reference: J2
+    pin: '2'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: back
+    x: 6.528
+    y: 7.202
+  - reference: J2
+    pin: '3'
+    name: /CS
+    net: /CS
+    description: Chip select (inferred)
+    side: back
+    x: 3.988
+    y: 9.742
+  - reference: J2
+    pin: '4'
+    name: /SCK
+    net: /SCK
+    description: Serial clock (inferred)
+    side: back
+    x: 6.528
+    y: 9.742
+  - reference: J2
+    pin: '5'
+    name: /MOSI
+    net: /MOSI
+    description: SPI controller data out (inferred)
+    side: back
+    x: 3.988
+    y: 12.282
+  - reference: J2
+    pin: '6'
+    name: /MISO
+    net: /MISO
+    description: SPI controller data in (inferred)
+    side: back
+    x: 6.528
+    y: 12.282
+  - reference: J2
+    pin: '7'
+    name: /3V3
+    net: /3V3
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 3.988
+    y: 14.822
+  - reference: J2
+    pin: '8'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: back
+    x: 6.528
+    y: 14.822
+# END generated CAD

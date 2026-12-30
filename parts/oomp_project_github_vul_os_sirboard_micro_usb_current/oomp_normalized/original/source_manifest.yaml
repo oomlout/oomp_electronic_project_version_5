@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/vul-os/sirboard.git
+upstream_commit: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_ref: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_design: Boards/Breakout/MicroUSB/MicroUSB
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Breakout/MicroUSB/MicroUSB.kicad_pcb
+  sha256: 80ec7fc2ac786cf2c505d150fde909d82afc07fcb764f281f46e4712b95dad8e
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Breakout/MicroUSB/MicroUSB.sch
+  sha256: cc8e024b18805a6d33d66abfe7305c7e45dedb62c18ea7d03f692ddeda5c9196
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Breakout/MicroUSB/MicroUSB.pro
+  sha256: 20c490a14ba3176787683dcf96726d8f64cb94856afa6ae22d6f758f37fb6b0b
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Breakout/MicroUSB/MicroUSB-cache.lib
+  sha256: 2e36b7904d68dd94e426d3f77099385e7d69fa799cc0e04390f68004f8460363
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/README.md
+  sha256: f0eb2ee648e1b0fea2ce30bcec6e69e6304e52b4c245061c3c56df7ee219248e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

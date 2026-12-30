@@ -57,3 +57,120 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: dd9f548969d020121ad6d52b0e7b315445b566b5180221cabfcf03373c7d3bc7
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: e5bddee7ea020078f04e77d54a42d8b6be02fae1863a26b8ff595a2368b5adaf
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: JP1
+    value: M04
+    footprint: working-import-fps:1X04
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: R3
+    value: '0'
+    footprint: working-import-fps:0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_0_ohm
+    candidate: null
+  - reference: IC1
+    value: ACS758LCB-050B-PFF-T
+    footprint: working-import-fps:CB-PFF
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: '0'
+    footprint: working-import-fps:0603
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_0_ohm
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: working-import-fps:0603-CAP
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R1
+    value: Rf
+    footprint: working-import-fps:0603
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: Cf
+    footprint: working-import-fps:0603-CAP
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 30.0
+  height: 30.0
+  thickness: 1.6
+  origin:
+  - 194.9945
+  - 133.5011
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 30.0
+  - - - 0.0
+      - 30.0
+    - - 30.0
+      - 30.0
+  - - - 30.0
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 30.0
+      - 30.0
+    - - 30.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.0
+    y: 28.0
+  - reference: JP1
+    pin: '2'
+    name: CURR_OUT
+    net: CURR_OUT
+    description: PCB net, function unverified
+    side: front
+    x: 7.46
+    y: 28.0
+  - reference: JP1
+    pin: '3'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 4.92
+    y: 28.0
+  - reference: JP1
+    pin: '4'
+    name: N$2
+    net: N$2
+    description: PCB net, function unverified
+    side: front
+    x: 2.38
+    y: 28.0
+# END generated CAD
