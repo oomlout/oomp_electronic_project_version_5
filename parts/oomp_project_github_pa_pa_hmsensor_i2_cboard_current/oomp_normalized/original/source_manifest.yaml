@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/pa-pa/HMSensor.git
+upstream_commit: bc976971eafe1c9c2cb0130e8b2f238c760e7558
+upstream_ref: bc976971eafe1c9c2cb0130e8b2f238c760e7558
+upstream_design: AddOns/I2CBoard/I2CBoard
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/pa-pa/HMSensor/bc976971eafe1c9c2cb0130e8b2f238c760e7558/AddOns/I2CBoard/I2CBoard.kicad_pcb
+  sha256: 21d013cf1efec66a74954b2df02d867cfca9ab4a156e207514d97aff9bf20558
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/pa-pa/HMSensor/bc976971eafe1c9c2cb0130e8b2f238c760e7558/AddOns/I2CBoard/I2CBoard.sch
+  sha256: 5b16039745b8958bef59deb06c611ff8b3345146f5ef435117ef2b47b23dee2d
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/pa-pa/HMSensor/bc976971eafe1c9c2cb0130e8b2f238c760e7558/AddOns/I2CBoard/I2CBoard.pro
+  sha256: 34e1e766c83ce45efe3bfdd4578ed08af778a0830c8a6b12daa859da08d29540
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/pa-pa/HMSensor/bc976971eafe1c9c2cb0130e8b2f238c760e7558/AddOns/I2CBoard/I2CBoard-cache.lib
+  sha256: 74fe780078ce32e480516cd8710bec6fc29fec5e44f0e8a94629fd684e27d675
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/pa-pa/HMSensor/bc976971eafe1c9c2cb0130e8b2f238c760e7558/README.md
+  sha256: 40d4bc60944925934fc7f4d7086553e68f116569ec8178e58c830f69389fa414
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

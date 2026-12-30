@@ -1,0 +1,20 @@
+format: eagle
+upstream_repository: https://github.com/rene-dev/stmbl.git
+upstream_commit: 9590cb339bf352c0f32eb2a8534dfcc97fd79fc1
+upstream_ref: 9590cb339bf352c0f32eb2a8534dfcc97fd79fc1
+upstream_design: hw/eagle/IRAMX-drv-v3.4
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/rene-dev/stmbl/9590cb339bf352c0f32eb2a8534dfcc97fd79fc1/hw/eagle/IRAMX-drv-v3.4.brd
+  sha256: 233ba1a4f669f049441ffaf8bf589bf9a463c70b13d11f71bd6c7252e181b979
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/rene-dev/stmbl/9590cb339bf352c0f32eb2a8534dfcc97fd79fc1/hw/eagle/IRAMX-drv-v3.4.sch
+  sha256: f6f2b37fa50913ae702086d9682fb656c9820f954a69ecad96b52522922e8666
+- path: upstream/1-COPYING
+  source_url: https://raw.githubusercontent.com/rene-dev/stmbl/9590cb339bf352c0f32eb2a8534dfcc97fd79fc1/COPYING
+  sha256: 8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/rene-dev/stmbl/9590cb339bf352c0f32eb2a8534dfcc97fd79fc1/README.md
+  sha256: f1cee1684b71dc9687f0bfc83ce6d3c428276ce679d329ce66285813e7c32047
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

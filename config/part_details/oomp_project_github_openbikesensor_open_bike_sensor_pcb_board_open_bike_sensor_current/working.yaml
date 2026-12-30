@@ -73,3 +73,473 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 49e64dd149e7168ecbed7dccebe854de6bda3e8d971d41b86e676d52a8100251
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 6872e7c1f05cf29acb32298406da732490b922f61f5b00311390bd22b194836e
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R1
+    value: 1k2
+    footprint: OpenBikeSensor:Resistor_Combined_THT3_SMD0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_1200_ohm
+    candidate: null
+  - reference: R4
+    value: 150k
+    footprint: OpenBikeSensor:Resistor_Combined_THT3_SMD0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_150000_ohm
+    candidate: null
+  - reference: R5
+    value: 300k
+    footprint: OpenBikeSensor:Resistor_Combined_THT3_SMD0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0805_300000_ohm
+  - reference: C1
+    value: 100n
+    footprint: Capacitors_THT:C_Disc_D3.0mm_W1.6mm_P2.50mm
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: M5
+    value: GPS
+    footprint: OpenBikeSensor:Connector_1x04
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Battery
+    footprint: OpenBikeSensor:Connector_1x02
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: On/Off
+    footprint: OpenBikeSensor:Connector_1x02_Switch
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: M4
+    value: SD
+    footprint: OpenBikeSensor:Connector_1x06
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 22u
+    footprint: OpenBikeSensor:CP_Radial_D4.0mm_P1.50mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 22u
+    footprint: OpenBikeSensor:CP_Radial_D4.0mm_P1.50mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: M1
+    value: ESP32 WROOM 30-Pin
+    footprint: OpenBikeSensor:ESP32_WROOM_30_SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 1k2
+    footprint: OpenBikeSensor:Resistor_Combined_THT3_SMD0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_1200_ohm
+    candidate: null
+  - reference: R3
+    value: 10k
+    footprint: OpenBikeSensor:Resistor_Combined_THT3_SMD0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: F1
+    value: Polyfuse
+    footprint: OpenBikeSensor:Fuse
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: SB560
+    footprint: Diode_THT:D_DO-201AD_P5.08mm_Vertical_KathodeUp
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: S2
+    value: Sensor 2
+    footprint: OpenBikeSensor:Connector_1x04
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: Display Cable
+    footprint: OpenBikeSensor:Connector_1x05_Display
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: S1
+    value: Sensor 1
+    footprint: OpenBikeSensor:Connector_1x04
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: Add-ons
+    footprint: OpenBikeSensor:Connector_1x07
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: M3
+    value: DCDC_fix
+    footprint: OpenBikeSensor:MT3608_SEPIC_DCDC_SMD
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: M2
+    value: LIPoChargerwithProtection
+    footprint: OpenBikeSensor:BATTERY-CHARGER-LI-PROT
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 64.47
+  height: 65.2
+  thickness: 1.6
+  origin:
+  - 21.209
+  - 45.6
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 64.47
+      - 0.0
+    - - 64.47
+      - 65.2
+    - - 0.0
+      - 65.2
+    - - 0.0
+      - 0.0
+  holes:
+  - reference: H2
+    role: mounting
+    x: 49.291
+    y: 10.3
+    drill_x: 3.5
+    drill_y: 3.5
+    plating: unplated
+  - reference: H3
+    role: mounting
+    x: 41.6179
+    y: 62.1722
+    drill_x: 3.5
+    drill_y: 3.5
+    plating: unplated
+  - reference: H1
+    role: mounting
+    x: 23.7363
+    y: 4.6031
+    drill_x: 3.5
+    drill_y: 3.5
+    plating: unplated
+  pins:
+  - reference: M5
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.591
+    y: 55.746
+  - reference: M5
+    pin: '2'
+    name: GPS_TX
+    net: GPS_TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 5.591
+    y: 53.206
+  - reference: M5
+    pin: '3'
+    name: GPS_RX
+    net: GPS_RX
+    description: Serial receive (inferred)
+    side: front
+    x: 5.591
+    y: 50.666
+  - reference: M5
+    pin: '4'
+    name: +3.3V
+    net: +3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 5.591
+    y: 48.126
+  - reference: J1
+    pin: '1'
+    name: /BAT+
+    net: /BAT+
+    description: PCB net, function unverified
+    side: front
+    x: 5.207
+    y: 5.962
+  - reference: J1
+    pin: '2'
+    name: /BAT-
+    net: /BAT-
+    description: PCB net, function unverified
+    side: front
+    x: 5.207
+    y: 3.422
+  - reference: J2
+    pin: '1'
+    name: +VDC
+    net: +VDC
+    description: PCB net, function unverified
+    side: front
+    x: 32.893
+    y: 3.676
+  - reference: J2
+    pin: '2'
+    name: /PWR+
+    net: /PWR+
+    description: PCB net, function unverified
+    side: front
+    x: 30.393
+    y: 3.676
+  - reference: M4
+    pin: '1'
+    name: +3.3V
+    net: +3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 11.557
+    y: 50.158
+  - reference: M4
+    pin: '2'
+    name: SD_CD
+    net: SD_CD
+    description: PCB net, function unverified
+    side: front
+    x: 11.557
+    y: 47.618
+  - reference: M4
+    pin: '3'
+    name: SD_CMD
+    net: SD_CMD
+    description: PCB net, function unverified
+    side: front
+    x: 11.557
+    y: 45.078
+  - reference: M4
+    pin: '4'
+    name: SD_CLK
+    net: SD_CLK
+    description: PCB net, function unverified
+    side: front
+    x: 11.557
+    y: 42.538
+  - reference: M4
+    pin: '5'
+    name: SD_DAT0
+    net: SD_DAT0
+    description: PCB net, function unverified
+    side: front
+    x: 11.557
+    y: 39.998
+  - reference: M4
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.557
+    y: 37.458
+  - reference: S2
+    pin: '1'
+    name: +3.3V
+    net: +3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 58.191
+    y: 25.9
+  - reference: S2
+    pin: '2'
+    name: TRIG2
+    net: TRIG2
+    description: PCB net, function unverified
+    side: front
+    x: 58.191
+    y: 23.36
+  - reference: S2
+    pin: '3'
+    name: ECHO2
+    net: ECHO2
+    description: PCB net, function unverified
+    side: front
+    x: 58.191
+    y: 20.82
+  - reference: S2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 58.191
+    y: 18.28
+  - reference: J3
+    pin: '1'
+    name: +3.3V
+    net: +3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 48.641
+    y: 3.676
+  - reference: J3
+    pin: '2'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 46.141
+    y: 3.676
+  - reference: J3
+    pin: '3'
+    name: BUTTON
+    net: BUTTON
+    description: PCB net, function unverified
+    side: front
+    x: 43.641
+    y: 3.676
+  - reference: J3
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 41.141
+    y: 3.676
+  - reference: J3
+    pin: '5'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 38.641
+    y: 3.676
+  - reference: S1
+    pin: '1'
+    name: +3.3V
+    net: +3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 56.991
+    y: 36.46
+  - reference: S1
+    pin: '2'
+    name: TRIG1
+    net: TRIG1
+    description: PCB net, function unverified
+    side: front
+    x: 56.991
+    y: 39.0
+  - reference: S1
+    pin: '3'
+    name: ECHO1
+    net: ECHO1
+    description: PCB net, function unverified
+    side: front
+    x: 56.991
+    y: 41.54
+  - reference: S1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 56.991
+    y: 44.08
+  - reference: J4
+    pin: '1'
+    name: +VDC
+    net: +VDC
+    description: PCB net, function unverified
+    side: front
+    x: 62.0542
+    y: 47.6199
+  - reference: J4
+    pin: '2'
+    name: +3.3V
+    net: +3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 62.0542
+    y: 50.1599
+  - reference: J4
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 62.0542
+    y: 52.6999
+  - reference: J4
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 62.0542
+    y: 55.2399
+  - reference: J4
+    pin: '5'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 62.0542
+    y: 57.7799
+  - reference: J4
+    pin: '6'
+    name: RX
+    net: RX
+    description: Serial receive (inferred)
+    side: front
+    x: 62.0542
+    y: 60.3199
+  - reference: J4
+    pin: '7'
+    name: TX
+    net: TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 62.0542
+    y: 62.8599
+# END generated CAD

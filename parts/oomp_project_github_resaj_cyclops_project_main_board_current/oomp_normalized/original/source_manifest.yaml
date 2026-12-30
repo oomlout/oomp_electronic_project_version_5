@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/Resaj/cyclops-project.git
+upstream_commit: 15583eaf2af22ef1a109b6a0995164a074b0d691
+upstream_ref: 15583eaf2af22ef1a109b6a0995164a074b0d691
+upstream_design: hw/Kicad/Main_board_V2/Main_board
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Resaj/cyclops-project/15583eaf2af22ef1a109b6a0995164a074b0d691/hw/Kicad/Main_board_V2/Main_board.kicad_pcb
+  sha256: 8df85c099a239774cbc08f743e47855e036a67090932d1a13b17c7acada15dbb
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Resaj/cyclops-project/15583eaf2af22ef1a109b6a0995164a074b0d691/hw/Kicad/Main_board_V2/Main_board.sch
+  sha256: 51d866d137443a61bdc1e8171f1388b1f1745221c5791af29031daac3481cf30
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Resaj/cyclops-project/15583eaf2af22ef1a109b6a0995164a074b0d691/hw/Kicad/Main_board_V2/Main_board.pro
+  sha256: e12dba165fbcbe599c5f27c3d0bfd57a8d3e892c8c2d741d28d3f67cdd7f65bc
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/Resaj/cyclops-project/15583eaf2af22ef1a109b6a0995164a074b0d691/hw/Kicad/Main_board_V2/Main_board-cache.lib
+  sha256: 41fbf6d4f1018bfadc13f52ebdbbfd7fbe256eba70ac3a2d30b06dfe024e1520
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/Resaj/cyclops-project/15583eaf2af22ef1a109b6a0995164a074b0d691/README.md
+  sha256: b653d49d646c130c91563a60a90c225020ec20bf31d8827c76cbf08ae8fd8355
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/Resaj/cyclops-project/15583eaf2af22ef1a109b6a0995164a074b0d691/hw/Kicad/README.md
+  sha256: e6b70ef08e1711407f6f7cded2edd94f69b05dd79804dd73cd3f4ffcf898d187
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

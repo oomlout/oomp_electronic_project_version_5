@@ -1,0 +1,30 @@
+format: kicad
+upstream_repository: https://github.com/oihdesigns/Micro-DMM.git
+upstream_commit: 0021b9b7c954ec866ad65cad38d043faf25eb254
+upstream_ref: 0021b9b7c954ec866ad65cad38d043faf25eb254
+upstream_design: PCBDesigns/DMM Feather Specific/DMM Feather Specific
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/PCBDesigns/DMM%20Feather%20Specific/DMM%20Feather%20Specific.kicad_pcb
+  sha256: 29737b8bda9ad2573ec1df4b241ee98a8c114f6a935064de268ce114cc179e4f
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/PCBDesigns/DMM%20Feather%20Specific/DMM%20Feather%20Specific.kicad_sch
+  sha256: eb9a23fccc68c2fc2b1e08ad9b53894eaacd932a7da1407ea3833bfc4261d84e
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/PCBDesigns/DMM%20Feather%20Specific/DMM%20Feather%20Specific.kicad_pro
+  sha256: 7caad3d8f66cc5cbd24cf7a8e0fc0051dda089d532c8c47d154ce80db6a88306
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/PCBDesigns/DMM%20Feather%20Specific/fp-lib-table
+  sha256: 80b8019671f97053ef88ca91e1f90fc3cf671940430bb6819d18e99da46741a6
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/README.md
+  sha256: d58886656a7d4fb1084de13a58763ff02fb3c3bc019c9315276300062c395051
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - PCBDesigns/DMM Feather Specific/fp-lib-table
+  footprints: 57
+  symbols: 75
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

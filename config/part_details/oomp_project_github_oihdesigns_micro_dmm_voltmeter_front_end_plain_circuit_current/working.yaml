@@ -57,3 +57,155 @@ hardware_intake:
   notices: 1
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: efe7785a290ca34f92929cfd74b80764b98233f71514c2db53bf0041a8889e53
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 89c9678b6d7ed099fbfcf98e27c5a08c659763e0031ebe8df1ca086d7eb61e25
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: D3
+    value: D_Schottky
+    footprint: Diode_SMD:D_SOD-123
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_123
+  - reference: R5
+    value: 499.0K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0805_499000_ohm
+  - reference: R1
+    value: '0'
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_0_ohm
+    candidate: null
+  - reference: R6
+    value: 4.7K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_4700_ohm
+    candidate: null
+  - reference: D1
+    value: D_Schottky
+    footprint: Diode_SMD:D_SOD-123
+    side: front
+    status: matched
+    oomp_id: electronic_diode_schottky_sod_123_ss14
+    candidate: null
+  - reference: D2
+    value: D_Schottky
+    footprint: Diode_SMD:D_SOD-123
+    side: front
+    status: matched
+    oomp_id: electronic_diode_schottky_sod_123_ss14
+    candidate: null
+  - reference: U2
+    value: LM4040DBZ-2.5
+    footprint: Package_TO_SOT_SMD:SOT-23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: D4
+    value: D_Schottky
+    footprint: Diode_SMD:D_SOD-123
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_123
+  - reference: R9
+    value: 499.0K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0805_499000_ohm
+  - reference: R8
+    value: 15K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_15000_ohm
+    candidate: null
+  - reference: R4
+    value: 15K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_15000_ohm
+    candidate: null
+  - reference: J3
+    value: Barrel_Jack
+    footprint: TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_01x08_Pin
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: R7
+    value: 499.0K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0805_499000_ohm
+  - reference: U1
+    value: LM4040DBZ-2.5
+    footprint: Package_TO_SOT_SMD:SOT-23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Barrel_Jack
+    footprint: TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 4.7K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_4700_ohm
+    candidate: null
+  - reference: R3
+    value: 499.0K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0805_499000_ohm
+  status: missing_outline
+  reason: No supported Edge.Cuts graphics in PCB
+# END generated CAD

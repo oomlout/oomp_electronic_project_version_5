@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/rattboi/extron-scart-adapter.git
+upstream_commit: a0f44c16d5cdbea34fb9cc3a2054053ce73e4d98
+upstream_ref: a0f44c16d5cdbea34fb9cc3a2054053ce73e4d98
+upstream_design: extron-output/bottom/extron-output
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/rattboi/extron-scart-adapter/a0f44c16d5cdbea34fb9cc3a2054053ce73e4d98/extron-output/bottom/extron-output.kicad_pcb
+  sha256: 9681d71d4bcc70e14aeb207a76e1d9a71c09c4f1cc272f4a04119eb942b57698
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/rattboi/extron-scart-adapter/a0f44c16d5cdbea34fb9cc3a2054053ce73e4d98/extron-output/bottom/extron-output.sch
+  sha256: 4da1f68ba432c01d6e6f0c6bed4738d74802d2f2c6469b3737090b27b1680269
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/rattboi/extron-scart-adapter/a0f44c16d5cdbea34fb9cc3a2054053ce73e4d98/extron-output/bottom/extron-output.pro
+  sha256: 6b4ce8e6a6cb34ec4d0cf602adf400f04ddc14b00eebd76697c8c31f86842fe7
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/rattboi/extron-scart-adapter/a0f44c16d5cdbea34fb9cc3a2054053ce73e4d98/extron-output/bottom/extron-output-cache.lib
+  sha256: 3efe1533bc702830c1b931f2eced0c7dd0440e3d3d4520649b84eeafc61d07f2
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/rattboi/extron-scart-adapter/a0f44c16d5cdbea34fb9cc3a2054053ce73e4d98/README.md
+  sha256: ef0d49393cd752d56d60352c23f085fe05c6011b4f1d3187f7e5addb1b6b1ebb
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/rattboi/extron-scart-adapter/a0f44c16d5cdbea34fb9cc3a2054053ce73e4d98/extron-output/README.md
+  sha256: d0d5ce6ac44b51886fe841a50b20112f7ab752b68d9a0c28808656f2d7dec446
+- path: upstream/3-license
+  source_url: https://raw.githubusercontent.com/rattboi/extron-scart-adapter/a0f44c16d5cdbea34fb9cc3a2054053ce73e4d98/license
+  sha256: 94e4835c8760715a365cf7ec0c182d97d4d9b0b3538cff1b48eb6401c2888cff
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 5

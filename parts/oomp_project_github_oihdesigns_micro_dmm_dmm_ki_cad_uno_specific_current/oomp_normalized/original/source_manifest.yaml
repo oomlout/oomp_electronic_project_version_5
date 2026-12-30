@@ -1,0 +1,30 @@
+format: kicad
+upstream_repository: https://github.com/oihdesigns/Micro-DMM.git
+upstream_commit: 0021b9b7c954ec866ad65cad38d043faf25eb254
+upstream_ref: 0021b9b7c954ec866ad65cad38d043faf25eb254
+upstream_design: PCBDesigns/DMM_KiCAD_V4_UnoSpecific/DMM_KiCAD_V4_UnoSpecific
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/PCBDesigns/DMM_KiCAD_V4_UnoSpecific/DMM_KiCAD_V4_UnoSpecific.kicad_pcb
+  sha256: 0d3b025622c42b5e8a466a17493395680fcd9d78d96d0c232ef5b142ade92c59
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/PCBDesigns/DMM_KiCAD_V4_UnoSpecific/DMM_KiCAD_V4_UnoSpecific.kicad_sch
+  sha256: 7cde3a5fda983c35a00a04cf6365fc30131ab91fa56166d37cd9f5b5ff791d7b
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/PCBDesigns/DMM_KiCAD_V4_UnoSpecific/DMM_KiCAD_V4_UnoSpecific.kicad_pro
+  sha256: 50de3f74bb8cfbf68d70f0b09226ec881cec1c031effe0657f74c90aa4007769
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/PCBDesigns/DMM_KiCAD_V4_UnoSpecific/fp-lib-table
+  sha256: 80b8019671f97053ef88ca91e1f90fc3cf671940430bb6819d18e99da46741a6
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/README.md
+  sha256: d58886656a7d4fb1084de13a58763ff02fb3c3bc019c9315276300062c395051
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - PCBDesigns/DMM_KiCAD_V4_UnoSpecific/fp-lib-table
+  footprints: 63
+  symbols: 91
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

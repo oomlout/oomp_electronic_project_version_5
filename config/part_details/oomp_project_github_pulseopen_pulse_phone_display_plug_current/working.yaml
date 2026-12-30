@@ -70,3 +70,645 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 78084b99d3b73d880becc4589efa075a57f2282750419239ccf4564f63de9980
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: dd8f7919fce8dd00264091739f57aa886a68c8c520ba1dc6bcfbf0735039cee3
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J2
+    value: FH34SRJ-30S-0.5SH(50)
+    footprint: PulseModules:Hirose_FH34SRJ-30S-0.5SH_1x30-1MP_P0.50mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: DF40C-34DP-0.4V(51)
+    footprint: Connector_Hirose_DF40:Hirose_DF40C-34DP-0.4V_2x17-1MP_P0.4mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 29.01
+  height: 12.09
+  thickness: 1.0
+  origin:
+  - 107.67
+  - 140.38
+  outline:
+  - - - 0.0
+      - 0.4
+    - - 0.4
+      - 0.0
+  - - - 0.0
+      - 11.69
+    - - 0.0
+      - 0.4
+  - - - 0.4
+      - 0.0
+    - - 28.61
+      - 0.0
+  - - - 0.4
+      - 12.09
+    - - 0.0
+      - 11.69
+  - - - 21.8
+      - 12.09
+    - - 0.4
+      - 12.09
+  - - - 22.2
+      - 7.7
+    - - 22.2
+      - 11.69
+  - - - 22.2
+      - 11.69
+    - - 21.8
+      - 12.09
+  - - - 22.6
+      - 7.3
+    - - 22.2
+      - 7.7
+  - - - 28.61
+      - 0.0
+    - - 29.01
+      - 0.4
+  - - - 28.61
+      - 7.3
+    - - 22.6
+      - 7.3
+  - - - 29.01
+      - 0.4
+    - - 29.01
+      - 6.9
+  - - - 29.01
+      - 6.9
+    - - 28.61
+      - 7.3
+  holes: []
+  pins:
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.28
+    y: 1.97
+  - reference: J2
+    pin: '2'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 18.78
+    y: 1.97
+  - reference: J2
+    pin: '3'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 18.28
+    y: 1.97
+  - reference: J2
+    pin: '4'
+    name: /TOUCH_INT
+    net: /TOUCH_INT
+    description: Interrupt (inferred)
+    side: front
+    x: 17.78
+    y: 1.97
+  - reference: J2
+    pin: '5'
+    name: /TOUCH_RST
+    net: /TOUCH_RST
+    description: Reset (inferred)
+    side: front
+    x: 17.28
+    y: 1.97
+  - reference: J2
+    pin: '6'
+    name: /RST
+    net: /RST
+    description: Reset (inferred)
+    side: front
+    x: 16.78
+    y: 1.97
+  - reference: J2
+    pin: '7'
+    name: /DISP_BL_PWM
+    net: /DISP_BL_PWM
+    description: PCB net, function unverified
+    side: front
+    x: 16.28
+    y: 1.97
+  - reference: J2
+    pin: '8'
+    name: +BATT
+    net: +BATT
+    description: PCB net, function unverified
+    side: front
+    x: 15.78
+    y: 1.97
+  - reference: J2
+    pin: '9'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 15.28
+    y: 1.97
+  - reference: J2
+    pin: '10'
+    name: /I2C3_SCL
+    net: /I2C3_SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 14.78
+    y: 1.97
+  - reference: J2
+    pin: '11'
+    name: /I2C3_SDA
+    net: /I2C3_SDA
+    description: I2C data (inferred)
+    side: front
+    x: 14.28
+    y: 1.97
+  - reference: J2
+    pin: '12'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.78
+    y: 1.97
+  - reference: J2
+    pin: '13'
+    name: /DSI_3_N
+    net: /DSI_3_N
+    description: PCB net, function unverified
+    side: front
+    x: 13.28
+    y: 1.97
+  - reference: J2
+    pin: '14'
+    name: /DSI_3_P
+    net: /DSI_3_P
+    description: PCB net, function unverified
+    side: front
+    x: 12.78
+    y: 1.97
+  - reference: J2
+    pin: '15'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.28
+    y: 1.97
+  - reference: J2
+    pin: '16'
+    name: /DSI_2_N
+    net: /DSI_2_N
+    description: PCB net, function unverified
+    side: front
+    x: 11.78
+    y: 1.97
+  - reference: J2
+    pin: '17'
+    name: /DSI_2_P
+    net: /DSI_2_P
+    description: PCB net, function unverified
+    side: front
+    x: 11.28
+    y: 1.97
+  - reference: J2
+    pin: '18'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.78
+    y: 1.97
+  - reference: J2
+    pin: '19'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.28
+    y: 1.97
+  - reference: J2
+    pin: '20'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.78
+    y: 1.97
+  - reference: J2
+    pin: '21'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.28
+    y: 1.97
+  - reference: J2
+    pin: '22'
+    name: /DSI_1_N
+    net: /DSI_1_N
+    description: PCB net, function unverified
+    side: front
+    x: 8.78
+    y: 1.97
+  - reference: J2
+    pin: '23'
+    name: /DSI_1_P
+    net: /DSI_1_P
+    description: PCB net, function unverified
+    side: front
+    x: 8.28
+    y: 1.97
+  - reference: J2
+    pin: '24'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.78
+    y: 1.97
+  - reference: J2
+    pin: '25'
+    name: /DSI_0_N
+    net: /DSI_0_N
+    description: PCB net, function unverified
+    side: front
+    x: 7.28
+    y: 1.97
+  - reference: J2
+    pin: '26'
+    name: /DSI_0_P
+    net: /DSI_0_P
+    description: PCB net, function unverified
+    side: front
+    x: 6.78
+    y: 1.97
+  - reference: J2
+    pin: '27'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.28
+    y: 1.97
+  - reference: J2
+    pin: '28'
+    name: /DSI_CLK_N
+    net: /DSI_CLK_N
+    description: PCB net, function unverified
+    side: front
+    x: 5.78
+    y: 1.97
+  - reference: J2
+    pin: '29'
+    name: /DSI_CLK_P
+    net: /DSI_CLK_P
+    description: PCB net, function unverified
+    side: front
+    x: 5.28
+    y: 1.97
+  - reference: J2
+    pin: '30'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.78
+    y: 1.97
+  - reference: J2
+    pin: MP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.78
+    y: 4.47
+  - reference: J2
+    pin: MP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 20.28
+    y: 4.47
+  - reference: J1
+    pin: '1'
+    name: /DSI_CLK_P
+    net: /DSI_CLK_P
+    description: PCB net, function unverified
+    side: back
+    x: 5.93
+    y: 7.515
+  - reference: J1
+    pin: '2'
+    name: /DSI_CLK_N
+    net: /DSI_CLK_N
+    description: PCB net, function unverified
+    side: back
+    x: 5.93
+    y: 4.805
+  - reference: J1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 6.33
+    y: 7.515
+  - reference: J1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 6.33
+    y: 4.805
+  - reference: J1
+    pin: '5'
+    name: /DSI_0_P
+    net: /DSI_0_P
+    description: PCB net, function unverified
+    side: back
+    x: 6.73
+    y: 7.515
+  - reference: J1
+    pin: '6'
+    name: /DSI_0_N
+    net: /DSI_0_N
+    description: PCB net, function unverified
+    side: back
+    x: 6.73
+    y: 4.805
+  - reference: J1
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 7.13
+    y: 7.515
+  - reference: J1
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 7.13
+    y: 4.805
+  - reference: J1
+    pin: '9'
+    name: /DSI_1_P
+    net: /DSI_1_P
+    description: PCB net, function unverified
+    side: back
+    x: 7.53
+    y: 7.515
+  - reference: J1
+    pin: '10'
+    name: /DSI_1_N
+    net: /DSI_1_N
+    description: PCB net, function unverified
+    side: back
+    x: 7.53
+    y: 4.805
+  - reference: J1
+    pin: '11'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 7.93
+    y: 7.515
+  - reference: J1
+    pin: '12'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 7.93
+    y: 4.805
+  - reference: J1
+    pin: '13'
+    name: /DSI_2_P
+    net: /DSI_2_P
+    description: PCB net, function unverified
+    side: back
+    x: 8.33
+    y: 7.515
+  - reference: J1
+    pin: '14'
+    name: /DSI_2_N
+    net: /DSI_2_N
+    description: PCB net, function unverified
+    side: back
+    x: 8.33
+    y: 4.805
+  - reference: J1
+    pin: '15'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 8.73
+    y: 7.515
+  - reference: J1
+    pin: '16'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 8.73
+    y: 4.805
+  - reference: J1
+    pin: '17'
+    name: /DSI_3_P
+    net: /DSI_3_P
+    description: PCB net, function unverified
+    side: back
+    x: 9.13
+    y: 7.515
+  - reference: J1
+    pin: '18'
+    name: /DSI_3_N
+    net: /DSI_3_N
+    description: PCB net, function unverified
+    side: back
+    x: 9.13
+    y: 4.805
+  - reference: J1
+    pin: '19'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 9.53
+    y: 7.515
+  - reference: J1
+    pin: '20'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 9.53
+    y: 4.805
+  - reference: J1
+    pin: '21'
+    name: /I2C3_SDA
+    net: /I2C3_SDA
+    description: I2C data (inferred)
+    side: back
+    x: 9.93
+    y: 7.515
+  - reference: J1
+    pin: '22'
+    name: /I2C3_SCL
+    net: /I2C3_SCL
+    description: I2C clock (inferred)
+    side: back
+    x: 9.93
+    y: 4.805
+  - reference: J1
+    pin: '23'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 10.33
+    y: 7.515
+  - reference: J1
+    pin: '24'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 10.33
+    y: 4.805
+  - reference: J1
+    pin: '25'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 10.73
+    y: 7.515
+  - reference: J1
+    pin: '26'
+    name: +BATT
+    net: +BATT
+    description: PCB net, function unverified
+    side: back
+    x: 10.73
+    y: 4.805
+  - reference: J1
+    pin: '27'
+    name: /DISP_BL_PWM
+    net: /DISP_BL_PWM
+    description: PCB net, function unverified
+    side: back
+    x: 11.13
+    y: 7.515
+  - reference: J1
+    pin: '28'
+    name: /RST
+    net: /RST
+    description: Reset (inferred)
+    side: back
+    x: 11.13
+    y: 4.805
+  - reference: J1
+    pin: '29'
+    name: /TOUCH_RST
+    net: /TOUCH_RST
+    description: Reset (inferred)
+    side: back
+    x: 11.53
+    y: 7.515
+  - reference: J1
+    pin: '30'
+    name: /TOUCH_INT
+    net: /TOUCH_INT
+    description: Interrupt (inferred)
+    side: back
+    x: 11.53
+    y: 4.805
+  - reference: J1
+    pin: '31'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 11.93
+    y: 7.515
+  - reference: J1
+    pin: '32'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 11.93
+    y: 4.805
+  - reference: J1
+    pin: '33'
+    name: unconnected-(J1-Pin_33-Pad33)
+    net: unconnected-(J1-Pin_33-Pad33)
+    description: No named connection in PCB
+    side: back
+    x: 12.33
+    y: 7.515
+  - reference: J1
+    pin: '34'
+    name: unconnected-(J1-Pin_34-Pad34)
+    net: unconnected-(J1-Pin_34-Pad34)
+    description: No named connection in PCB
+    side: back
+    x: 12.33
+    y: 4.805
+  - reference: J1
+    pin: MP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 5.455
+    y: 4.805
+  - reference: J1
+    pin: MP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 5.455
+    y: 7.515
+  - reference: J1
+    pin: MP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 12.805
+    y: 4.805
+  - reference: J1
+    pin: MP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 12.805
+    y: 7.515
+# END generated CAD

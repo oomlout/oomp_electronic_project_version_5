@@ -1,0 +1,204 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "SOT23_1"
+		(layer "F.Cu")
+		(descr "SMALL OUTLINE TRANSISTOR")
+		(property "Reference" "REF**"
+			(at -1.905 -1.905 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "57662261-70aa-4a18-965c-6697cea9e071")
+			(effects
+				(font
+					(size 1.016 1.016)
+					(thickness 0.254)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MCP130T-300I/TT"
+			(at -1.905 3.175 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "c9e2300c-e33c-4d40-9fc6-53ab0127c3f5")
+			(effects
+				(font
+					(size 1.016 1.016)
+					(thickness 0.254)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b091c4a9-0e82-4ce7-8ccf-32af28c40a42")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "303d2ad9-6895-43ee-a536-fa7f25c1b71b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.905 -2.032)
+			(end -1.905 2.032)
+			(stroke
+				(width 0.0508)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "ff906048-b9e9-4c4a-be17-0b36f65bfab7")
+		)
+		(fp_line
+			(start -1.905 -2.032)
+			(end 1.905 -2.032)
+			(stroke
+				(width 0.0508)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "516b7a5a-5bdd-41b7-b87b-7b2de062a29c")
+		)
+		(fp_line
+			(start -1.905 2.032)
+			(end 1.905 2.032)
+			(stroke
+				(width 0.0508)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "eae8b1a5-33e7-4a01-a824-d5cbb8a54725")
+		)
+		(fp_line
+			(start 1.905 -2.032)
+			(end 1.905 2.032)
+			(stroke
+				(width 0.0508)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "737eb0c8-a1f9-47a3-bd91-432b180491eb")
+		)
+		(fp_line
+			(start -1.4224 -0.6604)
+			(end 1.4224 -0.6604)
+			(stroke
+				(width 0.254)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "e3fa9fec-4e2f-4529-a6c8-83adb5b8276f")
+		)
+		(fp_line
+			(start -1.4224 0.6604)
+			(end -1.4224 -0.6604)
+			(stroke
+				(width 0.254)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "bb1dd653-c4ab-4897-99ba-b53f00c61cf9")
+		)
+		(fp_line
+			(start 1.4224 -0.6604)
+			(end 1.4224 0.6604)
+			(stroke
+				(width 0.254)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "c68e3012-3858-4960-a524-a99034946415")
+		)
+		(fp_line
+			(start 1.4224 0.6604)
+			(end -1.4224 0.6604)
+			(stroke
+				(width 0.254)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "4a651967-d5d4-42f3-ad78-ae07ffbba6f2")
+		)
+		(fp_poly
+			(pts
+				(xy -1.1684 1.2954) (xy -0.7112 1.2954) (xy -0.7112 0.7112) (xy -1.1684 0.7112)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "f61db06b-7169-4721-a0a3-49ad4c694c0b")
+		)
+		(fp_poly
+			(pts
+				(xy -0.2286 -0.7112) (xy 0.2286 -0.7112) (xy 0.2286 -1.2954) (xy -0.2286 -1.2954)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "778f6934-fe60-4f7e-b300-b8342eeab140")
+		)
+		(fp_poly
+			(pts
+				(xy 0.7112 1.2954) (xy 1.1684 1.2954) (xy 1.1684 0.7112) (xy 0.7112 0.7112)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "6154dcef-2beb-4138-aa7d-c08908fe044d")
+		)
+		(pad "1" smd rect
+			(at -0.95 1.1)
+			(size 1 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.0508)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "7eebfbe0-e689-4ad8-8e45-5d8b541af2ee")
+		)
+		(pad "2" smd rect
+			(at 0.95 1.1)
+			(size 1 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.0508)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "d6487809-4365-4702-935c-ba22e13f4120")
+		)
+		(pad "3" smd rect
+			(at 0 -1.1)
+			(size 1 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.0508)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "b3c0c47f-ccbf-415c-814d-1ea1e2864efb")
+		)
+		(embedded_fonts no)
+	)
+)

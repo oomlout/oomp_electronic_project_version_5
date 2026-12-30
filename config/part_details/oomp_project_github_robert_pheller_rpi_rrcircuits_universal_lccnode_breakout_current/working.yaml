@@ -61,3 +61,395 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: a14c5c5176d1fd61dedb4b71fe9e7ad4b21832407dc16b0a1a58f5fc9c11a022
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: a15c571949f4f4f00c94ab3a11df02ee24fa5a779953e130cd1dc32a837d41f4
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C101
+    value: 220 uf 25V
+    footprint: Capacitors_SMD:CP_Elec_8x10
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C102
+    value: .1 uf
+    footprint: Capacitors_SMD:C_0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C103
+    value: 22 uf 100V
+    footprint: Capacitors_SMD:CP_Elec_8x10
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C104
+    value: 15 uf 15V
+    footprint: Capacitors_SMD:CP_Elec_4x5.7
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C105
+    value: 47 nf
+    footprint: Capacitors_SMD:C_0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_47_nano_farad
+    candidate: null
+  - reference: D101
+    value: CMSH1-60 TR13
+    footprint: Diodes_SMD:D_SMB
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J102
+    value: RJ45
+    footprint: RJ45-8N-S:RJ45_8N-S
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J103
+    value: RJ45
+    footprint: RJ45-8N-S:RJ45_8N-S
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP101
+    value: Termination
+    footprint: Pin_Headers:Pin_Header_Straight_2x02_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: L101
+    value: 330 uh
+    footprint: SRN1060:SRN1060
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R101
+    value: 60 Ohms
+    footprint: Resistors_SMD:R_1206
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_1206_60_ohm
+  - reference: R102
+    value: 60 Ohms
+    footprint: Resistors_SMD:R_1206
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_1206_60_ohm
+  - reference: U101
+    value: TCAN332DR
+    footprint: Housings_SOIC:SOIC-8_3.9x4.9mm_Pitch1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U102
+    value: LM2574N-5
+    footprint: SOIC_Wide:SOIC-14_7.4x8.7mm_Pitch1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J104
+    value: 5 4
+    footprint: Socket_Strips:Socket_Strip_Straight_1x02_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J101
+    value: 5V 3V CR CT G
+    footprint: Pin_Headers:Pin_Header_Straight_1x05_Pitch2.54mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 50.8
+  height: 50.8
+  thickness: 1.6
+  origin:
+  - 124.46
+  - 71.12
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 50.8
+  - - - 0.0
+      - 50.8
+    - - 50.8
+      - 50.8
+  - - - 50.8
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 50.8
+      - 50.8
+    - - 50.8
+      - 0.0
+  holes:
+  - reference: J102
+    role: locating
+    x: 41.91
+    y: 41.275
+    drill_x: 3.2512
+    drill_y: 3.2512
+    plating: unplated
+  - reference: J102
+    role: locating
+    x: 41.91
+    y: 29.845
+    drill_x: 3.2512
+    drill_y: 3.2512
+    plating: unplated
+  - reference: J103
+    role: locating
+    x: 9.398
+    y: 29.845
+    drill_x: 3.2512
+    drill_y: 3.2512
+    plating: unplated
+  - reference: J103
+    role: locating
+    x: 9.398
+    y: 41.275
+    drill_x: 3.2512
+    drill_y: 3.2512
+    plating: unplated
+  pins:
+  - reference: J102
+    pin: '1'
+    name: /CANH
+    net: /CANH
+    description: PCB net, function unverified
+    side: front
+    x: 35.56
+    y: 40.005
+  - reference: J102
+    pin: '2'
+    name: /CANL
+    net: /CANL
+    description: PCB net, function unverified
+    side: front
+    x: 33.02
+    y: 38.735
+  - reference: J102
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 35.56
+    y: 37.465
+  - reference: J102
+    pin: '4'
+    name: Net-(J102-Pad4)
+    net: Net-(J102-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 33.02
+    y: 36.195
+  - reference: J102
+    pin: '5'
+    name: Net-(J102-Pad5)
+    net: Net-(J102-Pad5)
+    description: PCB net, function unverified
+    side: front
+    x: 35.56
+    y: 34.925
+  - reference: J102
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 33.02
+    y: 33.655
+  - reference: J102
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 35.56
+    y: 32.385
+  - reference: J102
+    pin: '8'
+    name: CAN +12V
+    net: CAN +12V
+    description: PCB net, function unverified
+    side: front
+    x: 33.02
+    y: 31.115
+  - reference: J103
+    pin: '1'
+    name: /CANH
+    net: /CANH
+    description: PCB net, function unverified
+    side: front
+    x: 15.748
+    y: 31.115
+  - reference: J103
+    pin: '2'
+    name: /CANL
+    net: /CANL
+    description: PCB net, function unverified
+    side: front
+    x: 18.288
+    y: 32.385
+  - reference: J103
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.748
+    y: 33.655
+  - reference: J103
+    pin: '4'
+    name: Net-(J102-Pad4)
+    net: Net-(J102-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 18.288
+    y: 34.925
+  - reference: J103
+    pin: '5'
+    name: Net-(J102-Pad5)
+    net: Net-(J102-Pad5)
+    description: PCB net, function unverified
+    side: front
+    x: 15.748
+    y: 36.195
+  - reference: J103
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 18.288
+    y: 37.465
+  - reference: J103
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.748
+    y: 38.735
+  - reference: J103
+    pin: '8'
+    name: CAN +12V
+    net: CAN +12V
+    description: PCB net, function unverified
+    side: front
+    x: 18.288
+    y: 40.005
+  - reference: JP101
+    pin: '1'
+    name: Net-(JP101-Pad1)
+    net: Net-(JP101-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 27.305
+    y: 47.625
+  - reference: JP101
+    pin: '2'
+    name: Net-(JP101-Pad2)
+    net: Net-(JP101-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 27.305
+    y: 45.085
+  - reference: JP101
+    pin: '3'
+    name: Net-(C105-Pad1)
+    net: Net-(C105-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 29.845
+    y: 47.625
+  - reference: JP101
+    pin: '4'
+    name: Net-(C105-Pad1)
+    net: Net-(C105-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 29.845
+    y: 45.085
+  - reference: J104
+    pin: '1'
+    name: Net-(J102-Pad4)
+    net: Net-(J102-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 27.305
+    y: 33.655
+  - reference: J104
+    pin: '2'
+    name: Net-(J102-Pad5)
+    net: Net-(J102-Pad5)
+    description: PCB net, function unverified
+    side: front
+    x: 27.305
+    y: 36.195
+  - reference: J101
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 3.175
+    y: 12.065
+  - reference: J101
+    pin: '2'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 3.175
+    y: 14.605
+  - reference: J101
+    pin: '3'
+    name: /CAN_RX
+    net: /CAN_RX
+    description: Serial receive (inferred)
+    side: back
+    x: 3.175
+    y: 17.145
+  - reference: J101
+    pin: '4'
+    name: /CAN_TX
+    net: /CAN_TX
+    description: Serial transmit (inferred)
+    side: back
+    x: 3.175
+    y: 19.685
+  - reference: J101
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 3.175
+    y: 22.225
+# END generated CAD

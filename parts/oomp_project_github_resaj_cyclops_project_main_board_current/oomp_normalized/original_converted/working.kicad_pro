@@ -1,0 +1,221 @@
+{
+  "meta": {
+    "filename": "working.kicad_pro",
+    "version": 1
+  },
+  "board": {
+    "design_settings": {
+      "rules": {}
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.2,
+        "track_width": 0.3048,
+        "via_diameter": 0.5,
+        "via_drill": 0.3048,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1
+      },
+      {
+        "name": "Bat supply",
+        "clearance": 0.2,
+        "track_width": 0.8,
+        "via_diameter": 0.6,
+        "via_drill": 0.4,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1
+      },
+      {
+        "name": "Dig supply",
+        "clearance": 0.2,
+        "track_width": 0.5,
+        "via_diameter": 0.6,
+        "via_drill": 0.4,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1
+      },
+      {
+        "name": "Signal",
+        "clearance": 0.2,
+        "track_width": 0.3048,
+        "via_diameter": 0.5,
+        "via_drill": 0.3048,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "Bat supply",
+        "pattern": "+BATT"
+      },
+      {
+        "netclass": "Bat supply",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "Bat supply",
+        "pattern": "M_DER_+"
+      },
+      {
+        "netclass": "Bat supply",
+        "pattern": "M_DER_-"
+      },
+      {
+        "netclass": "Bat supply",
+        "pattern": "M_IZQ_+"
+      },
+      {
+        "netclass": "Bat supply",
+        "pattern": "M_IZQ_-"
+      },
+      {
+        "netclass": "Dig supply",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "Dig supply",
+        "pattern": "VCC"
+      },
+      {
+        "netclass": "Dig supply",
+        "pattern": "VDD"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "ANALOG_CAM"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "B1"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "B2"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "BAT"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "BT_RX"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "BT_TX"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "CLK_CAM"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "DIR_DER_1"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "DIR_DER_2"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "DIR_IZQ_1"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "DIR_IZQ_2"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "DIST_DCHA"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "DIST_FRONT"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "DIST_IZQ"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "ENC_DER_A"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "ENC_DER_B"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "ENC_IZQ_A"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "ENC_IZQ_B"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "I2C_SCL"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "I2C_SDA"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "LED_G"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "LED_R"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "LINEA_1"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "LINEA_2"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "LINEA_3"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "LINEA_SEL_1"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "LINEA_SEL_2"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "Net-(D1-Pad2)"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "Net-(D2-Pad2)"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "PWM_DER"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "PWM_IZQ"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "SI_CAM"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "STBY_MOT"
+      }
+    ]
+  }
+}

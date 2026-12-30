@@ -1,0 +1,43 @@
+format: kicad
+upstream_repository: https://github.com/pulseopen/PulsePhone.git
+upstream_commit: c88dd12d846da42dc12cd1197eee0749bd4c8446
+upstream_ref: c88dd12d846da42dc12cd1197eee0749bd4c8446
+upstream_design: main_board/pulsephone_main_board
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/pulseopen/PulsePhone/c88dd12d846da42dc12cd1197eee0749bd4c8446/main_board/pulsephone_main_board.kicad_pcb
+  sha256: 3ef5222e3f85a5ade3d73262a9211ff26942402a5535ecc5db60f0146684fdf6
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/pulseopen/PulsePhone/c88dd12d846da42dc12cd1197eee0749bd4c8446/main_board/pulsephone_main_board.kicad_sch
+  sha256: 8492caee0b2f64668830b676f82812310f914023218d09e2d0dee46ddbbcd1ab
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/pulseopen/PulsePhone/c88dd12d846da42dc12cd1197eee0749bd4c8446/main_board/pulsephone_main_board.kicad_pro
+  sha256: 044f17fd1976cb158484814a82e33a890327b255fcb685c9e4bfab795a485590
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/pulseopen/PulsePhone/c88dd12d846da42dc12cd1197eee0749bd4c8446/main_board/fp-lib-table
+  sha256: 71ab484a468e9e14a65ae620c9bd3abe6c75a5c51e5607594ff901db4d6d773b
+- path: mdt.pretty/BATTERY_WIRE_PADS_1x02.kicad_mod
+  source_url: https://raw.githubusercontent.com/pulseopen/PulsePhone/c88dd12d846da42dc12cd1197eee0749bd4c8446/main_board/mdt.pretty/BATTERY_WIRE_PADS_1x02.kicad_mod
+  sha256: 9887e9678b0c62a7fc96d6679ce271b433b50a4ede343ac80718050591fd5125
+- path: mdt.pretty/TE_2199119-4_M.2_E.kicad_mod
+  source_url: https://raw.githubusercontent.com/pulseopen/PulsePhone/c88dd12d846da42dc12cd1197eee0749bd4c8446/main_board/mdt.pretty/TE_2199119-4_M.2_E.kicad_mod
+  sha256: d1fba542dd438b579809936ecd127a51e04fabf0d322bcc404f8efc9ccb0d708
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/pulseopen/PulsePhone/c88dd12d846da42dc12cd1197eee0749bd4c8446/main_board/sym-lib-table
+  sha256: 6685fb2f56bb359a6ccd475fdf019053482729c13882020dcb55ca37a2ec7237
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/pulseopen/PulsePhone/c88dd12d846da42dc12cd1197eee0749bd4c8446/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/pulseopen/PulsePhone/c88dd12d846da42dc12cd1197eee0749bd4c8446/README.md
+  sha256: c14b2740cb5ae8c2dc1c54b641510bb0c3675d4a9c1649c02b7abb3c104be555
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - main_board/fp-lib-table
+  - main_board/sym-lib-table
+  footprints: 163
+  symbols: 384
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

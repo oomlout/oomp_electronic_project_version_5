@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/profdc9/PowerAmpAudio.git
+upstream_commit: dffb0a53e7d82e7e8dc0e3ae61a7c1828dfc2b66
+upstream_ref: dffb0a53e7d82e7e8dc0e3ae61a7c1828dfc2b66
+upstream_design: XLRtoBal/XLRtoBal
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/profdc9/PowerAmpAudio/dffb0a53e7d82e7e8dc0e3ae61a7c1828dfc2b66/XLRtoBal/XLRtoBal.kicad_pcb
+  sha256: 20381f572dc1c0adf958117bc9652c4ed482b3682b1041a197cb0cd49718203f
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/profdc9/PowerAmpAudio/dffb0a53e7d82e7e8dc0e3ae61a7c1828dfc2b66/XLRtoBal/XLRtoBal.sch
+  sha256: c3ba83ff23138f9c51f54aa7c775efbf61f6a8e49a8e786c9e5644f66d646d8f
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/profdc9/PowerAmpAudio/dffb0a53e7d82e7e8dc0e3ae61a7c1828dfc2b66/XLRtoBal/XLRtoBal.pro
+  sha256: 5e70083ae04770da20f6929aacc7579ab867596d0b8002c68e1f39d08911db21
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/profdc9/PowerAmpAudio/dffb0a53e7d82e7e8dc0e3ae61a7c1828dfc2b66/XLRtoBal/XLRtoBal-cache.lib
+  sha256: 465078bc3e7b82c7576d76f5878e2fc37160df9997ede138fc218a33fa31382e
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/profdc9/PowerAmpAudio/dffb0a53e7d82e7e8dc0e3ae61a7c1828dfc2b66/README.md
+  sha256: 0e71bd4091f7434c6383d9827662d415abd89d5eaceb2bb6ca99721329e23b11
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

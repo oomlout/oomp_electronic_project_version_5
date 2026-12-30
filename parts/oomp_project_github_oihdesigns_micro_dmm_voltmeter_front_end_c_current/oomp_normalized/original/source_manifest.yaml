@@ -1,0 +1,30 @@
+format: kicad
+upstream_repository: https://github.com/oihdesigns/Micro-DMM.git
+upstream_commit: 0021b9b7c954ec866ad65cad38d043faf25eb254
+upstream_ref: 0021b9b7c954ec866ad65cad38d043faf25eb254
+upstream_design: PCBDesigns/VoltmeterFrontEnd_c/VoltmeterFrontEnd_c
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/PCBDesigns/VoltmeterFrontEnd_c/VoltmeterFrontEnd_c.kicad_pcb
+  sha256: c4f7d0b54a42fd679e15f1faf075d44d290c93d3649c80633bfeb1b0351d302a
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/PCBDesigns/VoltmeterFrontEnd_c/VoltmeterFrontEnd_c.kicad_sch
+  sha256: 2a7cafc128bd7bfcbf17513ca63c67a349bb98fb956905d780db82cea8195151
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/PCBDesigns/VoltmeterFrontEnd_c/VoltmeterFrontEnd_c.kicad_pro
+  sha256: c59b7d95ed919213778bd60bf5c5ef5725f4bb03dfa5a7adfd059032c2aec513
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/PCBDesigns/VoltmeterFrontEnd_c/fp-lib-table
+  sha256: 80b8019671f97053ef88ca91e1f90fc3cf671940430bb6819d18e99da46741a6
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/README.md
+  sha256: d58886656a7d4fb1084de13a58763ff02fb3c3bc019c9315276300062c395051
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - PCBDesigns/VoltmeterFrontEnd_c/fp-lib-table
+  footprints: 20
+  symbols: 27
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

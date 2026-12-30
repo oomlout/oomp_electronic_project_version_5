@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/RobertPHeller/RPi-RRCircuits.git
+upstream_commit: c3d1a0803d8827cf5f69140cdb74c97b3597a80b
+upstream_ref: c3d1a0803d8827cf5f69140cdb74c97b3597a80b
+upstream_design: STM32ShieldForMetroMiniSlaves/STM32ShieldForMetroMiniSlaves
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/STM32ShieldForMetroMiniSlaves/STM32ShieldForMetroMiniSlaves.kicad_pcb
+  sha256: 87db1b0ecce40e9791bc822e530948da11b9dc4480d90991d58bbe33371fb139
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/STM32ShieldForMetroMiniSlaves/STM32ShieldForMetroMiniSlaves.sch
+  sha256: 934224c0250f42a6d8e50e3632e631591a117b83b3ef1349ea3afd19dca2000a
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/STM32ShieldForMetroMiniSlaves/STM32ShieldForMetroMiniSlaves.pro
+  sha256: 38c3d7e060a59f9b760e409495ff4747d6b550555b413c56893e2bdc914a2885
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/STM32ShieldForMetroMiniSlaves/STM32ShieldForMetroMiniSlaves-cache.lib
+  sha256: 6334e8cd4ea41383a97bb01a2294f17cf97f9cb8def5415b39281dcd92942003
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/LICENSE
+  sha256: f07e1232bfb730ca4c36b398246a9ac8ff8da32d30b3d2fdbafc8e33151c2215
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/README.md
+  sha256: a0bcd6df51f74d2d5104bd2a6b6c5bc61f0c119d205294f3a2f4714781db71c3
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

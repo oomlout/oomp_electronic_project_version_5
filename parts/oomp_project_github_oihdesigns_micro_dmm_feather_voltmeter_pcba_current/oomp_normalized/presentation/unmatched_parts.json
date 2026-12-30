@@ -1,0 +1,471 @@
+{
+  "count": 12,
+  "components": [
+    {
+      "reference": "A1",
+      "fields": {
+        "reference": "A1",
+        "value": "Adafruit_Feather_32u4_BluefruitLE",
+        "footprint": "Module:Adafruit_Feather_WithMountingHoles",
+        "library_id": "MCU_Module:Adafruit_Feather_32u4_BluefruitLE",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "Adafruit_Feather_32u4_BluefruitLE",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/A1.yaml"
+    },
+    {
+      "reference": "J5",
+      "fields": {
+        "reference": "J5",
+        "value": "Screw_Terminal_01x02",
+        "footprint": "TerminalBlock_CUI:TerminalBlock_CUI_TB007-508-02_1x02_P5.08mm_Horizontal",
+        "library_id": "Connector:Screw_Terminal_01x02",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "Screw_Terminal_01x02",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/J5.yaml"
+    },
+    {
+      "reference": "PS1",
+      "fields": {
+        "reference": "PS1",
+        "value": "MEE1S0305SC",
+        "footprint": "Converter_DCDC:Converter_DCDC_Murata_MEE1SxxxxSC_THT",
+        "library_id": "Converter_DCDC:MEE1S0305SC",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "MEE1S0305SC",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/PS1.yaml"
+    },
+    {
+      "reference": "Q8",
+      "fields": {
+        "reference": "Q8",
+        "value": "AO3400A MOSFET",
+        "footprint": "Package_TO_SOT_SMD:SOT-23",
+        "library_id": "Transistor_FET:DMG2302U",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "transistor",
+          "package_size": null,
+          "value": "AO3400A MOSFET",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode",
+            "score": 0.2654,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_transistor_sot_363_6_mosfet_n_channel_dual",
+            "score": 0.2264,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_50_volt_bss138",
+            "score": 0.2214,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_2n7002",
+            "score": 0.2214,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_transistor_sot_23_bipolar_npn",
+            "score": 0.2148,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/Q8.yaml"
+    },
+    {
+      "reference": "R17",
+      "fields": {
+        "reference": "R17",
+        "value": "499.0K",
+        "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+        "library_id": "Device:R_US",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_0805_499000_ohm",
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0805",
+          "value": "499.0K",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_510000_ohm",
+            "score": 0.7241,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_470000_ohm",
+            "score": 0.7137,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_560000_ohm",
+            "score": 0.6957,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_390000_ohm",
+            "score": 0.6558,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_680000_ohm",
+            "score": 0.6378,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R17.yaml"
+    },
+    {
+      "reference": "R18",
+      "fields": {
+        "reference": "R18",
+        "value": "499.0K",
+        "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder",
+        "library_id": "Device:R_US",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_0805_499000_ohm",
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0805",
+          "value": "499.0K",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_510000_ohm",
+            "score": 0.7241,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_470000_ohm",
+            "score": 0.7137,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_560000_ohm",
+            "score": 0.6957,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_390000_ohm",
+            "score": 0.6558,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_680000_ohm",
+            "score": 0.6378,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R18.yaml"
+    },
+    {
+      "reference": "RN1",
+      "fields": {
+        "reference": "RN1",
+        "value": "R_Pack04_Split",
+        "footprint": "Resistor_SMD:R_Array_Convex_4x0603",
+        "library_id": "Device:R_Pack04_Split",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "resistor_array",
+          "package_size": "0603",
+          "value": "R_Pack04_Split",
+          "mpn": null
+        },
+        "reasons": [
+          "Resistor pack requires a known package, four isolated resistor pairs, matching eight-pad layout and resistance."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/RN1.yaml"
+    },
+    {
+      "reference": "SW1",
+      "fields": {
+        "reference": "SW1",
+        "value": "SSSS811101",
+        "footprint": "SW4_SSSS811101_ALPS",
+        "library_id": "CustomLibrary:SSSS811101",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "SSSS811101",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/SW1.yaml"
+    },
+    {
+      "reference": "U1",
+      "fields": {
+        "reference": "U1",
+        "value": "ADuM1200AR",
+        "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+        "library_id": "Isolator:ADuM1200AR",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "ADuM1200AR",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U1.yaml"
+    },
+    {
+      "reference": "U3",
+      "fields": {
+        "reference": "U3",
+        "value": "ADS1015",
+        "footprint": "Package_SO:TSSOP-10_3x3mm_P0.5mm",
+        "library_id": "Analog_ADC:ADS1115IDGS",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "ADS1015",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U3.yaml"
+    },
+    {
+      "reference": "U10",
+      "fields": {
+        "reference": "U10",
+        "value": "LM4040DBZ-2.5",
+        "footprint": "Package_TO_SOT_SMD:SOT-23",
+        "library_id": "Reference_Voltage:LM4040DBZ-2.5",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "LM4040DBZ-2.5",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U10.yaml"
+    },
+    {
+      "reference": "U13",
+      "fields": {
+        "reference": "U13",
+        "value": "ISO1540",
+        "footprint": "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm",
+        "library_id": "Isolator:ISO1540",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "ISO1540",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U13.yaml"
+    }
+  ]
+}

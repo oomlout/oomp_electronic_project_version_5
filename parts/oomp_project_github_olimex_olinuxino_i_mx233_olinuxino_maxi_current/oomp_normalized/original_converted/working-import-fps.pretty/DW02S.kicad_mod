@@ -1,0 +1,141 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "DW02S"
+		(layer "F.Cu")
+		(descr "CI01 Series 2.00mm(.079\") DIP Headers  Manifacture: CviLux, CI01 Series\nSupplier: Comet Electronics\nPart Number: DW02S\nThis is Male connector! It reqires DU02 Female connector!\nEletrical Characteristics:\n&nbsp;&nbsp; - 2A/250V\nMechanical Characteristics: Pitch: 2.00mm Dimensions: 6.00 x 4.60 x 6.10 mm")
+		(property "Reference" "REF**"
+			(at -2.54 -2.54 0)
+			(layer "F.SilkS")
+			(uuid "65710611-c109-4804-80b3-62c7d243aaeb")
+			(effects
+				(font
+					(size 1.016 1.016)
+					(thickness 0.254)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "DW02S"
+			(at -3.175 4.445 0)
+			(layer "F.Fab")
+			(uuid "eae92b3b-f9fa-44b0-8ad9-5a18d742a6cf")
+			(effects
+				(font
+					(size 1.016 1.016)
+					(thickness 0.254)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0c032a7d-84bb-4de5-8a6a-626e6eabab0a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "20afcdcb-4655-4d0d-8c85-a3b6249e395d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -3 -1.75)
+			(end 3 -1.75)
+			(stroke
+				(width 0.254)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ca4d4b5d-927c-4095-843f-600b20a255ee")
+		)
+		(fp_line
+			(start -3 2.85)
+			(end -3 -1.75)
+			(stroke
+				(width 0.254)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4e414477-23e6-4fab-8ad7-4ac241ee032e")
+		)
+		(fp_line
+			(start 3 -1.75)
+			(end 3 2.85)
+			(stroke
+				(width 0.254)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "6073e6d8-3d04-4e72-a7ef-9785e5a665ec")
+		)
+		(fp_line
+			(start 3 2.85)
+			(end -3 2.85)
+			(stroke
+				(width 0.254)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "821f1622-e68c-4587-b3a2-ecf17a74e571")
+		)
+		(fp_text user "1"
+			(at -1.5 2.25 0)
+			(layer "F.SilkS")
+			(uuid "04f20611-5792-4f4e-8c7a-5dbdf22f2fc1")
+			(effects
+				(font
+					(size 1.016 1.016)
+					(thickness 0.254)
+				)
+				(justify left bottom)
+			)
+		)
+		(fp_text user "2"
+			(at 0.5 2.25 0)
+			(layer "F.SilkS")
+			(uuid "8ba3b38d-10db-499e-b1a3-90c17e925808")
+			(effects
+				(font
+					(size 1.016 1.016)
+					(thickness 0.254)
+				)
+				(justify left bottom)
+			)
+		)
+		(pad "1" thru_hole rect
+			(at -1 0)
+			(size 1.35 1.35)
+			(drill 0.9)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "fabcb53c-0169-4c79-9eb0-bec4296b9b59")
+		)
+		(pad "2" thru_hole circle
+			(at 1 0)
+			(size 1.35 1.35)
+			(drill 0.9)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "0f83c474-d01e-4cf9-85b3-50dac1ef9179")
+		)
+		(embedded_fonts no)
+	)
+)

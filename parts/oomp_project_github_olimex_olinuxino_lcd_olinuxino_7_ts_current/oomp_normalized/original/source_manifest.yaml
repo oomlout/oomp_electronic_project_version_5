@@ -1,0 +1,20 @@
+format: eagle
+upstream_repository: https://github.com/OLIMEX/OLINUXINO.git
+upstream_commit: 85eee9c17ee13af65617d73bdd94de7ec49cfb42
+upstream_ref: 85eee9c17ee13af65617d73bdd94de7ec49cfb42
+upstream_design: HARDWARE/LCDs/LCD-OLinuXino-7TS/Hardware revision A/LCD-OLINUXINO-7TS_Rev_A
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/OLIMEX/OLINUXINO/85eee9c17ee13af65617d73bdd94de7ec49cfb42/HARDWARE/LCDs/LCD-OLinuXino-7TS/Hardware%20revision%20A/LCD-OLINUXINO-7TS_Rev_A.brd
+  sha256: bddf10ba7638bd373652abcb40905ddb77eee00689ea701a8c159361f43602dd
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/OLINUXINO/85eee9c17ee13af65617d73bdd94de7ec49cfb42/HARDWARE/LCDs/LCD-OLinuXino-7TS/Hardware%20revision%20A/LCD-OLINUXINO-7TS_Rev_A.sch
+  sha256: 28fa24ad365b7809f9dc4b805d613409d59c50edbe075088bd2cd619a9a09f0d
+- path: upstream/1-README.txt
+  source_url: https://raw.githubusercontent.com/OLIMEX/OLINUXINO/85eee9c17ee13af65617d73bdd94de7ec49cfb42/HARDWARE/LCDs/LCD-OLinuXino-7TS/README.txt
+  sha256: 036b8ef8935a843ce3a7c6006832316153e50f532192981386b4f54cb7889f65
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/OLINUXINO/85eee9c17ee13af65617d73bdd94de7ec49cfb42/README.md
+  sha256: 12075e80a710bba6d7a73f186aa0d3d7fa7fabdd2b40e630a01abe3bb129b1e4
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

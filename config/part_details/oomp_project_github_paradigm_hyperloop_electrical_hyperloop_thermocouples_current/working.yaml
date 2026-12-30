@@ -63,3 +63,206 @@ hardware_intake:
   notices: 4
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 882355f1cbc3aee7aec07f5f54f9f3cade2604a9c32bf169e54a025a4303eef0
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 04c1d89d055645cf67c6dfb8855fd6983de075ca5935d185f300ed73e9d021df
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 0.5u
+    footprint: Capacitors_SMD:C_0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0805_500_nano_farad
+  - reference: C2
+    value: 1u
+    footprint: Capacitors_SMD:C_0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: C3
+    value: 0.5u
+    footprint: Capacitors_SMD:C_0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0805_500_nano_farad
+  - reference: C6
+    value: 1u
+    footprint: Capacitors_SMD:C_0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: C8
+    value: 0.1u
+    footprint: Capacitors_SMD:C_0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C11
+    value: 0.1u
+    footprint: Capacitors_SMD:C_0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: P2
+    value: CONN_01X02
+    footprint: Pin_Headers:Pin_Header_Straight_1x02
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 1meg
+    footprint: Resistors_SMD:R_0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_1000000_ohm
+    candidate: null
+  - reference: R2
+    value: '750'
+    footprint: Resistors_SMD:R_0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_750_ohm
+    candidate: null
+  - reference: R3
+    value: '750'
+    footprint: Resistors_SMD:R_0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_750_ohm
+    candidate: null
+  - reference: R4
+    value: 10k
+    footprint: Resistors_SMD:R_0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_1000_ohm
+    candidate: null
+  - reference: R5
+    value: 4.5M
+    footprint: Resistors_SMD:R_0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_2700_ohm
+    candidate: null
+  - reference: U3
+    value: TIRC4558IPWR
+    footprint: Housings_SSOP:TSSOP-8_4.4x3mm_Pitch0.65mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P1
+    value: CONN_01X04
+    footprint: Pin_Headers:Pin_Header_Straight_1x04
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: AD8495
+    footprint: Housings_SSOP:MSOP-8_3x3mm_Pitch0.65mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 43.434
+  height: 19.812
+  thickness: 1.6
+  origin:
+  - 185.674
+  - 96.266
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 43.434
+      - 0.0
+  - - - 0.0
+      - 19.812
+    - - 0.0
+      - 0.0
+  - - - 43.434
+      - 0.0
+    - - 43.434
+      - 19.812
+  - - - 43.434
+      - 19.812
+    - - 0.0
+      - 19.812
+  holes:
+  - reference: P3
+    role: mounting
+    x: 38.862
+    y: 9.906
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: plated
+  - reference: P4
+    role: mounting
+    x: 4.572
+    y: 9.906
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: plated
+  pins:
+  - reference: P2
+    pin: '1'
+    name: Net-(P2-Pad1)
+    net: Net-(P2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 32.766
+    y: 6.35
+  - reference: P2
+    pin: '2'
+    name: Net-(P2-Pad2)
+    net: Net-(P2-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 32.766
+    y: 8.89
+  - reference: P1
+    pin: '1'
+    name: /+5V
+    net: /+5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 21.336
+    y: 15.24
+  - reference: P1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 23.876
+    y: 15.24
+  - reference: P1
+    pin: '3'
+    name: /Out
+    net: /Out
+    description: PCB net, function unverified
+    side: front
+    x: 26.416
+    y: 15.24
+  - reference: P1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 28.956
+    y: 15.24
+# END generated CAD

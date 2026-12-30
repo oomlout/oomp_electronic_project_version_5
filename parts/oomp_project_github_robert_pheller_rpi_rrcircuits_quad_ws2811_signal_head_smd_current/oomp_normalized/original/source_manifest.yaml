@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/RobertPHeller/RPi-RRCircuits.git
+upstream_commit: c3d1a0803d8827cf5f69140cdb74c97b3597a80b
+upstream_ref: c3d1a0803d8827cf5f69140cdb74c97b3597a80b
+upstream_design: QuadWS2811_SignalHead_SMD/QuadWS2811_SignalHead_SMD
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/QuadWS2811_SignalHead_SMD/QuadWS2811_SignalHead_SMD.kicad_pcb
+  sha256: 9fb3bfca0ee3c9c2ebdaf7abf9659dd0e2d0a367f8eb6dac06e63220068b16c9
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/QuadWS2811_SignalHead_SMD/QuadWS2811_SignalHead_SMD.sch
+  sha256: fbf8655b460c4d75a8e81228b25aef374a5821e00139af32d354baa7ea9edc7c
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/QuadWS2811_SignalHead_SMD/QuadWS2811_SignalHead_SMD.pro
+  sha256: d525e44b75ea4c4df7a9f18df3987649a654d3996c61622d41c312e0c660385d
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/QuadWS2811_SignalHead_SMD/QuadWS2811_SignalHead_SMD-cache.lib
+  sha256: 040143ac5bc199f058f68a99981bba686d878f07f58da668e1369a9717caf622
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/LICENSE
+  sha256: f07e1232bfb730ca4c36b398246a9ac8ff8da32d30b3d2fdbafc8e33151c2215
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/README.md
+  sha256: a0bcd6df51f74d2d5104bd2a6b6c5bc61f0c119d205294f3a2f4714781db71c3
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/profdc9/PowerAmpAudio.git
+upstream_commit: dffb0a53e7d82e7e8dc0e3ae61a7c1828dfc2b66
+upstream_ref: dffb0a53e7d82e7e8dc0e3ae61a7c1828dfc2b66
+upstream_design: PowerampC300/PowerampC300
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/profdc9/PowerAmpAudio/dffb0a53e7d82e7e8dc0e3ae61a7c1828dfc2b66/PowerampC300/PowerampC300.kicad_pcb
+  sha256: 4647357ddd07c6bc1fde56a18e523f5779be5e5280fa96bbc16bf34531400a0a
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/profdc9/PowerAmpAudio/dffb0a53e7d82e7e8dc0e3ae61a7c1828dfc2b66/PowerampC300/PowerampC300.sch
+  sha256: b011178865e8e1a294cec7e1364119e1ec92d32a91101470fd712ec121f94462
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/profdc9/PowerAmpAudio/dffb0a53e7d82e7e8dc0e3ae61a7c1828dfc2b66/PowerampC300/PowerampC300.pro
+  sha256: 71e8abc930aeec88acc7b2ef81b8fc041a0042f8fddd89219cfea8010be886c0
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/profdc9/PowerAmpAudio/dffb0a53e7d82e7e8dc0e3ae61a7c1828dfc2b66/PowerampC300/PowerampC300-cache.lib
+  sha256: 5e9d509ab307c04f15a5122848013a0a78e8f38b99b69d025b58e8756d1038dc
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/profdc9/PowerAmpAudio/dffb0a53e7d82e7e8dc0e3ae61a7c1828dfc2b66/README.md
+  sha256: 0e71bd4091f7434c6383d9827662d415abd89d5eaceb2bb6ca99721329e23b11
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

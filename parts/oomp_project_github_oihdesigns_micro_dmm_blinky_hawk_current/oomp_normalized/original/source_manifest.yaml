@@ -1,0 +1,32 @@
+format: kicad
+upstream_repository: https://github.com/oihdesigns/Micro-DMM.git
+upstream_commit: 0021b9b7c954ec866ad65cad38d043faf25eb254
+upstream_ref: 0021b9b7c954ec866ad65cad38d043faf25eb254
+upstream_design: PCBDesigns/BlinkyHawk_V4/BlinkyHawk_V4
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/PCBDesigns/BlinkyHawk_V4/BlinkyHawk_V4.kicad_pcb
+  sha256: 2ac96e40b42c3ff7f8bf2482b0244b07f31cfd12f493c3951ef484d5cb441db4
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/PCBDesigns/BlinkyHawk_V4/BlinkyHawk_V4.kicad_sch
+  sha256: 579e607e316b81d40d30b6fb07adb4aa0e0c83846e27ba144c7ce78b548693d1
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/PCBDesigns/BlinkyHawk_V4/BlinkyHawk_V4.kicad_pro
+  sha256: f9f2d7c3b2322246950279e54fe010e0f5f7348ec06d817f74148c7f6b112cfe
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/PCBDesigns/BlinkyHawk_V4/fp-lib-table
+  sha256: ea94f6155888330c3f1dd3dd369bdbcda097f94be65b03d2838e40079ce4f2ef
+- path: shared/PCBDesigns/Seeed_XIAO.pretty/XIAO-R4-DIP.kicad_mod
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/PCBDesigns/Seeed_XIAO.pretty/XIAO-R4-DIP.kicad_mod
+  sha256: aa056a0f3f03bce3127ca2c4e6ba457b817705dd0ef4ac2b3efd5d8898fbd8b1
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/oihdesigns/Micro-DMM/0021b9b7c954ec866ad65cad38d043faf25eb254/README.md
+  sha256: d58886656a7d4fb1084de13a58763ff02fb3c3bc019c9315276300062c395051
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+local_libraries:
+  fp-lib-table:
+    paths:
+      PCBDesigns/Seeed_XIAO.pretty/XIAO-R4-DIP.kicad_mod: shared/PCBDesigns/Seeed_XIAO.pretty/XIAO-R4-DIP.kicad_mod
+    remap:
+      ${KIPRJMOD}/../Seeed_XIAO.pretty: ${KIPRJMOD}/Seeed_XIAO.pretty

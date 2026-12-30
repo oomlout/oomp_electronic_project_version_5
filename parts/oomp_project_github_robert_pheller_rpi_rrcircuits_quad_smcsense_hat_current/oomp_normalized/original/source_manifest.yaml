@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/RobertPHeller/RPi-RRCircuits.git
+upstream_commit: c3d1a0803d8827cf5f69140cdb74c97b3597a80b
+upstream_ref: c3d1a0803d8827cf5f69140cdb74c97b3597a80b
+upstream_design: QuadSMCSenseHat/QuadSMCSenseHat
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/QuadSMCSenseHat/QuadSMCSenseHat.kicad_pcb
+  sha256: eaad06549a48cd0404ed3904d745a97330d13162e87fde0dabfc6b7047d5b876
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/QuadSMCSenseHat/QuadSMCSenseHat.sch
+  sha256: bb4206ee0f772741fc594891df91f15269731cca3ba03f9c1e2a7247ca5bdc25
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/QuadSMCSenseHat/QuadSMCSenseHat.pro
+  sha256: ee8157e1c18712f3273685061113c7e6cc8b3f13823514861410d2c84b0d7a80
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/QuadSMCSenseHat/QuadSMCSenseHat-cache.lib
+  sha256: 33a29f5249008ae42dcd90c9dc68f8daa3c0be0c7f02974bf65e5db569fc0b7b
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/LICENSE
+  sha256: f07e1232bfb730ca4c36b398246a9ac8ff8da32d30b3d2fdbafc8e33151c2215
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/QuadSMCSenseHat/README.md
+  sha256: beb35d067e9f48962a0481b463c86a7d7d8ab9f833263905c413128c54e0ac8c
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/README.md
+  sha256: a0bcd6df51f74d2d5104bd2a6b6c5bc61f0c119d205294f3a2f4714781db71c3
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

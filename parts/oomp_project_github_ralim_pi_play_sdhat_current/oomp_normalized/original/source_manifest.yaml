@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/Ralim/PiPlay.git
+upstream_commit: 47e51ee18e5fe9e276e9c7846df868327af3f860
+upstream_ref: 47e51ee18e5fe9e276e9c7846df868327af3f860
+upstream_design: Electronics/SDHat/SDHat
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Ralim/PiPlay/47e51ee18e5fe9e276e9c7846df868327af3f860/Electronics/SDHat/SDHat.kicad_pcb
+  sha256: 0ff0ea385d06bce9dbdcd27ae90934d0c0c15a169d509625e87777fc7a5433ef
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Ralim/PiPlay/47e51ee18e5fe9e276e9c7846df868327af3f860/Electronics/SDHat/SDHat.sch
+  sha256: e3341e692a2e8e2a9de37cdaa67b281b1f28cdaebb8820da19f5dbff8ff14bd7
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Ralim/PiPlay/47e51ee18e5fe9e276e9c7846df868327af3f860/Electronics/SDHat/SDHat.pro
+  sha256: d8cf493e72754ac9bfa11638630ac6a09027aaca1678d32c74233a7cd02c7c1b
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/Ralim/PiPlay/47e51ee18e5fe9e276e9c7846df868327af3f860/Electronics/SDHat/SDHat-cache.lib
+  sha256: f068ab3f6658ab064b9ffe84566e741c8266b75c3ec37dd010251bf412ead609
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/Ralim/PiPlay/47e51ee18e5fe9e276e9c7846df868327af3f860/README.md
+  sha256: 46b410616229685554b488cf84c14b24c76ab51bed16b5c7d8c19ef2fd24d487
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

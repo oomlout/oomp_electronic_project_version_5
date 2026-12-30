@@ -63,3 +63,192 @@ hardware_intake:
   notices: 4
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 001b25d499666410f34a8ae70f49b1fad16bccb5696c0ef855d077f121d73b53
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 41f95db67d2806294012344b84fbd529477301638e1ec2c97668ebc48c380c2f
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C2
+    value: 0.1μF
+    footprint: Capacitors_SMD:C_0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C3
+    value: 0.1μF
+    footprint: Capacitors_SMD:C_0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: P1
+    value: CONN_01X03
+    footprint: Pin_Headers:Pin_Header_Straight_1x03
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P2
+    value: CONN_01X03
+    footprint: Pin_Headers:Pin_Header_Straight_1x03
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: R
+    footprint: Resistors_SMD:R_0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: R
+    footprint: Resistors_SMD:R_0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 0R
+    footprint: Resistors_SMD:R_0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_0_ohm
+    candidate: null
+  - reference: R4
+    value: 0R
+    footprint: Resistors_SMD:R_0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_0_ohm
+    candidate: null
+  - reference: R5
+    value: R
+    footprint: Resistors_SMD:R_0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R6
+    value: R
+    footprint: Resistors_SMD:R_0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: LMV358
+    footprint: Housings_SSOP:TSSOP-8_4.4x3mm_Pitch0.65mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R7
+    value: R
+    footprint: Resistors_SMD:R_0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R8
+    value: R
+    footprint: Resistors_SMD:R_0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 44.23
+  height: 19.37
+  thickness: 1.6
+  origin:
+  - 164.29
+  - 83.39
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 44.22
+      - 0.0
+  - - - 0.01
+      - 19.37
+    - - 0.04
+      - 0.0
+  - - - 44.22
+      - 19.34
+    - - 0.01
+      - 19.34
+  - - - 44.23
+      - 0.0
+    - - 44.22
+      - 19.34
+  holes:
+  - reference: P3
+    role: mounting
+    x: 39.672
+    y: 9.89
+    drill_x: 4.5
+    drill_y: 4.5
+    plating: plated
+  - reference: P4
+    role: mounting
+    x: 5.31
+    y: 10.08
+    drill_x: 4.5
+    drill_y: 4.5
+    plating: plated
+  pins:
+  - reference: P1
+    pin: '1'
+    name: Net-(P1-Pad1)
+    net: Net-(P1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 23.67
+    y: 1.954
+  - reference: P1
+    pin: '2'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 26.21
+    y: 1.954
+  - reference: P1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 28.75
+    y: 1.954
+  - reference: P2
+    pin: '1'
+    name: /OUT
+    net: /OUT
+    description: PCB net, function unverified
+    side: front
+    x: 28.75
+    y: 16.686
+  - reference: P2
+    pin: '2'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 26.21
+    y: 16.686
+  - reference: P2
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 23.67
+    y: 16.686
+# END generated CAD

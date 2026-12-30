@@ -57,3 +57,308 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 23e90cde917b2634830c2d0b2cb3309e85b423f148b6ca30601b03e17b2c3b08
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: ec60efe915126db463912fde72ebfe10ce9d31b08f1a86244c531a907f09ca7e
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: J1
+    value: EPSM_ADDRESSING
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x15_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_30_pin
+  - reference: U2
+    value: 74HC688
+    footprint: Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: 74HC688
+    footprint: Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 40.64
+  height: 21.59
+  thickness: 1.6
+  origin:
+  - 106.045
+  - 116.205
+  outline:
+  - - - 40.64
+      - 21.59
+    - - 0.0
+      - 21.59
+    - - 0.0
+      - 0.0
+    - - 40.64
+      - 0.0
+    - - 40.64
+      - 21.59
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 38.1
+    y: 16.51
+  - reference: J1
+    pin: '2'
+    name: /VCC
+    net: /VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 38.1
+    y: 19.05
+  - reference: J1
+    pin: '3'
+    name: /CPU_A11
+    net: /CPU_A11
+    description: PCB net, function unverified
+    side: front
+    x: 35.56
+    y: 16.51
+  - reference: J1
+    pin: '4'
+    name: /M2
+    net: /M2
+    description: PCB net, function unverified
+    side: front
+    x: 35.56
+    y: 19.05
+  - reference: J1
+    pin: '5'
+    name: /CPU_A10
+    net: /CPU_A10
+    description: PCB net, function unverified
+    side: front
+    x: 33.02
+    y: 16.51
+  - reference: J1
+    pin: '6'
+    name: /CPU_A12
+    net: /CPU_A12
+    description: PCB net, function unverified
+    side: front
+    x: 33.02
+    y: 19.05
+  - reference: J1
+    pin: '7'
+    name: /CPU_A9
+    net: /CPU_A9
+    description: PCB net, function unverified
+    side: front
+    x: 30.48
+    y: 16.51
+  - reference: J1
+    pin: '8'
+    name: /CPU_A13
+    net: /CPU_A13
+    description: PCB net, function unverified
+    side: front
+    x: 30.48
+    y: 19.05
+  - reference: J1
+    pin: '9'
+    name: /CPU_A8
+    net: /CPU_A8
+    description: PCB net, function unverified
+    side: front
+    x: 27.94
+    y: 16.51
+  - reference: J1
+    pin: '10'
+    name: /CPU_A14
+    net: /CPU_A14
+    description: PCB net, function unverified
+    side: front
+    x: 27.94
+    y: 19.05
+  - reference: J1
+    pin: '11'
+    name: /CPU_A7
+    net: /CPU_A7
+    description: PCB net, function unverified
+    side: front
+    x: 25.4
+    y: 16.51
+  - reference: J1
+    pin: '12'
+    name: unconnected-(J1-Pad12)
+    net: unconnected-(J1-Pad12)
+    description: No named connection in PCB
+    side: front
+    x: 25.4
+    y: 19.05
+  - reference: J1
+    pin: '13'
+    name: /CPU_A6
+    net: /CPU_A6
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 16.51
+  - reference: J1
+    pin: '14'
+    name: /CPU_A1
+    net: /CPU_A1
+    description: PCB net, function unverified
+    side: front
+    x: 22.86
+    y: 19.05
+  - reference: J1
+    pin: '15'
+    name: /CPU_A5
+    net: /CPU_A5
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 16.51
+  - reference: J1
+    pin: '16'
+    name: /CPU_A0
+    net: /CPU_A0
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 19.05
+  - reference: J1
+    pin: '17'
+    name: /CPU_A4
+    net: /CPU_A4
+    description: PCB net, function unverified
+    side: front
+    x: 17.78
+    y: 16.51
+  - reference: J1
+    pin: '18'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 17.78
+    y: 19.05
+  - reference: J1
+    pin: '19'
+    name: /CPU_A3
+    net: /CPU_A3
+    description: PCB net, function unverified
+    side: front
+    x: 15.24
+    y: 16.51
+  - reference: J1
+    pin: '20'
+    name: /EPSM_~{CE2}
+    net: /EPSM_~{CE2}
+    description: PCB net, function unverified
+    side: front
+    x: 15.24
+    y: 19.05
+  - reference: J1
+    pin: '21'
+    name: /CPU_A2
+    net: /CPU_A2
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 16.51
+  - reference: J1
+    pin: '22'
+    name: /VCC
+    net: /VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 12.7
+    y: 19.05
+  - reference: J1
+    pin: '23'
+    name: /CPU_A1
+    net: /CPU_A1
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 16.51
+  - reference: J1
+    pin: '24'
+    name: unconnected-(J1-Pad24)
+    net: unconnected-(J1-Pad24)
+    description: No named connection in PCB
+    side: front
+    x: 10.16
+    y: 19.05
+  - reference: J1
+    pin: '25'
+    name: /CPU_A0
+    net: /CPU_A0
+    description: PCB net, function unverified
+    side: front
+    x: 7.62
+    y: 16.51
+  - reference: J1
+    pin: '26'
+    name: unconnected-(J1-Pad26)
+    net: unconnected-(J1-Pad26)
+    description: No named connection in PCB
+    side: front
+    x: 7.62
+    y: 19.05
+  - reference: J1
+    pin: '27'
+    name: /CPU_R~{W}
+    net: /CPU_R~{W}
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 16.51
+  - reference: J1
+    pin: '28'
+    name: /~{ROMSEL}
+    net: /~{ROMSEL}
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 19.05
+  - reference: J1
+    pin: '29'
+    name: unconnected-(J1-Pad29)
+    net: unconnected-(J1-Pad29)
+    description: No named connection in PCB
+    side: front
+    x: 2.54
+    y: 16.51
+  - reference: J1
+    pin: '30'
+    name: unconnected-(J1-Pad30)
+    net: unconnected-(J1-Pad30)
+    description: No named connection in PCB
+    side: front
+    x: 2.54
+    y: 19.05
+# END generated CAD

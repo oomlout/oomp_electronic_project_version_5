@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/pa-pa/HMSensor.git
+upstream_commit: bc976971eafe1c9c2cb0130e8b2f238c760e7558
+upstream_ref: bc976971eafe1c9c2cb0130e8b2f238c760e7558
+upstream_design: AddOns/RelayBoard/RelayBoard
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/pa-pa/HMSensor/bc976971eafe1c9c2cb0130e8b2f238c760e7558/AddOns/RelayBoard/RelayBoard.kicad_pcb
+  sha256: 73c2e3c0d807b29fe024f0b1421996fd649ab4742e3cb30bdc92642d2884306d
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/pa-pa/HMSensor/bc976971eafe1c9c2cb0130e8b2f238c760e7558/AddOns/RelayBoard/RelayBoard.sch
+  sha256: 820a7c5933bf4a2a2806a8179fa9b611a9a99c8ecc9895779720fbc3008d7e05
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/pa-pa/HMSensor/bc976971eafe1c9c2cb0130e8b2f238c760e7558/AddOns/RelayBoard/RelayBoard.pro
+  sha256: 5ea228d124eabe281b53609d932a045c9b04eee0c0a70b48b2c6e383770d0858
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/pa-pa/HMSensor/bc976971eafe1c9c2cb0130e8b2f238c760e7558/AddOns/RelayBoard/RelayBoard-cache.lib
+  sha256: 8f2df8a44a41b1569ed8c88ab291b778a48c054fb3203ea489e1146c53f07e1e
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/pa-pa/HMSensor/bc976971eafe1c9c2cb0130e8b2f238c760e7558/README.md
+  sha256: 40d4bc60944925934fc7f4d7086553e68f116569ec8178e58c830f69389fa414
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

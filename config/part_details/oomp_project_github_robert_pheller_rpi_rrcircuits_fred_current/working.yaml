@@ -61,3 +61,194 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 966b636b240e828aedf3d5c987917a78b4afb14eb59362c82a2b1f31abf9848c
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 787ad843f4204e212f054f83f9cb557ee1be7761d86a8d0ed22c77e4d054a7a0
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: TP103
+    value: +  -
+    footprint: Pads:SolderPads_1x2_1.2mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R101
+    value: 1M
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1000000_ohm
+    candidate: null
+  - reference: C103
+    value: 1uf
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: D102
+    value: LED
+    footprint: LED_SMD:LED_0201_0603Metric
+    side: front
+    status: matched
+    oomp_id: electronic_led_0201
+    candidate: null
+  - reference: TP104
+    value: Left Track
+    footprint: Pads:Track Pickup Pad
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: TP102
+    value: + LED -
+    footprint: Connector_Wire:SolderWire-0.1sqmm_1x02_P3.6mm_D0.4mm_OD1mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U101
+    value: LM555xMM
+    footprint: Package_SO:VSSOP-8_3.0x3.0mm_P0.65mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: TP101
+    value: RightTrack
+    footprint: Pads:Track Pickup Pad
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C101
+    value: 100uf 25V
+    footprint: Capacitor_Tantalum_SMD:CP_EIA-7361-438_AVX-U
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C102
+    value: .01uf
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_10_nano_farad
+    candidate: null
+  - reference: R102
+    value: 1K5
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1500_ohm
+    candidate: null
+  - reference: D101
+    value: CBRHD-04
+    footprint: CBRHD-04_TR13_PBFRE:SOP250P700X290-4N
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 16.3924
+  height: 22.0
+  thickness: 1.6
+  origin:
+  - 140.0
+  - 80.0
+  outline:
+  - - - 1.3138
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 7.8828
+  - - - 2.3924
+      - 1.3308
+    - - 1.3256
+      - 1.3308
+  - - - 2.3924
+      - 7.122
+    - - 1.3138
+      - 7.122
+  - - - 0.0
+      - 7.8828
+    - - 1.3138
+      - 7.8828
+  - - - 2.3924
+      - 6.4616
+    - - 1.3256
+      - 6.4616
+  - - - 1.3138
+      - 0.772
+    - - 1.3138
+      - 0.0
+  - - - 1.3138
+      - 7.8828
+    - - 1.3138
+      - 7.122
+  - - - 2.3924
+      - 22.0
+    - - 2.3924
+      - 7.122
+  - - - 2.3924
+      - 0.772
+    - - 1.3138
+      - 0.772
+  - - - 2.3924
+      - 0.772
+    - - 2.3924
+      - 0.0
+  - - - 1.3256
+      - 6.4616
+    - - 1.3256
+      - 1.3308
+  - - - 2.3924
+      - 0.0
+    - - 16.3924
+      - 0.0
+  - - - 16.3924
+      - 0.0
+    - - 16.3924
+      - 22.0
+  - - - 16.3924
+      - 22.0
+    - - 2.3924
+      - 22.0
+  - - - 2.3924
+      - 6.4616
+    - - 2.3924
+      - 1.3308
+  holes:
+  - reference: REF**
+    role: mounting
+    x: 9.3924
+    y: 11.0
+    drill_x: 4.5
+    drill_y: 4.5
+    plating: unplated
+  pins:
+  - reference: TP102
+    pin: '1'
+    name: Net-(R102-Pad2)
+    net: Net-(R102-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 3.764
+    y: 8.9
+  - reference: TP102
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.764
+    y: 12.5
+# END generated CAD
