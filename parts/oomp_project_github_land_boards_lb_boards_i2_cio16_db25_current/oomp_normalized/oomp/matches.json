@@ -1,0 +1,518 @@
+{
+  "catalogue_sha256": "128504fd1476ded506855f595b5a998f47eb8f2e72c4021c806e5aff457eafdc",
+  "analysis_sha256": "0896643ae96f27771f48058eeffd5545a1a953c547cc6500e4b3133a97047d8b",
+  "pcb_sha256": "b63f9ff19302e5901499575605890c4ba40882ed52c3169707bd6cc6d8d2edb1",
+  "references": {
+    "#PWR05": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "GND",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "C1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "capacitor",
+        "package_size": null,
+        "value": "47uF",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_capacitor_5_mm_diameter_5_4_mm_tall_electrolytic_47_micro_farad_16_volt",
+          "score": 0.7035,
+          "reasons": [
+            "same component family",
+            "same normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_16_mm_diameter_25_mm_tall_electrolytic_47_micro_farad_450_volt",
+          "score": 0.7034,
+          "reasons": [
+            "same component family",
+            "same normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_47_micro_farad_6_3_volt_avx_taja476k006rnej",
+          "score": 0.7034,
+          "reasons": [
+            "same component family",
+            "same normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_3528_avx_b_tantalum_47_micro_farad_6_3_volt_avx_tajb476k006rnej",
+          "score": 0.7034,
+          "reasons": [
+            "same component family",
+            "same normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_3528_avx_b_tantalum_47_micro_farad_6_3_volt_avx_tajb476m006rnej",
+          "score": 0.7034,
+          "reasons": [
+            "same component family",
+            "same normalized value"
+          ]
+        }
+      ]
+    },
+    "C2": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "capacitor",
+        "package_size": null,
+        "value": "0.1uF",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_100_nano_farad_35_volt_avx_taja104k035rnej",
+          "score": 0.7034,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0402_1_nano_farad",
+          "score": 0.2863,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0402_15_nano_farad",
+          "score": 0.286,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0402_10_nano_farad",
+          "score": 0.2838,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0402_22_nano_farad",
+          "score": 0.2837,
+          "reasons": [
+            "same component family",
+            "nearby normalized value"
+          ]
+        }
+      ]
+    },
+    "J1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "DB25",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "J2": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_4_pin",
+      "inferred": {
+        "kind": "connector_header",
+        "package_size": null,
+        "value": "CONN_02X02",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_14_pin",
+          "score": 0.4323,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin",
+          "score": 0.4297,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_12_pin",
+          "score": 0.4272,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_80_pin",
+          "score": 0.4272,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_header_2_mm_pitch_through_hole_dual_row_80_pin",
+          "score": 0.4232,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    },
+    "J3": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_10_pin",
+      "inferred": {
+        "kind": "connector_header",
+        "package_size": null,
+        "value": "CONN_02X04",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_12_pin",
+          "score": 0.4262,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_14_pin",
+          "score": 0.4262,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_80_pin",
+          "score": 0.4262,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin",
+          "score": 0.4237,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_header_2_mm_pitch_through_hole_dual_row_80_pin",
+          "score": 0.422,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    },
+    "J4": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin",
+      "inferred": {
+        "kind": "connector_header",
+        "package_size": null,
+        "value": "Conn_02x03_Counter_Clockwise",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "MTG1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "MTG_HOLE",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "MTG2": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "MTG_HOLE",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "MTG3": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "MTG_HOLE",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "MTG4": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "MTG_HOLE",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "R1": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_10000_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_quarter_watt_through_hole_10000_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "quarter_watt_through_hole",
+        "value": "10K",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "R2": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_2200_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_quarter_watt_through_hole_2200_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "quarter_watt_through_hole",
+        "value": "2.2K",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "R3": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_2200_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_quarter_watt_through_hole_2200_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "quarter_watt_through_hole",
+        "value": "2.2K",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "R4": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_10000_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_quarter_watt_through_hole_10000_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "quarter_watt_through_hole",
+        "value": "10K",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "R5": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_10000_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_quarter_watt_through_hole_10000_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "quarter_watt_through_hole",
+        "value": "10K",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "R6": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_10000_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_quarter_watt_through_hole_10000_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "quarter_watt_through_hole",
+        "value": "10K",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "R7": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_10000_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_quarter_watt_through_hole_10000_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "quarter_watt_through_hole",
+        "value": "10K",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "TESTED": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "TESTED_COUPON",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "TESTED1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "TESTED_COUPON",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "U1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "MCP23017P",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    }
+  }
+}

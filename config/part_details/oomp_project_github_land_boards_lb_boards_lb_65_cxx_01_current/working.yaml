@@ -55,3 +55,678 @@ hardware_intake:
   notices: 0
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 52fd28bdbacea96dfbf1f0fae071c59dd14dfe6cde56b8cae81f8d9a49c2b0f1
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: ba3f151963e8f828e28469496958ac20f29619e1c2c2fa80dc99f50ddecaa984
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: Conn_02x32_Odd_Even
+    footprint: LandBoards_Conns:PinHeader_2x32_P2.54mm_Horizontal-FLIPPED
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_64_pin
+  - reference: U1
+    value: W65C02_816S_DIP
+    footprint: Package_DIP:DIP-40_W15.24mm_LongPads
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R7
+    value: 10K
+    footprint: Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R5
+    value: 10K
+    footprint: Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U4
+    value: DS1813-5
+    footprint: Package_TO_SOT_THT:TO-92
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 10K
+    footprint: Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R8
+    value: 1.8K
+    footprint: Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: JUMPER
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: R6
+    value: 10K
+    footprint: Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: GAL16V8B
+    footprint: Package_DIP:DIP-20_W7.62mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: Capacitor_THT:C_Rect_L4.0mm_W2.5mm_P2.50mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: OSC
+    footprint: Oscillator:Oscillator_DIP-14_LargePads
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: Capacitor_THT:C_Rect_L4.0mm_W2.5mm_P2.50mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: LED_Small
+    footprint: LED_THT:LED_D5.0mm_Horizontal_O3.81mm_Z9.0mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW1
+    value: SW_Push
+    footprint: Button_Switch_THT:SW_PUSH_6mm_H8.5mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 0.1uF
+    footprint: Capacitor_THT:C_Rect_L4.0mm_W2.5mm_P2.50mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 50.0
+  height: 100.0
+  thickness: 1.6
+  origin:
+  - 132.0
+  - 47.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 50.0
+      - 0.0
+    - - 50.0
+      - 100.0
+    - - 0.0
+      - 100.0
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 47.89
+    y: 7.615
+  - reference: J1
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 45.35
+    y: 7.615
+  - reference: J1
+    pin: '3'
+    name: /CPUA22
+    net: /CPUA22
+    description: PCB net, function unverified
+    side: front
+    x: 47.89
+    y: 10.155
+  - reference: J1
+    pin: '4'
+    name: /CPUA23
+    net: /CPUA23
+    description: PCB net, function unverified
+    side: front
+    x: 45.35
+    y: 10.155
+  - reference: J1
+    pin: '5'
+    name: /CPUA20
+    net: /CPUA20
+    description: PCB net, function unverified
+    side: front
+    x: 47.89
+    y: 12.695
+  - reference: J1
+    pin: '6'
+    name: /CPUA21
+    net: /CPUA21
+    description: PCB net, function unverified
+    side: front
+    x: 45.35
+    y: 12.695
+  - reference: J1
+    pin: '7'
+    name: /CPUA18
+    net: /CPUA18
+    description: PCB net, function unverified
+    side: front
+    x: 47.89
+    y: 15.235
+  - reference: J1
+    pin: '8'
+    name: /CPUA19
+    net: /CPUA19
+    description: PCB net, function unverified
+    side: front
+    x: 45.35
+    y: 15.235
+  - reference: J1
+    pin: '9'
+    name: /CPUA16
+    net: /CPUA16
+    description: PCB net, function unverified
+    side: front
+    x: 47.89
+    y: 17.775
+  - reference: J1
+    pin: '10'
+    name: /CPUA17
+    net: /CPUA17
+    description: PCB net, function unverified
+    side: front
+    x: 45.35
+    y: 17.775
+  - reference: J1
+    pin: '11'
+    name: /CPUA14
+    net: /CPUA14
+    description: PCB net, function unverified
+    side: front
+    x: 47.89
+    y: 20.315
+  - reference: J1
+    pin: '12'
+    name: /CPUA15
+    net: /CPUA15
+    description: PCB net, function unverified
+    side: front
+    x: 45.35
+    y: 20.315
+  - reference: J1
+    pin: '13'
+    name: /CPUA12
+    net: /CPUA12
+    description: PCB net, function unverified
+    side: front
+    x: 47.89
+    y: 22.855
+  - reference: J1
+    pin: '14'
+    name: /CPUA13
+    net: /CPUA13
+    description: PCB net, function unverified
+    side: front
+    x: 45.35
+    y: 22.855
+  - reference: J1
+    pin: '15'
+    name: /CPUA10
+    net: /CPUA10
+    description: PCB net, function unverified
+    side: front
+    x: 47.89
+    y: 25.395
+  - reference: J1
+    pin: '16'
+    name: /CPUA11
+    net: /CPUA11
+    description: PCB net, function unverified
+    side: front
+    x: 45.35
+    y: 25.395
+  - reference: J1
+    pin: '17'
+    name: /CPUA8
+    net: /CPUA8
+    description: PCB net, function unverified
+    side: front
+    x: 47.89
+    y: 27.935
+  - reference: J1
+    pin: '18'
+    name: /CPUA9
+    net: /CPUA9
+    description: PCB net, function unverified
+    side: front
+    x: 45.35
+    y: 27.935
+  - reference: J1
+    pin: '19'
+    name: /CPUA6
+    net: /CPUA6
+    description: PCB net, function unverified
+    side: front
+    x: 47.89
+    y: 30.475
+  - reference: J1
+    pin: '20'
+    name: /CPUA7
+    net: /CPUA7
+    description: PCB net, function unverified
+    side: front
+    x: 45.35
+    y: 30.475
+  - reference: J1
+    pin: '21'
+    name: /CPUA4
+    net: /CPUA4
+    description: PCB net, function unverified
+    side: front
+    x: 47.89
+    y: 33.015
+  - reference: J1
+    pin: '22'
+    name: /CPUA5
+    net: /CPUA5
+    description: PCB net, function unverified
+    side: front
+    x: 45.35
+    y: 33.015
+  - reference: J1
+    pin: '23'
+    name: /CPUA2
+    net: /CPUA2
+    description: PCB net, function unverified
+    side: front
+    x: 47.89
+    y: 35.555
+  - reference: J1
+    pin: '24'
+    name: /CPUA3
+    net: /CPUA3
+    description: PCB net, function unverified
+    side: front
+    x: 45.35
+    y: 35.555
+  - reference: J1
+    pin: '25'
+    name: /CPUA0
+    net: /CPUA0
+    description: PCB net, function unverified
+    side: front
+    x: 47.89
+    y: 38.095
+  - reference: J1
+    pin: '26'
+    name: /CPUA1
+    net: /CPUA1
+    description: PCB net, function unverified
+    side: front
+    x: 45.35
+    y: 38.095
+  - reference: J1
+    pin: '27'
+    name: /CPUD0
+    net: /CPUD0
+    description: PCB net, function unverified
+    side: front
+    x: 47.89
+    y: 40.635
+  - reference: J1
+    pin: '28'
+    name: /CPUD7
+    net: /CPUD7
+    description: PCB net, function unverified
+    side: front
+    x: 45.35
+    y: 40.635
+  - reference: J1
+    pin: '29'
+    name: /CPUD1
+    net: /CPUD1
+    description: PCB net, function unverified
+    side: front
+    x: 47.89
+    y: 43.175
+  - reference: J1
+    pin: '30'
+    name: /CPUD6
+    net: /CPUD6
+    description: PCB net, function unverified
+    side: front
+    x: 45.35
+    y: 43.175
+  - reference: J1
+    pin: '31'
+    name: /CPUD2
+    net: /CPUD2
+    description: PCB net, function unverified
+    side: front
+    x: 47.89
+    y: 45.715
+  - reference: J1
+    pin: '32'
+    name: /CPUD5
+    net: /CPUD5
+    description: PCB net, function unverified
+    side: front
+    x: 45.35
+    y: 45.715
+  - reference: J1
+    pin: '33'
+    name: /CPUD3
+    net: /CPUD3
+    description: PCB net, function unverified
+    side: front
+    x: 47.89
+    y: 48.255
+  - reference: J1
+    pin: '34'
+    name: /CPUD4
+    net: /CPUD4
+    description: PCB net, function unverified
+    side: front
+    x: 45.35
+    y: 48.255
+  - reference: J1
+    pin: '35'
+    name: /~{MEMRD}
+    net: /~{MEMRD}
+    description: PCB net, function unverified
+    side: front
+    x: 47.89
+    y: 50.795
+  - reference: J1
+    pin: '36'
+    name: /~{RAMCS}
+    net: /~{RAMCS}
+    description: PCB net, function unverified
+    side: front
+    x: 45.35
+    y: 50.795
+  - reference: J1
+    pin: '37'
+    name: /~{IOCS}
+    net: /~{IOCS}
+    description: PCB net, function unverified
+    side: front
+    x: 47.89
+    y: 53.335
+  - reference: J1
+    pin: '38'
+    name: /~{ROMCS}
+    net: /~{ROMCS}
+    description: PCB net, function unverified
+    side: front
+    x: 45.35
+    y: 53.335
+  - reference: J1
+    pin: '39'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 47.89
+    y: 55.875
+  - reference: J1
+    pin: '40'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 45.35
+    y: 55.875
+  - reference: J1
+    pin: '41'
+    name: /CPUCLK
+    net: /CPUCLK
+    description: PCB net, function unverified
+    side: front
+    x: 47.89
+    y: 58.415
+  - reference: J1
+    pin: '42'
+    name: /VPA
+    net: /VPA
+    description: PCB net, function unverified
+    side: front
+    x: 45.35
+    y: 58.415
+  - reference: J1
+    pin: '43'
+    name: /~{IRQB}
+    net: /~{IRQB}
+    description: PCB net, function unverified
+    side: front
+    x: 47.89
+    y: 60.955
+  - reference: J1
+    pin: '44'
+    name: /VPB
+    net: /VPB
+    description: PCB net, function unverified
+    side: front
+    x: 45.35
+    y: 60.955
+  - reference: J1
+    pin: '45'
+    name: /~{NMIB}
+    net: /~{NMIB}
+    description: PCB net, function unverified
+    side: front
+    x: 47.89
+    y: 63.495
+  - reference: J1
+    pin: '46'
+    name: /~{CPURESB}
+    net: /~{CPURESB}
+    description: PCB net, function unverified
+    side: front
+    x: 45.35
+    y: 63.495
+  - reference: J1
+    pin: '47'
+    name: /~{ABORT}
+    net: /~{ABORT}
+    description: PCB net, function unverified
+    side: front
+    x: 47.89
+    y: 66.035
+  - reference: J1
+    pin: '48'
+    name: /MLB
+    net: /MLB
+    description: PCB net, function unverified
+    side: front
+    x: 45.35
+    y: 66.035
+  - reference: J1
+    pin: '49'
+    name: /VDA
+    net: /VDA
+    description: PCB net, function unverified
+    side: front
+    x: 47.89
+    y: 68.575
+  - reference: J1
+    pin: '50'
+    name: /RDY
+    net: /RDY
+    description: PCB net, function unverified
+    side: front
+    x: 45.35
+    y: 68.575
+  - reference: J1
+    pin: '51'
+    name: /~{IORQ}
+    net: /~{IORQ}
+    description: PCB net, function unverified
+    side: front
+    x: 47.89
+    y: 71.115
+  - reference: J1
+    pin: '52'
+    name: /CPUE
+    net: /CPUE
+    description: PCB net, function unverified
+    side: front
+    x: 45.35
+    y: 71.115
+  - reference: J1
+    pin: '53'
+    name: /CPUMX
+    net: /CPUMX
+    description: PCB net, function unverified
+    side: front
+    x: 47.89
+    y: 73.655
+  - reference: J1
+    pin: '54'
+    name: /RWB
+    net: /RWB
+    description: PCB net, function unverified
+    side: front
+    x: 45.35
+    y: 73.655
+  - reference: J1
+    pin: '55'
+    name: unconnected-(J1-Pin_55-Pad55)
+    net: unconnected-(J1-Pin_55-Pad55)
+    description: No named connection in PCB
+    side: front
+    x: 47.89
+    y: 76.195
+  - reference: J1
+    pin: '56'
+    name: unconnected-(J1-Pin_56-Pad56)
+    net: unconnected-(J1-Pin_56-Pad56)
+    description: No named connection in PCB
+    side: front
+    x: 45.35
+    y: 76.195
+  - reference: J1
+    pin: '57'
+    name: unconnected-(J1-Pin_57-Pad57)
+    net: unconnected-(J1-Pin_57-Pad57)
+    description: No named connection in PCB
+    side: front
+    x: 47.89
+    y: 78.735
+  - reference: J1
+    pin: '58'
+    name: unconnected-(J1-Pin_58-Pad58)
+    net: unconnected-(J1-Pin_58-Pad58)
+    description: No named connection in PCB
+    side: front
+    x: 45.35
+    y: 78.735
+  - reference: J1
+    pin: '59'
+    name: unconnected-(J1-Pin_59-Pad59)
+    net: unconnected-(J1-Pin_59-Pad59)
+    description: No named connection in PCB
+    side: front
+    x: 47.89
+    y: 81.275
+  - reference: J1
+    pin: '60'
+    name: unconnected-(J1-Pin_60-Pad60)
+    net: unconnected-(J1-Pin_60-Pad60)
+    description: No named connection in PCB
+    side: front
+    x: 45.35
+    y: 81.275
+  - reference: J1
+    pin: '61'
+    name: unconnected-(J1-Pin_61-Pad61)
+    net: unconnected-(J1-Pin_61-Pad61)
+    description: No named connection in PCB
+    side: front
+    x: 47.89
+    y: 83.815
+  - reference: J1
+    pin: '62'
+    name: unconnected-(J1-Pin_62-Pad62)
+    net: unconnected-(J1-Pin_62-Pad62)
+    description: No named connection in PCB
+    side: front
+    x: 45.35
+    y: 83.815
+  - reference: J1
+    pin: '63'
+    name: unconnected-(J1-Pin_63-Pad63)
+    net: unconnected-(J1-Pin_63-Pad63)
+    description: No named connection in PCB
+    side: front
+    x: 47.89
+    y: 86.355
+  - reference: J1
+    pin: '64'
+    name: unconnected-(J1-Pin_64-Pad64)
+    net: unconnected-(J1-Pin_64-Pad64)
+    description: No named connection in PCB
+    side: front
+    x: 45.35
+    y: 86.355
+# END generated CAD

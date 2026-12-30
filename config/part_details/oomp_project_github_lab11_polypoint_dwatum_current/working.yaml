@@ -61,3 +61,215 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 265cb8d16baadb21a4205a383a730f0b200f17c3371649c0bb6e09bcd2c5d143
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: ac1bfd83a4ed9e87a4e9d850d8bc91e5f27f7a8e12b9667c3de4caafece72fe6
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C14
+    value: 1uF
+    footprint: Capacitors_SMD:C_0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: C15
+    value: 1uF
+    footprint: Capacitors_SMD:C_0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: C18
+    value: 10uF
+    footprint: Capacitors_SMD:C_0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_micro_farad
+    candidate: null
+  - reference: C19
+    value: 10uF
+    footprint: Capacitors_SMD:C_0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_micro_farad
+    candidate: null
+  - reference: J1
+    value: TC2030-CC2538-BL
+    footprint: polypoint:TC2030
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: L1
+    value: 2.2uH
+    footprint: polypoint:MIPSZ201D
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P1
+    value: CONN_01X02
+    footprint: Pin_Headers:Pin_Header_Straight_1x02
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: Resistors_SMD:R_0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: U1
+    value: DWM1000
+    footprint: polypoint:DWM1000_REVERSE_SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: ATUM
+    footprint: polypoint:ATUM_SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: TPS727xx
+    footprint: polypoint:WSON-8_1.5x1.5mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U4
+    value: TPS62740
+    footprint: polypoint:R-PWSON-12
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: Resistors_SMD:R_0402
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  status: ready
+  width: 22.0
+  height: 28.0
+  thickness: 1.6
+  origin:
+  - 150.0
+  - 99.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 22.0
+      - 0.0
+  - - - 0.0
+      - 28.0
+    - - 0.0
+      - 0.0
+  - - - 22.0
+      - 0.0
+    - - 22.0
+      - 28.0
+  - - - 22.0
+      - 28.0
+    - - 0.0
+      - 28.0
+  holes:
+  - reference: J1
+    role: locating
+    x: 18.7
+    y: 26.09
+    drill_x: 0.991
+    drill_y: 0.991
+    plating: unplated
+  - reference: J1
+    role: locating
+    x: 17.684
+    y: 21.01
+    drill_x: 0.991
+    drill_y: 0.991
+    plating: unplated
+  - reference: J1
+    role: locating
+    x: 19.716
+    y: 21.01
+    drill_x: 0.991
+    drill_y: 0.991
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 19.335
+    y: 24.82
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 18.065
+    y: 24.82
+  - reference: J1
+    pin: '3'
+    name: BOOTLOADER_TX
+    net: BOOTLOADER_TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 19.335
+    y: 23.55
+  - reference: J1
+    pin: '4'
+    name: BOOTLOADER_RX
+    net: BOOTLOADER_RX
+    description: Serial receive (inferred)
+    side: front
+    x: 18.065
+    y: 23.55
+  - reference: J1
+    pin: '5'
+    name: BOOTLOADER_CTRL
+    net: BOOTLOADER_CTRL
+    description: PCB net, function unverified
+    side: front
+    x: 19.335
+    y: 22.28
+  - reference: J1
+    pin: '6'
+    name: ~{RESET}
+    net: ~{RESET}
+    description: Reset (inferred)
+    side: front
+    x: 18.065
+    y: 22.28
+  - reference: P1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.0
+    y: 23.0
+  - reference: P1
+    pin: '2'
+    name: +BATT
+    net: +BATT
+    description: PCB net, function unverified
+    side: front
+    x: 4.0
+    y: 25.54
+# END generated CAD

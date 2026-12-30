@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/kazkojima/esp32-phy.git
+upstream_commit: 3ba6b004d38aac7a3eaba2ac62df26bf4e1f1c5d
+upstream_ref: 3ba6b004d38aac7a3eaba2ac62df26bf4e1f1c5d
+upstream_design: hardware/esp32-tlk110/esp32-tlk110
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/kazkojima/esp32-phy/3ba6b004d38aac7a3eaba2ac62df26bf4e1f1c5d/hardware/esp32-tlk110/esp32-tlk110.kicad_pcb
+  sha256: d56d65627bad89070da9916b774cd341fd443af2ee337be0370c9ee161679793
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/kazkojima/esp32-phy/3ba6b004d38aac7a3eaba2ac62df26bf4e1f1c5d/hardware/esp32-tlk110/esp32-tlk110.sch
+  sha256: 0a54ee0dfe7fedaa0eecdfa6134935b9dbaf0c07f3f6f1b7cbc9574b79cb2a45
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/kazkojima/esp32-phy/3ba6b004d38aac7a3eaba2ac62df26bf4e1f1c5d/hardware/esp32-tlk110/esp32-tlk110.pro
+  sha256: 0c64da3c1ec6ebef3cf0c4dea7ee9dc03cfc116b951763fb330605b8923bd080
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/kazkojima/esp32-phy/3ba6b004d38aac7a3eaba2ac62df26bf4e1f1c5d/hardware/esp32-tlk110/esp32-tlk110-cache.lib
+  sha256: 1d05d21a69f0d133a80fcabae954f3d1d1b467ad9915bcd47fac1b0decc17f99
+- path: upstream/1-COPYING
+  source_url: https://raw.githubusercontent.com/kazkojima/esp32-phy/3ba6b004d38aac7a3eaba2ac62df26bf4e1f1c5d/COPYING
+  sha256: 8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/kazkojima/esp32-phy/3ba6b004d38aac7a3eaba2ac62df26bf4e1f1c5d/README.md
+  sha256: 338e13fb377d756878a272abf8e9b7f5672a61416171e0cd181c23e4f20ec01c
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

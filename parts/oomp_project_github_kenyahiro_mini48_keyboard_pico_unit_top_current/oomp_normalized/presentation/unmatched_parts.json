@@ -1,0 +1,157 @@
+{
+  "count": 4,
+  "components": [
+    {
+      "reference": "J1",
+      "fields": {
+        "reference": "J1",
+        "value": "Conn_02x10_Odd_Even",
+        "footprint": "Connector_PinSocket_2.54mm:PinSocket_2x10_P2.54mm_Horizontal",
+        "library_id": "Connector_Generic:Conn_02x10_Odd_Even",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector_header",
+          "package_size": null,
+          "value": "Conn_02x10_Odd_Even",
+          "mpn": null
+        },
+        "reasons": [
+          "The board uses a pin socket. A pin header alone does not establish the correct mating part."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/J1.yaml"
+    },
+    {
+      "reference": "J2",
+      "fields": {
+        "reference": "J2",
+        "value": "USB_C_Receptacle_USB2.0_16P",
+        "footprint": "Connector_USB:USB_C_Receptacle_G-Switch_GT-USB-7010ASV",
+        "library_id": "Connector:USB_C_Receptacle_USB2.0_16P",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_connector_usb_c_surface_mount_16_pin",
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "USB_C_Receptacle_USB2.0_16P",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic",
+            "score": 0.3947,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_korean_hroparts_elec_typec31m12",
+            "score": 0.3586,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_usb_c_surface_mount_16_pin_shou_han_type_c_16pin_2md_073",
+            "score": 0.354,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_micro_usb_surface_mount_9_pin_rocketscream_micro_usb",
+            "score": 0.3231,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_micro_usb_surface_mount_5_pin_right_angle_4ucon_20329",
+            "score": 0.3107,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/J2.yaml"
+    },
+    {
+      "reference": "J3",
+      "fields": {
+        "reference": "J3",
+        "value": "Conn_02x10_Odd_Even",
+        "footprint": "Connector_PinSocket_2.54mm:PinSocket_2x10_P2.54mm_Vertical",
+        "library_id": "Connector_Generic:Conn_02x10_Odd_Even",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector_header",
+          "package_size": null,
+          "value": "Conn_02x10_Odd_Even",
+          "mpn": null
+        },
+        "reasons": [
+          "The board uses a pin socket. A pin header alone does not establish the correct mating part."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/J3.yaml"
+    },
+    {
+      "reference": "U1",
+      "fields": {
+        "reference": "U1",
+        "value": "Pico",
+        "footprint": "my_pico:pico_no_dbg_smd_th_p0.85",
+        "library_id": "my_pico:my_pico_no_dbg",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "Pico",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U1.yaml"
+    }
+  ]
+}

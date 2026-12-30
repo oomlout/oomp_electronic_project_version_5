@@ -56,3 +56,128 @@ hardware_intake:
   notices: 0
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: f08e0f3db2542b349b5e0804d2bd6f9f9e78268fc589b8521379c438f4abe454
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 1ea71a908abd164cce6ca2d631368fa8b46b2a6f9b705d8ba0877532caaa0996
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: Conn_01x05
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: SW1
+    value: ROTARY-ENC
+    footprint: Rotary_Encoder:RotaryEncoder_Alps_EC12E-Switch_Vertical_H20mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 18.034
+  height: 15.24
+  thickness: 1.6002
+  origin:
+  - 14.478
+  - 14.224
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 18.034
+      - 0.0
+  - - - 0.0
+      - 15.24
+    - - 0.0
+      - 0.0
+  - - - 18.034
+      - 0.0
+    - - 18.034
+      - 15.24
+  - - - 18.034
+      - 15.24
+    - - 0.0
+      - 15.24
+  holes:
+  - reference: SW1
+    role: shield_mount
+    x: 9.278
+    y: 2.06
+    drill_x: 2.5
+    drill_y: 2.0
+    plating: plated
+  - reference: SW1
+    role: shield_mount
+    x: 9.278
+    y: 13.26
+    drill_x: 2.5
+    drill_y: 2.0
+    plating: plated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.08
+    y: 2.54
+  - reference: J1
+    pin: '2'
+    name: /VCC
+    net: /VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.08
+    y: 5.08
+  - reference: J1
+    pin: '3'
+    name: /B
+    net: /B
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 7.62
+  - reference: J1
+    pin: '4'
+    name: /A
+    net: /A
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 10.16
+  - reference: J1
+    pin: '5'
+    name: /SW
+    net: /SW
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 12.7
+# END generated CAD

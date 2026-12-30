@@ -58,3 +58,170 @@ hardware_intake:
   notices: 0
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: a94c1a6e40297cd8eef726250bb1139936f4c52d8c491d09066559fbc60efd28
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: f590255764f2380c41b690521801264d332e7e791ec68b0c9f4dd7aa4c267501
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: GVS
+    footprint: Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P1
+    value: CONN_01X03
+    footprint: Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P2
+    value: CONN_01X03
+    footprint: Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P3
+    value: CONN_01X03
+    footprint: Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  status: ready
+  width: 20.32
+  height: 10.16
+  thickness: 1.6
+  origin:
+  - 15.24
+  - 26.67
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 10.16
+  - - - 0.0
+      - 0.0
+    - - 20.32
+      - 0.0
+  - - - 20.32
+      - 0.0
+    - - 20.32
+      - 10.16
+  - - - 20.32
+      - 10.16
+    - - 0.0
+      - 10.16
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 3.81
+    y: 7.62
+  - reference: J1
+    pin: '2'
+    name: /VCC
+    net: /VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 3.81
+    y: 5.08
+  - reference: J1
+    pin: '3'
+    name: /SIG
+    net: /SIG
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 2.54
+  - reference: P1
+    pin: '1'
+    name: /SIG
+    net: /SIG
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 2.54
+  - reference: P1
+    pin: '2'
+    name: /SIG
+    net: /SIG
+    description: PCB net, function unverified
+    side: front
+    x: 13.97
+    y: 2.54
+  - reference: P1
+    pin: '3'
+    name: /SIG
+    net: /SIG
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 2.54
+  - reference: P2
+    pin: '1'
+    name: /VCC
+    net: /VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 11.43
+    y: 5.08
+  - reference: P2
+    pin: '2'
+    name: /VCC
+    net: /VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 13.97
+    y: 5.08
+  - reference: P2
+    pin: '3'
+    name: /VCC
+    net: /VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 16.51
+    y: 5.08
+  - reference: P3
+    pin: '1'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 11.43
+    y: 7.62
+  - reference: P3
+    pin: '2'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 13.97
+    y: 7.62
+  - reference: P3
+    pin: '3'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 16.51
+    y: 7.62
+# END generated CAD

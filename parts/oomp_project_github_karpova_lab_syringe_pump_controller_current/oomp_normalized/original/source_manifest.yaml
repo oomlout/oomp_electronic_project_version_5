@@ -1,0 +1,26 @@
+format: kicad
+upstream_repository: https://github.com/Karpova-Lab/syringe-pump.git
+upstream_commit: 1d1524f37073acc63c2935072d4aadc3a8e1c76f
+upstream_ref: 1d1524f37073acc63c2935072d4aadc3a8e1c76f
+upstream_design: ecad/controller
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Karpova-Lab/syringe-pump/1d1524f37073acc63c2935072d4aadc3a8e1c76f/ecad/controller.kicad_pcb
+  sha256: 235420383d1142dbea25da60f1cd73d4bc2ce232d66ae33e026c3d7bb9505b25
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/Karpova-Lab/syringe-pump/1d1524f37073acc63c2935072d4aadc3a8e1c76f/ecad/controller.kicad_sch
+  sha256: 5b8f72bfb870ba23686afea9baaf04870b84610bf6bb6b2dcb4301def5341192
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/Karpova-Lab/syringe-pump/1d1524f37073acc63c2935072d4aadc3a8e1c76f/ecad/controller.kicad_pro
+  sha256: 5d4cd6e5939071b392cda4c1bcc8fad52d02f05ffb85de9e897eaff244cf215b
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/Karpova-Lab/syringe-pump/1d1524f37073acc63c2935072d4aadc3a8e1c76f/ecad/fp-lib-table
+  sha256: 79326a4ba7573b61429829a8ff556acfc34cd464d7edf26fb1704c21cccdfa29
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/Karpova-Lab/syringe-pump/1d1524f37073acc63c2935072d4aadc3a8e1c76f/ecad/sym-lib-table
+  sha256: 4967ecac0da1515f8ada5974ce309e442f5f225c3c098f426a8518741faca626
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/Karpova-Lab/syringe-pump/1d1524f37073acc63c2935072d4aadc3a8e1c76f/README.md
+  sha256: a1e77ee155c69b3ae582e8aac76c54aac54cb22457ecd917abcea638ec3ca92a
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

@@ -1,0 +1,23 @@
+format: kicad
+upstream_repository: https://github.com/kholia/HF-PA-v10.git
+upstream_commit: 40da34a1452f6e1c56e802ed13b16fd84dc0f214
+upstream_ref: 40da34a1452f6e1c56e802ed13b16fd84dc0f214
+upstream_design: 3-Pole-LPF/LPF
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/kholia/HF-PA-v10/40da34a1452f6e1c56e802ed13b16fd84dc0f214/3-Pole-LPF/LPF.kicad_pcb
+  sha256: e89c0679b4d4029fca083b0d23e0f0bf99403270807ff9e5e2c10cef3282b6b8
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/kholia/HF-PA-v10/40da34a1452f6e1c56e802ed13b16fd84dc0f214/3-Pole-LPF/LPF.kicad_sch
+  sha256: 3e2f80fe5794494bf0ccd68c9694f6af50d1203739c04177e4e36d2ea3f85b54
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/kholia/HF-PA-v10/40da34a1452f6e1c56e802ed13b16fd84dc0f214/3-Pole-LPF/LPF.kicad_pro
+  sha256: e83ac4032279fc936a0996d4b07a88af13a42c434b55331b5280edb8c6d8d4e4
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/kholia/HF-PA-v10/40da34a1452f6e1c56e802ed13b16fd84dc0f214/3-Pole-LPF/fp-lib-table
+  sha256: 4566158f96df3cde8672f5288851063dc03332adfb88f736cac919ec0660e38b
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/kholia/HF-PA-v10/40da34a1452f6e1c56e802ed13b16fd84dc0f214/README.md
+  sha256: 26cf9cd04bf2b02f791bb373aa57216d9284506acf84c71c6baae7bf771171ce
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

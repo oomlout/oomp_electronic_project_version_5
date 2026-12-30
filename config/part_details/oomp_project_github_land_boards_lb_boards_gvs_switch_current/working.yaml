@@ -58,3 +58,84 @@ hardware_intake:
   notices: 0
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 98a0b0c42bc43e688193fde6e7144d4782578b817d0c82dfa22d03a580d26310
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 4d538a572591ce7ae2fcbea099917ce1dced24ea3e90d5e3bc4efd27261e1a06
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: SW1
+    value: SW_PUSH_OMRON
+    footprint: SW-PB-6MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: R3-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: CONN_3
+    footprint: PIN_ARRAY_3X1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 11.176
+  height: 12.954
+  thickness: 1.6
+  origin:
+  - 33.02
+  - 24.638
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 12.954
+  - - - 0.0
+      - 12.954
+    - - 11.176
+      - 12.954
+  - - - 11.176
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 11.176
+      - 12.954
+    - - 11.176
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 3.048
+    y: 1.778
+  - reference: J1
+    pin: '2'
+    name: /VCC
+    net: /VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.588
+    y: 1.778
+  - reference: J1
+    pin: '3'
+    name: /SIG
+    net: /SIG
+    description: PCB net, function unverified
+    side: front
+    x: 8.128
+    y: 1.778
+# END generated CAD

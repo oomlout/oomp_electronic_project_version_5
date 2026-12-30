@@ -55,3 +55,43 @@ hardware_intake:
   notices: 0
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: b0cc5050921a0356975fb351cbbd53bc1e9b8f7d8de433ec9f7465c0fc579f15
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 1e5a13d849592de80b7da8ecc8766f33f3a0af65cd3a32e220f3508d7afc07d9
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J2
+    value: Conn_01x32_Female
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x32_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_32_pin
+    candidate: null
+  - reference: J1
+    value: Conn_01x32_Female
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x32_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_32_pin
+    candidate: null
+  - reference: J3
+    value: Conn_01x32_Female
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x32_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_32_pin
+    candidate: null
+  - reference: U1
+    value: '7410'
+    footprint: Package_DIP:DIP-14_W7.62mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: missing_outline
+  reason: No supported Edge.Cuts graphics in PCB
+# END generated CAD

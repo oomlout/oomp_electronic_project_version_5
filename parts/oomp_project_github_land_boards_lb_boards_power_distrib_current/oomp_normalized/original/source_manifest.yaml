@@ -1,0 +1,22 @@
+format: kicad
+upstream_repository: https://github.com/land-boards/lb-boards.git
+upstream_commit: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_ref: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_design: Power Cards/PowerDistrib/PowerDistrib
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Power%20Cards/PowerDistrib/PowerDistrib.kicad_pcb
+  sha256: 66bce70d09ff764f71bce3b3f24aa7d25fcbbef4a4ed4ab160456b0aab541396
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Power%20Cards/PowerDistrib/PowerDistrib.sch
+  sha256: f6f24b7fe8242d5ede14d90a15fdfb15cdd89e413ca3095b52c509800c26a27f
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Power%20Cards/PowerDistrib/PowerDistrib.pro
+  sha256: 5ad3ba9f0c1534651dd3e9cbc80780a7a7faf21e098465508b403941f310c7b2
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Power%20Cards/PowerDistrib/PowerDistrib-cache.lib
+  sha256: 01c8cb2f5117372d9bb006a407013638e99a363be24cd3031142fa27176e8855
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4
