@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/ZeroPhone/ZeroPhone-PCBs.git
+upstream_commit: e6696c636204e45b03c0736a434b7f4f8f222a6c
+upstream_ref: e6696c636204e45b03c0736a434b7f4f8f222a6c
+upstream_design: 18650_pcb/18650_pcb
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-PCBs/e6696c636204e45b03c0736a434b7f4f8f222a6c/18650_pcb/18650_pcb.kicad_pcb
+  sha256: 0e6fd29a80d3f5f784a8efd9cb8b5779b662ee38fea29a97bce8fdc3fdf464e1
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-PCBs/e6696c636204e45b03c0736a434b7f4f8f222a6c/18650_pcb/18650_pcb.sch
+  sha256: a08a2dcee4b80440e83ddf2e9071743950283c3be2a5d92e43f5e49fbd385b2d
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-PCBs/e6696c636204e45b03c0736a434b7f4f8f222a6c/18650_pcb/18650_pcb.pro
+  sha256: af136440ad26c62c4ebaeb2bf8756765073fa1702d937cdf4f31898d47def539
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-PCBs/e6696c636204e45b03c0736a434b7f4f8f222a6c/18650_pcb/18650_pcb-cache.lib
+  sha256: c927ebef854c635af15ecf03c09738d2c087fb350ff9bdb24d766c5c2e6cef75
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-PCBs/e6696c636204e45b03c0736a434b7f4f8f222a6c/LICENSE.md
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-PCBs/e6696c636204e45b03c0736a434b7f4f8f222a6c/README.md
+  sha256: 9747149a894ae55e0cf6c0934a6c7d9cb009e2f05d556fb6ed67031089e516a8
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

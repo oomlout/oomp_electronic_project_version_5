@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/zynthian/zynthian-hw.git
+upstream_commit: abb16c46f5a5c519314c7e7731b5fdb82c2a1b97
+upstream_ref: abb16c46f5a5c519314c7e7731b5fdb82c2a1b97
+upstream_design: zynthian_allinone/zynthian_allinone
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/zynthian/zynthian-hw/abb16c46f5a5c519314c7e7731b5fdb82c2a1b97/zynthian_allinone/zynthian_allinone.kicad_pcb
+  sha256: d2899e787d3fa3a2b4c7fd755a9d4fd9d8b244adfb77b31d3077716006b5bdc3
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/zynthian/zynthian-hw/abb16c46f5a5c519314c7e7731b5fdb82c2a1b97/zynthian_allinone/zynthian_allinone.sch
+  sha256: 8e8f2d101f8c144a1703ec769d6665c7749c8a8c5f94072c2172761cc07693e8
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/zynthian/zynthian-hw/abb16c46f5a5c519314c7e7731b5fdb82c2a1b97/zynthian_allinone/zynthian_allinone.pro
+  sha256: 7326c12f2a3c49ee633d62b8b3238c1864f5117d41ee02eb62a6a143464cecde
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/zynthian/zynthian-hw/abb16c46f5a5c519314c7e7731b5fdb82c2a1b97/zynthian_allinone/zynthian_allinone-cache.lib
+  sha256: 177d4732f384a3ef4c10273aa63362ba8d4c0f5b457c0adce07c589d2fd147a9
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/zynthian/zynthian-hw/abb16c46f5a5c519314c7e7731b5fdb82c2a1b97/README.md
+  sha256: a0cf54aa10d2ad5eb127e17ec39d074441362a432f487a67078920c980a7f929
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

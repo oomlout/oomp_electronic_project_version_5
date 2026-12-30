@@ -61,3 +61,219 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: bb6f85948e8019643617f39034005dc5ffbd2938c7cffb26525454be7ef8bc24
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: a47e217376a962690c1f740a0e0354c54ffb4e18ac02098cdd753e5733e65f33
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: C_Small
+    footprint: Capacitors_SMD:C_0805_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: CONN_02X05
+    footprint: Pin_Headers:Pin_Header_Straight_2x05_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: CONN_01X07
+    footprint: Pin_Headers:Pin_Header_Straight_1x07_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: INT
+    footprint: Pin_Headers:Pin_Header_Straight_1x01_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 27.305
+  height: 21.59
+  thickness: 1.6
+  origin:
+  - 145.415
+  - 92.075
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 27.305
+      - 0.0
+  - - - 0.0
+      - 21.59
+    - - 0.0
+      - 0.0
+  - - - 19.685
+      - 3.175
+    - - 19.685
+      - 21.59
+  - - - 19.685
+      - 21.59
+    - - 0.0
+      - 21.59
+  - - - 27.305
+      - 0.0
+    - - 27.305
+      - 3.175
+  - - - 27.305
+      - 3.175
+    - - 19.685
+      - 3.175
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: INT
+    net: INT
+    description: Interrupt (inferred)
+    side: front
+    x: 1.905
+    y: 6.985
+  - reference: J1
+    pin: '2'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.905
+    y: 4.445
+  - reference: J1
+    pin: '3'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 4.445
+    y: 6.985
+  - reference: J1
+    pin: '4'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 4.445
+    y: 4.445
+  - reference: J1
+    pin: '5'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 6.985
+    y: 6.985
+  - reference: J1
+    pin: '6'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 6.985
+    y: 4.445
+  - reference: J1
+    pin: '7'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 9.525
+    y: 6.985
+  - reference: J1
+    pin: '8'
+    name: CS
+    net: CS
+    description: Chip select (inferred)
+    side: front
+    x: 9.525
+    y: 4.445
+  - reference: J1
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.065
+    y: 6.985
+  - reference: J1
+    pin: '10'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 12.065
+    y: 4.445
+  - reference: J2
+    pin: '1'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 18.175
+    y: 4.875
+  - reference: J2
+    pin: '2'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 18.175
+    y: 7.415
+  - reference: J2
+    pin: '3'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 18.175
+    y: 9.955
+  - reference: J2
+    pin: '4'
+    name: CS
+    net: CS
+    description: Chip select (inferred)
+    side: front
+    x: 18.175
+    y: 12.495
+  - reference: J2
+    pin: '5'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 18.175
+    y: 15.035
+  - reference: J2
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 18.175
+    y: 17.575
+  - reference: J2
+    pin: '7'
+    name: INT
+    net: INT
+    description: Interrupt (inferred)
+    side: front
+    x: 18.175
+    y: 20.115
+  - reference: J3
+    pin: '1'
+    name: INT
+    net: INT
+    description: Interrupt (inferred)
+    side: front
+    x: 15.24
+    y: 19.685
+# END generated CAD

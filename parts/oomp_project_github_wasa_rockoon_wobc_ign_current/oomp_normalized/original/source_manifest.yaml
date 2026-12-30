@@ -1,0 +1,42 @@
+format: kicad
+upstream_repository: https://github.com/wasa-rockoon/WOBC.git
+upstream_commit: e37eb54752dffc7985eb5feebac38f91882f38e2
+upstream_ref: e37eb54752dffc7985eb5feebac38f91882f38e2
+upstream_design: hardware/modules/IGN/IGN
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/IGN/IGN.kicad_pcb
+  sha256: 5444417af5ce6f2dfb8d9ad1d50925138e67d1925effbd413d477e0f86a73442
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/IGN/IGN.kicad_sch
+  sha256: 15d263e609fc9b34ead3ed9787b97810bc32bfa49cf9683c02848d1b433b44f4
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/IGN/IGN.kicad_pro
+  sha256: 04bba6fa312c23e68bb0a9e37f5a3ea3afbd97d8384136c92c65a7a7297e5c12
+- path: ModuleIFSimple.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/IGN/ModuleIFSimple.kicad_sch
+  sha256: 3133c163bd1e6d9c0d6a0b639b0381c90cb038b478416874da114bc895a4e405
+- path: Ignite.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/IGN/Ignite.kicad_sch
+  sha256: c47ce5d478ecd9f666354e8e3775ba3d08671d67f7c87e35b4d4849be1e94f18
+- path: RP2040Core.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/IGN/RP2040Core.kicad_sch
+  sha256: 169f419d35e3503c4af8512e09e64d1f2a287b3340375be4fd0a5e2ea1b7dd37
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/IGN/fp-lib-table
+  sha256: bc751ba268ad8b68ea6b4d305349f375bc7a642fcab511cdfb921eb27e02ea93
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/LICENSE
+  sha256: ae9cc88a0a73856c6c03de28000c92870b3230f2b9691605be6e97dd0828b5bc
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/README.md
+  sha256: c403dcb066a23cf6d7cfb4f0b953a3c5f7d6f093df330eb27784312a6daa20db
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - hardware/modules/IGN/fp-lib-table
+  footprints: 80
+  symbols: 130
+  sheets: 4
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

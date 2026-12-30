@@ -61,3 +61,210 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: d8df6ba1ecb3d87a7744d1ca2fc141c25297061edb9219ad3f2bb333abb2c3c5
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 720c85cd10e41880ea571203ee289311a8f2106a956952a621bddf814b14634d
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: C_Small
+    footprint: Capacitors_SMD:C_0402
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: C_Small
+    footprint: Capacitors_SMD:C_0402
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: ANT
+    footprint: Pin_Headers:Pin_Header_Straight_1x01_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: CONN_01X07
+    footprint: Pin_Headers:Pin_Header_Straight_1x07_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: L1
+    value: L_Small
+    footprint: Capacitors_SMD:C_0402
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: C_Small
+    footprint: Capacitors_SMD:C_0805_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: RFM12B
+    footprint: rfm12_rfm01_breakout:flabbergast_rfm12b
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: TP1
+    value: FDF
+    footprint: Measurement_Points:Measurement_Point_Round-SMD-Pad_Small
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: TP2
+    value: DCF
+    footprint: Measurement_Points:Measurement_Point_Round-SMD-Pad_Small
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: TP3
+    value: CK
+    footprint: Measurement_Points:Measurement_Point_Round-SMD-Pad_Small
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: TP4
+    value: RES
+    footprint: Measurement_Points:Measurement_Point_Round-SMD-Pad_Small
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: TP5
+    value: IV
+    footprint: Measurement_Points:Measurement_Point_Round-SMD-Pad_Small
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: INT
+    footprint: Pin_Headers:Pin_Header_Straight_1x01_Pitch2.54mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 32.0
+  height: 24.0
+  thickness: 1.6
+  origin:
+  - 135.0
+  - 99.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 32.0
+      - 0.0
+  - - - 0.0
+      - 24.0
+    - - 0.0
+      - 0.0
+  - - - 25.0
+      - 3.0
+    - - 25.0
+      - 24.0
+  - - - 25.0
+      - 24.0
+    - - 0.0
+      - 24.0
+  - - - 32.0
+      - 0.0
+    - - 32.0
+      - 3.0
+  - - - 32.0
+      - 3.0
+    - - 25.0
+      - 3.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: Net-(C2-Pad1)
+    net: Net-(C2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 3.2
+    y: 20.6
+  - reference: J2
+    pin: '1'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 23.2
+    y: 4.64
+  - reference: J2
+    pin: '2'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 23.2
+    y: 7.18
+  - reference: J2
+    pin: '3'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 23.2
+    y: 9.72
+  - reference: J2
+    pin: '4'
+    name: CS
+    net: CS
+    description: Chip select (inferred)
+    side: front
+    x: 23.2
+    y: 12.26
+  - reference: J2
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 23.2
+    y: 14.8
+  - reference: J2
+    pin: '6'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 23.2
+    y: 17.34
+  - reference: J2
+    pin: '7'
+    name: INT
+    net: INT
+    description: Interrupt (inferred)
+    side: front
+    x: 23.2
+    y: 19.88
+  - reference: J3
+    pin: '1'
+    name: INT
+    net: INT
+    description: Interrupt (inferred)
+    side: back
+    x: 21.3
+    y: 22.6
+# END generated CAD

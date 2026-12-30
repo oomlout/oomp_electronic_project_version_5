@@ -1,0 +1,60 @@
+format: kicad
+upstream_repository: https://github.com/wasa-rockoon/WOBC.git
+upstream_commit: e37eb54752dffc7985eb5feebac38f91882f38e2
+upstream_ref: e37eb54752dffc7985eb5feebac38f91882f38e2
+upstream_design: hardware/modules/MissionBus/MissionBus
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/MissionBus/MissionBus.kicad_pcb
+  sha256: 58064b04b99efcba611b796a42b2f76d0c9f9e992ee97e0c18607b1a18b5fd3b
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/MissionBus/MissionBus.kicad_sch
+  sha256: e513ac1e917fefa45b576ad1b9d9813dc31bd3608e7f7f291dd51c4bfcf50e69
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/MissionBus/MissionBus.kicad_pro
+  sha256: 52f6bf5819fcff5f45af312ea50572fb872f1188a074fa029aca9f80c3e462f3
+- path: Pressure.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/MissionBus/Pressure.kicad_sch
+  sha256: dfd3d4b7904f1d982ec202483dff7d776df01028336aace394b7bea9d71e8684
+- path: IF1.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/MissionBus/IF1.kicad_sch
+  sha256: c52dddb6b20993a6e47dc3d651e1ae2d5ee1610d93b0182891c00ffe73f0ba35
+- path: IMU2.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/MissionBus/IMU2.kicad_sch
+  sha256: c092d753310b880685df5c4ca7c82f5fce471c5b67d1539ed858e33146a17f25
+- path: ESPCore.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/MissionBus/ESPCore.kicad_sch
+  sha256: 3d1854ea8e155d484d1270e1534ed60b544375b3c3c22b680063dc16efc5600a
+- path: GPS.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/MissionBus/GPS.kicad_sch
+  sha256: 5521eb5f70f5f70ad745df3b421f0d46ec75cfbf12a41f14a644e2e4b3cee9c7
+- path: LoRa.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/MissionBus/LoRa.kicad_sch
+  sha256: ccc3f3e12c56cdcf8df0aeb440c75da18a7f931e8237ef5c43cecaebf198f55a
+- path: Logger.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/MissionBus/Logger.kicad_sch
+  sha256: 803c127f8cb04c9ef765b9bb74ebc930e2c60facd73d42dec4a699cc28de0e7f
+- path: LiPo.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/MissionBus/LiPo.kicad_sch
+  sha256: 7257922fc3a496bd28115727b0b4f190d81949513e3be415901bfd16920a8a2e
+- path: IF2.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/MissionBus/IF2.kicad_sch
+  sha256: f3ceabb658caf191997000e816e691cbf5a6e0dfc9b817b79db43886805a376c
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/MissionBus/fp-lib-table
+  sha256: b78a695034276f9f401b42e2fe40fc9fab5dbd7b41e77104e2f7a1aa463618e4
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/LICENSE
+  sha256: ae9cc88a0a73856c6c03de28000c92870b3230f2b9691605be6e97dd0828b5bc
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/README.md
+  sha256: c403dcb066a23cf6d7cfb4f0b953a3c5f7d6f093df330eb27784312a6daa20db
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - hardware/modules/MissionBus/fp-lib-table
+  footprints: 137
+  symbols: 235
+  sheets: 10
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

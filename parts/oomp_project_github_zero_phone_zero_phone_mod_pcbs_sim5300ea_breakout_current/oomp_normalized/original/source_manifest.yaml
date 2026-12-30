@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/ZeroPhone/ZeroPhone-Mod-PCBs.git
+upstream_commit: 2193c87adc67cb692baa85bcb31ae0a71d77813a
+upstream_ref: 2193c87adc67cb692baa85bcb31ae0a71d77813a
+upstream_design: sim5300ea_breakout/sim5300ea_breakout
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-Mod-PCBs/2193c87adc67cb692baa85bcb31ae0a71d77813a/sim5300ea_breakout/sim5300ea_breakout.kicad_pcb
+  sha256: 1449d2d3b284cc32c91557434b0eebc20a3d1be260daff03a9f44f5535472a5d
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-Mod-PCBs/2193c87adc67cb692baa85bcb31ae0a71d77813a/sim5300ea_breakout/sim5300ea_breakout.sch
+  sha256: cf5670b0c93808f65ac102ddbf729361649a01c4a92ba0cf78c221dfc5a04dae
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-Mod-PCBs/2193c87adc67cb692baa85bcb31ae0a71d77813a/sim5300ea_breakout/sim5300ea_breakout.pro
+  sha256: 97851de5ced1e92745a7119bdbdf6c8287c78b50773d7571d56233330d26b4e0
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-Mod-PCBs/2193c87adc67cb692baa85bcb31ae0a71d77813a/sim5300ea_breakout/sim5300ea_breakout-cache.lib
+  sha256: db518c09904110051f8626cc2d83696016ba935fb788fe1426c785c55e4b4be1
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-Mod-PCBs/2193c87adc67cb692baa85bcb31ae0a71d77813a/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-Mod-PCBs/2193c87adc67cb692baa85bcb31ae0a71d77813a/README.md
+  sha256: 06e001708f554a1670fadec828ea50bb07630b41c0205bed681e69a06f32b3d8
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

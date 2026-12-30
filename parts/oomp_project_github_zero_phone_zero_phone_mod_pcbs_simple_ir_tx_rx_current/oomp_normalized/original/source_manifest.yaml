@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/ZeroPhone/ZeroPhone-Mod-PCBs.git
+upstream_commit: 2193c87adc67cb692baa85bcb31ae0a71d77813a
+upstream_ref: 2193c87adc67cb692baa85bcb31ae0a71d77813a
+upstream_design: simple_ir_tx_rx/simple_ir_tx_rx
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-Mod-PCBs/2193c87adc67cb692baa85bcb31ae0a71d77813a/simple_ir_tx_rx/simple_ir_tx_rx.kicad_pcb
+  sha256: d12b65b50de46125e4dfeab057cb0fd273d76e7b7b24f76867210163663bf3c6
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-Mod-PCBs/2193c87adc67cb692baa85bcb31ae0a71d77813a/simple_ir_tx_rx/simple_ir_tx_rx.sch
+  sha256: 63da1f5508b1e80f52c42add691999c46e25039ef0bc1ec976c071f1f4a027f1
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-Mod-PCBs/2193c87adc67cb692baa85bcb31ae0a71d77813a/simple_ir_tx_rx/simple_ir_tx_rx.pro
+  sha256: 03677dcd1673651c7242a3ed7757fbf0ff9d84a4ebb1be096b944a73449d86b3
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-Mod-PCBs/2193c87adc67cb692baa85bcb31ae0a71d77813a/simple_ir_tx_rx/simple_ir_tx_rx-cache.lib
+  sha256: dc8aeef3b1823fb11bff5ab98010b63955bdba6cb43a8c371c2f26db1b158f6e
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-Mod-PCBs/2193c87adc67cb692baa85bcb31ae0a71d77813a/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-Mod-PCBs/2193c87adc67cb692baa85bcb31ae0a71d77813a/README.md
+  sha256: 06e001708f554a1670fadec828ea50bb07630b41c0205bed681e69a06f32b3d8
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

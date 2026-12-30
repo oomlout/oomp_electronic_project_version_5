@@ -61,3 +61,185 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 8ee5cc79e5e36521b2102fa376213eeec250799e32f318ad15346fc46d95674b
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 7b03dda7c443bbc3734ae93ffde7b3322c129defff1a7b049c332d41478500fa
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: C_Small
+    footprint: Capacitors_SMD:C_0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: C_Small
+    footprint: Capacitors_SMD:C_0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: LED
+    footprint: LEDs:LED_D5.0mm_Horizontal_O1.27mm_Z3.0mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: LED
+    footprint: LEDs:LED_D5.0mm_Horizontal_O1.27mm_Z3.0mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: R_Small
+    footprint: Resistors_SMD:R_0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: R_Small
+    footprint: Resistors_SMD:R_0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R5
+    value: R_Small
+    footprint: Resistors_SMD:R_0603_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: TSOP45xx
+    footprint: Opto-Devices:IRReceiver_Vishay_MOLD-3pin
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: CONN_01X05
+    footprint: Pin_Headers:Pin_Header_Straight_1x05_Pitch2.54mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: Q_NMOS_GSD
+    footprint: TO_SOT_Packages_SMD:SOT-23_Handsoldering
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q2
+    value: Q_PMOS_GSD
+    footprint: TO_SOT_Packages_SMD:SOT-23_Handsoldering
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: R_Small
+    footprint: Resistors_SMD:R_0603_HandSoldering
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: R_Small
+    footprint: Resistors_SMD:R_0603_HandSoldering
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: C_Small
+    footprint: Capacitors_SMD:C_0805
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 19.25
+  height: 14.5
+  thickness: 1.6
+  origin:
+  - 129.25
+  - 102.5
+  outline:
+  - - - 0.0
+      - 14.5
+    - - 0.0
+      - 0.0
+  - - - 0.25
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 0.25
+      - 0.0
+    - - 19.25
+      - 0.0
+  - - - 0.25
+      - 14.5
+    - - 0.0
+      - 14.5
+  - - - 19.25
+      - 0.0
+    - - 19.25
+      - 14.5
+  - - - 19.25
+      - 14.5
+    - - 0.25
+      - 14.5
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 1.75
+    y: 2.21
+  - reference: J1
+    pin: '2'
+    name: IR_TX
+    net: IR_TX
+    description: Serial transmit (inferred)
+    side: back
+    x: 1.75
+    y: 4.75
+  - reference: J1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 1.75
+    y: 7.29
+  - reference: J1
+    pin: '4'
+    name: IR_RX
+    net: IR_RX
+    description: Serial receive (inferred)
+    side: back
+    x: 1.75
+    y: 9.83
+  - reference: J1
+    pin: '5'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 1.75
+    y: 12.37
+# END generated CAD

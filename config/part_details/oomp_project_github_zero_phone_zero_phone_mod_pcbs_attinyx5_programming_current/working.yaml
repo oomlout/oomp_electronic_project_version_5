@@ -61,3 +61,248 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: ddbc44d80d65f508e9af0ae6b413a8642202576d129c08098174681ddfdd3c9f
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 8b45ca521e5e0508c9d1fc1f8759c22e248e66a3a462e07508aae3a2356ce651
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: Y1
+    value: Crystal
+    footprint: Crystals:Crystal_HC49-U_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: C_Small
+    footprint: Capacitors_SMD:C_0805
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: ATTINY85-20SU
+    footprint: Housings_SOIC:SSO-8_6.8x5.9mm_Pitch1.27mm_Clearance7mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P2
+    value: CONN_01X06
+    footprint: Pin_Headers:Pin_Header_Straight_1x06_Pitch2.54mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: C_Small
+    footprint: Capacitors_SMD:C_0805
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: CON1
+    value: AVR-ISP-6
+    footprint: Pin_Headers:Pin_Header_Straight_2x03_Pitch1.27mm_SMD
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: Jumper
+    footprint: footprints:GS2_SMALL
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: Resistors_SMD:R_0805
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: U2
+    value: ATTINY13-20SU
+    footprint: Housings_SOIC:SSO-8_6.8x5.9mm_Pitch1.27mm_Clearance7mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: C_Small
+    footprint: Capacitors_SMD:C_0805
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: C_Small
+    footprint: Capacitors_SMD:C_0805
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 19.25
+  height: 20.05
+  thickness: 1.6
+  origin:
+  - 140.75
+  - 96.75
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 11.5
+      - 0.0
+  - - - 0.0
+      - 3.75
+    - - 0.0
+      - 0.0
+  - - - 0.0
+      - 3.75
+    - - 0.0
+      - 4.75
+  - - - 0.0
+      - 15.0
+    - - 0.0
+      - 4.75
+  - - - 0.0
+      - 15.0
+    - - 15.75
+      - 15.0
+  - - - 11.5
+      - 0.0
+    - - 11.5
+      - 3.75
+  - - - 11.5
+      - 3.75
+    - - 19.25
+      - 3.75
+  - - - 15.75
+      - 15.0
+    - - 16.25
+      - 15.0
+  - - - 16.25
+      - 15.0
+    - - 16.25
+      - 18.25
+  - - - 16.25
+      - 18.25
+    - - 16.25
+      - 20.05
+  - - - 16.25
+      - 20.05
+    - - 19.25
+      - 20.05
+  - - - 19.25
+      - 18.25
+    - - 19.25
+      - 3.75
+  - - - 19.25
+      - 18.25
+    - - 19.25
+      - 20.05
+  holes: []
+  pins:
+  - reference: P2
+    pin: '1'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: back
+    x: 14.245
+    y: 13.6
+  - reference: P2
+    pin: '2'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: back
+    x: 11.705
+    y: 13.6
+  - reference: P2
+    pin: '3'
+    name: CLK
+    net: CLK
+    description: PCB net, function unverified
+    side: back
+    x: 9.165
+    y: 13.6
+  - reference: P2
+    pin: '4'
+    name: CS
+    net: CS
+    description: Chip select (inferred)
+    side: back
+    x: 6.625
+    y: 13.6
+  - reference: P2
+    pin: '5'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 4.085
+    y: 13.6
+  - reference: P2
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 1.545
+    y: 13.6
+  - reference: CON1
+    pin: '1'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: back
+    x: 18.34
+    y: 10.3
+  - reference: CON1
+    pin: '2'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 18.34
+    y: 6.4
+  - reference: CON1
+    pin: '3'
+    name: CLK
+    net: CLK
+    description: PCB net, function unverified
+    side: back
+    x: 17.07
+    y: 10.3
+  - reference: CON1
+    pin: '4'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: back
+    x: 17.07
+    y: 6.4
+  - reference: CON1
+    pin: '5'
+    name: Net-(CON1-Pad5)
+    net: Net-(CON1-Pad5)
+    description: PCB net, function unverified
+    side: back
+    x: 15.8
+    y: 10.3
+  - reference: CON1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 15.8
+    y: 6.4
+# END generated CAD

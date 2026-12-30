@@ -1,0 +1,42 @@
+format: kicad
+upstream_repository: https://github.com/weteor/Qazikat.git
+upstream_commit: 57434baa326d4fd58ccd860fee30cecd7d27d67d
+upstream_ref: 57434baa326d4fd58ccd860fee30cecd7d27d67d
+upstream_design: pcb/qazikat/qazikat
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/weteor/Qazikat/57434baa326d4fd58ccd860fee30cecd7d27d67d/pcb/qazikat/qazikat.kicad_pcb
+  sha256: a0bbc357a43927b27632ef048ef823244eb91e3725eca7944a26725551d5c300
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/weteor/Qazikat/57434baa326d4fd58ccd860fee30cecd7d27d67d/pcb/qazikat/qazikat.kicad_sch
+  sha256: 3f88ebfa8fe7c5930f3549d35d6ca156869951284a12b4d2e342d883121b250c
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/weteor/Qazikat/57434baa326d4fd58ccd860fee30cecd7d27d67d/pcb/qazikat/qazikat.kicad_pro
+  sha256: 69970497234cd85cd2b1a2cbe5e227e886fb1cd21948a2db13ae653d3ee2ff7b
+- path: mcu.kicad_sch
+  source_url: https://raw.githubusercontent.com/weteor/Qazikat/57434baa326d4fd58ccd860fee30cecd7d27d67d/pcb/qazikat/mcu.kicad_sch
+  sha256: 00c4389f3041986afc6d1777dbd27cfc2737df00c2278085e70ccb1c31fc0be4
+- path: katana.kicad_sch
+  source_url: https://raw.githubusercontent.com/weteor/Qazikat/57434baa326d4fd58ccd860fee30cecd7d27d67d/pcb/qazikat/katana.kicad_sch
+  sha256: 262c44c6aa751f1a3478a4fdb365f3673cf59fb73c657acba77a1a69c389dba5
+- path: qaz.kicad_sch
+  source_url: https://raw.githubusercontent.com/weteor/Qazikat/57434baa326d4fd58ccd860fee30cecd7d27d67d/pcb/qazikat/qaz.kicad_sch
+  sha256: 237d35f04947c7ca538cbb97c9534ddbeb26b2430f660f944aa680316d8e0871
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/weteor/Qazikat/57434baa326d4fd58ccd860fee30cecd7d27d67d/pcb/qazikat/fp-lib-table
+  sha256: fe1d453dc7a5856b65fabe6c8163411998a4e631c3a2381128ff6101647ee1b4
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/weteor/Qazikat/57434baa326d4fd58ccd860fee30cecd7d27d67d/LICENSE
+  sha256: 139cf6f38f4d9c2de4e4019efe888455d4d1f9fb3b0599e94c93493d4f4d89e5
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/weteor/Qazikat/57434baa326d4fd58ccd860fee30cecd7d27d67d/README.md
+  sha256: b9992fd94328cc5ebdbc2d3e264ced31eeb91e66d93f2c27959046ae1b49c5c7
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - pcb/qazikat/fp-lib-table
+  footprints: 236
+  symbols: 283
+  sheets: 4
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

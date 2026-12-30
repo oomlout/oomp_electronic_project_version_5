@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "filename": "working.kicad_pro",
+    "version": 1
+  },
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_track_width": 0.15,
+        "min_via_diameter": 0.4,
+        "min_through_hole_diameter": 0.2,
+        "min_hole_clearance": 0.25,
+        "min_microvia_diameter": 0.2,
+        "min_microvia_drill": 0.09999999999999999
+      }
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.2,
+        "track_width": 0.15,
+        "via_diameter": 0.4,
+        "via_drill": 0.2,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25
+      },
+      {
+        "name": "GND",
+        "clearance": 0.2,
+        "track_width": 0.5,
+        "via_diameter": 0.4,
+        "via_drill": 0.2,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25
+      },
+      {
+        "name": "P3V3",
+        "clearance": 0.2,
+        "track_width": 0.25,
+        "via_diameter": 0.4,
+        "via_drill": 0.2,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25
+      },
+      {
+        "name": "P5V",
+        "clearance": 0.2,
+        "track_width": 0.5,
+        "via_diameter": 0.4,
+        "via_drill": 0.2,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "GND",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "P3V3",
+        "pattern": "/P3V3"
+      },
+      {
+        "netclass": "P5V",
+        "pattern": "/P5V"
+      },
+      {
+        "netclass": "P5V",
+        "pattern": "/P5V_HAT"
+      }
+    ]
+  }
+}

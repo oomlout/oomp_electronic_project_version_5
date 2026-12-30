@@ -61,3 +61,153 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 631d98a645b64f74f6b063ffc6ebc78a8d9e3ebec433479c147c9b639e9c90c5
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 8aa5ed217093565bafa347bcbc4fafb3e5b73e00ad305f7550c35942b22d5f39
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: GS3
+    footprint: Connect:GS3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: CONN_01X06
+    footprint: Pin_Headers:Pin_Header_Straight_1x06_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: SPH0645LM4H-B
+    footprint: sph0645_libs:SPH_I2S
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 100nF
+    footprint: Capacitors_SMD:C_0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C2
+    value: 30pF
+    footprint: Capacitors_SMD:C_0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_30_pico_farad
+    candidate: null
+  - reference: R1
+    value: 47R
+    footprint: Resistors_SMD:R_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_47_ohm
+    candidate: null
+  status: ready
+  width: 15.4305
+  height: 10.16
+  thickness: 1.6
+  origin:
+  - 74.4855
+  - 27.686
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 10.16
+  - - - 0.0
+      - 0.0
+    - - 15.4305
+      - 0.0
+  - - - 15.4305
+      - 10.16
+    - - 0.0
+      - 10.16
+  - - - 15.4305
+      - 10.16
+    - - 15.4305
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.3335
+    y: 2.667
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.3335
+    y: 3.937
+  - reference: J1
+    pin: '3'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.3335
+    y: 5.207
+  - reference: J2
+    pin: '1'
+    name: WS
+    net: WS
+    description: PCB net, function unverified
+    side: front
+    x: 14.097
+    y: 10.033
+  - reference: J2
+    pin: '2'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 11.557
+    y: 10.033
+  - reference: J2
+    pin: '3'
+    name: DAT
+    net: DAT
+    description: PCB net, function unverified
+    side: front
+    x: 9.017
+    y: 10.033
+  - reference: J2
+    pin: '4'
+    name: CLK
+    net: CLK
+    description: PCB net, function unverified
+    side: front
+    x: 6.477
+    y: 10.033
+  - reference: J2
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.937
+    y: 10.033
+  - reference: J2
+    pin: '6'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.397
+    y: 10.033
+# END generated CAD

@@ -1,0 +1,35 @@
+format: kicad
+upstream_repository: https://github.com/zuiko21/minimOS.git
+upstream_commit: f4229ba67af2e947f4a2e09b5605c2b5ef8452a0
+upstream_ref: f4229ba67af2e947f4a2e09b5605c2b5ef8452a0
+upstream_design: hard/kicad/omronkbd/omronkbd
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/hard/kicad/omronkbd/omronkbd.kicad_pcb
+  sha256: 4767369a1eb6674bab1d3b84eee56965b03e5f8dae1754f942d726eb0ed4a0fa
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/hard/kicad/omronkbd/omronkbd.kicad_sch
+  sha256: 174655be3195c40004e9acc80b4e75996add96fa9b0c0025b360412f902a0ec2
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/hard/kicad/omronkbd/omronkbd.kicad_pro
+  sha256: 9dc3e6b38cf7eff974c4378132222da877e6ef229799851654cfbbba2ec7e944
+- path: gamepads.kicad_sch
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/hard/kicad/omronkbd/gamepads.kicad_sch
+  sha256: 6111ed35f3f97831f398e8dd79016df78c3072ba9220d336d975f021123754e7
+- path: omronkbd-rescue.kicad_sym
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/hard/kicad/omronkbd/omronkbd-rescue.kicad_sym
+  sha256: ad5a2e7ad1ff49c2535054b3808a23caed670d2df22f6a3d1dd5fc0f6fca4426
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/hard/kicad/omronkbd/sym-lib-table
+  sha256: 01981784ca70abc3ca135771a66d55b691e74aa4bf0ad458d6dddc75ec4122e6
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/LICENSE
+  sha256: ad77e23c98559d29e3a61c8fc48d4960a91f150ed705805525aed46a19d5ebc1
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/README.md
+  sha256: a669e43d61a8dfc5ca569fd8f8a46aceca932767fe817135ece7a6b014704ccb
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/zuiko21/minimOS/f4229ba67af2e947f4a2e09b5605c2b5ef8452a0/hard/README.md
+  sha256: e1d3bb7e465d8ef7fb065f111bc85bbddbf3687d8e7136d28b5e50d4a258d41a
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

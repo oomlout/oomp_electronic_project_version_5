@@ -61,3 +61,220 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 6719f05e7e0fa061d0da59d58e9a40c5734272e6010e89af54e095d5525095a5
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 5ecf2b1f71598307028b76c1dafceba5ae328d66c844041421054b3e6ce18661
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: EXPANSION_BOTTOM
+    footprint: Pin_Headers:Pin_Header_Straight_1x05_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: A0
+    footprint: footprints:GS2_SMALL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: A1
+    footprint: footprints:GS2_SMALL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: A2
+    footprint: footprints:GS2_SMALL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J5
+    value: WP
+    footprint: footprints:GS2_SMALL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: C
+    footprint: Capacitors_SMD:C_0805_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: 24LC00
+    footprint: footprints:DFN-8_3x2mm_Pitch0.5mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: R4
+    value: 10K
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  status: ready
+  width: 13.97
+  height: 11.43
+  thickness: 1.6
+  origin:
+  - 167.005
+  - 110.49
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 13.97
+      - 0.0
+  - - - 0.0
+      - 11.43
+    - - 0.0
+      - 0.0
+  - - - 13.97
+      - 0.0
+    - - 13.97
+      - 11.43
+  - - - 13.97
+      - 11.43
+    - - 0.0
+      - 11.43
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 2.159
+    y: 9.906
+  - reference: J1
+    pin: '2'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 4.699
+    y: 9.906
+  - reference: J1
+    pin: '3'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 7.239
+    y: 9.906
+  - reference: J1
+    pin: '4'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 9.779
+    y: 9.906
+  - reference: J1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.319
+    y: 9.906
+  - reference: J2
+    pin: '1'
+    name: Net-(J2-Pad1)
+    net: Net-(J2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 2.0335
+    y: 2.9845
+  - reference: J2
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.3335
+    y: 2.9845
+  - reference: J3
+    pin: '1'
+    name: Net-(J3-Pad1)
+    net: Net-(J3-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 2.045
+    y: 4.61
+  - reference: J3
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.345
+    y: 4.61
+  - reference: J4
+    pin: '1'
+    name: Net-(J4-Pad1)
+    net: Net-(J4-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 2.045
+    y: 6.46
+  - reference: J4
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.345
+    y: 6.46
+  - reference: J5
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 12.7
+    y: 4.445
+  - reference: J5
+    pin: '2'
+    name: Net-(J5-Pad2)
+    net: Net-(J5-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 12.0
+    y: 4.445
+# END generated CAD

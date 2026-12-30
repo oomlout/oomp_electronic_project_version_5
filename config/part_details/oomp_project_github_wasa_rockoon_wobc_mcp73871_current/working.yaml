@@ -59,3 +59,202 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 5a67c3aebc8780a9fbdaae65ceb5f8c98ecda67e12ddbe24405d688dc0142666
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: cc08b3b96a2fba0306b32c91d81481d2dfd6b94fd887cbd66c4151daf92d9945
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 10μF
+    footprint: Capacitor_SMD:C_01005_0402Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_10_micro_farad
+    candidate: null
+  - reference: C3
+    value: 4.7μF
+    footprint: Capacitor_SMD:C_01005_0402Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_4_7_micro_farad
+    candidate: null
+  - reference: C2
+    value: 4.7μF
+    footprint: Capacitor_SMD:C_01005_0402Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_4_7_micro_farad
+    candidate: null
+  - reference: J1
+    value: Conn_02x08_Counter_Clockwise
+    footprint: Package_DIP:DIP-16_W10.16mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: MCP73871-1CC
+    footprint: Package_DFN_QFN:QFN-20-1EP_4x4mm_P0.5mm_EP2.5x2.5mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 13.208
+  height: 21.59
+  thickness: 1.6
+  origin:
+  - 162.56
+  - 70.358
+  outline:
+  - - - 0.0
+      - 21.59
+    - - 13.208
+      - 21.59
+  - - - 13.208
+      - 21.59
+    - - 13.208
+      - 0.0
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 21.59
+  - - - 13.208
+      - 0.0
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: IN
+    net: IN
+    description: PCB net, function unverified
+    side: front
+    x: 1.4445
+    y: 1.938
+  - reference: J1
+    pin: '2'
+    name: OUT
+    net: OUT
+    description: PCB net, function unverified
+    side: front
+    x: 1.4445
+    y: 4.478
+  - reference: J1
+    pin: '3'
+    name: SEL
+    net: SEL
+    description: PCB net, function unverified
+    side: front
+    x: 1.4445
+    y: 7.018
+  - reference: J1
+    pin: '4'
+    name: PGM2
+    net: PGM2
+    description: PCB net, function unverified
+    side: front
+    x: 1.4445
+    y: 9.558
+  - reference: J1
+    pin: '5'
+    name: THERM
+    net: THERM
+    description: PCB net, function unverified
+    side: front
+    x: 1.4445
+    y: 12.098
+  - reference: J1
+    pin: '6'
+    name: PG
+    net: PG
+    description: PCB net, function unverified
+    side: front
+    x: 1.4445
+    y: 14.638
+  - reference: J1
+    pin: '7'
+    name: STAT2
+    net: STAT2
+    description: PCB net, function unverified
+    side: front
+    x: 1.4445
+    y: 17.178
+  - reference: J1
+    pin: '8'
+    name: STAT1
+    net: STAT1
+    description: PCB net, function unverified
+    side: front
+    x: 1.4445
+    y: 19.718
+  - reference: J1
+    pin: '9'
+    name: TH
+    net: TH
+    description: PCB net, function unverified
+    side: front
+    x: 11.6045
+    y: 19.718
+  - reference: J1
+    pin: '10'
+    name: VSS
+    net: VSS
+    description: Ground reference
+    side: front
+    x: 11.6045
+    y: 17.178
+  - reference: J1
+    pin: '11'
+    name: PGM3
+    net: PGM3
+    description: PCB net, function unverified
+    side: front
+    x: 11.6045
+    y: 14.638
+  - reference: J1
+    pin: '12'
+    name: PGM1
+    net: PGM1
+    description: PCB net, function unverified
+    side: front
+    x: 11.6045
+    y: 12.098
+  - reference: J1
+    pin: '13'
+    name: VBAT
+    net: VBAT
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 11.6045
+    y: 9.558
+  - reference: J1
+    pin: '14'
+    name: CE
+    net: CE
+    description: PCB net, function unverified
+    side: front
+    x: 11.6045
+    y: 7.018
+  - reference: J1
+    pin: '15'
+    name: Earth
+    net: Earth
+    description: PCB net, function unverified
+    side: front
+    x: 11.6045
+    y: 4.478
+  - reference: J1
+    pin: '16'
+    name: Earth
+    net: Earth
+    description: PCB net, function unverified
+    side: front
+    x: 11.6045
+    y: 1.938
+# END generated CAD

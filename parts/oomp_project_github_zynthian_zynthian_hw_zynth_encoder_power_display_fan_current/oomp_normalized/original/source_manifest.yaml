@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/zynthian/zynthian-hw.git
+upstream_commit: abb16c46f5a5c519314c7e7731b5fdb82c2a1b97
+upstream_ref: abb16c46f5a5c519314c7e7731b5fdb82c2a1b97
+upstream_design: zynthian_controller_epdf/Zynth-encoder_power_display_fan
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/zynthian/zynthian-hw/abb16c46f5a5c519314c7e7731b5fdb82c2a1b97/zynthian_controller_epdf/Zynth-encoder_power_display_fan.kicad_pcb
+  sha256: fc02ef3cd3f5cc2c457b438e561b351e58b79b1b294742051a305f5175ce0255
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/zynthian/zynthian-hw/abb16c46f5a5c519314c7e7731b5fdb82c2a1b97/zynthian_controller_epdf/Zynth-encoder_power_display_fan.sch
+  sha256: 8013e0290c0ecd2a6c9688ddaec425a3ced113e1c2d60e714d91de2b63e86f41
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/zynthian/zynthian-hw/abb16c46f5a5c519314c7e7731b5fdb82c2a1b97/zynthian_controller_epdf/Zynth-encoder_power_display_fan.pro
+  sha256: b1fb61590e9fd1ef19e7cb5967136554c39024663f02fd83699f855d4151f429
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/zynthian/zynthian-hw/abb16c46f5a5c519314c7e7731b5fdb82c2a1b97/zynthian_controller_epdf/Zynth-encoder_power_display_fan-cache.lib
+  sha256: dd5ffb44b92f87ec08b268e4ef3111321603e80232bdf9fa04802c785a54c173
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/zynthian/zynthian-hw/abb16c46f5a5c519314c7e7731b5fdb82c2a1b97/README.md
+  sha256: a0cf54aa10d2ad5eb127e17ec39d074441362a432f487a67078920c980a7f929
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

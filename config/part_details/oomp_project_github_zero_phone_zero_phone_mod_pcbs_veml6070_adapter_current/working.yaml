@@ -61,3 +61,144 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: fdf6052beb4538f2e26114285e5677f9f5db7fdfe370117b419eb48aeab8dba8
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 3885f2cf8fe8c96fcfdeef85d2986077c70174f72d149058a93a7087620144cc
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 100nF
+    footprint: Capacitors_SMD:C_0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C2
+    value: 10uF
+    footprint: Capacitors_SMD:C_0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: J1
+    value: Conn_01x05
+    footprint: Pin_Headers:Pin_Header_Straight_1x05_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: Resistors_SMD:R_0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R2
+    value: 300K
+    footprint: Resistors_SMD:R_0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_300000_ohm
+    candidate: null
+  - reference: U1
+    value: VEML6070
+    footprint: footprints:OLPGA-6-2.35x1.8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: IRQ
+    footprint: Connect:GS2
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 6.604
+  height: 13.208
+  thickness: 1.6
+  origin:
+  - 134.112
+  - 103.124
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 6.604
+      - 0.0
+  - - - 0.0
+      - 13.208
+    - - 0.0
+      - 0.0
+  - - - 6.604
+      - 0.0
+    - - 6.604
+      - 13.208
+  - - - 6.604
+      - 13.208
+    - - 0.0
+      - 13.208
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.524
+    y: 1.524
+  - reference: J1
+    pin: '2'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 1.524
+    y: 4.064
+  - reference: J1
+    pin: '3'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 1.524
+    y: 6.604
+  - reference: J1
+    pin: '4'
+    name: INT
+    net: INT
+    description: Interrupt (inferred)
+    side: front
+    x: 1.524
+    y: 9.144
+  - reference: J1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.524
+    y: 11.684
+  - reference: JP1
+    pin: '1'
+    name: INT
+    net: INT
+    description: Interrupt (inferred)
+    side: back
+    x: 3.546
+    y: 9.906
+  - reference: JP1
+    pin: '2'
+    name: Net-(JP1-Pad2)
+    net: Net-(JP1-Pad2)
+    description: PCB net, function unverified
+    side: back
+    x: 4.826
+    y: 9.906
+# END generated CAD

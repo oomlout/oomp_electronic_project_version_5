@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/zynthian/zynthian-hw.git
+upstream_commit: abb16c46f5a5c519314c7e7731b5fdb82c2a1b97
+upstream_ref: abb16c46f5a5c519314c7e7731b5fdb82c2a1b97
+upstream_design: ZynADAC/zynthiandac
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/zynthian/zynthian-hw/abb16c46f5a5c519314c7e7731b5fdb82c2a1b97/ZynADAC/zynthiandac.kicad_pcb
+  sha256: a5edc3910ef29cb33e51c8debc061d0cd138d1c6d29b73fa6bf3005e6e020fc5
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/zynthian/zynthian-hw/abb16c46f5a5c519314c7e7731b5fdb82c2a1b97/ZynADAC/zynthiandac.sch
+  sha256: 98ba99ca500134684c816d43158413ca8b8c6f77aae0ec6b1d76aecb9ed234a1
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/zynthian/zynthian-hw/abb16c46f5a5c519314c7e7731b5fdb82c2a1b97/ZynADAC/zynthiandac.pro
+  sha256: 818c4702057cd064ee286215f59a3dd7b1de6c77fa4397a67675f9ac5f7e1150
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/zynthian/zynthian-hw/abb16c46f5a5c519314c7e7731b5fdb82c2a1b97/ZynADAC/zynthiandac-cache.lib
+  sha256: cd62d61d04f07facd381b4a1ace0615b441a5127cb84d01e9662230ae4048583
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/zynthian/zynthian-hw/abb16c46f5a5c519314c7e7731b5fdb82c2a1b97/ZynADAC/zynthiandac.kicad_pro
+  sha256: 75209a3bfbe2bcc4c4fdb5beaf16ac3a565212177b5074c5612dc98de7f73534
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/zynthian/zynthian-hw/abb16c46f5a5c519314c7e7731b5fdb82c2a1b97/README.md
+  sha256: a0cf54aa10d2ad5eb127e17ec39d074441362a432f487a67078920c980a7f929
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/zynthian/zynthian-hw/abb16c46f5a5c519314c7e7731b5fdb82c2a1b97/ZynADAC/README.md
+  sha256: 8ed3777c580415199bd9e67cbcd243c2f1e39bee0f30cfa08d0c387361216afa
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

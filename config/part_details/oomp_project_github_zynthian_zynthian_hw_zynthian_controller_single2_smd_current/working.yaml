@@ -59,3 +59,120 @@ hardware_intake:
   notices: 1
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 0b30f5dd8e40918bea4ac2f1729801f00134beff5fe25d5501e76bad610821be
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: ed054141d738b4ebe3a9a6e9837fcfb1349fa4ffe5450e5f6bbe13eff7c804c0
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: SW1
+    value: Rotary_Encoder_Switch
+    footprint: Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 100nF
+    footprint: Capacitors_SMD:C_0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C2
+    value: 10nF
+    footprint: Capacitors_SMD:C_0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_nano_farad
+    candidate: null
+  - reference: C3
+    value: 10nF
+    footprint: Capacitors_SMD:C_0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_nano_farad
+    candidate: null
+  - reference: J1
+    value: CONN_01X04
+    footprint: Connectors_JST:JST_XH_S04B-XH-A_04x2.50mm_Angled
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 15.24
+  height: 24.892
+  thickness: 1.6
+  origin:
+  - 148.844
+  - 94.996
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 15.24
+      - 0.0
+  - - - 0.0
+      - 24.892
+    - - 0.0
+      - 0.0
+  - - - 15.24
+      - 0.0
+    - - 15.24
+      - 24.892
+  - - - 15.24
+      - 24.892
+    - - 0.0
+      - 24.892
+  holes:
+  - reference: SW1
+    role: shield_mount
+    x: 1.98
+    y: 8.6798
+    drill_x: 2.8
+    drill_y: 1.5
+    plating: plated
+  - reference: SW1
+    role: shield_mount
+    x: 13.18
+    y: 8.6798
+    drill_x: 2.8
+    drill_y: 1.5
+    plating: plated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: CON-1
+    net: CON-1
+    description: PCB net, function unverified
+    side: back
+    x: 3.8735
+    y: 23.495
+  - reference: J1
+    pin: '2'
+    name: CON-2
+    net: CON-2
+    description: PCB net, function unverified
+    side: back
+    x: 6.3735
+    y: 23.495
+  - reference: J1
+    pin: '3'
+    name: CON-3
+    net: CON-3
+    description: PCB net, function unverified
+    side: back
+    x: 8.8735
+    y: 23.495
+  - reference: J1
+    pin: '4'
+    name: CON-4
+    net: CON-4
+    description: PCB net, function unverified
+    side: back
+    x: 11.3735
+    y: 23.495
+# END generated CAD

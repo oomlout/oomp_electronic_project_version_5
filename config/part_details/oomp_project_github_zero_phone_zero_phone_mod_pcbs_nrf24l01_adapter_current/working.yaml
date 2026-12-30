@@ -61,3 +61,203 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 943291aa4b1d511957f718154c90fd75edc21c24d3e200e9bec37a1452e86abb
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: b5af783fe56e3863f01246a4c206d721c646c8690c796c7b12b12c6da2727ec9
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: C_Small
+    footprint: Capacitors_SMD:C_0805_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: CONN_01X07
+    footprint: Pin_Headers:Pin_Header_Straight_1x07_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: INT
+    footprint: Pin_Headers:Pin_Header_Straight_1x01_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_02x04_Odd_Even
+    footprint: Pin_Headers:Pin_Header_Straight_2x04_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 24.003
+  height: 21.59
+  thickness: 1.6
+  origin:
+  - 148.717
+  - 92.075
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 24.003
+      - 0.0
+  - - - 0.0
+      - 21.59
+    - - 0.0
+      - 0.0
+  - - - 16.383
+      - 3.175
+    - - 16.383
+      - 21.59
+  - - - 16.383
+      - 21.59
+    - - 0.0
+      - 21.59
+  - - - 24.003
+      - 0.0
+    - - 24.003
+      - 3.175
+  - - - 24.003
+      - 3.175
+    - - 16.383
+      - 3.175
+  holes: []
+  pins:
+  - reference: J2
+    pin: '1'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 14.873
+    y: 4.875
+  - reference: J2
+    pin: '2'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 14.873
+    y: 7.415
+  - reference: J2
+    pin: '3'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 14.873
+    y: 9.955
+  - reference: J2
+    pin: '4'
+    name: CS
+    net: CS
+    description: Chip select (inferred)
+    side: front
+    x: 14.873
+    y: 12.495
+  - reference: J2
+    pin: '5'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 14.873
+    y: 15.035
+  - reference: J2
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 14.873
+    y: 17.575
+  - reference: J2
+    pin: '7'
+    name: CE
+    net: CE
+    description: PCB net, function unverified
+    side: front
+    x: 14.873
+    y: 20.115
+  - reference: J3
+    pin: '1'
+    name: CE
+    net: CE
+    description: PCB net, function unverified
+    side: front
+    x: 11.938
+    y: 19.685
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.583
+    y: 5.185
+  - reference: J1
+    pin: '2'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 9.583
+    y: 7.725
+  - reference: J1
+    pin: '3'
+    name: CE
+    net: CE
+    description: PCB net, function unverified
+    side: front
+    x: 7.043
+    y: 5.185
+  - reference: J1
+    pin: '4'
+    name: CS
+    net: CS
+    description: Chip select (inferred)
+    side: front
+    x: 7.043
+    y: 7.725
+  - reference: J1
+    pin: '5'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 4.503
+    y: 5.185
+  - reference: J1
+    pin: '6'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 4.503
+    y: 7.725
+  - reference: J1
+    pin: '7'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 1.963
+    y: 5.185
+  - reference: J1
+    pin: '8'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.963
+    y: 7.725
+# END generated CAD

@@ -61,3 +61,385 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 9bcf3fdf3663d51bdb66e8a8f676dfa812b9b4588998a81508201f78e740e00d
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 8688474815e6f3370ce1b2930bdb0b3f42e1eda3b3c5a5c656b529fb946b2824
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 100nF
+    footprint: Capacitors_SMD:C_0805_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: J1
+    value: DISPLAY
+    footprint: Pin_Headers:Pin_Header_Straight_2x13_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: '100'
+    footprint: Resistors_SMD:R_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100_ohm
+    candidate: null
+  - reference: R2
+    value: '100'
+    footprint: Resistors_SMD:R_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100_ohm
+    candidate: null
+  - reference: R3
+    value: '100'
+    footprint: Resistors_SMD:R_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100_ohm
+    candidate: null
+  - reference: J2
+    value: SPI_CONN
+    footprint: Pin_Headers:Pin_Header_Straight_1x12_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 10.0
+  height: 35.4
+  thickness: 1.6
+  origin:
+  - 147.2
+  - 101.4
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 10.0
+      - 0.0
+  - - - 0.0
+      - 35.4
+    - - 0.0
+      - 0.0
+  - - - 10.0
+      - 0.0
+    - - 10.0
+      - 35.4
+  - - - 10.0
+      - 35.4
+    - - 0.0
+      - 35.4
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.3011
+    y: 3.6036
+  - reference: J1
+    pin: '2'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 3.8411
+    y: 3.6036
+  - reference: J1
+    pin: '3'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.3011
+    y: 6.1436
+  - reference: J1
+    pin: '4'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 3.8411
+    y: 6.1436
+  - reference: J1
+    pin: '5'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.3011
+    y: 8.6836
+  - reference: J1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.8411
+    y: 8.6836
+  - reference: J1
+    pin: '7'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.3011
+    y: 11.2236
+  - reference: J1
+    pin: '8'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 3.8411
+    y: 11.2236
+  - reference: J1
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.3011
+    y: 13.7636
+  - reference: J1
+    pin: '10'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 3.8411
+    y: 13.7636
+  - reference: J1
+    pin: '11'
+    name: TP_IRQ
+    net: TP_IRQ
+    description: PCB net, function unverified
+    side: front
+    x: 1.3011
+    y: 16.3036
+  - reference: J1
+    pin: '12'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 3.8411
+    y: 16.3036
+  - reference: J1
+    pin: '13'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.3011
+    y: 18.8436
+  - reference: J1
+    pin: '14'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.8411
+    y: 18.8436
+  - reference: J1
+    pin: '15'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.3011
+    y: 21.3836
+  - reference: J1
+    pin: '16'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 3.8411
+    y: 21.3836
+  - reference: J1
+    pin: '17'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.3011
+    y: 23.9236
+  - reference: J1
+    pin: '18'
+    name: D_DC
+    net: D_DC
+    description: PCB net, function unverified
+    side: front
+    x: 3.8411
+    y: 23.9236
+  - reference: J1
+    pin: '19'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 1.3011
+    y: 26.4636
+  - reference: J1
+    pin: '20'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.8411
+    y: 26.4636
+  - reference: J1
+    pin: '21'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 1.3011
+    y: 29.0036
+  - reference: J1
+    pin: '22'
+    name: D_RST
+    net: D_RST
+    description: Reset (inferred)
+    side: front
+    x: 3.8411
+    y: 29.0036
+  - reference: J1
+    pin: '23'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 1.3011
+    y: 31.5436
+  - reference: J1
+    pin: '24'
+    name: D_CS
+    net: D_CS
+    description: Chip select (inferred)
+    side: front
+    x: 3.8411
+    y: 31.5436
+  - reference: J1
+    pin: '25'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.3011
+    y: 34.0836
+  - reference: J1
+    pin: '26'
+    name: TP_CS
+    net: TP_CS
+    description: Chip select (inferred)
+    side: front
+    x: 3.8411
+    y: 34.0836
+  - reference: J2
+    pin: '1'
+    name: Net-(J2-Pad1)
+    net: Net-(J2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 8.8
+    y: 3.6036
+  - reference: J2
+    pin: '2'
+    name: Net-(J2-Pad2)
+    net: Net-(J2-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 8.8
+    y: 6.1436
+  - reference: J2
+    pin: '3'
+    name: Net-(J2-Pad3)
+    net: Net-(J2-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 8.8
+    y: 8.6836
+  - reference: J2
+    pin: '4'
+    name: D_CS
+    net: D_CS
+    description: Chip select (inferred)
+    side: front
+    x: 8.8
+    y: 11.2236
+  - reference: J2
+    pin: '5'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 8.8
+    y: 13.7636
+  - reference: J2
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.8
+    y: 16.3036
+  - reference: J2
+    pin: '7'
+    name: TP_IRQ
+    net: TP_IRQ
+    description: PCB net, function unverified
+    side: front
+    x: 8.8
+    y: 18.8436
+  - reference: J2
+    pin: '8'
+    name: D_DC
+    net: D_DC
+    description: PCB net, function unverified
+    side: front
+    x: 8.8
+    y: 21.3836
+  - reference: J2
+    pin: '9'
+    name: D_RST
+    net: D_RST
+    description: Reset (inferred)
+    side: front
+    x: 8.8
+    y: 23.9236
+  - reference: J2
+    pin: '10'
+    name: TP_CS
+    net: TP_CS
+    description: Chip select (inferred)
+    side: front
+    x: 8.8
+    y: 26.4636
+  - reference: J2
+    pin: '11'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.8
+    y: 29.0036
+  - reference: J2
+    pin: '12'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 8.8
+    y: 31.5436
+# END generated CAD

@@ -1,0 +1,256 @@
+{
+  "count": 6,
+  "components": [
+    {
+      "reference": "C1",
+      "fields": {
+        "reference": "C1",
+        "value": "1000 uF",
+        "footprint": "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm",
+        "library_id": "cache:Device_CP",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "capacitor",
+          "package_size": null,
+          "value": "1000 uF",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_capacitor_8_mm_diameter_12_mm_tall_electrolytic_1000_micro_farad_10_volt",
+            "score": 0.7067,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_10_mm_diameter_10_2_mm_tall_electrolytic_1000_micro_farad_16_volt",
+            "score": 0.7065,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_1210_10_micro_farad",
+            "score": 0.6527,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_1210_100_micro_farad",
+            "score": 0.6524,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_1206_1_micro_farad",
+            "score": 0.6517,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/C1.yaml"
+    },
+    {
+      "reference": "JP1",
+      "fields": {
+        "reference": "JP1",
+        "value": "+5V",
+        "footprint": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+        "library_id": "cache:Device_Jumper_NC_Small",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "+5V",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_header_oobb_2_54_mm_pitch_vertical_2_row_4_position_2_contact",
+            "score": 0.1014,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_header_oobb_2_54_mm_pitch_vertical_3_row_5_position_3_contact",
+            "score": 0.0979,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_header_oobb_2_54_mm_pitch_vertical_4_row_6_position_4_contact",
+            "score": 0.0979,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_header_oobb_2_54_mm_pitch_vertical_5_row_7_position_5_contact",
+            "score": 0.0979,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_header_oobb_2_54_mm_pitch_vertical_6_row_8_position_6_contact",
+            "score": 0.0979,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/JP1.yaml"
+    },
+    {
+      "reference": "RN1",
+      "fields": {
+        "reference": "RN1",
+        "value": "4x 470",
+        "footprint": "Resistor_THT:R_Array_SIP8",
+        "library_id": "cache:Device_R_Pack04_SIP",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "resistor_array",
+          "package_size": null,
+          "value": "4x 470",
+          "mpn": null
+        },
+        "reasons": [
+          "Resistor pack requires a known package, four isolated resistor pairs, matching eight-pad layout and resistance."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/RN1.yaml"
+    },
+    {
+      "reference": "U1",
+      "fields": {
+        "reference": "U1",
+        "value": "74HC374",
+        "footprint": "Package_DIP:DIP-20_W7.62mm_Socket",
+        "library_id": "cache:74xx_74LS374",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "74HC374",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U1.yaml"
+    },
+    {
+      "reference": "U2",
+      "fields": {
+        "reference": "U2",
+        "value": "74HC139",
+        "footprint": "Package_DIP:DIP-16_W7.62mm_Socket",
+        "library_id": "cache:74xx_74LS139",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "74HC139",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U2.yaml"
+    },
+    {
+      "reference": "U3",
+      "fields": {
+        "reference": "U3",
+        "value": "LTC4622G",
+        "footprint": "Connector_PinSocket_2.54mm:PinSocket_1x09_P2.54mm_Vertical",
+        "library_id": "cache:ltc4622g_LTC4622G",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "LTC4622G",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U3.yaml"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/wasa-rockoon/WOBC.git
+upstream_commit: e37eb54752dffc7985eb5feebac38f91882f38e2
+upstream_ref: e37eb54752dffc7985eb5feebac38f91882f38e2
+upstream_design: hardware/components/breakout/LiPo_MCP73871/MCP73871
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/components/breakout/LiPo_MCP73871/MCP73871.kicad_pcb
+  sha256: cc08b3b96a2fba0306b32c91d81481d2dfd6b94fd887cbd66c4151daf92d9945
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/components/breakout/LiPo_MCP73871/MCP73871.kicad_sch
+  sha256: d963b9e80af9a4ba4870312d22032a1f81aa689f4c222a47cbf7631618ceca6b
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/components/breakout/LiPo_MCP73871/MCP73871.kicad_pro
+  sha256: f906e95482c9a8340cc138849dda144e52f9f4013672367250c940b53c832ed6
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/components/breakout/LiPo_MCP73871/fp-lib-table
+  sha256: dd3c12c85c39b634a4619530fc92cb8b495f141d80b94a0a0bdeb45f6da93482
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/components/breakout/LiPo_MCP73871/sym-lib-table
+  sha256: 004421d2c880b1c875ea4b1e3ad32aa28caa6cae5aa0591879f5bb1667a5da7b
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/LICENSE
+  sha256: ae9cc88a0a73856c6c03de28000c92870b3230f2b9691605be6e97dd0828b5bc
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/README.md
+  sha256: c403dcb066a23cf6d7cfb4f0b953a3c5f7d6f093df330eb27784312a6daa20db
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - hardware/components/breakout/LiPo_MCP73871/fp-lib-table
+  - hardware/components/breakout/LiPo_MCP73871/sym-lib-table
+  footprints: 5
+  symbols: 9
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

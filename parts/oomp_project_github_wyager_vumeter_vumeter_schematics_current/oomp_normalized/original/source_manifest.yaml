@@ -1,0 +1,23 @@
+format: kicad
+upstream_repository: https://github.com/wyager/vumeter.git
+upstream_commit: fcbbafc2714906b12ecc5068602036dd7fb49d45
+upstream_ref: fcbbafc2714906b12ecc5068602036dd7fb49d45
+upstream_design: schematics/tube-board/vumeter-schematics
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/wyager/vumeter/fcbbafc2714906b12ecc5068602036dd7fb49d45/schematics/tube-board/vumeter-schematics.kicad_pcb
+  sha256: 69d587296d2c89cfc925611dac599c6ff947ac951ef146c5b522304244ade525
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/wyager/vumeter/fcbbafc2714906b12ecc5068602036dd7fb49d45/schematics/tube-board/vumeter-schematics.kicad_sch
+  sha256: e54f8bc1552ba698f6a2f140e55860ed87f09b4059b2fb38609200a5f10d0d53
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/wyager/vumeter/fcbbafc2714906b12ecc5068602036dd7fb49d45/schematics/tube-board/vumeter-schematics.kicad_pro
+  sha256: e5dbf88d2c0331f500182658599157e3ef3c98bca7ad873aa5085e10885ae19e
+- path: upstream/1-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/wyager/vumeter/fcbbafc2714906b12ecc5068602036dd7fb49d45/LICENSE.txt
+  sha256: 7e36d879e33913954d7a5db904f599fe078b04f21ef3e768a881f3d0f6ce54ea
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/wyager/vumeter/fcbbafc2714906b12ecc5068602036dd7fb49d45/README.md
+  sha256: 42406cf4de20fd4f650758a572a60d24a30136cbc2a94b73122c8c76038541ab
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

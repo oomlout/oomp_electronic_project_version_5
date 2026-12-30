@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/ZeroPhone/ZeroPhone-PCBs.git
+upstream_commit: e6696c636204e45b03c0736a434b7f4f8f222a6c
+upstream_ref: e6696c636204e45b03c0736a434b7f4f8f222a6c
+upstream_design: keypad_pcb/keypad_pcb
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-PCBs/e6696c636204e45b03c0736a434b7f4f8f222a6c/keypad_pcb/keypad_pcb.kicad_pcb
+  sha256: 30ef9a8038473f72eb81a214a584d7dc0f1de5ef284b797dd4df4d5a582f6120
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-PCBs/e6696c636204e45b03c0736a434b7f4f8f222a6c/keypad_pcb/keypad_pcb.sch
+  sha256: bf4f9162b3a45daca22b1d449c9b844c82215627a125aa5d7754fd128eef04ba
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-PCBs/e6696c636204e45b03c0736a434b7f4f8f222a6c/keypad_pcb/keypad_pcb.pro
+  sha256: 2714db4f61f547419ac07385f7ccb9e9352f6318c9125135c8b205fb97f8097f
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-PCBs/e6696c636204e45b03c0736a434b7f4f8f222a6c/keypad_pcb/keypad_pcb-cache.lib
+  sha256: b247ac09aae6b9415958aea2ad69b58b06446ea2adde76b417af0e66ab96b817
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-PCBs/e6696c636204e45b03c0736a434b7f4f8f222a6c/LICENSE.md
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-PCBs/e6696c636204e45b03c0736a434b7f4f8f222a6c/README.md
+  sha256: 9747149a894ae55e0cf6c0934a6c7d9cb009e2f05d556fb6ed67031089e516a8
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

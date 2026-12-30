@@ -61,3 +61,163 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 4e5f141758f1fd0f22c5ecd720a9ecda8b835fc87357cfe81a3278e62d64e8db
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: ef2a5b7260720885a9eb03c592d26a906c8ee6bfd1efaaae865c13a96f941f94
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: Conn_01x05
+    footprint: Pin_Headers:Pin_Header_Straight_1x05_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x05
+    footprint: Pin_Headers:Pin_Header_Straight_1x05_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: DRD
+    footprint: footprints:GS2_SMALL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: C_Small
+    footprint: Capacitors_SMD:C_0603
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 6.858
+  height: 12.954
+  thickness: 1.6
+  origin:
+  - 138.43
+  - 103.632
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 12.954
+  - - - 0.0
+      - 12.954
+    - - 6.858
+      - 12.954
+  - - - 6.858
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 6.858
+      - 12.954
+    - - 6.858
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.27
+    y: 1.3716
+  - reference: J1
+    pin: '2'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 1.27
+    y: 3.9116
+  - reference: J1
+    pin: '3'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 1.27
+    y: 6.4516
+  - reference: J1
+    pin: '4'
+    name: Net-(J1-Pad4)
+    net: Net-(J1-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 1.27
+    y: 8.9916
+  - reference: J1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.27
+    y: 11.5316
+  - reference: J2
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.08
+    y: 1.3716
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.08
+    y: 3.9116
+  - reference: J2
+    pin: '3'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 5.08
+    y: 6.4516
+  - reference: J2
+    pin: '4'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 5.08
+    y: 8.9916
+  - reference: J2
+    pin: '5'
+    name: DRD
+    net: DRD
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 11.5316
+  - reference: JP1
+    pin: '1'
+    name: Net-(J1-Pad4)
+    net: Net-(J1-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 3.175
+    y: 9.968
+  - reference: JP1
+    pin: '2'
+    name: DRD
+    net: DRD
+    description: PCB net, function unverified
+    side: front
+    x: 3.175
+    y: 10.668
+# END generated CAD

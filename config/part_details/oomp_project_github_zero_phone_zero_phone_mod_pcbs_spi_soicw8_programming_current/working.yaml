@@ -61,3 +61,140 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: a4ea1db08e04f4d58291044a4fe8af37d6cdce0131a7feebeb284cea6d0a768a
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 60dfe87e758da6f0e28013dd1a86c1e3dbf77a3fcffe77ef1d036b0d280505fb
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: C_Small
+    footprint: Capacitors_SMD:C_0805_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P2
+    value: CONN_01X06
+    footprint: Pin_Headers:Pin_Header_Straight_1x06_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: 25LC_EEPROM
+    footprint: Housings_SOIC:SOIJ-8_5.3x5.3mm_Pitch1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 19.25
+  height: 16.3
+  thickness: 1.6
+  origin:
+  - 140.75
+  - 100.5
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 1.0
+  - - - 0.0
+      - 0.0
+    - - 16.0
+      - 0.0
+  - - - 0.0
+      - 11.25
+    - - 0.0
+      - 1.0
+  - - - 0.0
+      - 11.25
+    - - 15.75
+      - 11.25
+  - - - 15.75
+      - 11.25
+    - - 16.25
+      - 11.25
+  - - - 16.25
+      - 11.25
+    - - 16.25
+      - 14.5
+  - - - 16.25
+      - 14.5
+    - - 16.25
+      - 16.3
+  - - - 16.25
+      - 16.3
+    - - 19.25
+      - 16.3
+  - - - 19.25
+      - 0.0
+    - - 16.0
+      - 0.0
+  - - - 19.25
+      - 0.0
+    - - 19.25
+      - 1.0
+  - - - 19.25
+      - 14.5
+    - - 19.25
+      - 1.0
+  - - - 19.25
+      - 14.5
+    - - 19.25
+      - 16.3
+  holes: []
+  pins:
+  - reference: P2
+    pin: '1'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 14.245
+    y: 9.85
+  - reference: P2
+    pin: '2'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 11.705
+    y: 9.85
+  - reference: P2
+    pin: '3'
+    name: CLK
+    net: CLK
+    description: PCB net, function unverified
+    side: front
+    x: 9.165
+    y: 9.85
+  - reference: P2
+    pin: '4'
+    name: CS
+    net: CS
+    description: Chip select (inferred)
+    side: front
+    x: 6.625
+    y: 9.85
+  - reference: P2
+    pin: '5'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 4.085
+    y: 9.85
+  - reference: P2
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.545
+    y: 9.85
+# END generated CAD

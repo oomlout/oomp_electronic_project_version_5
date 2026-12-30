@@ -1,0 +1,99 @@
+{
+  "count": 2,
+  "components": [
+    {
+      "reference": "A1",
+      "fields": {
+        "reference": "A1",
+        "value": "Arduino Nano BLE v2",
+        "footprint": "Module:Arduino_Nano",
+        "library_id": "MCU_Module:Arduino_Nano_v2.x",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "Arduino Nano BLE v2",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/A1.yaml"
+    },
+    {
+      "reference": "J6",
+      "fields": {
+        "reference": "J6",
+        "value": "BAT",
+        "footprint": "Connector_JST:JST_PH_B2B-PH-K_1x02_P2.00mm_Vertical",
+        "library_id": "Connector_Generic:Conn_01x02",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "BAT",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_through_hole_vertical_2_pin_jst_b2b_ph_k_s",
+            "score": 0.194,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_surface_mount_vertical_2_pin_jst_b2b_ph_sm4_tb",
+            "score": 0.1636,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_through_hole_vertical_3_pin_jst_b3b_ph_k_s",
+            "score": 0.1496,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_through_hole_vertical_4_pin_jst_b4b_ph_k_s",
+            "score": 0.1496,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_jst_ph_2_mm_pitch_through_hole_vertical_5_pin_jst_b5b_ph_k_s",
+            "score": 0.1496,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/J6.yaml"
+    }
+  ]
+}

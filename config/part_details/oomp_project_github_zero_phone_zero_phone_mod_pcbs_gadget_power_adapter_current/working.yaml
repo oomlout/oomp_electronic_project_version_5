@@ -61,3 +61,253 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 8417e742172473acf57201e24761bbfb3f46197a3fb0b98ae90bef9f49d4deb8
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: a898106e188a41840907a0207067d99598fbeffc043974c8e795a3f73b7b867c
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 100nF
+    footprint: Capacitors_SMD:C_0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C2
+    value: 100nF
+    footprint: Capacitors_SMD:C_0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: D1
+    value: BAT54A
+    footprint: TO_SOT_Packages_SMD:SOT-23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sot_23
+  - reference: J1
+    value: Conn_01x05
+    footprint: Pin_Headers:Pin_Header_Angled_1x05_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: TEST_2P
+    footprint: Measurement_Points:Test_Point_2Pads
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: TEST_2P
+    footprint: Measurement_Points:Test_Point_2Pads
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: dupont_conn
+    footprint: Pin_Headers:Pin_Header_Angled_1x02_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J5
+    value: cable_conn
+    footprint: Pin_Headers:Pin_Header_Straight_2x02_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: Resistors_SMD:R_0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: U1
+    value: MAX40200AUK
+    footprint: TO_SOT_Packages_SMD:SOT-23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: DIS1
+    value: SW_SPDT
+    footprint: Buttons_Switches_SMD:SW_SPDT_PCM12
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: LED
+    footprint: LEDs:LED_0805
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: D3
+    value: LED
+    footprint: LEDs:LED_0805
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: R2
+    value: 1K
+    footprint: Resistors_SMD:R_0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: R3
+    value: 1K
+    footprint: Resistors_SMD:R_0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: R4
+    value: 1K
+    footprint: Resistors_SMD:R_0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  status: ready
+  width: 20.828
+  height: 13.208
+  thickness: 1.6
+  origin:
+  - 134.112
+  - 102.616
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 20.828
+      - 0.0
+  - - - 0.0
+      - 13.208
+    - - 0.0
+      - 0.0
+  - - - 20.828
+      - 0.0
+    - - 20.828
+      - 13.208
+  - - - 20.828
+      - 13.208
+    - - 0.0
+      - 13.208
+  holes:
+  - reference: DIS1
+    role: locating
+    x: 6.588
+    y: 11.534
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  - reference: DIS1
+    role: locating
+    x: 9.588
+    y: 11.534
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.338
+    y: 11.344
+  - reference: J1
+    pin: '2'
+    name: Net-(D1-Pad2)
+    net: Net-(D1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 1.338
+    y: 8.804
+  - reference: J1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.338
+    y: 6.264
+  - reference: J1
+    pin: '4'
+    name: Net-(D1-Pad1)
+    net: Net-(D1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 1.338
+    y: 3.724
+  - reference: J1
+    pin: '5'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.338
+    y: 1.184
+  - reference: J4
+    pin: '1'
+    name: Net-(C2-Pad1)
+    net: Net-(C2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 19.688
+    y: 6.444
+  - reference: J4
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.688
+    y: 8.984
+  - reference: J5
+    pin: '1'
+    name: Net-(C2-Pad1)
+    net: Net-(C2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 14.498
+    y: 6.494
+  - reference: J5
+    pin: '2'
+    name: Net-(C2-Pad1)
+    net: Net-(C2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 17.038
+    y: 6.494
+  - reference: J5
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 14.498
+    y: 9.034
+  - reference: J5
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 17.038
+    y: 9.034
+# END generated CAD

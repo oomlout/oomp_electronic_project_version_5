@@ -1,0 +1,32 @@
+format: kicad
+upstream_repository: https://github.com/wasa-rockoon/WOBC.git
+upstream_commit: e37eb54752dffc7985eb5feebac38f91882f38e2
+upstream_ref: e37eb54752dffc7985eb5feebac38f91882f38e2
+upstream_design: hardware/modules/Controller/Controller
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/Controller/Controller.kicad_pcb
+  sha256: 3b42d0aa95bb0f0b19c8af8327c64f79aa019ef63f35d39cd6ba620a930b4e7b
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/Controller/Controller.kicad_sch
+  sha256: a57b56b0e166d7ca165cf423bb286c52cc2d6a90b508cc85e9ab1d1e0c3284c1
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/Controller/Controller.kicad_pro
+  sha256: 6bea928c4f2034097844967f8d044bfac0cf87f101cb64bf8e45a578fbbb3783
+- path: LCD.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/Controller/LCD.kicad_sch
+  sha256: 6186f81bd65b1fa39bb0af7f0f746e3cf26831cc3b4bd94fd69618acb2effa1e
+- path: RP2040.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/Controller/RP2040.kicad_sch
+  sha256: 1f296853c4c293674ebf8b781aa9954deb022c9a419a4d6b09c1dfb32c5c0f8f
+- path: ModuleIF.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/Controller/ModuleIF.kicad_sch
+  sha256: a93b6a979132ad81e13005ce06505875af4234f03a2810d3e6e9b68bc853e7b4
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/LICENSE
+  sha256: ae9cc88a0a73856c6c03de28000c92870b3230f2b9691605be6e97dd0828b5bc
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/README.md
+  sha256: c403dcb066a23cf6d7cfb4f0b953a3c5f7d6f093df330eb27784312a6daa20db
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

@@ -1,0 +1,55 @@
+format: kicad
+upstream_repository: https://github.com/wasa-rockoon/WOBC.git
+upstream_commit: e37eb54752dffc7985eb5feebac38f91882f38e2
+upstream_ref: e37eb54752dffc7985eb5feebac38f91882f38e2
+upstream_design: hardware/modules/TrackerOld/TrackerOld
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/TrackerOld/TrackerOld.kicad_pcb
+  sha256: aa57308fa93d1d80dd87e4e09d3f3542a125248230e3b8dc83ba5c6273cfe9a5
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/TrackerOld/TrackerOld.kicad_sch
+  sha256: 25b255962510010ece94d873103bfde7135c4a8f3e4da0490a422da08ed11305
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/TrackerOld/TrackerOld.kicad_pro
+  sha256: f675ceb81d490b6e3e675431a7a8fe123b3836758ae40cd1f1530864e33106cd
+- path: GPSActive.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/TrackerOld/GPSActive.kicad_sch
+  sha256: 401b471bb64b91d76f38950cfb8d1f4accfabb0cceccefc2648a1255af9022ef
+- path: ESP32Core.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/TrackerOld/ESP32Core.kicad_sch
+  sha256: 55798eb50e206c4cc364cb4312adcfdb9fde98526cdf4f298d4a203ff7f2f74d
+- path: Logger.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/TrackerOld/Logger.kicad_sch
+  sha256: 69888e15c64923536572b71d34b6d8ca8c4af73aac728bd9314a87f76473e751
+- path: LiPoPower.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/TrackerOld/LiPoPower.kicad_sch
+  sha256: 2760d6d37c8d2cfe2918e53076a073d0c69ddf733731f3f9d899bc1e6221841a
+- path: LoRa.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/TrackerOld/LoRa.kicad_sch
+  sha256: 76a243be541bf931dcf5f4a352e31b02e0f48e62f22ac0785f28c9ad6acbefa3
+- path: Pressure.kicad_sch
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/TrackerOld/Pressure.kicad_sch
+  sha256: 8bca5ca4cc973c0d4690fa5f2fc5c481db1132375e9f7cd2b84f44f8cb2965bf
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/TrackerOld/fp-lib-table
+  sha256: e6353f91bf400ab50a52fdedf03bc12f7f8b2b8dd74fded097ca2750aaed437c
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/hardware/modules/TrackerOld/sym-lib-table
+  sha256: c0f78631efb1b1ff3d6ae743fa2411c23a16e0aa7b786ee5d254b96d89a21f75
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/LICENSE
+  sha256: ae9cc88a0a73856c6c03de28000c92870b3230f2b9691605be6e97dd0828b5bc
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/wasa-rockoon/WOBC/e37eb54752dffc7985eb5feebac38f91882f38e2/README.md
+  sha256: c403dcb066a23cf6d7cfb4f0b953a3c5f7d6f093df330eb27784312a6daa20db
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - hardware/modules/TrackerOld/fp-lib-table
+  - hardware/modules/TrackerOld/sym-lib-table
+  footprints: 123
+  symbols: 200
+  sheets: 7
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

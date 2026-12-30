@@ -1,0 +1,188 @@
+{
+  "meta": {
+    "filename": "working.kicad_pro",
+    "version": 1
+  },
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_track_width": 0.127,
+        "min_via_diameter": 0.4,
+        "min_through_hole_diameter": 0.3,
+        "min_hole_clearance": 0.254,
+        "min_microvia_diameter": 0.2,
+        "min_microvia_drill": 0.09999999999999999
+      }
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.15,
+        "track_width": 0.15,
+        "via_diameter": 0.5,
+        "via_drill": 0.35,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25
+      },
+      {
+        "name": "LowZ",
+        "clearance": 0.15,
+        "track_width": 0.5,
+        "via_diameter": 1.0,
+        "via_drill": 0.7,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25
+      },
+      {
+        "name": "LowZ Power",
+        "clearance": 0.15,
+        "track_width": 1.0,
+        "via_diameter": 1.0,
+        "via_drill": 0.7,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25
+      },
+      {
+        "name": "Power",
+        "clearance": 0.15,
+        "track_width": 0.3,
+        "via_diameter": 0.7,
+        "via_drill": 0.5,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "LowZ",
+        "pattern": "/C1"
+      },
+      {
+        "netclass": "LowZ",
+        "pattern": "/C2"
+      },
+      {
+        "netclass": "LowZ",
+        "pattern": "/C3"
+      },
+      {
+        "netclass": "LowZ",
+        "pattern": "/C4"
+      },
+      {
+        "netclass": "LowZ",
+        "pattern": "/C5"
+      },
+      {
+        "netclass": "LowZ",
+        "pattern": "/ID"
+      },
+      {
+        "netclass": "LowZ",
+        "pattern": "COL1"
+      },
+      {
+        "netclass": "LowZ",
+        "pattern": "COL2"
+      },
+      {
+        "netclass": "LowZ",
+        "pattern": "COL3"
+      },
+      {
+        "netclass": "LowZ",
+        "pattern": "COL4"
+      },
+      {
+        "netclass": "LowZ",
+        "pattern": "COL5"
+      },
+      {
+        "netclass": "LowZ",
+        "pattern": "ROW1"
+      },
+      {
+        "netclass": "LowZ",
+        "pattern": "ROW2"
+      },
+      {
+        "netclass": "LowZ",
+        "pattern": "ROW3"
+      },
+      {
+        "netclass": "LowZ",
+        "pattern": "ROW4"
+      },
+      {
+        "netclass": "LowZ",
+        "pattern": "ROW5"
+      },
+      {
+        "netclass": "LowZ",
+        "pattern": "ROW6"
+      },
+      {
+        "netclass": "LowZ",
+        "pattern": "ROW7"
+      },
+      {
+        "netclass": "LowZ",
+        "pattern": "ROW8"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "PD0"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "PD1"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "PD2"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "PD3"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "PD4"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "PD5"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "PD6"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "PD7"
+      }
+    ]
+  }
+}

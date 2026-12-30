@@ -61,3 +61,200 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: e0c52bb577087abf308131e63a1cd062a9843e2189be6522b8b5af2ef59799ad
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 643c838d507139686b769e95fd0f8b900cb81e9635e37cbf5b5628955dc33315
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: Conn_01x08
+    footprint: Pin_Headers:Pin_Header_Straight_1x08_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x08
+    footprint: Pin_Headers:Pin_Header_Straight_1x08_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 100nF
+    footprint: Capacitors_SMD:C_0805_HandSoldering
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  status: ready
+  width: 18.288
+  height: 23.876
+  thickness: 1.6
+  origin:
+  - 159.512
+  - 101.092
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 2.54
+  - - - 0.0
+      - 23.876
+    - - 0.0
+      - 2.54
+  - - - 8.128
+      - 2.54
+    - - 8.128
+      - 23.876
+  - - - 8.128
+      - 2.54
+    - - 18.288
+      - 2.54
+  - - - 8.128
+      - 23.876
+    - - 0.0
+      - 23.876
+  - - - 18.288
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 18.288
+      - 2.54
+    - - 18.288
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.778
+    y: 22.098
+  - reference: J1
+    pin: '2'
+    name: RST
+    net: RST
+    description: Reset (inferred)
+    side: front
+    x: 1.778
+    y: 19.558
+  - reference: J1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.778
+    y: 17.018
+  - reference: J1
+    pin: '4'
+    name: IRQ
+    net: IRQ
+    description: PCB net, function unverified
+    side: front
+    x: 1.778
+    y: 14.478
+  - reference: J1
+    pin: '5'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 1.778
+    y: 11.938
+  - reference: J1
+    pin: '6'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 1.778
+    y: 9.398
+  - reference: J1
+    pin: '7'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 1.778
+    y: 6.858
+  - reference: J1
+    pin: '8'
+    name: CS
+    net: CS
+    description: Chip select (inferred)
+    side: front
+    x: 1.778
+    y: 4.318
+  - reference: J2
+    pin: '1'
+    name: MOSI
+    net: MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 6.223
+    y: 4.318
+  - reference: J2
+    pin: '2'
+    name: MISO
+    net: MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 6.223
+    y: 6.858
+  - reference: J2
+    pin: '3'
+    name: SCK
+    net: SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 6.223
+    y: 9.398
+  - reference: J2
+    pin: '4'
+    name: CS
+    net: CS
+    description: Chip select (inferred)
+    side: front
+    x: 6.223
+    y: 11.938
+  - reference: J2
+    pin: '5'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 6.223
+    y: 14.478
+  - reference: J2
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.223
+    y: 17.018
+  - reference: J2
+    pin: '7'
+    name: IRQ
+    net: IRQ
+    description: PCB net, function unverified
+    side: front
+    x: 6.223
+    y: 19.558
+  - reference: J2
+    pin: '8'
+    name: RST
+    net: RST
+    description: Reset (inferred)
+    side: front
+    x: 6.223
+    y: 22.098
+# END generated CAD
