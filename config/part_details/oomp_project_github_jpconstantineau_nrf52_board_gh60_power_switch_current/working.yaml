@@ -51,3 +51,106 @@ catalogue_expansion:
   linked_cad: true
   batch: 55
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: d3b13237019bed014bb7a71693303b60fdc20456eba3f7fb4a54e2bdc5f714dd
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 1a02006775b46c5880ca323faab91f6049b445c72fe6f3a0acea77ba0637656c
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: SW1
+    value: SW_SPDT
+    footprint: E73:SPDT_C128955
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_01x02
+    footprint: Pin_Headers:Pin_Header_Straight_1x02_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x02
+    footprint: Pin_Headers:Pin_Header_Straight_1x02_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 15.24
+  height: 15.24
+  thickness: 1.6
+  origin:
+  - 101.6
+  - 111.76
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 15.24
+  - - - 0.0
+      - 15.24
+    - - 15.24
+      - 15.24
+  - - - 15.24
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 15.24
+      - 15.24
+    - - 15.24
+      - 0.0
+  holes:
+  - reference: SW1
+    role: locating
+    x: 6.12
+    y: 1.905
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 9.12
+    y: 1.905
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: Net-(J1-Pad1)
+    net: Net-(J1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 5.08
+    y: 8.255
+  - reference: J1
+    pin: '2'
+    name: Net-(J1-Pad2)
+    net: Net-(J1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 8.255
+  - reference: J2
+    pin: '1'
+    name: Net-(J2-Pad1)
+    net: Net-(J2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 12.7
+    y: 8.255
+  - reference: J2
+    pin: '2'
+    name: Net-(J1-Pad2)
+    net: Net-(J1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 10.16
+    y: 8.255
+# END generated CAD

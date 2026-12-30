@@ -58,3 +58,100 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 64431c9e75b624bb01f9ae90b800febd4e5cce5fa023026ada6b2f351c6c9dec
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 4a817dfc1d13ac757eca36b7295b85a2ffd643a1ee476dcd7809f13b37ca7376
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J3
+    value: Conn_01x02
+    footprint: TerminalBlock_RND:TerminalBlock_RND_205-00012_1x02_P5.00mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x01
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: J1
+    value: Conn_01x01
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  status: ready
+  width: 12.5
+  height: 24.0
+  thickness: 1.6
+  origin:
+  - 100.0
+  - 100.0
+  outline:
+  - - - 12.5
+      - 17.5
+    - - 4.0
+      - 24.0
+  - - - 0.0
+      - 0.0
+    - - 4.0
+      - 0.0
+  - - - 4.0
+      - 24.0
+    - - 0.0
+      - 24.0
+  - - - 12.5
+      - 6.5
+    - - 12.5
+      - 17.5
+  - - - 0.0
+      - 24.0
+    - - 0.0
+      - 0.0
+  - - - 4.0
+      - 0.0
+    - - 12.5
+      - 6.5
+  holes: []
+  pins:
+  - reference: J3
+    pin: '1'
+    name: IN+
+    net: IN+
+    description: PCB net, function unverified
+    side: front
+    x: 8.7
+    y: 14.5
+  - reference: J3
+    pin: '2'
+    name: IN-
+    net: IN-
+    description: PCB net, function unverified
+    side: front
+    x: 8.7
+    y: 9.5
+  - reference: J2
+    pin: '1'
+    name: IN+
+    net: IN+
+    description: PCB net, function unverified
+    side: front
+    x: 2.0
+    y: 22.0
+  - reference: J1
+    pin: '1'
+    name: IN-
+    net: IN-
+    description: PCB net, function unverified
+    side: front
+    x: 2.0
+    y: 2.0
+# END generated CAD

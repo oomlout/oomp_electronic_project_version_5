@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/CRImier/MyKiCad.git
+upstream_commit: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_ref: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_design: Breakouts/microusb_breakout/microusb_breakout
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Breakouts/microusb_breakout/microusb_breakout.kicad_pcb
+  sha256: 2beaeab4edf5edb9c2c08875f8f6fdb26dab7b992d711f5b67a3689d8b6dd170
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Breakouts/microusb_breakout/microusb_breakout.sch
+  sha256: e4c4a8423fc493f1d2e5f17714ecc4721f3b24322c1de7543f1dd74000212236
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Breakouts/microusb_breakout/microusb_breakout.pro
+  sha256: 89fa55a72e7ff715e2cf991e020aedf8527dfcaf19fd56dddd69eb0267a16e94
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Breakouts/microusb_breakout/microusb_breakout-cache.lib
+  sha256: 50b56fa53c87bf677003ed185cae9b5b4ecae69cc42b2894eeba05df0ba38f48
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Breakouts/microusb_breakout/README.md
+  sha256: f68220c65e736a0688c0b2f276ec9e558fb713a6e4e62d659e0101425ce4dbff
+- path: upstream/2-LICENSE
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/README.md
+  sha256: aec666ab8cdcd776903d50766ef37690f9966132b5ca7e97987be1847faffe21
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

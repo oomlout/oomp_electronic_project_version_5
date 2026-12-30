@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/ciaa/Ponchos.git
+upstream_commit: 92e067c23c31273b9d5906778861d23fa7c6a0ec
+upstream_ref: 92e067c23c31273b9d5906778861d23fa7c6a0ec
+upstream_design: Poncho_ESP-WROOM-32/Poncho_ESP32
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ciaa/Ponchos/92e067c23c31273b9d5906778861d23fa7c6a0ec/Poncho_ESP-WROOM-32/Poncho_ESP32.kicad_pcb
+  sha256: 6bf5d1b929194c29b973c4698a865ae52a975085ef4f41c96a56e7cf1310f12a
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ciaa/Ponchos/92e067c23c31273b9d5906778861d23fa7c6a0ec/Poncho_ESP-WROOM-32/Poncho_ESP32.sch
+  sha256: e7225d16307530107753dfb26d9c81a50e48a93863afe48d97a38abc533418b1
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ciaa/Ponchos/92e067c23c31273b9d5906778861d23fa7c6a0ec/Poncho_ESP-WROOM-32/Poncho_ESP32.pro
+  sha256: 2f28109b2e059c36ed5767ac838f030d11028fd768cc00a82284e0695bc87cc5
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ciaa/Ponchos/92e067c23c31273b9d5906778861d23fa7c6a0ec/Poncho_ESP-WROOM-32/Poncho_ESP32-cache.lib
+  sha256: ae83ab14fbd816e1bf9d7f66d6e6ab90bf26c5aeefd20cb887b75c347415c3f8
+- path: upstream/1-Readme.md
+  source_url: https://raw.githubusercontent.com/ciaa/Ponchos/92e067c23c31273b9d5906778861d23fa7c6a0ec/Readme.md
+  sha256: d72bf00099dbac6c7970b4ae86fa56ef1bd4021ed58556c5166534f2e81bbb47
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

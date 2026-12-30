@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/alexreinert/PCB.git
+upstream_commit: c09a3fe4a9a20234d9cb20a755c9593bd721ffed
+upstream_ref: c09a3fe4a9a20234d9cb20a755c9593bd721ffed
+upstream_design: HB-RF-USB/HB-RF-USB
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/alexreinert/PCB/c09a3fe4a9a20234d9cb20a755c9593bd721ffed/HB-RF-USB/HB-RF-USB.kicad_pcb
+  sha256: 5a8846758822f2318c0c89214425bbb9e1f18fa19700b1dba8a9168ca2bbd92f
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/alexreinert/PCB/c09a3fe4a9a20234d9cb20a755c9593bd721ffed/HB-RF-USB/HB-RF-USB.sch
+  sha256: 9abbccc4912cd6e7a038ee540b02e662cca5564bb0218f12ee7b1d81e594c244
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/alexreinert/PCB/c09a3fe4a9a20234d9cb20a755c9593bd721ffed/HB-RF-USB/HB-RF-USB.pro
+  sha256: 236eb5e63dd170f94e7c7d53643c443f780cd75de14d64cbf9f0bf37ec8dcc0a
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/alexreinert/PCB/c09a3fe4a9a20234d9cb20a755c9593bd721ffed/HB-RF-USB/HB-RF-USB-cache.lib
+  sha256: 966590c2f98c4b614144089d659f225b87ca66e12a7dd9d637198635888d1507
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/alexreinert/PCB/c09a3fe4a9a20234d9cb20a755c9593bd721ffed/LICENSE.md
+  sha256: 66eea18fe8cb99e0d178d838a4932be0d3af8a6f844e933a8bbb0054e22f2592
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/alexreinert/PCB/c09a3fe4a9a20234d9cb20a755c9593bd721ffed/README.md
+  sha256: d3d7a9e4bbe155da8a83598d39132e3df863b8f69f7de0394ad7965913ad5282
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

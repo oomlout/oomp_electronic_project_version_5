@@ -51,3 +51,305 @@ catalogue_expansion:
   linked_cad: true
   batch: 42
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: dc683bc8a6d1ebab1d72d8a5a3e0dec0782aa7ff67d23cb21166f3690442673f
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 6ba84fe18b09eaac2324fabf1cecee6740aabc60e087b37eb700d81dac24b3ff
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: P1
+    value: CONN_01X05
+    footprint: SIP5_Housing
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P2
+    value: CONN_01X05
+    footprint: sips:SIP5_Housing
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P3
+    value: HE10-10
+    footprint: UEXTF
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: '104'
+    footprint: kicad_wrk:C_0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C2
+    value: '103'
+    footprint: kicad_wrk:C_0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_nano_farad
+    candidate: null
+  - reference: C3
+    value: '104'
+    footprint: kicad_wrk:C_0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C4
+    value: '104'
+    footprint: kicad_wrk:C_0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C5
+    value: '222'
+    footprint: kicad_wrk:C_0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_2_2_nano_farad
+    candidate: null
+  - reference: R1
+    value: '102'
+    footprint: kicad_wrk:R_0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: R2
+    value: '102'
+    footprint: kicad_wrk:R_0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: R3
+    value: '102'
+    footprint: kicad_wrk:R_0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: R4
+    value: '222'
+    footprint: kicad_wrk:R_0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: R5
+    value: '222'
+    footprint: kicad_wrk:R_0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2200_ohm
+    candidate: null
+  - reference: U1
+    value: MPU9150
+    footprint: kicad_wrk:QFN-24-1EP_4x4mm_Pitch0.5mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 22.225
+  height: 16.51
+  thickness: 1.6
+  origin:
+  - 133.35
+  - 80.645
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 20.955
+      - 0.0
+  - - - 0.0
+      - 16.51
+    - - 0.0
+      - 0.0
+  - - - 20.955
+      - 0.0
+    - - 22.225
+      - 0.0
+  - - - 20.955
+      - 16.51
+    - - 0.0
+      - 16.51
+  - - - 20.955
+      - 16.51
+    - - 22.225
+      - 16.51
+  - - - 22.225
+      - 0.0
+    - - 22.225
+      - 16.51
+  holes: []
+  pins:
+  - reference: P1
+    pin: '1'
+    name: VDD
+    net: VDD
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 8.89
+    y: 14.605
+  - reference: P1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.43
+    y: 14.605
+  - reference: P1
+    pin: '3'
+    name: CLKIN
+    net: CLKIN
+    description: PCB net, function unverified
+    side: front
+    x: 13.97
+    y: 14.605
+  - reference: P1
+    pin: '4'
+    name: Net-(P1-Pad4)
+    net: Net-(P1-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 14.605
+  - reference: P1
+    pin: '5'
+    name: Net-(P1-Pad5)
+    net: Net-(P1-Pad5)
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 14.605
+  - reference: P2
+    pin: '1'
+    name: VDD
+    net: VDD
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 8.89
+    y: 1.905
+  - reference: P2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.43
+    y: 1.905
+  - reference: P2
+    pin: '3'
+    name: AD0
+    net: AD0
+    description: PCB net, function unverified
+    side: front
+    x: 13.97
+    y: 1.905
+  - reference: P2
+    pin: '4'
+    name: Net-(P2-Pad4)
+    net: Net-(P2-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 1.905
+  - reference: P2
+    pin: '5'
+    name: Net-(P2-Pad5)
+    net: Net-(P2-Pad5)
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 1.905
+  - reference: P3
+    pin: '1'
+    name: VDD
+    net: VDD
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 2.54
+    y: 3.175
+  - reference: P3
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 2.54
+    y: 3.175
+  - reference: P3
+    pin: '3'
+    name: Net-(P3-Pad3)
+    net: Net-(P3-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 5.715
+  - reference: P3
+    pin: '4'
+    name: Net-(P3-Pad4)
+    net: Net-(P3-Pad4)
+    description: PCB net, function unverified
+    side: back
+    x: 2.54
+    y: 5.715
+  - reference: P3
+    pin: '5'
+    name: /SCL
+    net: /SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 2.54
+    y: 8.255
+  - reference: P3
+    pin: '6'
+    name: /SDA
+    net: /SDA
+    description: I2C data (inferred)
+    side: back
+    x: 2.54
+    y: 8.255
+  - reference: P3
+    pin: '7'
+    name: Net-(P3-Pad7)
+    net: Net-(P3-Pad7)
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 10.795
+  - reference: P3
+    pin: '8'
+    name: Net-(P3-Pad8)
+    net: Net-(P3-Pad8)
+    description: PCB net, function unverified
+    side: back
+    x: 2.54
+    y: 10.795
+  - reference: P3
+    pin: '9'
+    name: Net-(P3-Pad9)
+    net: Net-(P3-Pad9)
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 13.335
+  - reference: P3
+    pin: '10'
+    name: Net-(P3-Pad10)
+    net: Net-(P3-Pad10)
+    description: PCB net, function unverified
+    side: back
+    x: 2.54
+    y: 13.335
+# END generated CAD

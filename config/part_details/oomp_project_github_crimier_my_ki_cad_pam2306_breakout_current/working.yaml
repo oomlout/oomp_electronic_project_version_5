@@ -59,3 +59,224 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 067aea949c9102fb73dbc4d1e34f122845034e5a56d577ce25f98361304cc360
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 53f71ea972d6902d97f2d4eed03bcd2411d879f2f68421a86f30c7ad23ca9e8e
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C6
+    value: 10u
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C3
+    value: 4u7
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_4_7_micro_farad
+    candidate: null
+  - reference: R4
+    value: 100K
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: C1
+    value: 100p
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_pico_farad
+    candidate: null
+  - reference: C2
+    value: 4u7
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_4_7_micro_farad
+    candidate: null
+  - reference: R6
+    value: 100K
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: L2
+    value: 4u7
+    footprint: pam2306_breakout:L_Murata_23S4R7C
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: L1
+    value: 4u7
+    footprint: pam2306_breakout:L_Murata_23S4R7C
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 10u
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C5
+    value: 100p
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_pico_farad
+    candidate: null
+  - reference: R5
+    value: 470K
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_470000_ohm
+    candidate: null
+  - reference: U1
+    value: PAM2306AYPAA
+    footprint: Package_DFN_QFN:WDFN-12-1EP_3x3mm_P0.45mm_EP1.7x2.5mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 470K
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_470000_ohm
+    candidate: null
+  - reference: J2
+    value: '2'
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+    candidate: null
+  - reference: J1
+    value: '1'
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+    candidate: null
+  status: ready
+  width: 13.5
+  height: 18.0
+  thickness: 1.6
+  origin:
+  - 105.0
+  - 69.75
+  outline:
+  - - - 0.0
+      - 18.0
+    - - 13.5
+      - 18.0
+  - - - 13.5
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 13.5
+      - 18.0
+    - - 13.5
+      - 0.0
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 18.0
+  holes: []
+  pins:
+  - reference: J2
+    pin: '1'
+    name: /VOUT2
+    net: /VOUT2
+    description: PCB net, function unverified
+    side: back
+    x: 11.84
+    y: 16.61
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 9.3
+    y: 16.61
+  - reference: J2
+    pin: '3'
+    name: /VIN
+    net: /VIN
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 6.76
+    y: 16.61
+  - reference: J2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 4.22
+    y: 16.61
+  - reference: J2
+    pin: '5'
+    name: /EN2
+    net: /EN2
+    description: PCB net, function unverified
+    side: back
+    x: 1.68
+    y: 16.61
+  - reference: J1
+    pin: '1'
+    name: /VOUT1
+    net: /VOUT1
+    description: PCB net, function unverified
+    side: back
+    x: 1.68
+    y: 1.37
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 4.22
+    y: 1.37
+  - reference: J1
+    pin: '3'
+    name: /VIN
+    net: /VIN
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 6.76
+    y: 1.37
+  - reference: J1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 9.3
+    y: 1.37
+  - reference: J1
+    pin: '5'
+    name: /EN1
+    net: /EN1
+    description: PCB net, function unverified
+    side: back
+    x: 11.84
+    y: 1.37
+# END generated CAD

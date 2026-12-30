@@ -61,3 +61,88 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 84a3c97ffa0737ea359fe56ea3d07a6bf76458379d05ab9172a00c1a28d1a822
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: a1bc688d3b0677a14a009c8b8ae9b5e444d2ad4f8a41e8111b61be12aae015a5
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: D1
+    value: SS14
+    footprint: Diodes_SMD:D_MiniMELF_Handsoldering
+    side: front
+    status: matched
+    oomp_id: electronic_diode_schottky_sod_123_ss14
+    candidate: null
+  - reference: Q1
+    value: IRLML6401
+    footprint: TO_SOT_Packages_SMD:SOT-23_Handsoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: W1
+    value: IN_BAT
+    footprint: Measurement_Points:Measurement_Point_Round-TH_Big
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: W2
+    value: IN_USB
+    footprint: Measurement_Points:Measurement_Point_Round-TH_Big
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: W3
+    value: GND
+    footprint: Measurement_Points:Measurement_Point_Round-TH_Big
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: W4
+    value: OUT
+    footprint: Measurement_Points:Measurement_Point_Round-TH_Big
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 15.0
+  height: 11.0
+  thickness: 1.6
+  origin:
+  - 140.1
+  - 87.5
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 11.0
+  - - - 0.0
+      - 11.0
+    - - 15.0
+      - 11.0
+  - - - 15.0
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 15.0
+      - 11.0
+    - - 15.0
+      - 0.0
+  holes: []
+  pins: []
+# END generated CAD

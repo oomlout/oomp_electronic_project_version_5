@@ -58,3 +58,155 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: cfb6801f45411fb89462a2a235a092f2e663bec9eee77d4e7ae67fee7fbf4754
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 3c153d45ddfb56554fd9c84c468c2e47faaaffbccacc31257660e175ce77c91e
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J3
+    value: Conn_01x02
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: J2
+    value: Conn_01x04
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: J1
+    value: Conn_01x04
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: C30
+    value: 4.7uF 6.6V
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_4_7_micro_farad
+    candidate: null
+  - reference: U9
+    value: STM32C011J6Mx
+    footprint: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C29
+    value: 0.1uF 6.6V
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  status: ready
+  width: 19.0
+  height: 12.0
+  thickness: 1.6
+  origin:
+  - 100.0
+  - 100.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 19.0
+      - 0.0
+    - - 19.0
+      - 12.0
+    - - 0.0
+      - 12.0
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.175
+    y: 1.525
+  - reference: J3
+    pin: '2'
+    name: PC14
+    net: PC14
+    description: PCB net, function unverified
+    side: front
+    x: 9.715
+    y: 1.525
+  - reference: J2
+    pin: '1'
+    name: PC14
+    net: PC14
+    description: PCB net, function unverified
+    side: front
+    x: 17.325
+    y: 2.07
+  - reference: J2
+    pin: '2'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 17.325
+    y: 4.61
+  - reference: J2
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 17.325
+    y: 7.15
+  - reference: J2
+    pin: '4'
+    name: MCU_NRST
+    net: MCU_NRST
+    description: PCB net, function unverified
+    side: front
+    x: 17.325
+    y: 9.69
+  - reference: J1
+    pin: '1'
+    name: PA8
+    net: PA8
+    description: PCB net, function unverified
+    side: front
+    x: 1.725
+    y: 9.85
+  - reference: J1
+    pin: '2'
+    name: PA10
+    net: PA10
+    description: PCB net, function unverified
+    side: front
+    x: 1.725
+    y: 7.31
+  - reference: J1
+    pin: '3'
+    name: MCU_SWDIO
+    net: MCU_SWDIO
+    description: PCB net, function unverified
+    side: front
+    x: 1.725
+    y: 4.77
+  - reference: J1
+    pin: '4'
+    name: MCU_SWCLK
+    net: MCU_SWCLK
+    description: PCB net, function unverified
+    side: front
+    x: 1.725
+    y: 2.23
+# END generated CAD

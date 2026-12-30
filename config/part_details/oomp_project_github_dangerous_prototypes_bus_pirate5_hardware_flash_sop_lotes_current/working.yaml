@@ -49,3 +49,469 @@ catalogue_expansion:
   linked_cad: true
   batch: 51
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 31bff3bfde32725836d7570268b93b8bdb07597a794da9ca63fcff7bfbf46480
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 3b18dc9b867b13f74cd8d15c47c0d21e06d8f485f52554b59558f54c94d76139
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: D1
+    value: LED
+    footprint: LED_SMD:LED_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: SW1
+    value: SW_SPDT
+    footprint: Button_Switch_SMD:SW_SPDT_PCM12
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: 25LCxxx
+    footprint: TEST_SOCKETS:ASPI0001-P001A
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: 25LCxxx
+    footprint: TEST_SOCKETS:ACA-SPI-004-K01
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_01x10
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x10
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+    candidate: null
+  - reference: SW2
+    value: SW_SPDT
+    footprint: Button_Switch_SMD:SW_SPDT_PCM12
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: R1
+    value: 2K
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_2000_ohm
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  status: ready
+  width: 22.5
+  height: 37.75
+  thickness: 1.6
+  origin:
+  - 137.0
+  - 68.0
+  outline:
+  - - - 1.0
+      - 0.0
+    - - 21.5
+      - 0.0
+  - - - 1.0
+      - 37.75
+    - - 21.5
+      - 37.75
+  - - - 0.0
+      - 1.0
+    - - 0.0
+      - 36.75
+  - - - 22.5
+      - 36.75
+    - - 22.4966
+      - 36.8326
+    - - 22.4864
+      - 36.9146
+    - - 22.4694
+      - 36.9955
+    - - 22.4458
+      - 37.0747
+    - - 22.4158
+      - 37.1517
+    - - 22.3795
+      - 37.2259
+    - - 22.3372
+      - 37.2969
+    - - 22.2891
+      - 37.3642
+    - - 22.2357
+      - 37.4273
+    - - 22.1773
+      - 37.4857
+    - - 22.1142
+      - 37.5391
+    - - 22.0469
+      - 37.5872
+    - - 21.9759
+      - 37.6295
+    - - 21.9017
+      - 37.6658
+    - - 21.8247
+      - 37.6958
+    - - 21.7455
+      - 37.7194
+    - - 21.6646
+      - 37.7364
+    - - 21.5826
+      - 37.7466
+    - - 21.5
+      - 37.75
+  - - - 21.5
+      - 0.0
+    - - 21.5
+      - 0.0
+    - - 21.5826
+      - 0.0034
+    - - 21.6646
+      - 0.0136
+    - - 21.7455
+      - 0.0306
+    - - 21.8247
+      - 0.0542
+    - - 21.9017
+      - 0.0842
+    - - 21.9759
+      - 0.1205
+    - - 22.047
+      - 0.1628
+    - - 22.1142
+      - 0.2109
+    - - 22.1773
+      - 0.2643
+    - - 22.2357
+      - 0.3227
+    - - 22.2891
+      - 0.3858
+    - - 22.3372
+      - 0.453
+    - - 22.3795
+      - 0.5241
+    - - 22.4158
+      - 0.5983
+    - - 22.4458
+      - 0.6753
+    - - 22.4694
+      - 0.7545
+    - - 22.4864
+      - 0.8354
+    - - 22.4966
+      - 0.9174
+    - - 22.5
+      - 1.0
+    - - 22.5
+      - 1.0
+  - - - 22.5
+      - 1.0
+    - - 22.5
+      - 36.75
+  - - - 1.0
+      - 37.75
+    - - 1.0
+      - 37.75
+    - - 0.9174
+      - 37.7466
+    - - 0.8354
+      - 37.7364
+    - - 0.7545
+      - 37.7194
+    - - 0.6753
+      - 37.6958
+    - - 0.5983
+      - 37.6658
+    - - 0.5241
+      - 37.6295
+    - - 0.4531
+      - 37.5872
+    - - 0.3858
+      - 37.5391
+    - - 0.3227
+      - 37.4857
+    - - 0.2643
+      - 37.4273
+    - - 0.2109
+      - 37.3642
+    - - 0.1628
+      - 37.2969
+    - - 0.1205
+      - 37.2259
+    - - 0.0842
+      - 37.1517
+    - - 0.0542
+      - 37.0747
+    - - 0.0306
+      - 36.9955
+    - - 0.0136
+      - 36.9146
+    - - 0.0034
+      - 36.8326
+    - - 0.0
+      - 36.75
+    - - 0.0
+      - 36.75
+  - - - 0.0
+      - 1.0
+    - - 0.0
+      - 1.0
+    - - 0.0034
+      - 0.9174
+    - - 0.0136
+      - 0.8354
+    - - 0.0306
+      - 0.7545
+    - - 0.0542
+      - 0.6753
+    - - 0.0842
+      - 0.5983
+    - - 0.1205
+      - 0.5241
+    - - 0.1628
+      - 0.4531
+    - - 0.2109
+      - 0.3858
+    - - 0.2643
+      - 0.3227
+    - - 0.3227
+      - 0.2643
+    - - 0.3858
+      - 0.2109
+    - - 0.4531
+      - 0.1628
+    - - 0.5241
+      - 0.1205
+    - - 0.5983
+      - 0.0842
+    - - 0.6753
+      - 0.0542
+    - - 0.7545
+      - 0.0306
+    - - 0.8354
+      - 0.0136
+    - - 0.9174
+      - 0.0034
+    - - 1.0
+      - 0.0
+    - - 1.0
+      - 0.0
+  holes:
+  - reference: SW1
+    role: locating
+    x: 6.74
+    y: 1.774
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 3.74
+    y: 1.774
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  - reference: SW2
+    role: locating
+    x: 3.74
+    y: 35.962
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  - reference: SW2
+    role: locating
+    x: 6.74
+    y: 35.962
+    drill_x: 0.9
+    drill_y: 0.9
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: VOUT
+    net: VOUT
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.4374
+    y: 7.4056
+  - reference: J1
+    pin: '2'
+    name: VCC_PIN
+    net: VCC_PIN
+    description: PCB net, function unverified
+    side: front
+    x: 1.4374
+    y: 9.9456
+  - reference: J1
+    pin: '3'
+    name: GND_PIN
+    net: GND_PIN
+    description: PCB net, function unverified
+    side: front
+    x: 1.4374
+    y: 12.4856
+  - reference: J1
+    pin: '4'
+    name: HOLD
+    net: HOLD
+    description: PCB net, function unverified
+    side: front
+    x: 1.4374
+    y: 15.0256
+  - reference: J1
+    pin: '5'
+    name: WP
+    net: WP
+    description: PCB net, function unverified
+    side: front
+    x: 1.4374
+    y: 17.5656
+  - reference: J1
+    pin: '6'
+    name: CDI
+    net: CDI
+    description: PCB net, function unverified
+    side: front
+    x: 1.4374
+    y: 20.1056
+  - reference: J1
+    pin: '7'
+    name: CS
+    net: CS
+    description: Chip select (inferred)
+    side: front
+    x: 1.4374
+    y: 22.6456
+  - reference: J1
+    pin: '8'
+    name: SCLK
+    net: SCLK
+    description: PCB net, function unverified
+    side: front
+    x: 1.4374
+    y: 25.1856
+  - reference: J1
+    pin: '9'
+    name: CDO
+    net: CDO
+    description: PCB net, function unverified
+    side: front
+    x: 1.4374
+    y: 27.7256
+  - reference: J1
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.4374
+    y: 30.2656
+  - reference: J2
+    pin: '1'
+    name: VOUT
+    net: VOUT
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.24
+    y: 7.443
+  - reference: J2
+    pin: '2'
+    name: VCC_PIN
+    net: VCC_PIN
+    description: PCB net, function unverified
+    side: front
+    x: 5.24
+    y: 9.983
+  - reference: J2
+    pin: '3'
+    name: GND_PIN
+    net: GND_PIN
+    description: PCB net, function unverified
+    side: front
+    x: 5.24
+    y: 12.523
+  - reference: J2
+    pin: '4'
+    name: HOLD
+    net: HOLD
+    description: PCB net, function unverified
+    side: front
+    x: 5.24
+    y: 15.063
+  - reference: J2
+    pin: '5'
+    name: WP
+    net: WP
+    description: PCB net, function unverified
+    side: front
+    x: 5.24
+    y: 17.603
+  - reference: J2
+    pin: '6'
+    name: CDI
+    net: CDI
+    description: PCB net, function unverified
+    side: front
+    x: 5.24
+    y: 20.143
+  - reference: J2
+    pin: '7'
+    name: CS
+    net: CS
+    description: Chip select (inferred)
+    side: front
+    x: 5.24
+    y: 22.683
+  - reference: J2
+    pin: '8'
+    name: SCLK
+    net: SCLK
+    description: PCB net, function unverified
+    side: front
+    x: 5.24
+    y: 25.223
+  - reference: J2
+    pin: '9'
+    name: CDO
+    net: CDO
+    description: PCB net, function unverified
+    side: front
+    x: 5.24
+    y: 27.763
+  - reference: J2
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.24
+    y: 30.303
+# END generated CAD

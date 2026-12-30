@@ -50,3 +50,196 @@ catalogue_expansion:
   linked_cad: true
   batch: 52
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: ee4c8b8a620b337fc6a89baa655427a6f82eca9205dde36beeeff7d5a8f7f075
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: a678097c95fd6c36fbc1fbbaa83bf0bfd83ea545b43bf26b95b402f21bb2852c
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C3
+    value: 1uF
+    footprint: Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: R3
+    value: 33K
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_33000_ohm
+    candidate: null
+  - reference: U1
+    value: '~'
+    footprint: wiimote-ir-sensor:wiimote-pixart-camera
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 2.7K
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2700_ohm
+    candidate: null
+  - reference: R1
+    value: 2.7K
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_2700_ohm
+    candidate: null
+  - reference: X1
+    value: SG3225CAN 24.0000M-TJGA3
+    footprint: Oscillator:Oscillator_SMD_SeikoEpson_SG8002CE-4Pin_3.2x2.5mm_HandSoldering
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: AP2112-3.3V
+    footprint: Package_TO_SOT_SMD:SOT-23-5
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 1uF
+    footprint: Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  status: ready
+  width: 13.5
+  height: 16.25
+  thickness: 1.6
+  origin:
+  - 150.0
+  - 100.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 13.5
+      - 0.0
+    - - 13.5
+      - 16.25
+    - - 0.0
+      - 16.25
+    - - 0.0
+      - 0.0
+  holes:
+  - reference: U1
+    role: locating
+    x: 4.275
+    y: 1.8
+    drill_x: 1.5
+    drill_y: 1.5
+    plating: unplated
+  - reference: U1
+    role: locating
+    x: 7.775
+    y: 1.8
+    drill_x: 1.5
+    drill_y: 1.5
+    plating: unplated
+  - reference: U1
+    role: shield_mount
+    x: 1.375
+    y: 3.05
+    drill_x: 0.65
+    drill_y: 1.8
+    plating: plated
+  - reference: U1
+    role: shield_mount
+    x: 12.125
+    y: 3.05
+    drill_x: 0.65
+    drill_y: 1.8
+    plating: plated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.96
+    y: 14.25
+  - reference: J1
+    pin: '2'
+    name: /SDA
+    net: /SDA
+    description: I2C data (inferred)
+    side: front
+    x: 9.42
+    y: 14.25
+  - reference: J1
+    pin: '3'
+    name: /CLK
+    net: /CLK
+    description: PCB net, function unverified
+    side: front
+    x: 6.88
+    y: 14.25
+  - reference: J1
+    pin: '4'
+    name: /SCL
+    net: /SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 4.34
+    y: 14.25
+  - reference: J1
+    pin: '5'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.8
+    y: 14.25
+  - reference: X1
+    pin: '1'
+    name: unconnected-(X1-~{ST}-Pad1)
+    net: unconnected-(X1-~{ST}-Pad1)
+    description: No named connection in PCB
+    side: back
+    x: 11.6
+    y: 10.9
+  - reference: X1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 8.5
+    y: 10.9
+  - reference: X1
+    pin: '3'
+    name: /CLK
+    net: /CLK
+    description: PCB net, function unverified
+    side: back
+    x: 8.5
+    y: 8.4
+  - reference: X1
+    pin: '4'
+    name: +3.3V
+    net: +3.3V
+    description: PCB net, function unverified
+    side: back
+    x: 11.6
+    y: 8.4
+# END generated CAD

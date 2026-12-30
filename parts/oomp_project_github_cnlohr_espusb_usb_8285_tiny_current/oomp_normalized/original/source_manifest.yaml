@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/cnlohr/espusb.git
+upstream_commit: 0a60b983234908e9cc68529544c259ca47c99b27
+upstream_ref: 0a60b983234908e9cc68529544c259ca47c99b27
+upstream_design: hardware/usb_8285_tiny/usb_8285_tiny
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/cnlohr/espusb/0a60b983234908e9cc68529544c259ca47c99b27/hardware/usb_8285_tiny/usb_8285_tiny.kicad_pcb
+  sha256: 090e17a43cb7006c0fad171bb05cf0bc709eee70b3437bca0113b0007e46af45
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/cnlohr/espusb/0a60b983234908e9cc68529544c259ca47c99b27/hardware/usb_8285_tiny/usb_8285_tiny.sch
+  sha256: 2408735142ca46b4e18e91a9b1bd4da9a55400b260f2ea3b9e7c5635697bee13
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/cnlohr/espusb/0a60b983234908e9cc68529544c259ca47c99b27/hardware/usb_8285_tiny/usb_8285_tiny.pro
+  sha256: c6e070df7eede9398e46e5c23c5dc04de0d4fbd1e98605c6aa9a4e8572ec045d
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/cnlohr/espusb/0a60b983234908e9cc68529544c259ca47c99b27/hardware/usb_8285_tiny/usb_8285_tiny-cache.lib
+  sha256: 8a6959bac7efcac44a8170a958020e3511c7f0e55324317a57b3451f2eee623c
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/cnlohr/espusb/0a60b983234908e9cc68529544c259ca47c99b27/README.md
+  sha256: f5c4836625d906078dd638606337305c921a28b9d899f8ff68ce971e9d14e3e4
+- path: upstream/2-README.txt
+  source_url: https://raw.githubusercontent.com/cnlohr/espusb/0a60b983234908e9cc68529544c259ca47c99b27/hardware/usb_8285_tiny/README.txt
+  sha256: 1f35c8e25d04a84d4e71f33ea5c8a6ec46f6e3f59115bd5a110c606c0ace2db9
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

@@ -60,3 +60,522 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 6cefb587307a3af610f5ef4e87ec0dc7309078ec230391d39c4421d0ff48d63c
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 2fe353489b82cefd510215f10c7fe4048158ba16d9c8e3b1c0539e6c903a6db9
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: P1
+    value: Conn_02x20_Odd_Even
+    footprint: pif_adapter:Hirose_DF12D-40DP-0.5V_2x20_P0.50mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P3
+    value: Conn_01x01
+    footprint: pif_adapter:SolderWirePad_1x01_SMD_1x2mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P4
+    value: Conn_01x01
+    footprint: pif_adapter:SolderWirePad_1x01_SMD_1x2mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P5
+    value: Conn_01x01
+    footprint: pif_adapter:SolderWirePad_1x01_SMD_1x2mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P6
+    value: Conn_01x01
+    footprint: pif_adapter:SolderWirePad_1x01_SMD_1x2mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P8
+    value: Conn_01x01
+    footprint: pif_adapter:SolderWirePad_1x01_SMD_0.8x1.3mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P9
+    value: Conn_01x01
+    footprint: pif_adapter:SolderWirePad_1x01_SMD_0.8x1.3mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P10
+    value: Conn_01x01
+    footprint: pif_adapter:SolderWirePad_1x01_SMD_0.8x1.3mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P11
+    value: Conn_01x01
+    footprint: pif_adapter:SolderWirePad_1x01_SMD_0.8x1.3mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P7
+    value: Conn_01x01
+    footprint: pif_adapter:SolderWirePad_1x01_SMD_0.8x1.3mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P2
+    value: PIF-NUS
+    footprint: pif_adapter:SOIC28_11mm-Width_Solder_Adapter
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 13.0
+  height: 21.5
+  thickness: 1.6
+  origin:
+  - 140.0
+  - 95.5
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 21.5
+  - - - 0.0
+      - 0.0
+    - - 13.0
+      - 0.0
+  - - - 0.0
+      - 21.5
+    - - 13.0
+      - 21.5
+  - - - 13.0
+      - 21.5
+    - - 13.0
+      - 0.0
+  holes:
+  - reference: P1
+    role: locating
+    x: 8.0
+    y: 5.7
+    drill_x: 0.6
+    drill_y: 0.6
+    plating: unplated
+  - reference: P1
+    role: locating
+    x: 8.0
+    y: 17.3
+    drill_x: 0.6
+    drill_y: 0.6
+    plating: unplated
+  pins:
+  - reference: P1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.55
+    y: 6.75
+  - reference: P1
+    pin: '2'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 8.45
+    y: 6.75
+  - reference: P1
+    pin: '3'
+    name: /CLK_FSO_5
+    net: /CLK_FSO_5
+    description: PCB net, function unverified
+    side: front
+    x: 4.55
+    y: 7.25
+  - reference: P1
+    pin: '4'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 8.45
+    y: 7.25
+  - reference: P1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.55
+    y: 7.75
+  - reference: P1
+    pin: '6'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 8.45
+    y: 7.75
+  - reference: P1
+    pin: '7'
+    name: /CLK_FSC
+    net: /CLK_FSC
+    description: PCB net, function unverified
+    side: front
+    x: 4.55
+    y: 8.25
+  - reference: P1
+    pin: '8'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 8.45
+    y: 8.25
+  - reference: P1
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.55
+    y: 8.75
+  - reference: P1
+    pin: '10'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 8.45
+    y: 8.75
+  - reference: P1
+    pin: '11'
+    name: /CLK_CIC_EEP
+    net: /CLK_CIC_EEP
+    description: PCB net, function unverified
+    side: front
+    x: 4.55
+    y: 9.25
+  - reference: P1
+    pin: '12'
+    name: /RESET_BTN
+    net: /RESET_BTN
+    description: Reset (inferred)
+    side: front
+    x: 8.45
+    y: 9.25
+  - reference: P1
+    pin: '13'
+    name: /RC_POR
+    net: /RC_POR
+    description: PCB net, function unverified
+    side: front
+    x: 4.55
+    y: 9.75
+  - reference: P1
+    pin: '14'
+    name: /INT_CPU
+    net: /INT_CPU
+    description: Interrupt (inferred)
+    side: front
+    x: 8.45
+    y: 9.75
+  - reference: P1
+    pin: '15'
+    name: /CIC_DCLK
+    net: /CIC_DCLK
+    description: PCB net, function unverified
+    side: front
+    x: 4.55
+    y: 10.25
+  - reference: P1
+    pin: '16'
+    name: /EEP_DATA
+    net: /EEP_DATA
+    description: PCB net, function unverified
+    side: front
+    x: 8.45
+    y: 10.25
+  - reference: P1
+    pin: '17'
+    name: /OUTPUT_RST
+    net: /OUTPUT_RST
+    description: Reset (inferred)
+    side: front
+    x: 4.55
+    y: 10.75
+  - reference: P1
+    pin: '18'
+    name: /P4_DAT_IN
+    net: /P4_DAT_IN
+    description: PCB net, function unverified
+    side: front
+    x: 8.45
+    y: 10.75
+  - reference: P1
+    pin: '19'
+    name: /CIC_DIO
+    net: /CIC_DIO
+    description: PCB net, function unverified
+    side: front
+    x: 4.55
+    y: 11.25
+  - reference: P1
+    pin: '20'
+    name: /P4_DAT_OUT
+    net: /P4_DAT_OUT
+    description: PCB net, function unverified
+    side: front
+    x: 8.45
+    y: 11.25
+  - reference: P1
+    pin: '21'
+    name: /COLD_RESET
+    net: /COLD_RESET
+    description: Reset (inferred)
+    side: front
+    x: 4.55
+    y: 11.75
+  - reference: P1
+    pin: '22'
+    name: /P3_DAT_IN
+    net: /P3_DAT_IN
+    description: PCB net, function unverified
+    side: front
+    x: 8.45
+    y: 11.75
+  - reference: P1
+    pin: '23'
+    name: /NMI_CPU
+    net: /NMI_CPU
+    description: PCB net, function unverified
+    side: front
+    x: 4.55
+    y: 12.25
+  - reference: P1
+    pin: '24'
+    name: /P3_DAT_OUT
+    net: /P3_DAT_OUT
+    description: PCB net, function unverified
+    side: front
+    x: 8.45
+    y: 12.25
+  - reference: P1
+    pin: '25'
+    name: /EN_PIF
+    net: /EN_PIF
+    description: Enable (inferred)
+    side: front
+    x: 4.55
+    y: 12.75
+  - reference: P1
+    pin: '26'
+    name: /P2_DAT_IN
+    net: /P2_DAT_IN
+    description: PCB net, function unverified
+    side: front
+    x: 8.45
+    y: 12.75
+  - reference: P1
+    pin: '27'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.55
+    y: 13.25
+  - reference: P1
+    pin: '28'
+    name: /P2_DAT_OUT
+    net: /P2_DAT_OUT
+    description: PCB net, function unverified
+    side: front
+    x: 8.45
+    y: 13.25
+  - reference: P1
+    pin: '29'
+    name: /CLK_PIF
+    net: /CLK_PIF
+    description: PCB net, function unverified
+    side: front
+    x: 4.55
+    y: 13.75
+  - reference: P1
+    pin: '30'
+    name: /P1_DAT_IN
+    net: /P1_DAT_IN
+    description: PCB net, function unverified
+    side: front
+    x: 8.45
+    y: 13.75
+  - reference: P1
+    pin: '31'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.55
+    y: 14.25
+  - reference: P1
+    pin: '32'
+    name: /P1_DAT_OUT
+    net: /P1_DAT_OUT
+    description: PCB net, function unverified
+    side: front
+    x: 8.45
+    y: 14.25
+  - reference: P1
+    pin: '33'
+    name: /ADR_PIF
+    net: /ADR_PIF
+    description: PCB net, function unverified
+    side: front
+    x: 4.55
+    y: 14.75
+  - reference: P1
+    pin: '34'
+    name: /CON1
+    net: /CON1
+    description: PCB net, function unverified
+    side: front
+    x: 8.45
+    y: 14.75
+  - reference: P1
+    pin: '35'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.55
+    y: 15.25
+  - reference: P1
+    pin: '36'
+    name: /RED
+    net: /RED
+    description: PCB net, function unverified
+    side: front
+    x: 8.45
+    y: 15.25
+  - reference: P1
+    pin: '37'
+    name: /DAT_PIF
+    net: /DAT_PIF
+    description: PCB net, function unverified
+    side: front
+    x: 4.55
+    y: 15.75
+  - reference: P1
+    pin: '38'
+    name: /GREEN
+    net: /GREEN
+    description: PCB net, function unverified
+    side: front
+    x: 8.45
+    y: 15.75
+  - reference: P1
+    pin: '39'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.55
+    y: 16.25
+  - reference: P1
+    pin: '40'
+    name: /BLUE
+    net: /BLUE
+    description: PCB net, function unverified
+    side: front
+    x: 8.45
+    y: 16.25
+  - reference: P3
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 10.0
+    y: 1.2
+  - reference: P4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.0
+    y: 1.2
+  - reference: P5
+    pin: '1'
+    name: /CLK_FSO_5
+    net: /CLK_FSO_5
+    description: PCB net, function unverified
+    side: front
+    x: 2.9
+    y: 1.2
+  - reference: P6
+    pin: '1'
+    name: /CLK_FSC
+    net: /CLK_FSC
+    description: PCB net, function unverified
+    side: front
+    x: 5.1
+    y: 1.2
+  - reference: P8
+    pin: '1'
+    name: /GREEN
+    net: /GREEN
+    description: PCB net, function unverified
+    side: front
+    x: 4.27
+    y: 20.7
+  - reference: P9
+    pin: '1'
+    name: /BLUE
+    net: /BLUE
+    description: PCB net, function unverified
+    side: front
+    x: 5.54
+    y: 20.7
+  - reference: P10
+    pin: '1'
+    name: /CON1
+    net: /CON1
+    description: PCB net, function unverified
+    side: front
+    x: 10.0
+    y: 20.7
+  - reference: P11
+    pin: '1'
+    name: /OUTPUT_RST
+    net: /OUTPUT_RST
+    description: Reset (inferred)
+    side: front
+    x: 8.0
+    y: 20.7
+  - reference: P7
+    pin: '1'
+    name: /RED
+    net: /RED
+    description: PCB net, function unverified
+    side: front
+    x: 3.0
+    y: 20.7
+# END generated CAD

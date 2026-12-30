@@ -61,3 +61,112 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 49c2029c2e015ab20460155bad3a1ab246ea223472ecd6a52665d180694d87d9
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 0b9785ad5a65b7bc36c5521b6121c4b0a322b4856007779bcb13abe5a80a8c34
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: Q1
+    value: BC817
+    footprint: Package_TO_SOT_SMD:SOT-23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: 1N4148
+    footprint: Diode_SMD:D_SOD-123
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_123
+  - reference: J1
+    value: CONN
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: C1
+    value: 100nF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: R1
+    value: 1K
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_1000_ohm
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: R3
+    value: 0R
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_0_ohm
+    candidate: null
+  status: ready
+  width: 13.0
+  height: 7.75
+  thickness: 1.6
+  origin:
+  - 207.0
+  - 108.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 13.0
+      - 0.0
+  - - - 0.0
+      - 7.75
+    - - 0.0
+      - 0.0
+  - - - 13.0
+      - 0.0
+    - - 13.0
+      - 7.75
+  - - - 13.0
+      - 7.75
+    - - 0.0
+      - 7.75
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.28
+    y: 1.22
+  - reference: J1
+    pin: '2'
+    name: Net-(J1-Pad2)
+    net: Net-(J1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 1.28
+    y: 3.76
+  - reference: J1
+    pin: '3'
+    name: IN
+    net: IN
+    description: PCB net, function unverified
+    side: front
+    x: 1.28
+    y: 6.3
+# END generated CAD

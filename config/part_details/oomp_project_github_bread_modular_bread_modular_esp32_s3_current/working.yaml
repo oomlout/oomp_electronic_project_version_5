@@ -49,3 +49,524 @@ catalogue_expansion:
   linked_cad: true
   batch: 49
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: d809d7e34b05c36d24a851171cf561888f53f9afcbec96fb527fae1609f187b1
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: d37bab431b5c0e46b150671cfbce6bc23cf44907b7a513902f92b15fe1e746be
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R3
+    value: 10k
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: C4
+    value: 0.1uf
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: J5
+    value: USB_C_Receptacle_USB2.0_14P
+    footprint: BreadModular_TypeC:HRO-TYPE-C-31-M-12
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_usb_c_surface_mount_16_pin
+  - reference: SW1
+    value: K2-1808SN-A4SW-01
+    footprint: BreadModular_MISC:K2-1808SN-A4SW-01
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW2
+    value: K2-1808SN-A4SW-01
+    footprint: BreadModular_MISC:K2-1808SN-A4SW-01
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C20
+    value: 10nf
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_nano_farad
+    candidate: null
+  - reference: C1
+    value: 0.1uf
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C3
+    value: 1uf
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: U1
+    value: ESP32-S3-WROOM-1U-N16R8
+    footprint: RF_Module:ESP32-S3-WROOM-1U
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 5.1k
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_5100_ohm
+    candidate: null
+  - reference: R11
+    value: 5.1k
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_5100_ohm
+    candidate: null
+  - reference: C2
+    value: 22uf
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_22_micro_farad
+    candidate: null
+  - reference: V_SUPPLY1
+    value: Conn_01x05_Pin
+    footprint: BreadModular_MISC:Power_Connector
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: INPUT1
+    value: Conn_01x08_Socket
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: INPUT2
+    value: Conn_01x02_Socket
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: GND1
+    value: Conn_01x05_Pin
+    footprint: BreadModular_MISC:Power_Connector
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: OUTPUT1
+    value: Conn_01x08_Socket
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 30.48
+  height: 68.58
+  thickness: 1.6
+  origin:
+  - 46.99
+  - 40.64
+  outline:
+  - - - 0.0
+      - 68.58
+    - - 30.48
+      - 68.58
+  - - - 30.48
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 68.58
+  - - - 30.48
+      - 68.58
+    - - 30.48
+      - 0.0
+  holes:
+  - reference: J5
+    role: locating
+    x: 27.782
+    y: 6.229
+    drill_x: 0.65
+    drill_y: 0.65
+    plating: unplated
+  - reference: J5
+    role: locating
+    x: 22.002
+    y: 6.229
+    drill_x: 0.65
+    drill_y: 0.65
+    plating: unplated
+  pins:
+  - reference: J5
+    pin: A1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 28.117
+    y: 7.674
+  - reference: J5
+    pin: A4
+    name: Net-(J5-VBUS-PadA4)
+    net: Net-(J5-VBUS-PadA4)
+    description: PCB net, function unverified
+    side: front
+    x: 27.342
+    y: 7.674
+  - reference: J5
+    pin: A5
+    name: Net-(J5-CC1)
+    net: Net-(J5-CC1)
+    description: PCB net, function unverified
+    side: front
+    x: 26.142
+    y: 7.674
+  - reference: J5
+    pin: A6
+    name: USB_D+
+    net: USB_D+
+    description: PCB net, function unverified
+    side: front
+    x: 25.142
+    y: 7.674
+  - reference: J5
+    pin: A7
+    name: USB_D-
+    net: USB_D-
+    description: PCB net, function unverified
+    side: front
+    x: 24.642
+    y: 7.674
+  - reference: J5
+    pin: A8
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 23.642
+    y: 7.674
+  - reference: J5
+    pin: A9
+    name: Net-(J5-VBUS-PadA4)
+    net: Net-(J5-VBUS-PadA4)
+    description: PCB net, function unverified
+    side: front
+    x: 22.442
+    y: 7.674
+  - reference: J5
+    pin: A12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 21.667
+    y: 7.674
+  - reference: J5
+    pin: B5
+    name: Net-(J5-CC2)
+    net: Net-(J5-CC2)
+    description: PCB net, function unverified
+    side: front
+    x: 23.142
+    y: 7.674
+  - reference: J5
+    pin: B6
+    name: USB_D+
+    net: USB_D+
+    description: PCB net, function unverified
+    side: front
+    x: 24.142
+    y: 7.674
+  - reference: J5
+    pin: B7
+    name: USB_D-
+    net: USB_D-
+    description: PCB net, function unverified
+    side: front
+    x: 25.642
+    y: 7.674
+  - reference: J5
+    pin: B8
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 26.642
+    y: 7.674
+  - reference: J5
+    pin: S1
+    name: Net-(J5-SHIELD)
+    net: Net-(J5-SHIELD)
+    description: PCB net, function unverified
+    side: front
+    x: 29.212
+    y: 6.759
+  - reference: J5
+    pin: S1
+    name: Net-(J5-SHIELD)
+    net: Net-(J5-SHIELD)
+    description: PCB net, function unverified
+    side: front
+    x: 29.212
+    y: 2.579
+  - reference: J5
+    pin: S1
+    name: Net-(J5-SHIELD)
+    net: Net-(J5-SHIELD)
+    description: PCB net, function unverified
+    side: front
+    x: 20.572
+    y: 6.759
+  - reference: J5
+    pin: S1
+    name: Net-(J5-SHIELD)
+    net: Net-(J5-SHIELD)
+    description: PCB net, function unverified
+    side: front
+    x: 20.572
+    y: 2.579
+  - reference: V_SUPPLY1
+    pin: '1'
+    name: V_SUPPLY
+    net: V_SUPPLY
+    description: PCB net, function unverified
+    side: back
+    x: 8.89
+    y: 10.16
+  - reference: V_SUPPLY1
+    pin: '2'
+    name: V_SUPPLY
+    net: V_SUPPLY
+    description: PCB net, function unverified
+    side: back
+    x: 11.43
+    y: 10.16
+  - reference: V_SUPPLY1
+    pin: '3'
+    name: V_SUPPLY
+    net: V_SUPPLY
+    description: PCB net, function unverified
+    side: back
+    x: 13.97
+    y: 10.16
+  - reference: V_SUPPLY1
+    pin: '4'
+    name: V_SUPPLY
+    net: V_SUPPLY
+    description: PCB net, function unverified
+    side: back
+    x: 16.51
+    y: 10.16
+  - reference: V_SUPPLY1
+    pin: '5'
+    name: V_SUPPLY
+    net: V_SUPPLY
+    description: PCB net, function unverified
+    side: back
+    x: 19.05
+    y: 10.16
+  - reference: INPUT1
+    pin: '1'
+    name: RX
+    net: RX
+    description: Serial receive (inferred)
+    side: back
+    x: 2.286
+    y: 15.494
+  - reference: INPUT1
+    pin: '2'
+    name: IO4
+    net: IO4
+    description: PCB net, function unverified
+    side: back
+    x: 2.286
+    y: 18.034
+  - reference: INPUT1
+    pin: '3'
+    name: IO5
+    net: IO5
+    description: PCB net, function unverified
+    side: back
+    x: 2.286
+    y: 20.574
+  - reference: INPUT1
+    pin: '4'
+    name: IO6
+    net: IO6
+    description: PCB net, function unverified
+    side: back
+    x: 2.286
+    y: 23.114
+  - reference: INPUT1
+    pin: '5'
+    name: IO7
+    net: IO7
+    description: PCB net, function unverified
+    side: back
+    x: 2.286
+    y: 25.654
+  - reference: INPUT1
+    pin: '6'
+    name: IO15
+    net: IO15
+    description: PCB net, function unverified
+    side: back
+    x: 2.286
+    y: 28.194
+  - reference: INPUT1
+    pin: '7'
+    name: IO16
+    net: IO16
+    description: PCB net, function unverified
+    side: back
+    x: 2.286
+    y: 30.734
+  - reference: INPUT1
+    pin: '8'
+    name: IO17
+    net: IO17
+    description: PCB net, function unverified
+    side: back
+    x: 2.286
+    y: 33.274
+  - reference: INPUT2
+    pin: '1'
+    name: EN
+    net: EN
+    description: Enable (inferred)
+    side: back
+    x: 2.286
+    y: 37.084
+  - reference: INPUT2
+    pin: '2'
+    name: IO0
+    net: IO0
+    description: PCB net, function unverified
+    side: back
+    x: 2.286
+    y: 39.624
+  - reference: GND1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 8.89
+    y: 55.88
+  - reference: GND1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 11.43
+    y: 55.88
+  - reference: GND1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 13.97
+    y: 55.88
+  - reference: GND1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 16.51
+    y: 55.88
+  - reference: GND1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 19.05
+    y: 55.88
+  - reference: OUTPUT1
+    pin: '1'
+    name: TX
+    net: TX
+    description: Serial transmit (inferred)
+    side: back
+    x: 28.194
+    y: 15.494
+  - reference: OUTPUT1
+    pin: '2'
+    name: IO41
+    net: IO41
+    description: PCB net, function unverified
+    side: back
+    x: 28.194
+    y: 18.034
+  - reference: OUTPUT1
+    pin: '3'
+    name: IO40
+    net: IO40
+    description: PCB net, function unverified
+    side: back
+    x: 28.194
+    y: 20.574
+  - reference: OUTPUT1
+    pin: '4'
+    name: IO39
+    net: IO39
+    description: PCB net, function unverified
+    side: back
+    x: 28.194
+    y: 23.114
+  - reference: OUTPUT1
+    pin: '5'
+    name: IO38
+    net: IO38
+    description: PCB net, function unverified
+    side: back
+    x: 28.194
+    y: 25.654
+  - reference: OUTPUT1
+    pin: '6'
+    name: IO37
+    net: IO37
+    description: PCB net, function unverified
+    side: back
+    x: 28.194
+    y: 28.194
+  - reference: OUTPUT1
+    pin: '7'
+    name: IO36
+    net: IO36
+    description: PCB net, function unverified
+    side: back
+    x: 28.194
+    y: 30.734
+  - reference: OUTPUT1
+    pin: '8'
+    name: IO35
+    net: IO35
+    description: PCB net, function unverified
+    side: back
+    x: 28.194
+    y: 33.274
+# END generated CAD

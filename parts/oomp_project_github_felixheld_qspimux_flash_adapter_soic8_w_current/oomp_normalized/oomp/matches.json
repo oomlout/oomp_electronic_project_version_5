@@ -1,0 +1,94 @@
+{
+  "catalogue_sha256": "128504fd1476ded506855f595b5a998f47eb8f2e72c4021c806e5aff457eafdc",
+  "analysis_sha256": "2618115a39edf2971883da4abc7513e7488954256e8cb3f0e02abdad7be58354",
+  "pcb_sha256": "e99d3d80b30aa46b537f3d6f25ffab6050017d389c9dd67449a82fc10e7adc34",
+  "references": {
+    "C101": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_capacitor_0603_100_nano_farad",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_capacitor_0603_100_nano_farad",
+      "inferred": {
+        "kind": "capacitor",
+        "package_size": "0603",
+        "value": "100n",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "J101": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "connector",
+        "package_size": null,
+        "value": "Conn_02x04_Odd_Even",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_1_pin",
+          "score": 0.1605,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_header_long_2_54_mm_pitch_through_hole_1_pin",
+          "score": 0.152,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_sma_edge_mount",
+          "score": 0.1509,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_jst_1_25_mm_pitch_surface_mount_6_pin_locking_jst_smd_1_25_mm_6_locking",
+          "score": 0.1474,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_connector_jst_sh_1_mm_pitch_surface_mount_vertical_3_pin_jst_bm03b_srss_tb",
+          "score": 0.1463,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    },
+    "U101": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "W25Q64FVSS",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    }
+  }
+}

@@ -62,3 +62,92 @@ hardware_intake:
   notices: 4
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 7f3744f8de19a27aa9157a3042c8d64c27fb4c8ab3b700485c3724901b836764
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 22ca691f07e33fcc7e5d2ee57828a3f23ef321ae3cf2df40977da3c20c7622f8
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U1
+    value: CNY70
+    footprint: OptoDevice:Vishay_CNY70
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_02x02_Odd_Even
+    footprint: Pin_Headers:Pin_Header_Angled_2x02_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 9.0
+  height: 29.515
+  thickness: 1.6
+  origin:
+  - 145.5
+  - 70.485
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 9.0
+      - 0.0
+  - - - 0.0
+      - 29.515
+    - - 0.0
+      - 0.0
+  - - - 0.0
+      - 29.515
+    - - 9.0
+      - 29.515
+  - - - 9.0
+      - 0.0
+    - - 9.0
+      - 29.515
+  holes:
+  - reference: H1
+    role: mounting
+    x: 4.5
+    y: 4.515
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: /Cathode
+    net: /Cathode
+    description: PCB net, function unverified
+    side: front
+    x: 5.75
+    y: 23.515
+  - reference: J1
+    pin: '2'
+    name: /Collector
+    net: /Collector
+    description: PCB net, function unverified
+    side: front
+    x: 5.75
+    y: 26.055
+  - reference: J1
+    pin: '3'
+    name: /Anode
+    net: /Anode
+    description: PCB net, function unverified
+    side: front
+    x: 3.21
+    y: 23.515
+  - reference: J1
+    pin: '4'
+    name: /Emitter
+    net: /Emitter
+    description: PCB net, function unverified
+    side: front
+    x: 3.21
+    y: 26.055
+# END generated CAD

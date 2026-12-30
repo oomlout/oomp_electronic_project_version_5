@@ -58,3 +58,245 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: e91567fd22f3988be0e6eeffaea51f9afe908bf0486c68286e39160ae287d287
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 11bb3c6d60ad030f27397242dd5926133b8d4dbffbfad0bdb3a75495db4b5a66
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J3
+    value: Conn_01x02
+    footprint: Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: USB_A_MALE
+    footprint: model_usb_a_male:CONN_480370001_MOL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: USB_A_FEMALE
+    footprint: Connector_USB:USB_A_Molex_67643_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 100K
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: R1
+    value: 100K
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  - reference: R3
+    value: 50K
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0603_200000_ohm
+    candidate: null
+  - reference: Q1
+    value: DMG2301L
+    footprint: Package_TO_SOT_SMD:SOT-23
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q2
+    value: 2N7002
+    footprint: Package_TO_SOT_SMD:SOT-23
+    side: back
+    status: matched
+    oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_2n7002
+    candidate: null
+  status: ready
+  width: 15.7
+  height: 29.7
+  thickness: 1.6
+  origin:
+  - 106.5
+  - 63.3
+  outline:
+  - - - 14.4
+      - 23.96
+    - - 14.4
+      - 25.26
+  - - - 15.7
+      - 18.2
+    - - 15.7
+      - 0.0
+  - - - 15.7
+      - 29.7
+    - - 0.0
+      - 29.7
+  - - - 1.26
+      - 23.96
+    - - 1.26
+      - 25.26
+  - - - 0.0
+      - 18.2
+    - - 0.0
+      - 0.0
+  - - - 15.7
+      - 18.2
+    - - 15.7
+      - 29.7
+  - - - 0.0
+      - 18.2
+    - - 0.0
+      - 29.7
+  - - - 0.0
+      - 0.0
+    - - 15.7
+      - 0.0
+  - - - 13.5
+      - 1.8084
+    - - 13.5
+      - 3.3578
+  - - - 2.1
+      - 1.8084
+    - - 2.1
+      - 3.3578
+  holes:
+  - reference: J2
+    role: locating
+    x: 10.05
+    y: 2.5831
+    drill_x: 1.2446
+    drill_y: 1.2446
+    plating: unplated
+  - reference: J2
+    role: locating
+    x: 5.55
+    y: 2.5831
+    drill_x: 1.2446
+    drill_y: 1.2446
+    plating: unplated
+  pins:
+  - reference: J3
+    pin: '1'
+    name: Net-(J3-Pin_1)
+    net: Net-(J3-Pin_1)
+    description: PCB net, function unverified
+    side: front
+    x: 5.67
+    y: 16.26
+  - reference: J3
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.17
+    y: 16.26
+  - reference: J2
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 4.3
+    y: 4.6831
+  - reference: J2
+    pin: '2'
+    name: D-
+    net: D-
+    description: PCB net, function unverified
+    side: front
+    x: 6.8
+    y: 4.6831
+  - reference: J2
+    pin: '3'
+    name: D+
+    net: D+
+    description: PCB net, function unverified
+    side: front
+    x: 8.8
+    y: 4.6831
+  - reference: J2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.3
+    y: 4.6831
+  - reference: J2
+    pin: '5'
+    name: SHIELD
+    net: SHIELD
+    description: PCB net, function unverified
+    side: back
+    x: 13.5
+    y: 2.5831
+  - reference: J2
+    pin: '5'
+    name: SHIELD
+    net: SHIELD
+    description: PCB net, function unverified
+    side: back
+    x: 2.1
+    y: 2.5831
+  - reference: J1
+    pin: '1'
+    name: 5V_OUT
+    net: 5V_OUT
+    description: PCB net, function unverified
+    side: front
+    x: 4.33
+    y: 21.9
+  - reference: J1
+    pin: '2'
+    name: D-
+    net: D-
+    description: PCB net, function unverified
+    side: front
+    x: 6.83
+    y: 21.9
+  - reference: J1
+    pin: '3'
+    name: D+
+    net: D+
+    description: PCB net, function unverified
+    side: front
+    x: 8.83
+    y: 21.9
+  - reference: J1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.33
+    y: 21.9
+  - reference: J1
+    pin: '5'
+    name: SHIELD
+    net: SHIELD
+    description: PCB net, function unverified
+    side: back
+    x: 1.26
+    y: 24.61
+  - reference: J1
+    pin: '5'
+    name: SHIELD
+    net: SHIELD
+    description: PCB net, function unverified
+    side: back
+    x: 14.4
+    y: 24.61
+# END generated CAD

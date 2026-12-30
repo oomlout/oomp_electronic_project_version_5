@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/MOD-RTC2.git
+upstream_commit: 747d9a6876f4509753c41697189dabfbc9e5e502
+upstream_ref: 747d9a6876f4509753c41697189dabfbc9e5e502
+upstream_design: Hardware/MOD-RTC2-A/MOD-RTC2_Rev_A
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/MOD-RTC2/747d9a6876f4509753c41697189dabfbc9e5e502/Hardware/MOD-RTC2-A/MOD-RTC2_Rev_A.kicad_pcb
+  sha256: 232a06469cda3fd99ef15faeb92dac6554daaa9a985ab39ef388131d79990cf3
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/MOD-RTC2/747d9a6876f4509753c41697189dabfbc9e5e502/Hardware/MOD-RTC2-A/MOD-RTC2_Rev_A.sch
+  sha256: 54eb00640eb29dd6c1c2f5f95b3c1702f26b07b54a4a6935e1a4c7c991f0c510
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/MOD-RTC2/747d9a6876f4509753c41697189dabfbc9e5e502/Hardware/MOD-RTC2-A/MOD-RTC2_Rev_A.pro
+  sha256: 89fa55a72e7ff715e2cf991e020aedf8527dfcaf19fd56dddd69eb0267a16e94
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/MOD-RTC2/747d9a6876f4509753c41697189dabfbc9e5e502/Hardware/MOD-RTC2-A/MOD-RTC2_Rev_A-cache.lib
+  sha256: e632c1d61f6a1558bd1b0f0b0f6f39a5ed62f52cd6fc7646301fceb867e0df5c
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/MOD-RTC2/747d9a6876f4509753c41697189dabfbc9e5e502/LICENSE
+  sha256: c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/MOD-RTC2/747d9a6876f4509753c41697189dabfbc9e5e502/README.md
+  sha256: 08f92e1fe63fb8de9c9e511e82d1472a9742973a2189f6dda519246c99d0a867
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

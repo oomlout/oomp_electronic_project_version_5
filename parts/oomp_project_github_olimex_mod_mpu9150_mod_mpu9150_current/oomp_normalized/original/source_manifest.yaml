@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/MOD-MPU9150.git
+upstream_commit: 6eb430673ff885007765ddbee873303c38c08ebc
+upstream_ref: 6eb430673ff885007765ddbee873303c38c08ebc
+upstream_design: HARDWARE/MOD-MPU9150-Rev.A/mod-mpu9150
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/MOD-MPU9150/6eb430673ff885007765ddbee873303c38c08ebc/HARDWARE/MOD-MPU9150-Rev.A/mod-mpu9150.kicad_pcb
+  sha256: dec437663b9ff2b7d969d2853876c6f67651b40238ab998ffb3d44b763a000ac
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/MOD-MPU9150/6eb430673ff885007765ddbee873303c38c08ebc/HARDWARE/MOD-MPU9150-Rev.A/mod-mpu9150.sch
+  sha256: 67dfeab5cdcdd5b7a87dd1693056a02a5014c08f1ddd44ffc8833d8d7e31f4a2
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/MOD-MPU9150/6eb430673ff885007765ddbee873303c38c08ebc/HARDWARE/MOD-MPU9150-Rev.A/mod-mpu9150.pro
+  sha256: a3395dc645d6595e1d49bff316f9b0e01ad2504f81db5b33c7ef525fa2ab6f22
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/MOD-MPU9150/6eb430673ff885007765ddbee873303c38c08ebc/HARDWARE/MOD-MPU9150-Rev.A/mod-mpu9150-cache.lib
+  sha256: 66d732a82cffe4834706d2b96e790d429fc176846b3d22e66eb766a483f509ac
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/MOD-MPU9150/6eb430673ff885007765ddbee873303c38c08ebc/LICENSE
+  sha256: c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/MOD-MPU9150/6eb430673ff885007765ddbee873303c38c08ebc/README.md
+  sha256: 81fbf74a037dc1a78ca3e2537827a443c575c2c32cba7722f0b5b7dce5d4c375
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

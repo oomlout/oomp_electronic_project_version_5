@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/goran-mahovlic/ulx3s-extensions.git
+upstream_commit: e40e76ac9fefc5821d9be046c94c1b8111ea6c4c
+upstream_ref: e40e76ac9fefc5821d9be046c94c1b8111ea6c4c
+upstream_design: microUSB/USB
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/goran-mahovlic/ulx3s-extensions/e40e76ac9fefc5821d9be046c94c1b8111ea6c4c/microUSB/USB.kicad_pcb
+  sha256: 9a4461f4dba8996c77164e291f3ed6dcf06f1bd50d2b412ead7b521428f8c832
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/goran-mahovlic/ulx3s-extensions/e40e76ac9fefc5821d9be046c94c1b8111ea6c4c/microUSB/USB.sch
+  sha256: 79b50e0a50f48c083e2d97cf55fce6e3f29f48ee15942f41c19976ed626f17e2
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/goran-mahovlic/ulx3s-extensions/e40e76ac9fefc5821d9be046c94c1b8111ea6c4c/microUSB/USB.pro
+  sha256: acd76f9350e81fb057dd038c64a7672ff65d82ea57b9b7aca647b8f5f999538a
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/goran-mahovlic/ulx3s-extensions/e40e76ac9fefc5821d9be046c94c1b8111ea6c4c/microUSB/USB-cache.lib
+  sha256: ed03bc5f8e4c0c0b493372105f1900443dffc19763b9eadc0faf035591113a6a
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/goran-mahovlic/ulx3s-extensions/e40e76ac9fefc5821d9be046c94c1b8111ea6c4c/LICENSE.md
+  sha256: f00beedd06b2f95ca177a266cfcd2f6d227355f4d6ebb655adcc6c5aad17fe51
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/goran-mahovlic/ulx3s-extensions/e40e76ac9fefc5821d9be046c94c1b8111ea6c4c/README.md
+  sha256: d95c9fe77e5de6ef9f6366b5da9022599ced4d568d5b8a4714a4fde1ad942a06
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

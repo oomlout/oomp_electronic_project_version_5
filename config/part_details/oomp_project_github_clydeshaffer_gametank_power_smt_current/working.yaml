@@ -61,3 +61,187 @@ hardware_intake:
   notices: 1
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 3fcd5fb618862c3e2ea6284833f48bfdec6a841aac4e52d8ef1df810d8207abd
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 0e24c785b6d22d2b031c22cc7c4afc22e420768d61f4076c05a491f47969ed7a
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C3
+    value: 100nF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: IC1
+    value: AP63205WU-7
+    footprint: Package_TO_SOT_SMD:TSOT-23-6
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: L1
+    value: 4.7uH
+    footprint: Inductor_SMD:L_1008_2520Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: JACK-PLUG0
+    footprint: Connector_BarrelJack:BarrelJack_GCT_DCJ200-10-A_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 22uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_22_micro_farad
+    candidate: null
+  - reference: UNK5V0
+    value: 3,81/1,4
+    footprint: switched-lm2575:3,81_1,4
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: PINHD-1X2
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical_SMD_Pin1Right
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: 1N4007
+    footprint: Diode_SMD:D_SOD-123F
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_123
+  - reference: C4
+    value: 22uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_22_micro_farad
+    candidate: null
+  - reference: GND0
+    value: 3,81/1,4
+    footprint: switched-lm2575:3,81_1,4
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 38.1
+  height: 27.9464
+  thickness: 1.6
+  origin:
+  - 129.4511
+  - 92.3036
+  outline:
+  - - - 0.0
+      - 5.08
+    - - 0.0
+      - 11.43
+  - - - 17.7689
+      - 27.9464
+    - - 35.5489
+      - 27.9464
+  - - - 38.1
+      - 12.7
+    - - 38.1
+      - 0.0
+  - - - 0.0
+      - 11.43
+    - - 5.08
+      - 16.51
+  - - - 5.08
+      - 16.51
+    - - 17.78
+      - 16.51
+  - - - 17.78
+      - 16.51
+    - - 17.7689
+      - 27.9464
+  - - - 35.5489
+      - 27.9464
+    - - 35.56
+      - 15.24
+  - - - 35.56
+      - 15.24
+    - - 38.1
+      - 12.7
+  - - - 5.08
+      - 0.0
+    - - 0.0
+      - 5.08
+  - - - 38.1
+      - 0.0
+    - - 5.08
+      - 0.0
+  holes:
+  - reference: H1
+    role: mounting
+    x: 26.67
+    y: 24.4464
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: Net-(J1-Pad1)
+    net: Net-(J1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 28.0289
+    y: 11.5324
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 28.0289
+    y: 5.2324
+  - reference: J1
+    pin: '3'
+    name: unconnected-(J1-Pad3)
+    net: unconnected-(J1-Pad3)
+    description: No named connection in PCB
+    side: front
+    x: 23.2289
+    y: 8.6324
+  - reference: JP1
+    pin: '1'
+    name: Net-(J1-Pad1)
+    net: Net-(J1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 28.4139
+    y: 16.6624
+  - reference: JP1
+    pin: '2'
+    name: Net-(D1-A)
+    net: Net-(D1-A)
+    description: PCB net, function unverified
+    side: front
+    x: 25.1039
+    y: 19.2024
+# END generated CAD

@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/Minibot.git
+upstream_commit: ebf0419795b32a59a2dfd3a6aff0802dccd31dc5
+upstream_ref: ebf0419795b32a59a2dfd3a6aff0802dccd31dc5
+upstream_design: HARDWARE/MiniBot_RevA
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/Minibot/ebf0419795b32a59a2dfd3a6aff0802dccd31dc5/HARDWARE/MiniBot_RevA.kicad_pcb
+  sha256: d2a7df1ee9e7ad942f98a14ddfbef6430b20669a1adf19b84f4011355a75ab6c
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/Minibot/ebf0419795b32a59a2dfd3a6aff0802dccd31dc5/HARDWARE/MiniBot_RevA.sch
+  sha256: bc3e9acc52633addfd62ca2db3a8df09f55583b632137c0f02d6634e7f55e87f
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/Minibot/ebf0419795b32a59a2dfd3a6aff0802dccd31dc5/HARDWARE/MiniBot_RevA.pro
+  sha256: 89fa55a72e7ff715e2cf991e020aedf8527dfcaf19fd56dddd69eb0267a16e94
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/Minibot/ebf0419795b32a59a2dfd3a6aff0802dccd31dc5/HARDWARE/MiniBot_RevA-cache.lib
+  sha256: 961c3e905e2968e6928aab1cc09818f330ac41cabd5091630c4af9076e55969e
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/Minibot/ebf0419795b32a59a2dfd3a6aff0802dccd31dc5/LICENSE
+  sha256: c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/Minibot/ebf0419795b32a59a2dfd3a6aff0802dccd31dc5/README.md
+  sha256: c8fa38fcf2f73eaff46bf279f4d93ccc9899972fc904d8bae09636e3fe8a8fe4
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

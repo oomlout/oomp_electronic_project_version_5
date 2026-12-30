@@ -60,3 +60,235 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 0b27fd80c407c33fa54f830faee544e2c7bb9cedd13ea45c564a91ac5276630b
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 82459e3fc48f1b46eb4c1ab74ad97f561c043306a2db66a782aebbb7cbbe4b19
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J2
+    value: IN
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: J3
+    value: OUT
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  - reference: J1
+    value: '595'
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+    candidate: null
+  - reference: J4
+    value: OE
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  status: ready
+  width: 18.0
+  height: 20.0
+  thickness: 1.6
+  origin:
+  - 113.0
+  - 103.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 18.0
+      - 0.0
+  - - - 0.0
+      - 20.0
+    - - 0.0
+      - 0.0
+  - - - 18.0
+      - 0.0
+    - - 18.0
+      - 20.0
+  - - - 18.0
+      - 20.0
+    - - 0.0
+      - 20.0
+  holes: []
+  pins:
+  - reference: J2
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 3.84
+    y: 1.14
+  - reference: J2
+    pin: '2'
+    name: DIN
+    net: DIN
+    description: PCB net, function unverified
+    side: front
+    x: 6.38
+    y: 1.14
+  - reference: J2
+    pin: '3'
+    name: CLK
+    net: CLK
+    description: PCB net, function unverified
+    side: front
+    x: 8.92
+    y: 1.14
+  - reference: J2
+    pin: '4'
+    name: LATCH
+    net: LATCH
+    description: PCB net, function unverified
+    side: front
+    x: 11.46
+    y: 1.14
+  - reference: J2
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 14.0
+    y: 1.14
+  - reference: J2
+    pin: '6'
+    name: RST
+    net: RST
+    description: Reset (inferred)
+    side: front
+    x: 16.54
+    y: 1.14
+  - reference: J3
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 3.84
+    y: 18.92
+  - reference: J3
+    pin: '2'
+    name: DOUT
+    net: DOUT
+    description: PCB net, function unverified
+    side: front
+    x: 6.38
+    y: 18.92
+  - reference: J3
+    pin: '3'
+    name: CLK
+    net: CLK
+    description: PCB net, function unverified
+    side: front
+    x: 8.92
+    y: 18.92
+  - reference: J3
+    pin: '4'
+    name: LATCH
+    net: LATCH
+    description: PCB net, function unverified
+    side: front
+    x: 11.46
+    y: 18.92
+  - reference: J3
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 14.0
+    y: 18.92
+  - reference: J3
+    pin: '6'
+    name: RST
+    net: RST
+    description: Reset (inferred)
+    side: front
+    x: 16.54
+    y: 18.92
+  - reference: J1
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.3
+    y: 1.14
+  - reference: J1
+    pin: '2'
+    name: DIN
+    net: DIN
+    description: PCB net, function unverified
+    side: front
+    x: 1.3
+    y: 3.68
+  - reference: J1
+    pin: '3'
+    name: CLK
+    net: CLK
+    description: PCB net, function unverified
+    side: front
+    x: 1.3
+    y: 6.22
+  - reference: J1
+    pin: '4'
+    name: LATCH
+    net: LATCH
+    description: PCB net, function unverified
+    side: front
+    x: 1.3
+    y: 8.76
+  - reference: J1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.3
+    y: 11.3
+  - reference: J1
+    pin: '6'
+    name: RST
+    net: RST
+    description: Reset (inferred)
+    side: front
+    x: 1.3
+    y: 13.84
+  - reference: J1
+    pin: '7'
+    name: DOUT
+    net: DOUT
+    description: PCB net, function unverified
+    side: front
+    x: 1.3
+    y: 16.38
+  - reference: J1
+    pin: '8'
+    name: OE
+    net: OE
+    description: PCB net, function unverified
+    side: front
+    x: 1.3
+    y: 18.92
+  - reference: J4
+    pin: '1'
+    name: OE
+    net: OE
+    description: PCB net, function unverified
+    side: front
+    x: 6.8
+    y: 10.0
+# END generated CAD

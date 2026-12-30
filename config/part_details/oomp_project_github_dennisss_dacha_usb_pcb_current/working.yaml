@@ -58,3 +58,125 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 154d020fc9febaf0ac9977436866e3cd2d38499e7085f84a75af3eaca18ef96a
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 1152608d3be2c9267aedb5be2fd2b6f37f64b3b775c921bed1eed322c4291092
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J2
+    value: Breakout USB
+    footprint: Connector_PinHeader_2.00mm:PinHeader_1x04_P2.00mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Male USB
+    footprint: Components:USB_PADS
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 12.0
+  height: 14.0
+  thickness: 1.6
+  origin:
+  - 94.0
+  - 91.0
+  outline:
+  - - - 0.0
+      - 10.0
+    - - 0.0
+      - 14.0
+  - - - 12.0
+      - 10.0
+    - - 12.0
+      - 14.0
+  - - - 12.0
+      - 14.0
+    - - 0.0
+      - 14.0
+  - - - 0.0
+      - 10.0
+    - - 0.0
+      - 0.0
+  - - - 12.0
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 12.0
+      - 10.0
+    - - 12.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.0
+    y: 12.0
+  - reference: J2
+    pin: '2'
+    name: D+
+    net: D+
+    description: PCB net, function unverified
+    side: front
+    x: 7.0
+    y: 12.0
+  - reference: J2
+    pin: '3'
+    name: D-
+    net: D-
+    description: PCB net, function unverified
+    side: front
+    x: 5.0
+    y: 12.0
+  - reference: J2
+    pin: '4'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 3.0
+    y: 12.0
+  - reference: J1
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 2.5
+    y: 5.2
+  - reference: J1
+    pin: '2'
+    name: D-
+    net: D-
+    description: PCB net, function unverified
+    side: front
+    x: 5.0
+    y: 5.8
+  - reference: J1
+    pin: '3'
+    name: D+
+    net: D+
+    description: PCB net, function unverified
+    side: front
+    x: 7.0
+    y: 5.8
+  - reference: J1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.5
+    y: 5.2
+# END generated CAD

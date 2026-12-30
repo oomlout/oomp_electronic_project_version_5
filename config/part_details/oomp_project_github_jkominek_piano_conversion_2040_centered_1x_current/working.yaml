@@ -60,3 +60,99 @@ hardware_intake:
   notices: 4
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 90d3f18a3e89a471f0193eafb4ffdfbb7812652adb78e91fadeda191a32835af
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 9e07aa3b4db62fdf39ff5b73bf9d13e43207e08d45f3d99aa8ed45d083e71a8b
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U1
+    value: CNY70
+    footprint: OptoDevice:Vishay_CNY70
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_02x02_Odd_Even
+    footprint: Pin_Headers:Pin_Header_Angled_2x02_Pitch2.54mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 8.0
+  height: 48.0
+  thickness: 1.6
+  origin:
+  - 171.0
+  - 90.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 48.0
+  - - - 0.0
+      - 48.0
+    - - 8.0
+      - 48.0
+  - - - 8.0
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 8.0
+      - 48.0
+    - - 8.0
+      - 0.0
+  holes:
+  - reference: H1
+    role: mounting
+    x: 4.0
+    y: 40.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: H2
+    role: mounting
+    x: 4.0
+    y: 20.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: /Cathode
+    net: /Cathode
+    description: PCB net, function unverified
+    side: back
+    x: 5.25
+    y: 6.0
+  - reference: J1
+    pin: '2'
+    name: /Emitter
+    net: /Emitter
+    description: PCB net, function unverified
+    side: back
+    x: 5.25
+    y: 3.46
+  - reference: J1
+    pin: '3'
+    name: /Anode
+    net: /Anode
+    description: PCB net, function unverified
+    side: back
+    x: 2.71
+    y: 6.0
+  - reference: J1
+    pin: '4'
+    name: /Collector
+    net: /Collector
+    description: PCB net, function unverified
+    side: back
+    x: 2.71
+    y: 3.46
+# END generated CAD

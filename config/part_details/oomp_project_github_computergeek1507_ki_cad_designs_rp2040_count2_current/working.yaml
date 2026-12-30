@@ -50,3 +50,240 @@ catalogue_expansion:
   linked_cad: true
   batch: 50
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 064376342a107e4e841dd78ef1d6d23dd4f0f9c851ccfd81e0540f5dcab946af
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: ed5714de84fab438f3d657ea39a90b14ee5e8585e43ccc4687c0c0cf9a7e4ea7
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R2
+    value: 0.1 OHM 2W
+    footprint: Resistor_SMD:R_2512_6332Metric_Pad1.40x3.35mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_2512_0_1_ohm
+    candidate: null
+  - reference: TB1
+    value: Power In
+    footprint: Connector_Phoenix_MC:PhoenixContact_MCV_1,5_2-G-3.81_1x02_P3.81mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: C6
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: U1
+    value: 74AHCT1G125
+    footprint: Package_SO:TSOP-5_1.65x3.05mm_P0.95mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U4
+    value: INA219BxD
+    footprint: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 10uF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: U2
+    value: rp2040-zero
+    footprint: mcu:rp2040-zero-tht
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 33ohm
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_33_ohm
+    candidate: null
+  - reference: U3
+    value: AMS1117-5.0
+    footprint: Package_TO_SOT_SMD:SOT-223-3_TabPin2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C5
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C3
+    value: 10uF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: R4
+    value: 10K
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: J2
+    value: String1
+    footprint: Scotts:PhoenixContact_MCV_3.81mm_3.5mm_1x03_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: OLED
+    footprint: Scotts:OLED-SSD1306-128X64-I2C-THT_SCOTT2
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW1
+    value: Test
+    footprint: Button_Switch_SMD:SW_Push_1P1T_NO_6x6mm_H9.5mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 59.0
+  height: 29.5
+  thickness: 1.6
+  origin:
+  - 99.5
+  - 72.5
+  outline:
+  - - - 57.45
+      - 8.85
+    - - 57.45
+      - 20.85
+  - - - 0.0
+      - 0.0
+    - - 59.0
+      - 0.0
+    - - 59.0
+      - 29.5
+    - - 0.0
+      - 29.5
+    - - 0.0
+      - 0.0
+  - - - 36.45
+      - 8.85
+    - - 36.45
+      - 20.85
+  - - - 36.45
+      - 20.85
+    - - 57.45
+      - 20.85
+  - - - 57.45
+      - 8.85
+    - - 36.45
+      - 8.85
+  holes: []
+  pins:
+  - reference: TB1
+    pin: '1'
+    name: VIN1
+    net: VIN1
+    description: PCB net, function unverified
+    side: front
+    x: 5.8575
+    y: 19.6125
+  - reference: TB1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.8575
+    y: 23.4225
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.8575
+    y: 5.18
+  - reference: J2
+    pin: '2'
+    name: /DOUT1
+    net: /DOUT1
+    description: PCB net, function unverified
+    side: front
+    x: 5.8575
+    y: 8.84
+  - reference: J2
+    pin: '3'
+    name: VOUT1
+    net: VOUT1
+    description: PCB net, function unverified
+    side: front
+    x: 5.8575
+    y: 12.5
+  - reference: J3
+    pin: '1'
+    name: I2C_SDA
+    net: I2C_SDA
+    description: I2C data (inferred)
+    side: back
+    x: 30.5
+    y: 18.5
+  - reference: J3
+    pin: '2'
+    name: I2C_SCL
+    net: I2C_SCL
+    description: I2C clock (inferred)
+    side: back
+    x: 30.5
+    y: 16.0
+  - reference: J3
+    pin: '3'
+    name: +3.3V
+    net: +3.3V
+    description: PCB net, function unverified
+    side: back
+    x: 30.5
+    y: 13.4
+  - reference: J3
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 30.5
+    y: 10.9
+# END generated CAD

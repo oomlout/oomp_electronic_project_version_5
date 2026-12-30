@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/iCE40HX8K-EVB.git
+upstream_commit: dba688dedb3ae08d05e81a0f56a847f155622d21
+upstream_ref: dba688dedb3ae08d05e81a0f56a847f155622d21
+upstream_design: HARDWARE/REV-B/iCE40HX8K-EVB_Rev_B
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/iCE40HX8K-EVB/dba688dedb3ae08d05e81a0f56a847f155622d21/HARDWARE/REV-B/iCE40HX8K-EVB_Rev_B.kicad_pcb
+  sha256: 6810ccf4715e23af209a037592a44c507b0d99f2739a921f9f5a4c52637b728e
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/iCE40HX8K-EVB/dba688dedb3ae08d05e81a0f56a847f155622d21/HARDWARE/REV-B/iCE40HX8K-EVB_Rev_B.sch
+  sha256: 6dce6ef2aff6abfb50bced0ed724e26ffc4df2c6336579849baf362ba44626a8
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/iCE40HX8K-EVB/dba688dedb3ae08d05e81a0f56a847f155622d21/HARDWARE/REV-B/iCE40HX8K-EVB_Rev_B.pro
+  sha256: e6e72f34eaa00d20c1cf5a3fe00fca3af2407e8da6e0ddbfede646430d2444cc
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/iCE40HX8K-EVB/dba688dedb3ae08d05e81a0f56a847f155622d21/HARDWARE/REV-B/iCE40HX8K-EVB_Rev_B-cache.lib
+  sha256: 610bad92ec4dbb6789856515327dbef0982b1ef3bcb68e47a6c32f39b1cb2daf
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/iCE40HX8K-EVB/dba688dedb3ae08d05e81a0f56a847f155622d21/LICENSE
+  sha256: b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/iCE40HX8K-EVB/dba688dedb3ae08d05e81a0f56a847f155622d21/README.md
+  sha256: 032887b92231619fefc1d9a849f99625bad36e05f41260c7d0acd9c3255fba48
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

@@ -51,3 +51,230 @@ catalogue_expansion:
   linked_cad: true
   batch: 42
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: b487d78d7f2b487988958836762625e219c7d3360d7aa0c7c9aed69e3e3aa70e
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 18f8733d2438c7c911d281253a4781755d74d5b1c166cd760bf36afdeecd2951
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 100nF
+    footprint: OLIMEX_RLC-FP:C_0603_5MIL_DWS
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: CON1
+    value: BH10S
+    footprint: OLIMEX_Connectors-FP:UEXTF
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: OLIMEX_RLC-FP:R_0603_5MIL_DWS
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: OLIMEX_RLC-FP:R_0603_5MIL_DWS
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: OLIMEX_RLC-FP:R_0603_5MIL_DWS
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: R4
+    value: 10K
+    footprint: OLIMEX_RLC-FP:R_0603_5MIL_DWS
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: U1
+    value: DS3231
+    footprint: OLIMEX_IC-FP:SOIC-16_300mil
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: CON2
+    value: CON4
+    footprint: OLIMEX_Connectors-FP:HN2x2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: BAT_CON1
+    value: CR2032
+    footprint: OLIMEX_Connectors-FP:CR2032H_PTH
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 29.21
+  height: 19.05
+  thickness: 1.6
+  origin:
+  - 38.1
+  - 25.4
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 19.05
+  - - - 0.0
+      - 0.0
+    - - 29.21
+      - 0.0
+  - - - 0.0
+      - 19.05
+    - - 29.21
+      - 19.05
+  - - - 29.21
+      - 19.05
+    - - 29.21
+      - 0.0
+  holes: []
+  pins:
+  - reference: CON1
+    pin: '1'
+    name: +3.3VD
+    net: +3.3VD
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 4.445
+  - reference: CON1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 2.54
+    y: 4.445
+  - reference: CON1
+    pin: '3'
+    name: Net-(CON1-Pad3)
+    net: Net-(CON1-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 6.985
+  - reference: CON1
+    pin: '4'
+    name: Net-(CON1-Pad4)
+    net: Net-(CON1-Pad4)
+    description: PCB net, function unverified
+    side: back
+    x: 2.54
+    y: 6.985
+  - reference: CON1
+    pin: '5'
+    name: /SCL
+    net: /SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 2.54
+    y: 9.525
+  - reference: CON1
+    pin: '6'
+    name: /SDA
+    net: /SDA
+    description: I2C data (inferred)
+    side: back
+    x: 2.54
+    y: 9.525
+  - reference: CON1
+    pin: '7'
+    name: Net-(CON1-Pad7)
+    net: Net-(CON1-Pad7)
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 12.065
+  - reference: CON1
+    pin: '8'
+    name: Net-(CON1-Pad8)
+    net: Net-(CON1-Pad8)
+    description: PCB net, function unverified
+    side: back
+    x: 2.54
+    y: 12.065
+  - reference: CON1
+    pin: '9'
+    name: Net-(CON1-Pad9)
+    net: Net-(CON1-Pad9)
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 14.605
+  - reference: CON1
+    pin: '10'
+    name: Net-(CON1-Pad10)
+    net: Net-(CON1-Pad10)
+    description: PCB net, function unverified
+    side: back
+    x: 2.54
+    y: 14.605
+  - reference: CON2
+    pin: '2'
+    name: /RST
+    net: /RST
+    description: Reset (inferred)
+    side: front
+    x: 8.89
+    y: 17.78
+  - reference: CON2
+    pin: '3'
+    name: /INT
+    net: /INT
+    description: Interrupt (inferred)
+    side: front
+    x: 6.35
+    y: 15.24
+  - reference: CON2
+    pin: '4'
+    name: /32
+    net: /32
+    description: PCB net, function unverified
+    side: front
+    x: 6.35
+    y: 17.78
+  - reference: BAT_CON1
+    pin: '1'
+    name: Net-(BAT_CON1-Pad1)
+    net: Net-(BAT_CON1-Pad1)
+    description: PCB net, function unverified
+    side: back
+    x: 10.506
+    y: 2.251
+  - reference: BAT_CON1
+    pin: '1'
+    name: Net-(BAT_CON1-Pad1)
+    net: Net-(BAT_CON1-Pad1)
+    description: PCB net, function unverified
+    side: back
+    x: 25.054
+    y: 16.799
+  - reference: BAT_CON1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 17.78
+    y: 9.525
+# END generated CAD

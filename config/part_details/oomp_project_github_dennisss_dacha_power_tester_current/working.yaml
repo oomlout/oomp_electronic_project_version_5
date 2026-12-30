@@ -58,3 +58,137 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 059a66ee37f96e2ecdd426dce3cca0e9989578097ea2a5b24ef142a1d4761c47
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 0db176be97a78e90559de83c321d47f20e81af6f082f12f7ceb36524255835ca
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J3
+    value: MEASURE
+    footprint: TerminalBlock_RND:TerminalBlock_RND_205-00012_1x02_P5.00mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: POWER_ALT
+    footprint: TerminalBlock_RND:TerminalBlock_RND_205-00047_1x04_P5.00mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: '~'
+    footprint: Components:XIAO_NRF52840
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: K1
+    value: G5LE-1
+    footprint: Relay_THT:Relay_SPDT_Omron-G5LE-1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: K2
+    value: G5LE-1
+    footprint: Relay_THT:Relay_SPDT_Omron-G5LE-1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: MBR130HW
+    footprint: Diode_SMD:D_SOD-123
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_123
+  - reference: D2
+    value: MBR130HW
+    footprint: Diode_SMD:D_SOD-123
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_123
+  - reference: Q1
+    value: AO3400A
+    footprint: Package_TO_SOT_SMD:SOT-23
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 53.0
+  height: 35.0
+  thickness: 1.6
+  origin:
+  - 108.2
+  - 29.5
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 53.0
+      - 0.0
+    - - 53.0
+      - 35.0
+    - - 0.0
+      - 35.0
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J3
+    pin: '1'
+    name: MEASURE_M
+    net: MEASURE_M
+    description: PCB net, function unverified
+    side: front
+    x: 14.0
+    y: 24.8
+  - reference: J3
+    pin: '2'
+    name: MEASURE_P
+    net: MEASURE_P
+    description: PCB net, function unverified
+    side: front
+    x: 14.0
+    y: 29.8
+  - reference: J4
+    pin: '1'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 48.3
+    y: 25.6
+  - reference: J4
+    pin: '2'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 48.3
+    y: 20.6
+  - reference: J4
+    pin: '3'
+    name: 12V_GND
+    net: 12V_GND
+    description: PCB net, function unverified
+    side: front
+    x: 48.3
+    y: 15.6
+  - reference: J4
+    pin: '4'
+    name: 5V_GND
+    net: 5V_GND
+    description: PCB net, function unverified
+    side: front
+    x: 48.3
+    y: 10.6
+# END generated CAD

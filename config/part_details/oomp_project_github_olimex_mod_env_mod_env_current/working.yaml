@@ -50,3 +50,231 @@ catalogue_expansion:
   linked_cad: true
   batch: 42
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 33feb7ccc740e1876d8f12af10df225c284522d732dbcdba4a3976bbda50269e
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: a64f31128a70686ee5f3e5102efbcfb4de198457697ca85818b0344cdaf67402
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 100nF
+    footprint: OLIMEX_RLC-FP:C_0402_5MIL_DWS
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C2
+    value: 100nF
+    footprint: OLIMEX_RLC-FP:C_0402_5MIL_DWS
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: CON1
+    value: BH10S
+    footprint: OLIMEX_Connectors-FP:UEXTM-SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 4.7K
+    footprint: OLIMEX_RLC-FP:R_0402_5MIL_DWS
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  - reference: R2
+    value: (n.a.)100R
+    footprint: OLIMEX_RLC-FP:R_0402_5MIL_DWS
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: (n.a.)100R
+    footprint: OLIMEX_RLC-FP:R_0402_5MIL_DWS
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 4.7K
+    footprint: OLIMEX_RLC-FP:R_0402_5MIL_DWS
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  - reference: R5
+    value: 4.7K
+    footprint: OLIMEX_RLC-FP:R_0402_5MIL_DWS
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  - reference: U1
+    value: BME280
+    footprint: OLIMEX_IC-FP:BME280
+    side: front
+    status: matched
+    oomp_id: electronic_ic_sensor_humidity_pressure_temperature_lga_8_bosch_sensortec_bme280
+    candidate: null
+  - reference: U2
+    value: CCS811
+    footprint: OLIMEX_IC-FP:CCS811
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R6
+    value: 100R
+    footprint: OLIMEX_RLC-FP:R_0402_5MIL_DWS
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_100_ohm
+    candidate: null
+  - reference: R7
+    value: 100R
+    footprint: OLIMEX_RLC-FP:R_0402_5MIL_DWS
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_100_ohm
+    candidate: null
+  - reference: R8
+    value: (N.A.)100R
+    footprint: OLIMEX_RLC-FP:R_0402_5MIL_DWS
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 21.59
+  height: 19.685
+  thickness: 1.6
+  origin:
+  - 77.47
+  - 57.15
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 21.59
+      - 0.0
+  - - - 0.0
+      - 19.685
+    - - 0.0
+      - 0.0
+  - - - 21.59
+      - 0.0
+    - - 21.59
+      - 19.685
+  - - - 21.59
+      - 19.685
+    - - 0.0
+      - 19.685
+  holes:
+  - reference: CON1
+    role: locating
+    x: 6.985
+    y: 6.096
+    drill_x: 1.2
+    drill_y: 1.2
+    plating: unplated
+  - reference: CON1
+    role: locating
+    x: 14.605
+    y: 6.096
+    drill_x: 1.2
+    drill_y: 1.2
+    plating: unplated
+  - reference: REF**
+    role: locating
+    x: 10.795
+    y: 16.3576
+    drill_x: 4.5
+    drill_y: 3.2
+    plating: unplated
+  pins:
+  - reference: CON1
+    pin: '1'
+    name: VDD
+    net: VDD
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 15.875
+    y: 2.921
+  - reference: CON1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.875
+    y: 9.271
+  - reference: CON1
+    pin: '3'
+    name: Net-(CON1-Pad3)
+    net: Net-(CON1-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 13.335
+    y: 2.921
+  - reference: CON1
+    pin: '4'
+    name: Net-(CON1-Pad4)
+    net: Net-(CON1-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 13.335
+    y: 9.271
+  - reference: CON1
+    pin: '5'
+    name: Net-(CON1-Pad5)
+    net: Net-(CON1-Pad5)
+    description: PCB net, function unverified
+    side: front
+    x: 10.795
+    y: 2.921
+  - reference: CON1
+    pin: '6'
+    name: Net-(CON1-Pad6)
+    net: Net-(CON1-Pad6)
+    description: PCB net, function unverified
+    side: front
+    x: 10.795
+    y: 9.271
+  - reference: CON1
+    pin: '7'
+    name: Net-(CON1-Pad7)
+    net: Net-(CON1-Pad7)
+    description: PCB net, function unverified
+    side: front
+    x: 8.255
+    y: 2.921
+  - reference: CON1
+    pin: '8'
+    name: Net-(CON1-Pad8)
+    net: Net-(CON1-Pad8)
+    description: PCB net, function unverified
+    side: front
+    x: 8.255
+    y: 9.271
+  - reference: CON1
+    pin: '9'
+    name: Net-(CON1-Pad9)
+    net: Net-(CON1-Pad9)
+    description: PCB net, function unverified
+    side: front
+    x: 5.715
+    y: 2.921
+  - reference: CON1
+    pin: '10'
+    name: Net-(CON1-Pad10)
+    net: Net-(CON1-Pad10)
+    description: PCB net, function unverified
+    side: front
+    x: 5.715
+    y: 9.271
+# END generated CAD

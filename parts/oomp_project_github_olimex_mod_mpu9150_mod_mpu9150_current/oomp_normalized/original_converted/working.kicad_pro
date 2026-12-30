@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "filename": "working.kicad_pro",
+    "version": 1
+  },
+  "board": {
+    "design_settings": {
+      "rules": {}
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.19812,
+        "track_width": 0.2794,
+        "via_diameter": 0.9652,
+        "via_drill": 0.599999,
+        "microvia_diameter": 0.508,
+        "microvia_drill": 0.127
+      },
+      {
+        "name": "fatpower",
+        "clearance": 0.19812,
+        "track_width": 0.2794,
+        "via_diameter": 0.9652,
+        "via_drill": 0.599999,
+        "microvia_diameter": 0.508,
+        "microvia_drill": 0.127
+      },
+      {
+        "name": "power",
+        "clearance": 0.19812,
+        "track_width": 0.508,
+        "via_diameter": 0.9652,
+        "via_drill": 0.599999,
+        "microvia_diameter": 0.508,
+        "microvia_drill": 0.127
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "power",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "power",
+        "pattern": "VDD"
+      }
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+format: kicad
+upstream_repository: https://github.com/jkominek/piano-conversion.git
+upstream_commit: 59c0b437d8d34075846fe6bd410fccb402b1dabe
+upstream_ref: 59c0b437d8d34075846fe6bd410fccb402b1dabe
+upstream_design: hardware/sensorboards/2020-offset-3x/2020-offset-3x
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/jkominek/piano-conversion/59c0b437d8d34075846fe6bd410fccb402b1dabe/hardware/sensorboards/2020-offset-3x/2020-offset-3x.kicad_pcb
+  sha256: 5dfb26ffebb06fb26ace2e43a8c588772c03574f2a1dbe337c320be39397dce1
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/jkominek/piano-conversion/59c0b437d8d34075846fe6bd410fccb402b1dabe/hardware/sensorboards/2020-offset-3x/2020-offset-3x.kicad_sch
+  sha256: edbd5712e379861cf7a96ce0fd76a41e9a07b306a519eeb54c8a24f1ed7ca4c9
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/jkominek/piano-conversion/59c0b437d8d34075846fe6bd410fccb402b1dabe/hardware/sensorboards/2020-offset-3x/2020-offset-3x.kicad_pro
+  sha256: f85bec31c61686c227c8fb15b1c4bad03a9f008255c4801bdc85683fb9d600e8
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/jkominek/piano-conversion/59c0b437d8d34075846fe6bd410fccb402b1dabe/hardware/sensorboards/2020-offset-3x/fp-lib-table
+  sha256: 191e61dad5fd8d40f764aed821bdd4dbef4618ef8427f80c254fe6532b4150a0
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/jkominek/piano-conversion/59c0b437d8d34075846fe6bd410fccb402b1dabe/LICENSE
+  sha256: a861632bb30440bb926f6f0fd7b1f93aa4e0a57a4b0f0a5f2bd0f3f1fb8630a6
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/jkominek/piano-conversion/59c0b437d8d34075846fe6bd410fccb402b1dabe/README.md
+  sha256: db4c42d4ce83c96a9eb0a75338250647e006518617d67da72540e4594a837226
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/jkominek/piano-conversion/59c0b437d8d34075846fe6bd410fccb402b1dabe/hardware/README.md
+  sha256: 7ee4b198957b0ce963e738be8840fb8f0eb5dc189a148a127fa71ab3f288f009
+- path: upstream/4-README.md
+  source_url: https://raw.githubusercontent.com/jkominek/piano-conversion/59c0b437d8d34075846fe6bd410fccb402b1dabe/hardware/sensorboards/README.md
+  sha256: dc2ff2537d0b0700961c02af2d89638b98e27f32e2532383f2f897e9a23b23c4
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - hardware/sensorboards/2020-offset-3x/fp-lib-table
+  footprints: 10
+  symbols: 10
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

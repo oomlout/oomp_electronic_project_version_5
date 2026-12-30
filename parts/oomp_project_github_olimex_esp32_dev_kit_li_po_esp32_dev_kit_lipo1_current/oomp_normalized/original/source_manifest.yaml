@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/ESP32-DevKit-LiPo.git
+upstream_commit: 1ebbbb5ceaa84b1d67631d8d542d7f6128c19fc1
+upstream_ref: 1ebbbb5ceaa84b1d67631d8d542d7f6128c19fc1
+upstream_design: HARDWARE/ESP32-DevKit-LiPo-Rev.A1/ESP32-DevKit-Lipo_Rev_A1
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-DevKit-LiPo/1ebbbb5ceaa84b1d67631d8d542d7f6128c19fc1/HARDWARE/ESP32-DevKit-LiPo-Rev.A1/ESP32-DevKit-Lipo_Rev_A1.kicad_pcb
+  sha256: 2d69eca659d3028c7592e1d92bb62f16404f1cea210aba1835300d872ba7bb32
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-DevKit-LiPo/1ebbbb5ceaa84b1d67631d8d542d7f6128c19fc1/HARDWARE/ESP32-DevKit-LiPo-Rev.A1/ESP32-DevKit-Lipo_Rev_A1.sch
+  sha256: dadd66c4fad8bd1abf76952d40a711b8b6c37c0e33d8c504d30916347cfcb0ee
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-DevKit-LiPo/1ebbbb5ceaa84b1d67631d8d542d7f6128c19fc1/HARDWARE/ESP32-DevKit-LiPo-Rev.A1/ESP32-DevKit-Lipo_Rev_A1.pro
+  sha256: 982f2a400476a9413063b7fc45224a9ebe4e186719db3858736a2e940b9af13e
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-DevKit-LiPo/1ebbbb5ceaa84b1d67631d8d542d7f6128c19fc1/HARDWARE/ESP32-DevKit-LiPo-Rev.A1/ESP32-DevKit-Lipo_Rev_A1-cache.lib
+  sha256: 9d3cd4ae0a5eb5300ec83e95a6e1f87554fb2dc1e6445e7c24bbe36db215f233
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-DevKit-LiPo/1ebbbb5ceaa84b1d67631d8d542d7f6128c19fc1/LICENSE
+  sha256: c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-DevKit-LiPo/1ebbbb5ceaa84b1d67631d8d542d7f6128c19fc1/README.md
+  sha256: b25f47d6bde52e68181481d3c84fcec3a0485de18a2bf84aa51034ec8b71f181
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/ESP32-GATEWAY.git
+upstream_commit: d45c9bc8120534b130a4f8bb8fa6cd3dc78e4ea0
+upstream_ref: d45c9bc8120534b130a4f8bb8fa6cd3dc78e4ea0
+upstream_design: HARDWARE/Hardware revision A/ESP32-GATEWAY_Rev_A
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-GATEWAY/d45c9bc8120534b130a4f8bb8fa6cd3dc78e4ea0/HARDWARE/Hardware%20revision%20A/ESP32-GATEWAY_Rev_A.kicad_pcb
+  sha256: 0633dd079631ec666ccf9fc4658dd881e32881455322bcec06c5ac7c2189a03c
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-GATEWAY/d45c9bc8120534b130a4f8bb8fa6cd3dc78e4ea0/HARDWARE/Hardware%20revision%20A/ESP32-GATEWAY_Rev_A.sch
+  sha256: c19c7a3b0020e2926ab98077262370887b5bd76b6bd8e3aa59407df5e39506e2
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-GATEWAY/d45c9bc8120534b130a4f8bb8fa6cd3dc78e4ea0/HARDWARE/Hardware%20revision%20A/ESP32-GATEWAY_Rev_A.pro
+  sha256: 363a462dcdda0fa6e5c586b5bebfe279c337e2acba99d649c3de30971e477aef
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-GATEWAY/d45c9bc8120534b130a4f8bb8fa6cd3dc78e4ea0/HARDWARE/Hardware%20revision%20A/ESP32-GATEWAY_Rev_A-cache.lib
+  sha256: b057e75026fff1aa122032e018a24f417bed26c38cc80e30fb9ccd4853e46287
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-GATEWAY/d45c9bc8120534b130a4f8bb8fa6cd3dc78e4ea0/HARDWARE/README.md
+  sha256: ce82a9d1a972992fd7d6c00a7b1f6d299d3d1561de60cd6a1d8ab27247be49ad
+- path: upstream/2-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-GATEWAY/d45c9bc8120534b130a4f8bb8fa6cd3dc78e4ea0/LICENSE
+  sha256: b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-GATEWAY/d45c9bc8120534b130a4f8bb8fa6cd3dc78e4ea0/README.md
+  sha256: b416c6515c661bc83e623aa52accef9b757e49836555b339ee04765b2aaa8f69
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

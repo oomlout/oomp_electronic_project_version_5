@@ -58,3 +58,54 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 3cf21553eff3b3d2b0e0a97733794f61dc4c8ec957eee7f3522a36ccf5e534d5
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 43a6d23929fc611eec218a19e1dcda4c5b7377c3df1e98582742c36ac0355fe0
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U1
+    value: DRV5056Z1
+    footprint: Package_TO_SOT_SMD:SOT-23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: U2
+    value: '~'
+    footprint: Components:XIAO_NRF52840
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 32.0
+  height: 21.0
+  thickness: 1.6
+  origin:
+  - 93.0
+  - 100.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 32.0
+      - 0.0
+    - - 32.0
+      - 21.0
+    - - 0.0
+      - 21.0
+    - - 0.0
+      - 0.0
+  holes: []
+  pins: []
+# END generated CAD
