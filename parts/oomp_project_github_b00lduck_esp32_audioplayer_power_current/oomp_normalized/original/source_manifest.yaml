@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/b00lduck/esp32-audioplayer.git
+upstream_commit: 86474ca10f2eb89418f9f4a9cc40f315cb1e59d5
+upstream_ref: 86474ca10f2eb89418f9f4a9cc40f315cb1e59d5
+upstream_design: kicad/power/power
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/b00lduck/esp32-audioplayer/86474ca10f2eb89418f9f4a9cc40f315cb1e59d5/kicad/power/power.kicad_pcb
+  sha256: e7503f2c035f3be3f0b239437aceb608f8f772fb7db277bd421b5bede20275a3
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/b00lduck/esp32-audioplayer/86474ca10f2eb89418f9f4a9cc40f315cb1e59d5/kicad/power/power.sch
+  sha256: 2a536e11971bb99ae58c6c65e6aae4d948f27c31bef121c5fac8d8f144c387b3
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/b00lduck/esp32-audioplayer/86474ca10f2eb89418f9f4a9cc40f315cb1e59d5/kicad/power/power.pro
+  sha256: a3bc75b6d4d1a0f63ea20f0c0c1bca200940ba02b22c8552d7739d08660b6c46
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/b00lduck/esp32-audioplayer/86474ca10f2eb89418f9f4a9cc40f315cb1e59d5/kicad/power/power-cache.lib
+  sha256: db433fcdbe6579bc1410efc167686cfab4269b1e60e0e54ec33c3b2ca8834bac
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/b00lduck/esp32-audioplayer/86474ca10f2eb89418f9f4a9cc40f315cb1e59d5/LICENSE
+  sha256: 8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/b00lduck/esp32-audioplayer/86474ca10f2eb89418f9f4a9cc40f315cb1e59d5/README.md
+  sha256: 4ec64e2d51e914c118926cbe8cedcd948d7fdc184741dd932ff3a4b0927d3ffe
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

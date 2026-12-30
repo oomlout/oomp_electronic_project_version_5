@@ -1,0 +1,26 @@
+format: kicad
+upstream_repository: https://github.com/BeeHive-org/BeeHive.git
+upstream_commit: a7bbd36c15c2fb293a4699d9088aaf81921192e2
+upstream_ref: a7bbd36c15c2fb293a4699d9088aaf81921192e2
+upstream_design: hardware/PCBs/training_board_v02/training_board_v02
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/hardware/PCBs/training_board_v02/training_board_v02.kicad_pcb
+  sha256: cc19dac26357cd722362ed9eb34a6bcb0d1116fad26bae35c107110dc3755cb9
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/hardware/PCBs/training_board_v02/training_board_v02.kicad_sch
+  sha256: b9735039f2bb9af6b7d57196f5b67ea8d1a3320bbd2761c0eea96201ffc9140e
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/hardware/PCBs/training_board_v02/training_board_v02.kicad_pro
+  sha256: 8c55346d84e60b0b9b93042a11f45bea87674e346ba17a265754740bfcbf2551
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/LICENSE
+  sha256: e67e0944f2f6be695e370e82782f01fdee46675e771b7a686e7ab88a3af801e0
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/README.md
+  sha256: 7fb6528f631c175e468681a6615a13006f725399eed0d804e1f164eedbea6898
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/hardware/README.md
+  sha256: 590274e34703b55821275cc540248ae668e6cce7f3dcbb91c6b574d7dd7218eb
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

@@ -58,3 +58,440 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 87be31b4ae8f979fea46abc20f61e01b3b6d43c22b4a54692216eb095681af70
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: ed326c4f1d9ac539f5dba1f4c63b09b4b280d1b4bb9091d029d46644807132dc
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C4
+    value: 10uF
+    footprint: Capacitor_SMD:CP_Elec_3x5.3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: NPN
+    footprint: Package_TO_SOT_THT:TO-92
+    side: front
+    status: matched
+    oomp_id: electronic_transistor_sot_23_bipolar_npn
+    candidate: null
+  - reference: J3
+    value: Conn_01x02_Socket
+    footprint: Alexander Footprint Library:Conn_Terminal_5mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: I2C
+    footprint: Alexander Footprint Library:Conn_I2C
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: '~'
+    footprint: Alexander Footprint Library:BME280_BMP280_I2C
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 10K
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_10000_ohm
+    candidate: null
+  - reference: J1
+    value: PWR
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: LED_SMD_5050
+    footprint: Alexander Footprint Library:LED_5050-6
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_led_5050
+  - reference: C3
+    value: 1uF
+    footprint: Capacitor_SMD:CP_Elec_3x5.3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: H1
+    value: Project_Box_Board_65x40
+    footprint: Alexander Footprint Library:Board_65-40
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U4
+    value: L7805
+    footprint: Alexander Footprint Library:LD1117
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 1uF
+    footprint: Capacitor_SMD:CP_Elec_3x5.3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: D
+    footprint: Diode_SMD:D_1210_3225Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x02_Socket
+    footprint: Alexander Footprint Library:Conn_Terminal_5mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: K1
+    value: Relay_DPDT_HK19F_HUI
+    footprint: Alexander Footprint Library:Relay_DPDT_HK19F_HUI
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C6
+    value: 10uF
+    footprint: Capacitor_SMD:CP_Elec_3x5.3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: R_Photo
+    footprint: Package_TO_SOT_THT:TO-46-2_Pin2Center
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: Capacitor_SMD:CP_Elec_3x5.3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW1
+    value: SW_SPDT
+    footprint: Alexander Footprint Library:SW_Slide-03_7.3x2.5x2.5_P2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U5
+    value: ESP32-C3 SuperMini
+    footprint: Alexander Footprint Library:ESP32-C3_SuperMini
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_1206_10000_ohm
+    candidate: null
+  - reference: U2
+    value: AMS1117-3V3
+    footprint: Alexander Footprint Library:AMS1117 SOT-223
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: R
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 65.0
+  height: 40.0
+  thickness: 1.6
+  origin:
+  - 110.6
+  - 59.3
+  outline:
+  - - - 0.0
+      - 37.0
+    - - 0.0
+      - 3.0
+  - - - 3.0
+      - 0.0
+    - - 62.0
+      - 0.0
+  - - - 62.0
+      - 40.0
+    - - 3.0
+      - 40.0
+  - - - 65.0
+      - 3.0
+    - - 65.0
+      - 37.0
+  - - - 0.0
+      - 3.0
+    - - 0.0102
+      - 2.7523
+    - - 0.0409
+      - 2.5062
+    - - 0.0918
+      - 2.2635
+    - - 0.1625
+      - 2.0259
+    - - 0.2527
+      - 1.7949
+    - - 0.3616
+      - 1.5722
+    - - 0.4885
+      - 1.3592
+    - - 0.6326
+      - 1.1574
+    - - 0.7928
+      - 0.9682
+    - - 0.9682
+      - 0.7928
+    - - 1.1574
+      - 0.6326
+    - - 1.3592
+      - 0.4885
+    - - 1.5722
+      - 0.3616
+    - - 1.7949
+      - 0.2527
+    - - 2.0259
+      - 0.1625
+    - - 2.2635
+      - 0.0918
+    - - 2.5062
+      - 0.0409
+    - - 2.7523
+      - 0.0102
+    - - 3.0
+      - 0.0
+  - - - 3.0
+      - 40.0
+    - - 2.7523
+      - 39.9898
+    - - 2.5062
+      - 39.9591
+    - - 2.2635
+      - 39.9082
+    - - 2.0259
+      - 39.8375
+    - - 1.7949
+      - 39.7473
+    - - 1.5722
+      - 39.6384
+    - - 1.3592
+      - 39.5115
+    - - 1.1574
+      - 39.3674
+    - - 0.9682
+      - 39.2072
+    - - 0.7928
+      - 39.0318
+    - - 0.6326
+      - 38.8426
+    - - 0.4885
+      - 38.6408
+    - - 0.3616
+      - 38.4278
+    - - 0.2527
+      - 38.2051
+    - - 0.1625
+      - 37.9741
+    - - 0.0918
+      - 37.7365
+    - - 0.0409
+      - 37.4938
+    - - 0.0102
+      - 37.2477
+    - - 0.0
+      - 37.0
+  - - - 62.0
+      - 0.0
+    - - 62.2477
+      - 0.0102
+    - - 62.4938
+      - 0.0409
+    - - 62.7365
+      - 0.0918
+    - - 62.9741
+      - 0.1625
+    - - 63.2051
+      - 0.2527
+    - - 63.4278
+      - 0.3616
+    - - 63.6408
+      - 0.4885
+    - - 63.8426
+      - 0.6326
+    - - 64.0318
+      - 0.7928
+    - - 64.2072
+      - 0.9682
+    - - 64.3674
+      - 1.1574
+    - - 64.5115
+      - 1.3592
+    - - 64.6384
+      - 1.5722
+    - - 64.7473
+      - 1.7949
+    - - 64.8375
+      - 2.0259
+    - - 64.9082
+      - 2.2635
+    - - 64.9591
+      - 2.5062
+    - - 64.9898
+      - 2.7523
+    - - 65.0
+      - 3.0
+  - - - 65.0
+      - 37.0
+    - - 64.9898
+      - 37.2477
+    - - 64.9591
+      - 37.4938
+    - - 64.9082
+      - 37.7365
+    - - 64.8375
+      - 37.9741
+    - - 64.7473
+      - 38.2051
+    - - 64.6384
+      - 38.4278
+    - - 64.5115
+      - 38.6408
+    - - 64.3674
+      - 38.8426
+    - - 64.2072
+      - 39.0318
+    - - 64.0318
+      - 39.2072
+    - - 63.8426
+      - 39.3674
+    - - 63.6408
+      - 39.5115
+    - - 63.4278
+      - 39.6384
+    - - 63.2051
+      - 39.7473
+    - - 62.9741
+      - 39.8375
+    - - 62.7365
+      - 39.9082
+    - - 62.4938
+      - 39.9591
+    - - 62.2477
+      - 39.9898
+    - - 62.0
+      - 40.0
+  holes: []
+  pins:
+  - reference: J3
+    pin: '1'
+    name: /NC
+    net: /NC
+    description: PCB net, function unverified
+    side: front
+    x: 10.5
+    y: 35.9
+  - reference: J3
+    pin: '2'
+    name: /COM
+    net: /COM
+    description: PCB net, function unverified
+    side: front
+    x: 15.58
+    y: 35.9
+  - reference: J4
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 57.19
+    y: 2.7
+  - reference: J4
+    pin: SCL
+    name: /SCL
+    net: /SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 49.57
+    y: 2.7
+  - reference: J4
+    pin: SDA
+    name: /SDA
+    net: /SDA
+    description: I2C data (inferred)
+    side: front
+    x: 52.11
+    y: 2.7
+  - reference: J4
+    pin: Vcc
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 54.65
+    y: 2.7
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.175
+    y: 30.45
+  - reference: J1
+    pin: '2'
+    name: Net-(J1-Pin_2)
+    net: Net-(J1-Pin_2)
+    description: PCB net, function unverified
+    side: front
+    x: 3.175
+    y: 27.91
+  - reference: J2
+    pin: '1'
+    name: /COM
+    net: /COM
+    description: PCB net, function unverified
+    side: front
+    x: 21.1
+    y: 35.9
+  - reference: J2
+    pin: '2'
+    name: /NO
+    net: /NO
+    description: PCB net, function unverified
+    side: front
+    x: 26.18
+    y: 35.9
+# END generated CAD

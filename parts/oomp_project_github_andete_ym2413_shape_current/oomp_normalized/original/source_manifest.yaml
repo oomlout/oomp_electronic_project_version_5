@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/andete/ym2413.git
+upstream_commit: 4893d1c09faa0450b5d3355f19b7682d72822501
+upstream_ref: 4893d1c09faa0450b5d3355f19b7682d72822501
+upstream_design: tool/kicad/shape/shape
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/andete/ym2413/4893d1c09faa0450b5d3355f19b7682d72822501/tool/kicad/shape/shape.kicad_pcb
+  sha256: 9c8166ed58d367e4d1d6e7775a8c14246346b3e0c9814ede9a5bdc378b728eb3
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/andete/ym2413/4893d1c09faa0450b5d3355f19b7682d72822501/tool/kicad/shape/shape.sch
+  sha256: 495c44e4f688053468b037a40036dfa0d4a4cb049b7422a9f14c05f531193f54
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/andete/ym2413/4893d1c09faa0450b5d3355f19b7682d72822501/tool/kicad/shape/shape.pro
+  sha256: 31fb16723bdb3dcc6cbd4efe7213d397a3c8ea423e3f6697c0d9afb0f183b505
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/andete/ym2413/4893d1c09faa0450b5d3355f19b7682d72822501/tool/kicad/shape/shape-cache.lib
+  sha256: af92e437e400db7b92570612e3fe10a9904cd0291ba2164eb4f8fe499b06c90f
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/andete/ym2413/4893d1c09faa0450b5d3355f19b7682d72822501/README.md
+  sha256: ea51ea28dfb73bd0770e52a536fb0909da3125a354a5d5e26eb4847cc60323a4
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/andete/ym2413/4893d1c09faa0450b5d3355f19b7682d72822501/tool/README.md
+  sha256: 6e73fe84c0a0ec74be1c9d0e65a0568b82a1b03cc911aad05f581e8e94844836
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

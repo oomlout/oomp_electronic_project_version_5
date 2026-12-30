@@ -62,3 +62,187 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: f0d652dcf723282e0cb0648198da9d3f03079c14ddf4d69fbd2931449ad7140e
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: c06ab04cd6a3427db233311f9c080d0b05d180e6a6fa22542139744102a5d755
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C4
+    value: 1u (optional, filter)
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C3
+    value: 100n
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: J5
+    value: Conn_01x01
+    footprint: pad:edge_pin
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: MPRLS0025PA00001AB
+    footprint: MPRLS:Honeywell-MPRLS0025PA00001AB-0
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 1u
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: R1
+    value: DNP / 10k
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 100n
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: J4
+    value: Conn_01x01
+    footprint: pad:edge_pin
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: DNP / 10k
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_01x01
+    footprint: pad:edge_pin
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x01
+    footprint: pad:edge_pin
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: Conn_01x01
+    footprint: pad:edge_pin
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 15.0
+  height: 14.7
+  thickness: 1.6
+  origin:
+  - 130.0
+  - 115.3
+  outline:
+  - - - 0.0
+      - 14.7
+    - - 15.0
+      - 14.7
+  - - - 12.3
+      - 0.4
+    - - 12.3
+      - 4.7
+  - - - 3.1
+      - 0.0
+    - - 2.7
+      - 0.4
+  - - - 15.0
+      - 14.7
+    - - 15.0
+      - 4.7
+  - - - 12.3
+      - 4.7
+    - - 15.0
+      - 4.7
+  - - - 0.0
+      - 14.7
+    - - 0.0
+      - 4.7
+  - - - 0.0
+      - 4.7
+    - - 2.7
+      - 4.7
+  - - - 11.9
+      - 0.0
+    - - 12.3
+      - 0.4
+  - - - 3.1
+      - 0.0
+    - - 11.9
+      - 0.0
+  - - - 2.7
+      - 4.7
+    - - 2.7
+      - 0.4
+  holes: []
+  pins:
+  - reference: J5
+    pin: '1'
+    name: /SCL
+    net: /SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 11.5
+    y: 2.4
+  - reference: J4
+    pin: '1'
+    name: /SDA
+    net: /SDA
+    description: I2C data (inferred)
+    side: front
+    x: 9.5
+    y: 2.4
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.5
+    y: 2.4
+  - reference: J2
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.5
+    y: 2.4
+  - reference: J3
+    pin: '1'
+    name: Net-(J3-Pin_1)
+    net: Net-(J3-Pin_1)
+    description: PCB net, function unverified
+    side: front
+    x: 7.5
+    y: 2.4
+# END generated CAD

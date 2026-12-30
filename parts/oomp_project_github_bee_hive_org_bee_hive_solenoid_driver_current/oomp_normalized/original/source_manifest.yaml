@@ -1,0 +1,29 @@
+format: kicad
+upstream_repository: https://github.com/BeeHive-org/BeeHive.git
+upstream_commit: a7bbd36c15c2fb293a4699d9088aaf81921192e2
+upstream_ref: a7bbd36c15c2fb293a4699d9088aaf81921192e2
+upstream_design: hardware/PCBs/solenoid_driver/solenoid_driver
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/hardware/PCBs/solenoid_driver/solenoid_driver.kicad_pcb
+  sha256: 974893bfb394e83b2f609408eecd9c54a5e6db1759524e961ac47f7356d0d0cc
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/hardware/PCBs/solenoid_driver/solenoid_driver.kicad_sch
+  sha256: 4274991a0ebe1ff60346a3cd03a5d6e25259f9c7b63d308ab7a0dd544aa3dcf5
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/hardware/PCBs/solenoid_driver/solenoid_driver.kicad_pro
+  sha256: 8e44fad81d2ab132aff173e2e2d0d7fefd5897d7fcb0e03019bcbb3d550341b5
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/hardware/PCBs/solenoid_driver/sym-lib-table
+  sha256: 5affb6e3aec0bc18c6ff280ebc9f72318f1a3ef103ee79d88ebac9adee21b0b7
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/LICENSE
+  sha256: e67e0944f2f6be695e370e82782f01fdee46675e771b7a686e7ab88a3af801e0
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/README.md
+  sha256: 7fb6528f631c175e468681a6615a13006f725399eed0d804e1f164eedbea6898
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/hardware/README.md
+  sha256: 590274e34703b55821275cc540248ae668e6cce7f3dcbb91c6b574d7dd7218eb
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

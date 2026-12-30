@@ -57,3 +57,732 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 60e2b385ac35d80dece0f511551342092ac4967bf56ab92feb927bcf96a3f41e
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: fe22e0c97299d6bfc909ae52204c0a5289e0298d88675abbc7d3e382f08cd8a0
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J2
+    value: I2C
+    footprint: Alexander Footprints Library:Conn_I2C_3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: BRD_25x1
+    value: '~'
+    footprint: Alexander Footprints Library:BreadBoard_25x12
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: LM78M05
+    footprint: Package_TO_SOT_THT:TO-220-3_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: I2C
+    footprint: Alexander Footprints Library:Conn_I2C_3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: e-Paper
+    footprint: Alexander Footprints Library:Conn_ePaper
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J6
+    value: UART
+    footprint: Alexander Footprints Library:Conn_UART
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: H2
+    value: MountingHole
+    footprint: MountingHole:MountingHole_3mm_Pad_TopBottom
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 10uF
+    footprint: Capacitor_THT:CP_Radial_D4.0mm_P2.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 10uF
+    footprint: Capacitor_THT:CP_Radial_D4.0mm_P2.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J5
+    value: '~'
+    footprint: Alexander Footprints Library:ESP32-WROOM-32D-Interface_2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: PWR
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: H1
+    value: MountingHole
+    footprint: MountingHole:MountingHole_3mm_Pad_TopBottom
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: Capacitor_THT:CP_Radial_D4.0mm_P2.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U4
+    value: LD1117_TO220
+    footprint: Alexander Footprints Library:LD1117
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J7
+    value: '~'
+    footprint: Alexander Footprints Library:ESP32_PADS_VN-VP
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: ESP32-WROOM-32D
+    footprint: Alexander Footprints Library:ESP32-WROOM-Adapter-Socket
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: H3
+    value: MountingHole
+    footprint: MountingHole:MountingHole_3mm_Pad_TopBottom
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: H4
+    value: MountingHole
+    footprint: MountingHole:MountingHole_3mm_Pad_TopBottom
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  off_board_holes:
+  - reference: H2
+    role: mounting
+    x: -16.154
+    y: 1.558
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: plated
+  - reference: H1
+    role: mounting
+    x: -16.154
+    y: -5.992
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: plated
+  - reference: H3
+    role: mounting
+    x: -16.154
+    y: 9.108
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: plated
+  - reference: H4
+    role: mounting
+    x: -16.154
+    y: 16.658
+    drill_x: 3.0
+    drill_y: 3.0
+    plating: plated
+  status: ready
+  width: 97.536
+  height: 97.536
+  thickness: 1.6
+  origin:
+  - 131.064
+  - 43.942
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 97.536
+      - 0.0
+    - - 97.536
+      - 97.536
+    - - 0.0
+      - 97.536
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J2
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 59.436
+    y: 80.518
+  - reference: J2
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 61.976
+    y: 80.518
+  - reference: J2
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 64.516
+    y: 80.518
+  - reference: J2
+    pin: SCL
+    name: Net-(J5-IO22)
+    net: Net-(J5-IO22)
+    description: PCB net, function unverified
+    side: front
+    x: 59.436
+    y: 88.138
+  - reference: J2
+    pin: SCL
+    name: Net-(J5-IO22)
+    net: Net-(J5-IO22)
+    description: PCB net, function unverified
+    side: front
+    x: 61.976
+    y: 88.138
+  - reference: J2
+    pin: SCL
+    name: Net-(J5-IO22)
+    net: Net-(J5-IO22)
+    description: PCB net, function unverified
+    side: front
+    x: 64.516
+    y: 88.138
+  - reference: J2
+    pin: SDA
+    name: Net-(J5-IO21)
+    net: Net-(J5-IO21)
+    description: PCB net, function unverified
+    side: front
+    x: 59.436
+    y: 85.598
+  - reference: J2
+    pin: SDA
+    name: Net-(J5-IO21)
+    net: Net-(J5-IO21)
+    description: PCB net, function unverified
+    side: front
+    x: 61.976
+    y: 85.598
+  - reference: J2
+    pin: SDA
+    name: Net-(J5-IO21)
+    net: Net-(J5-IO21)
+    description: PCB net, function unverified
+    side: front
+    x: 64.516
+    y: 85.598
+  - reference: J2
+    pin: Vcc
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 59.436
+    y: 83.058
+  - reference: J2
+    pin: Vcc
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 61.976
+    y: 83.058
+  - reference: J2
+    pin: Vcc
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 64.516
+    y: 83.058
+  - reference: J3
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 49.276
+    y: 80.518
+  - reference: J3
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 51.816
+    y: 80.518
+  - reference: J3
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 54.356
+    y: 80.518
+  - reference: J3
+    pin: SCL
+    name: Net-(J5-IO22)
+    net: Net-(J5-IO22)
+    description: PCB net, function unverified
+    side: front
+    x: 49.276
+    y: 88.138
+  - reference: J3
+    pin: SCL
+    name: Net-(J5-IO22)
+    net: Net-(J5-IO22)
+    description: PCB net, function unverified
+    side: front
+    x: 51.816
+    y: 88.138
+  - reference: J3
+    pin: SCL
+    name: Net-(J5-IO22)
+    net: Net-(J5-IO22)
+    description: PCB net, function unverified
+    side: front
+    x: 54.356
+    y: 88.138
+  - reference: J3
+    pin: SDA
+    name: Net-(J5-IO21)
+    net: Net-(J5-IO21)
+    description: PCB net, function unverified
+    side: front
+    x: 49.276
+    y: 85.598
+  - reference: J3
+    pin: SDA
+    name: Net-(J5-IO21)
+    net: Net-(J5-IO21)
+    description: PCB net, function unverified
+    side: front
+    x: 51.816
+    y: 85.598
+  - reference: J3
+    pin: SDA
+    name: Net-(J5-IO21)
+    net: Net-(J5-IO21)
+    description: PCB net, function unverified
+    side: front
+    x: 54.356
+    y: 85.598
+  - reference: J3
+    pin: Vcc
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 49.276
+    y: 83.058
+  - reference: J3
+    pin: Vcc
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 51.816
+    y: 83.058
+  - reference: J3
+    pin: Vcc
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 54.356
+    y: 83.058
+  - reference: J4
+    pin: BUSY
+    name: Net-(J5-IO4)
+    net: Net-(J5-IO4)
+    description: PCB net, function unverified
+    side: front
+    x: 92.456
+    y: 65.278
+  - reference: J4
+    pin: CLK
+    name: Net-(J5-IO18)
+    net: Net-(J5-IO18)
+    description: PCB net, function unverified
+    side: front
+    x: 92.456
+    y: 55.118
+  - reference: J4
+    pin: CS
+    name: Net-(J5-IO5)
+    net: Net-(J5-IO5)
+    description: PCB net, function unverified
+    side: front
+    x: 92.456
+    y: 57.658
+  - reference: J4
+    pin: DC
+    name: Net-(J5-IO17)
+    net: Net-(J5-IO17)
+    description: PCB net, function unverified
+    side: front
+    x: 92.456
+    y: 60.198
+  - reference: J4
+    pin: DIN
+    name: Net-(J5-IO23)
+    net: Net-(J5-IO23)
+    description: PCB net, function unverified
+    side: front
+    x: 92.456
+    y: 52.578
+  - reference: J4
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 92.456
+    y: 50.038
+  - reference: J4
+    pin: RST
+    name: Net-(J5-IO16)
+    net: Net-(J5-IO16)
+    description: PCB net, function unverified
+    side: front
+    x: 92.456
+    y: 62.738
+  - reference: J4
+    pin: Vcc
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 92.456
+    y: 47.498
+  - reference: J6
+    pin: 3V3
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 89.916
+    y: 11.938
+  - reference: J6
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 89.916
+    y: 9.398
+  - reference: J6
+    pin: RXD
+    name: Net-(U1-RXD0{slash}IO3)
+    net: Net-(U1-RXD0{slash}IO3)
+    description: PCB net, function unverified
+    side: front
+    x: 89.916
+    y: 17.018
+  - reference: J6
+    pin: TXD
+    name: Net-(U1-TXD0{slash}IO1)
+    net: Net-(U1-TXD0{slash}IO1)
+    description: PCB net, function unverified
+    side: front
+    x: 89.916
+    y: 14.478
+  - reference: J5
+    pin: '6'
+    name: Net-(J5-IO34)
+    net: Net-(J5-IO34)
+    description: PCB net, function unverified
+    side: front
+    x: 64.516
+    y: 57.658
+  - reference: J5
+    pin: '7'
+    name: Net-(J5-IO35)
+    net: Net-(J5-IO35)
+    description: PCB net, function unverified
+    side: front
+    x: 51.816
+    y: 62.738
+  - reference: J5
+    pin: '8'
+    name: Net-(J5-IO32)
+    net: Net-(J5-IO32)
+    description: PCB net, function unverified
+    side: front
+    x: 61.976
+    y: 57.658
+  - reference: J5
+    pin: '9'
+    name: Net-(J5-IO33)
+    net: Net-(J5-IO33)
+    description: PCB net, function unverified
+    side: front
+    x: 54.356
+    y: 57.658
+  - reference: J5
+    pin: '10'
+    name: Net-(J5-IO25)
+    net: Net-(J5-IO25)
+    description: PCB net, function unverified
+    side: front
+    x: 59.436
+    y: 62.738
+  - reference: J5
+    pin: '11'
+    name: Net-(J5-IO26)
+    net: Net-(J5-IO26)
+    description: PCB net, function unverified
+    side: front
+    x: 51.816
+    y: 57.658
+  - reference: J5
+    pin: '12'
+    name: Net-(J5-IO27)
+    net: Net-(J5-IO27)
+    description: PCB net, function unverified
+    side: front
+    x: 59.436
+    y: 57.658
+  - reference: J5
+    pin: '13'
+    name: Net-(J5-IO14)
+    net: Net-(J5-IO14)
+    description: PCB net, function unverified
+    side: front
+    x: 54.356
+    y: 62.738
+  - reference: J5
+    pin: '14'
+    name: Net-(J5-IO12)
+    net: Net-(J5-IO12)
+    description: PCB net, function unverified
+    side: front
+    x: 56.896
+    y: 57.658
+  - reference: J5
+    pin: '16'
+    name: Net-(J5-IO13)
+    net: Net-(J5-IO13)
+    description: PCB net, function unverified
+    side: front
+    x: 56.896
+    y: 62.738
+  - reference: J5
+    pin: '17'
+    name: Net-(J5-SD2)
+    net: Net-(J5-SD2)
+    description: PCB net, function unverified
+    side: front
+    x: 64.516
+    y: 67.818
+  - reference: J5
+    pin: '18'
+    name: Net-(J5-SD3)
+    net: Net-(J5-SD3)
+    description: PCB net, function unverified
+    side: front
+    x: 69.596
+    y: 67.818
+  - reference: J5
+    pin: '19'
+    name: Net-(J5-CMD)
+    net: Net-(J5-CMD)
+    description: PCB net, function unverified
+    side: front
+    x: 74.676
+    y: 67.818
+  - reference: J5
+    pin: '20'
+    name: Net-(J5-CLK)
+    net: Net-(J5-CLK)
+    description: PCB net, function unverified
+    side: front
+    x: 79.756
+    y: 67.818
+  - reference: J5
+    pin: '21'
+    name: Net-(J5-SD0)
+    net: Net-(J5-SD0)
+    description: PCB net, function unverified
+    side: front
+    x: 54.356
+    y: 67.818
+  - reference: J5
+    pin: '22'
+    name: Net-(J5-SD1)
+    net: Net-(J5-SD1)
+    description: PCB net, function unverified
+    side: front
+    x: 59.436
+    y: 67.818
+  - reference: J5
+    pin: '23'
+    name: Net-(J5-IO15)
+    net: Net-(J5-IO15)
+    description: PCB net, function unverified
+    side: front
+    x: 61.976
+    y: 62.738
+  - reference: J5
+    pin: '24'
+    name: Net-(J5-IO2)
+    net: Net-(J5-IO2)
+    description: PCB net, function unverified
+    side: front
+    x: 82.296
+    y: 62.738
+  - reference: J5
+    pin: '25'
+    name: Net-(J5-IO0)
+    net: Net-(J5-IO0)
+    description: PCB net, function unverified
+    side: front
+    x: 79.756
+    y: 57.658
+  - reference: J5
+    pin: '26'
+    name: Net-(J5-IO4)
+    net: Net-(J5-IO4)
+    description: PCB net, function unverified
+    side: front
+    x: 72.136
+    y: 57.658
+  - reference: J5
+    pin: '27'
+    name: Net-(J5-IO16)
+    net: Net-(J5-IO16)
+    description: PCB net, function unverified
+    side: front
+    x: 77.216
+    y: 57.658
+  - reference: J5
+    pin: '28'
+    name: Net-(J5-IO17)
+    net: Net-(J5-IO17)
+    description: PCB net, function unverified
+    side: front
+    x: 69.596
+    y: 57.658
+  - reference: J5
+    pin: '29'
+    name: Net-(J5-IO5)
+    net: Net-(J5-IO5)
+    description: PCB net, function unverified
+    side: front
+    x: 74.676
+    y: 57.658
+  - reference: J5
+    pin: '30'
+    name: Net-(J5-IO18)
+    net: Net-(J5-IO18)
+    description: PCB net, function unverified
+    side: front
+    x: 67.056
+    y: 57.658
+  - reference: J5
+    pin: '31'
+    name: Net-(J5-IO19)
+    net: Net-(J5-IO19)
+    description: PCB net, function unverified
+    side: front
+    x: 82.296
+    y: 57.658
+  - reference: J5
+    pin: '33'
+    name: Net-(J5-IO21)
+    net: Net-(J5-IO21)
+    description: PCB net, function unverified
+    side: front
+    x: 84.836
+    y: 57.658
+  - reference: J5
+    pin: '36'
+    name: Net-(J5-IO22)
+    net: Net-(J5-IO22)
+    description: PCB net, function unverified
+    side: front
+    x: 64.516
+    y: 62.738
+  - reference: J5
+    pin: '37'
+    name: Net-(J5-IO23)
+    net: Net-(J5-IO23)
+    description: PCB net, function unverified
+    side: front
+    x: 84.836
+    y: 62.738
+  - reference: J1
+    pin: '1'
+    name: Net-(J1-Pin_1)
+    net: Net-(J1-Pin_1)
+    description: PCB net, function unverified
+    side: front
+    x: 3.556
+    y: 6.858
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.556
+    y: 4.318
+  - reference: J7
+    pin: '4'
+    name: Net-(J7-SENSOR_VP)
+    net: Net-(J7-SENSOR_VP)
+    description: PCB net, function unverified
+    side: front
+    x: 46.736
+    y: 11.938
+  - reference: J7
+    pin: '5'
+    name: Net-(J7-SENSOR_VN)
+    net: Net-(J7-SENSOR_VN)
+    description: PCB net, function unverified
+    side: front
+    x: 46.736
+    y: 14.478
+# END generated CAD

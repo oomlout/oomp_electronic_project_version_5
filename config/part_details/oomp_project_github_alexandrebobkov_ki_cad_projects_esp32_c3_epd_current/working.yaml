@@ -57,3 +57,111 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: f8628eacf8ad461bee87f71f4ba5d61621a0d45f68c5883b5ee491fd931a8b8d
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 75ffd13dd1d6215b4e87feefb50692238ad7c343a73fe2d99f95fcfb8d9490e0
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: e-Paper
+    footprint: Alexander Footprints Library:Conn_ePaper
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: ESP32-C3 SuperMini
+    footprint: Alexander Footprints Library:ESP32-C3_SuperMini
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 40.34
+  height: 26.03
+  thickness: 1.6
+  origin:
+  - 139.87
+  - 84.62
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 40.34
+      - 0.0
+    - - 40.34
+      - 26.03
+    - - 0.0
+      - 26.03
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: BUSY
+    name: /BUSY
+    net: /BUSY
+    description: PCB net, function unverified
+    side: front
+    x: 35.39
+    y: 20.79
+  - reference: J1
+    pin: CLK
+    name: /CLK
+    net: /CLK
+    description: PCB net, function unverified
+    side: front
+    x: 35.39
+    y: 10.63
+  - reference: J1
+    pin: CS
+    name: /RESET
+    net: /RESET
+    description: Reset (inferred)
+    side: front
+    x: 35.39
+    y: 13.17
+  - reference: J1
+    pin: DC
+    name: /CS
+    net: /CS
+    description: Chip select (inferred)
+    side: front
+    x: 35.39
+    y: 15.71
+  - reference: J1
+    pin: DIN
+    name: /DN
+    net: /DN
+    description: PCB net, function unverified
+    side: front
+    x: 35.39
+    y: 8.09
+  - reference: J1
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 35.39
+    y: 5.55
+  - reference: J1
+    pin: RST
+    name: /DC
+    net: /DC
+    description: PCB net, function unverified
+    side: front
+    x: 35.39
+    y: 18.25
+  - reference: J1
+    pin: Vcc
+    name: /3V3
+    net: /3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 35.39
+    y: 3.01
+# END generated CAD

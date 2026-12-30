@@ -61,3 +61,516 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: c1fbd15b7211209bbf71d0cebc49968e6425cdb23cec7d3d31ca433e1e1af161
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: e50e5ea7a511fa9093f9735506bc77ff70ea232819e17784da86a108f4b8ddfa
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U3
+    value: ublox_SAM-M8Q
+    footprint: RF_GPS:ublox_SAM-M8Q_HandSolder_plane
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x09_Male
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x15_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_01x06_Male
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: AE1
+    value: Antenna_Chip
+    footprint: RF_Antenna:Texas_SWRA416_868MHz_915MHz
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: LED
+    footprint: Diode_SMD:D_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: BOOT1
+    value: BOOT
+    footprint: Button_Switch_SMD:SW_SPST_TL3342
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RESET1
+    value: RESET
+    footprint: Button_Switch_SMD:SW_SPST_TL3342
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 100 nF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C5
+    value: 100 nF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C10
+    value: 1 uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: R3
+    value: 12K
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_12000_ohm
+    candidate: null
+  - reference: R7
+    value: 12K
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_12000_ohm
+    candidate: null
+  - reference: U2
+    value: RFM95W-868S2
+    footprint: RF_Module:HOPERF_RFM9XW_SMD
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 10 pF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_pico_farad
+    candidate: null
+  - reference: C9
+    value: 100 nF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C2
+    value: 10 pF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_pico_farad
+    candidate: null
+  - reference: C7
+    value: 100 nF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C8
+    value: 1 uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: Y1
+    value: 32KHz
+    footprint: Crystal:Crystal_SMD_3215-2Pin_3.2x1.5mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_crystal_3215_surface_mount_2_pin_32_khz_20_pf
+  - reference: FB1
+    value: Ferrite_Bead_Small
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: STM32L412KB
+    footprint: Package_QFP:LQFP-32_7x7mm_P0.8mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RB4
+    value: PU
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RB5
+    value: PU
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RA15
+    value: PU
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RB3
+    value: PU
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C6
+    value: 100 nF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: RA8
+    value: PU
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RA0
+    value: PU
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U4
+    value: LIS3DH
+    footprint: Package_LGA:LGA-16_3x3mm_P0.5mm_LayoutBorder3x5y
+    side: back
+    status: matched
+    oomp_id: electronic_sensor_accelerometer_lga_16_st_lis3dhtr
+    candidate: null
+  - reference: BT1
+    value: Battery_Cell
+    footprint: Battery:BatteryHolder_HALJIA_2xAA
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C12
+    value: 100 nF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C3
+    value: 100 nF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C11
+    value: 10 uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: RA9
+    value: PU
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RA1
+    value: PU
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: AO3401A
+    footprint: Package_TO_SOT_SMD:SOT-23
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 56.4896
+  height: 66.7893
+  thickness: 1.6
+  origin:
+  - 32.1615
+  - 25.3797
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.1168
+      - 66.7893
+  - - - 0.1168
+      - 66.7893
+    - - 56.4464
+      - 66.741
+  - - - 56.4286
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 56.4464
+      - 66.741
+    - - 56.4896
+      - 14.6304
+  - - - 56.4896
+      - 0.5613
+    - - 56.4286
+      - 0.0
+  - - - 56.4896
+      - 14.6304
+    - - 56.4896
+      - 0.5613
+  holes:
+  - reference: H1
+    role: mounting
+    x: 2.8245
+    y: 64.1096
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: H2
+    role: mounting
+    x: 54.0207
+    y: 19.1211
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: H3
+    role: mounting
+    x: 53.7921
+    y: 64.1147
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: H4
+    role: mounting
+    x: 2.5298
+    y: 2.6213
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: H5
+    role: mounting
+    x: 30.0076
+    y: 2.601
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: BT1
+    role: locating
+    x: 7.2083
+    y: 29.2254
+    drill_x: 3.3
+    drill_y: 3.3
+    plating: unplated
+  - reference: BT1
+    role: locating
+    x: 25.2083
+    y: 29.2254
+    drill_x: 3.3
+    drill_y: 3.3
+    plating: unplated
+  pins:
+  - reference: J2
+    pin: '1'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 53.6651
+    y: 59.5884
+  - reference: J2
+    pin: '2'
+    name: SDC
+    net: SDC
+    description: PCB net, function unverified
+    side: front
+    x: 53.6651
+    y: 57.0484
+  - reference: J2
+    pin: '3'
+    name: B5
+    net: B5
+    description: PCB net, function unverified
+    side: front
+    x: 53.6651
+    y: 54.5084
+  - reference: J2
+    pin: '4'
+    name: B4
+    net: B4
+    description: PCB net, function unverified
+    side: front
+    x: 53.6651
+    y: 51.9684
+  - reference: J2
+    pin: '5'
+    name: B3
+    net: B3
+    description: PCB net, function unverified
+    side: front
+    x: 53.6651
+    y: 49.4284
+  - reference: J2
+    pin: '6'
+    name: A15
+    net: A15
+    description: PCB net, function unverified
+    side: front
+    x: 53.6651
+    y: 46.8884
+  - reference: J2
+    pin: '7'
+    name: A9
+    net: A9
+    description: PCB net, function unverified
+    side: front
+    x: 53.6651
+    y: 44.3484
+  - reference: J2
+    pin: '8'
+    name: A8
+    net: A8
+    description: PCB net, function unverified
+    side: front
+    x: 53.6651
+    y: 41.8084
+  - reference: J2
+    pin: '9'
+    name: A1
+    net: A1
+    description: PCB net, function unverified
+    side: front
+    x: 53.6651
+    y: 39.2684
+  - reference: J2
+    pin: '10'
+    name: A0
+    net: A0
+    description: PCB net, function unverified
+    side: front
+    x: 53.6651
+    y: 36.7284
+  - reference: J2
+    pin: '11'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 53.6651
+    y: 34.1884
+  - reference: J2
+    pin: '12'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 53.6651
+    y: 31.6484
+  - reference: J2
+    pin: '13'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 53.6651
+    y: 29.1084
+  - reference: J2
+    pin: '14'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 53.6651
+    y: 26.5684
+  - reference: J2
+    pin: '15'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 53.6651
+    y: 24.0284
+  - reference: J1
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 34.3306
+    y: 1.9964
+  - reference: J1
+    pin: '2'
+    name: RX
+    net: RX
+    description: Serial receive (inferred)
+    side: front
+    x: 34.3306
+    y: 4.5364
+  - reference: J1
+    pin: '3'
+    name: TX
+    net: TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 34.3306
+    y: 7.0764
+  - reference: J1
+    pin: '4'
+    name: SWCLK
+    net: SWCLK
+    description: PCB net, function unverified
+    side: front
+    x: 34.3306
+    y: 9.6164
+  - reference: J1
+    pin: '5'
+    name: SWDIO
+    net: SWDIO
+    description: PCB net, function unverified
+    side: front
+    x: 34.3306
+    y: 12.1564
+  - reference: J1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 34.3306
+    y: 14.6964
+# END generated CAD

@@ -1,0 +1,40 @@
+format: kicad
+upstream_repository: https://github.com/BeeHive-org/BeeHive.git
+upstream_commit: a7bbd36c15c2fb293a4699d9088aaf81921192e2
+upstream_ref: a7bbd36c15c2fb293a4699d9088aaf81921192e2
+upstream_design: hardware/PCBs/central_hub_v2_MIKROBUS/beehive
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/hardware/PCBs/central_hub_v2_MIKROBUS/beehive.kicad_pcb
+  sha256: 82415083960be8d0e6d3884c332081844aa99194223515df91e2e61a70ddcad5
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/hardware/PCBs/central_hub_v2_MIKROBUS/beehive.kicad_sch
+  sha256: d31b4ff6fa64e404a1ced3caa0a5a5bcc173f8a9f3ac980f57bfd3ebace600ad
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/hardware/PCBs/central_hub_v2_MIKROBUS/beehive.kicad_pro
+  sha256: 6f4c1b17ae880c1f42370317295a2c6896b7bffcab96800d3ce48cec8f86034a
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/hardware/PCBs/central_hub_v2_MIKROBUS/fp-lib-table
+  sha256: 1f4aab8262921ec6bd7617f4bff7dc5bb6dac63eee770100ecb4b4bbc99d2784
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/hardware/PCBs/central_hub_v2_MIKROBUS/sym-lib-table
+  sha256: 71de25e13d0620e8d0d426e6d71cfcf8063e7613e969d09f9ad6dd6b1246863b
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/LICENSE
+  sha256: e67e0944f2f6be695e370e82782f01fdee46675e771b7a686e7ab88a3af801e0
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/README.md
+  sha256: 7fb6528f631c175e468681a6615a13006f725399eed0d804e1f164eedbea6898
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/hardware/README.md
+  sha256: 590274e34703b55821275cc540248ae668e6cce7f3dcbb91c6b574d7dd7218eb
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - hardware/PCBs/central_hub_v2_MIKROBUS/fp-lib-table
+  - hardware/PCBs/central_hub_v2_MIKROBUS/sym-lib-table
+  footprints: 48
+  symbols: 81
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

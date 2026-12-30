@@ -1,0 +1,161 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "AC07"
+		(layer "F.Cu")
+		(descr "Cemented Wirewound Resistors\n\nSource: Vishay Dale .. acseries.pdf")
+		(property "Reference" "REF**"
+			(at -7.07 -4.135 0)
+			(layer "F.SilkS")
+			(uuid "7f69d566-d40d-4a0a-9f20-8da326010dc5")
+			(effects
+				(font
+					(size 1.6002 1.6002)
+					(thickness 0.1778)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "AC07"
+			(at -4.445 0.635 0)
+			(layer "F.Fab")
+			(uuid "98286730-923d-4735-8274-9753956fc98b")
+			(effects
+				(font
+					(size 1.6002 1.6002)
+					(thickness 0.1778)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b833ce6c-6905-4735-8a3d-9cd8aa87bad4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b9b4d99f-7aba-4cde-8dd7-0fe2e2d79f40")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -12.905 -3.675)
+			(end -12.905 3.675)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "04b024a4-cab2-4d7f-babe-43e2fde4e1d2")
+		)
+		(fp_line
+			(start -12.905 3.675)
+			(end 12.93 3.675)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a595502c-4b8c-4e85-94b4-64c3ff609359")
+		)
+		(fp_line
+			(start 12.93 -3.675)
+			(end -12.905 -3.675)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f5402509-528e-4f80-95a6-692dc4154934")
+		)
+		(fp_line
+			(start 12.93 3.675)
+			(end 12.93 -3.675)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4be41177-a9a5-4bbf-8ea5-6597af0dad28")
+		)
+		(fp_poly
+			(pts
+				(xy -14.885 0.4064) (xy -12.98 0.4064) (xy -12.98 -0.4064) (xy -14.885 -0.4064)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "342053fb-1382-4e33-956f-5cd764be814a")
+		)
+		(fp_poly
+			(pts
+				(xy 13.005 0.4064) (xy 14.91 0.4064) (xy 14.91 -0.4064) (xy 13.005 -0.4064)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "f2842ca5-f2fc-4d83-9b87-23bd242b81f4")
+		)
+		(fp_line
+			(start -16.5 0)
+			(end -14.16 0)
+			(stroke
+				(width 0.813)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "d53bb066-ac32-4576-8e44-d0790f6139be")
+		)
+		(fp_line
+			(start 14.16 0)
+			(end 16.5 0)
+			(stroke
+				(width 0.813)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "95bfa9b5-53d4-4eb7-9d9c-90bbd9d98add")
+		)
+		(pad "1" thru_hole circle
+			(at -16.5 0)
+			(size 2 2)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "8a54fc85-2606-40c3-83ae-b6e6407189b7")
+		)
+		(pad "2" thru_hole circle
+			(at 16.5 0)
+			(size 2 2)
+			(drill 1.1)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "b36d84d4-78aa-4187-8692-0c0862c5eb7d")
+		)
+		(embedded_fonts no)
+	)
+)

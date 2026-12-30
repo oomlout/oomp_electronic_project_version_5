@@ -57,3 +57,537 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 9b76c9c107fb51567f873fcd9710ff3fbcb1ac832f442c4c5ba9ea5bf83a9804
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 6ed251f855cded3f6db1e024d22e6b938f378fcdc8de1f2e11ac1bd7d1adaa00
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C2
+    value: 10uF
+    footprint: Alexander Footprint Library:C_CAP_CL31_SAM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: DMP6180SK3
+    footprint: Package_TO_SOT_SMD:TO-252-2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R6
+    value: '470'
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_470_ohm
+    candidate: null
+  - reference: C1
+    value: 100uF
+    footprint: Alexander Footprint Library:CAP_A765EB_KEM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW2
+    value: SW
+    footprint: Alexander Footprint Library:SWITCH_FSMSMTR_TYC
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R5
+    value: 10k
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_10000_ohm
+    candidate: null
+  - reference: A2
+    value: Arduino_Uno_X_Shield
+    footprint: Alexander Footprint Library:Arduino Uno X
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: LED
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: AMS1117-5V
+    footprint: Package_TO_SOT_SMD:SOT-223
+    side: front
+    status: matched
+    oomp_id: electronic_ic_power_management_linear_voltage_regulator_5_volt_sot_223_3_advanced_monolithic_systems_ams1117_5
+    candidate: null
+  - reference: R1
+    value: 5K1
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_5100_ohm
+    candidate: null
+  - reference: SW1
+    value: SW_SPDT
+    footprint: PinSocker 2.54mm:PinSocket_1x03_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: LM1117MP-3.3
+    footprint: Package_TO_SOT_SMD:SOT-223
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: ESP32-S3-WROOM-1
+    footprint: Alexander Footprint Library:ESP32-S3-WROOM-2-N32R8V
+    side: front
+    status: matched
+    oomp_id: electronic_ic_microcontroller_wifi_bluetooth_8_mb_flash_esp32_s3_wroom_1_espressif_esp32_s3_wroom_1_n8
+    candidate: null
+  - reference: R4
+    value: 10k
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_10000_ohm
+    candidate: null
+  - reference: J2
+    value: Barrel_Jack_Switch
+    footprint: Alexander Footprint Library:Jack-Barrel_CUI_PJ-002B
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: BTN3
+    value: RST
+    footprint: Button_Switch_THT:SW_Tactile_SPST_Angled_PTS645Vx31-2LFS
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: BTN4
+    value: BOOT
+    footprint: Button_Switch_THT:SW_Tactile_SPST_Angled_PTS645Vx31-2LFS
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 1uF
+    footprint: Alexander Footprint Library:C_CAP_CL31_SAM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 5K1
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_5100_ohm
+    candidate: null
+  - reference: R3
+    value: 10k
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_10000_ohm
+    candidate: null
+  - reference: J1
+    value: USB-C_Receptacle_Data_16P_GCT-USB4085
+    footprint: Alexander Footprint Library:USB-C_GCT CONN16_USB4085-GF-A
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_usb_c_surface_mount_16_pin
+  - reference: D1
+    value: MMSZ52xxB
+    footprint: Alexander Footprint Library:ZDO_SMB_DO-214AA_CIP
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 68.75
+  height: 53.25
+  thickness: 1.6
+  origin:
+  - 68.9
+  - 99.54
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 64.5
+      - 0.0
+  - - - 0.0
+      - 53.25
+    - - 0.0
+      - 0.0
+  - - - 64.5
+      - 0.0
+    - - 66.0
+      - 1.5
+  - - - 66.0
+      - 1.5
+    - - 66.0
+      - 12.5
+  - - - 66.0
+      - 12.5
+    - - 68.75
+      - 15.25
+  - - - 66.25
+      - 52.0
+    - - 66.25
+      - 53.25
+  - - - 66.25
+      - 53.25
+    - - 0.0
+      - 53.25
+  - - - 68.75
+      - 15.25
+    - - 68.75
+      - 49.5
+  - - - 68.75
+      - 49.5
+    - - 66.25
+      - 52.0
+  - - - 3.1589
+      - 2.7745
+    - - 3.9463
+      - 2.7745
+  - - - 3.1589
+      - 11.4244
+    - - 3.9463
+      - 11.4244
+  - - - 6.1883
+      - 2.7744
+    - - 7.6869
+      - 2.7744
+  - - - 6.1883
+      - 11.4244
+    - - 7.6869
+      - 11.4244
+  holes:
+  - reference: A2
+    role: locating
+    x: 13.97
+    y: 50.71
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: A2
+    role: locating
+    x: 15.24
+    y: 2.45
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: A2
+    role: locating
+    x: 66.04
+    y: 17.69
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: A2
+    role: locating
+    x: 66.04
+    y: 45.63
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: J1
+    role: locating
+    x: 7.6869
+    y: 2.7744
+    drill_x: 0.6096
+    drill_y: 0.6096
+    plating: unplated
+  - reference: J1
+    role: locating
+    x: 6.1883
+    y: 2.7744
+    drill_x: 0.6096
+    drill_y: 0.6096
+    plating: unplated
+  - reference: J1
+    role: locating
+    x: 3.9463
+    y: 2.7745
+    drill_x: 0.6096
+    drill_y: 0.6096
+    plating: unplated
+  - reference: J1
+    role: locating
+    x: 3.1589
+    y: 2.7745
+    drill_x: 0.6096
+    drill_y: 0.6096
+    plating: unplated
+  - reference: J1
+    role: locating
+    x: 7.6869
+    y: 11.4244
+    drill_x: 0.6096
+    drill_y: 0.6096
+    plating: unplated
+  - reference: J1
+    role: locating
+    x: 6.1883
+    y: 11.4244
+    drill_x: 0.6096
+    drill_y: 0.6096
+    plating: unplated
+  - reference: J1
+    role: locating
+    x: 3.9463
+    y: 11.4244
+    drill_x: 0.6096
+    drill_y: 0.6096
+    plating: unplated
+  - reference: J1
+    role: locating
+    x: 3.1589
+    y: 11.4244
+    drill_x: 0.6096
+    drill_y: 0.6096
+    plating: unplated
+  pins:
+  - reference: D2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 20.375
+    y: 48.66
+  - reference: D2
+    pin: '2'
+    name: Net-(D2-A)
+    net: Net-(D2-A)
+    description: PCB net, function unverified
+    side: front
+    x: 22.915
+    y: 48.66
+  - reference: SW1
+    pin: '1'
+    name: VUSB
+    net: VUSB
+    description: PCB net, function unverified
+    side: front
+    x: 3.75
+    y: 32.54
+  - reference: SW1
+    pin: '2'
+    name: Net-(SW1-B)
+    net: Net-(SW1-B)
+    description: PCB net, function unverified
+    side: front
+    x: 3.75
+    y: 30.0
+  - reference: SW1
+    pin: '3'
+    name: VDC
+    net: VDC
+    description: PCB net, function unverified
+    side: front
+    x: 3.75
+    y: 27.46
+  - reference: J2
+    pin: '1'
+    name: VIN
+    net: VIN
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 13.5
+    y: 18.21
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.5
+    y: 18.21
+  - reference: J2
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.5
+    y: 22.91
+  - reference: J1
+    pin: A1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.9176
+    y: 4.1244
+  - reference: J1
+    pin: A4
+    name: VUSB
+    net: VUSB
+    description: PCB net, function unverified
+    side: front
+    x: 7.9176
+    y: 4.9744
+  - reference: J1
+    pin: A5
+    name: /CC1
+    net: /CC1
+    description: PCB net, function unverified
+    side: front
+    x: 7.9176
+    y: 5.8244
+  - reference: J1
+    pin: A6
+    name: USB_D+
+    net: USB_D+
+    description: PCB net, function unverified
+    side: front
+    x: 7.9176
+    y: 6.6744
+  - reference: J1
+    pin: A7
+    name: USB_D-
+    net: USB_D-
+    description: PCB net, function unverified
+    side: front
+    x: 7.9176
+    y: 7.5244
+  - reference: J1
+    pin: A8
+    name: unconnected-(J1-SBU1-PadA8)
+    net: unconnected-(J1-SBU1-PadA8)
+    description: No named connection in PCB
+    side: front
+    x: 7.9176
+    y: 8.3744
+  - reference: J1
+    pin: A9
+    name: VUSB
+    net: VUSB
+    description: PCB net, function unverified
+    side: front
+    x: 7.9176
+    y: 9.2244
+  - reference: J1
+    pin: A12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.9176
+    y: 10.0744
+  - reference: J1
+    pin: B1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.5676
+    y: 10.0744
+  - reference: J1
+    pin: B4
+    name: VUSB
+    net: VUSB
+    description: PCB net, function unverified
+    side: front
+    x: 6.5676
+    y: 9.2244
+  - reference: J1
+    pin: B5
+    name: /CC2
+    net: /CC2
+    description: PCB net, function unverified
+    side: front
+    x: 6.5676
+    y: 8.3744
+  - reference: J1
+    pin: B6
+    name: USB_D+
+    net: USB_D+
+    description: PCB net, function unverified
+    side: front
+    x: 6.5676
+    y: 7.5244
+  - reference: J1
+    pin: B7
+    name: USB_D-
+    net: USB_D-
+    description: PCB net, function unverified
+    side: front
+    x: 6.5676
+    y: 6.6744
+  - reference: J1
+    pin: B8
+    name: unconnected-(J1-SBU2-PadB8)
+    net: unconnected-(J1-SBU2-PadB8)
+    description: No named connection in PCB
+    side: front
+    x: 6.5676
+    y: 5.8244
+  - reference: J1
+    pin: B9
+    name: VUSB
+    net: VUSB
+    description: PCB net, function unverified
+    side: front
+    x: 6.5676
+    y: 4.9744
+  - reference: J1
+    pin: B12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.5676
+    y: 4.1244
+  - reference: J1
+    pin: S1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.5526
+    y: 2.7745
+  - reference: J1
+    pin: S2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.5526
+    y: 11.4244
+  - reference: J1
+    pin: S3
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.9376
+    y: 2.7744
+  - reference: J1
+    pin: S4
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.9376
+    y: 11.4244
+# END generated CAD

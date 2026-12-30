@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/BASLQC/xwhatits-capsense-controller.git
+upstream_commit: 115a5b8784a7cec06940153b103a289916364fb5
+upstream_ref: 115a5b8784a7cec06940153b103a289916364fb5
+upstream_design: schem/solenoid-driver
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/BASLQC/xwhatits-capsense-controller/115a5b8784a7cec06940153b103a289916364fb5/schem/solenoid-driver.kicad_pcb
+  sha256: 443c343e81f05e8694abe757b63615930ce623f4e6ff99c504b5395185e8cc41
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/BASLQC/xwhatits-capsense-controller/115a5b8784a7cec06940153b103a289916364fb5/schem/solenoid-driver.sch
+  sha256: dc4876f9b91f3218388dd056dc323bfdf69880fd08209eca20337e3b942ec29d
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/BASLQC/xwhatits-capsense-controller/115a5b8784a7cec06940153b103a289916364fb5/schem/solenoid-driver.pro
+  sha256: ae5de9ef9fddc61c061a0cb7f9855aca7e6c738dabb05ec38f3cd47c93c1db20
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/BASLQC/xwhatits-capsense-controller/115a5b8784a7cec06940153b103a289916364fb5/schem/solenoid-driver-cache.lib
+  sha256: 7187d7f67fdeca95faa6cef2b0781f1813fd3e724baddfd60940d99151e0e3bc
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/BASLQC/xwhatits-capsense-controller/115a5b8784a7cec06940153b103a289916364fb5/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/BASLQC/xwhatits-capsense-controller/115a5b8784a7cec06940153b103a289916364fb5/README.md
+  sha256: 8cab748792f39e2db966c8bbc0cca110cf4f5cd98b08194bbda3af32a2455a8a
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

@@ -61,3 +61,676 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: fcd51819982c4bf5c5cd6f5f554541b9ce61f997c86af3da78a1a3e8faa3d2f4
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 64e3b40a16821c1410845748921da9ca300f2ca6d9ac0ce76d7f7808e806d17e
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R1
+    value: 10K
+    footprint: Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_10000_ohm
+    candidate: null
+  - reference: R2
+    value: 100K
+    footprint: Resistors_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_100000_ohm
+    candidate: null
+  - reference: SW1
+    value: CONFIG_BUTTON
+    footprint: Buttons_Switches_THT:SW_PUSH_6mm_h5mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: ArduinoProMini
+    footprint: Homebrew:ArduinoProMini
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: CC1101
+    footprint: Homebrew:CC1101
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 1nF
+    footprint: Capacitors_THT:C_Disc_D3.8mm_W2.6mm_P2.50mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: MPSA13
+    footprint: TO_SOT_Packages_THT:TO-92_Inline_Narrow_Oval
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 10uF
+    footprint: Capacitors_THT:CP_Radial_D4.0mm_P1.50mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: I2C_1
+    footprint: Connectors_Molex:Molex_SPOX-5267_22-03-5045_04x2.54mm_Straight
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J8
+    value: RAIN_SENS
+    footprint: Connectors_Molex:Molex_SPOX-5267_22-03-5045_04x2.54mm_Straight
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J9
+    value: LIGHTNING
+    footprint: Connectors_Molex:Molex_SPOX-5267_22-03-5075_07x2.54mm_Straight
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: I2C_2
+    footprint: Connectors_Molex:Molex_SPOX-5267_22-03-5045_04x2.54mm_Straight
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J5
+    value: ANEMOMETER
+    footprint: Connectors_Molex:Molex_SPOX-5267_22-03-5025_02x2.54mm_Straight
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J6
+    value: RAIN_VOL
+    footprint: Connectors_Molex:Molex_SPOX-5267_22-03-5025_02x2.54mm_Straight
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: I2C_3
+    footprint: Connectors_Molex:Molex_SPOX-5267_22-03-5045_04x2.54mm_Straight
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J7
+    value: WIND_DIR
+    footprint: Connectors_Molex:Molex_SPOX-5267_22-03-5025_02x2.54mm_Straight
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: PWR
+    footprint: Connectors_Molex:Molex_SPOX-5267_22-03-5025_02x2.54mm_Straight
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 45.72
+  height: 45.72
+  thickness: 1.6
+  origin:
+  - 119.38
+  - 85.09
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 2.54
+  - - - 0.0
+      - 0.0
+    - - 45.72
+      - 0.0
+  - - - 0.0
+      - 2.54
+    - - 0.0
+      - 3.81
+  - - - 0.0
+      - 3.81
+    - - 0.635
+      - 3.81
+  - - - 0.0
+      - 11.43
+    - - 0.635
+      - 11.43
+  - - - 0.0
+      - 12.7
+    - - 0.0
+      - 11.43
+  - - - 0.0
+      - 12.7
+    - - 0.0
+      - 45.085
+  - - - 0.0
+      - 45.085
+    - - 0.0
+      - 45.72
+  - - - 0.635
+      - 3.81
+    - - 0.635
+      - 3.81
+    - - 0.7399
+      - 3.8143
+    - - 0.844
+      - 3.8273
+    - - 0.9468
+      - 3.8489
+    - - 1.0474
+      - 3.8788
+    - - 1.1452
+      - 3.917
+    - - 1.2395
+      - 3.9631
+    - - 1.3296
+      - 4.0168
+    - - 1.4151
+      - 4.0778
+    - - 1.4951
+      - 4.1456
+    - - 1.5694
+      - 4.2199
+    - - 1.6372
+      - 4.2999
+    - - 1.6982
+      - 4.3854
+    - - 1.7519
+      - 4.4755
+    - - 1.798
+      - 4.5698
+    - - 1.8362
+      - 4.6676
+    - - 1.8661
+      - 4.7682
+    - - 1.8877
+      - 4.871
+    - - 1.9007
+      - 4.9751
+    - - 1.905
+      - 5.08
+    - - 1.905
+      - 5.08
+  - - - 1.905
+      - 5.08
+    - - 1.905
+      - 10.16
+  - - - 1.905
+      - 10.16
+    - - 1.905
+      - 10.16
+    - - 1.9007
+      - 10.2649
+    - - 1.8877
+      - 10.369
+    - - 1.8661
+      - 10.4718
+    - - 1.8362
+      - 10.5724
+    - - 1.798
+      - 10.6702
+    - - 1.7519
+      - 10.7645
+    - - 1.6982
+      - 10.8546
+    - - 1.6372
+      - 10.9401
+    - - 1.5694
+      - 11.0201
+    - - 1.4951
+      - 11.0944
+    - - 1.4151
+      - 11.1622
+    - - 1.3296
+      - 11.2232
+    - - 1.2395
+      - 11.2769
+    - - 1.1452
+      - 11.323
+    - - 1.0474
+      - 11.3612
+    - - 0.9468
+      - 11.3911
+    - - 0.844
+      - 11.4127
+    - - 0.7399
+      - 11.4257
+    - - 0.635
+      - 11.43
+    - - 0.635
+      - 11.43
+  - - - 43.18
+      - 23.495
+    - - 43.18
+      - 36.83
+  - - - 43.18
+      - 23.495
+    - - 43.18
+      - 23.495
+    - - 43.1843
+      - 23.3901
+    - - 43.1973
+      - 23.286
+    - - 43.2189
+      - 23.1832
+    - - 43.2488
+      - 23.0826
+    - - 43.287
+      - 22.9848
+    - - 43.3331
+      - 22.8905
+    - - 43.3868
+      - 22.8004
+    - - 43.4478
+      - 22.7149
+    - - 43.5156
+      - 22.6349
+    - - 43.5899
+      - 22.5606
+    - - 43.6699
+      - 22.4928
+    - - 43.7554
+      - 22.4318
+    - - 43.8455
+      - 22.3781
+    - - 43.9398
+      - 22.332
+    - - 44.0376
+      - 22.2938
+    - - 44.1382
+      - 22.2639
+    - - 44.241
+      - 22.2423
+    - - 44.3451
+      - 22.2293
+    - - 44.45
+      - 22.225
+    - - 44.45
+      - 22.225
+  - - - 44.45
+      - 22.225
+    - - 45.72
+      - 22.225
+  - - - 44.45
+      - 38.1
+    - - 44.45
+      - 38.1
+    - - 44.3451
+      - 38.0957
+    - - 44.241
+      - 38.0827
+    - - 44.1382
+      - 38.0611
+    - - 44.0376
+      - 38.0312
+    - - 43.9398
+      - 37.993
+    - - 43.8455
+      - 37.9469
+    - - 43.7554
+      - 37.8932
+    - - 43.6699
+      - 37.8322
+    - - 43.5899
+      - 37.7644
+    - - 43.5156
+      - 37.6901
+    - - 43.4478
+      - 37.6101
+    - - 43.3868
+      - 37.5246
+    - - 43.3331
+      - 37.4345
+    - - 43.287
+      - 37.3402
+    - - 43.2488
+      - 37.2424
+    - - 43.2189
+      - 37.1418
+    - - 43.1973
+      - 37.039
+    - - 43.1843
+      - 36.9349
+    - - 43.18
+      - 36.83
+    - - 43.18
+      - 36.83
+  - - - 44.45
+      - 38.1
+    - - 45.72
+      - 38.1
+  - - - 45.72
+      - 20.955
+    - - 45.72
+      - 0.0
+  - - - 45.72
+      - 22.225
+    - - 45.72
+      - 20.955
+  - - - 45.72
+      - 38.1
+    - - 45.72
+      - 39.37
+  - - - 45.72
+      - 45.72
+    - - 0.0
+      - 45.72
+  - - - 45.72
+      - 45.72
+    - - 45.72
+      - 39.37
+  holes:
+  - reference: REF**
+    role: mounting
+    x: 5.715
+    y: 38.1
+    drill_x: 1.5
+    drill_y: 1.5
+    plating: unplated
+  - reference: REF**
+    role: mounting
+    x: 8.255
+    y: 38.1
+    drill_x: 1.5
+    drill_y: 1.5
+    plating: unplated
+  - reference: REF**
+    role: mounting
+    x: 5.715
+    y: 7.62
+    drill_x: 1.5
+    drill_y: 1.5
+    plating: unplated
+  - reference: REF**
+    role: mounting
+    x: 8.255
+    y: 7.62
+    drill_x: 1.5
+    drill_y: 1.5
+    plating: unplated
+  - reference: REF**
+    role: mounting
+    x: 32.385
+    y: 25.4
+    drill_x: 1.5
+    drill_y: 1.5
+    plating: unplated
+  - reference: REF**
+    role: mounting
+    x: 29.845
+    y: 25.4
+    drill_x: 1.5
+    drill_y: 1.5
+    plating: unplated
+  pins:
+  - reference: J2
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 27.94
+    y: 43.18
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 30.48
+    y: 43.18
+  - reference: J2
+    pin: '3'
+    name: /SCL
+    net: /SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 33.02
+    y: 43.18
+  - reference: J2
+    pin: '4'
+    name: /SDA
+    net: /SDA
+    description: I2C data (inferred)
+    side: front
+    x: 35.56
+    y: 43.18
+  - reference: J8
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 30.48
+    y: 10.795
+  - reference: J8
+    pin: '2'
+    name: Net-(J8-Pad2)
+    net: Net-(J8-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 30.48
+    y: 8.255
+  - reference: J8
+    pin: '3'
+    name: Net-(C1-Pad1)
+    net: Net-(C1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 30.48
+    y: 5.715
+  - reference: J8
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 30.48
+    y: 3.175
+  - reference: J9
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 25.4
+    y: 18.415
+  - reference: J9
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 25.4
+    y: 15.875
+  - reference: J9
+    pin: '3'
+    name: /D7
+    net: /D7
+    description: PCB net, function unverified
+    side: front
+    x: 25.4
+    y: 13.335
+  - reference: J9
+    pin: '4'
+    name: /D3
+    net: /D3
+    description: PCB net, function unverified
+    side: front
+    x: 25.4
+    y: 10.795
+  - reference: J9
+    pin: '5'
+    name: /MOSI
+    net: /MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 25.4
+    y: 8.255
+  - reference: J9
+    pin: '6'
+    name: /SCK
+    net: /SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 25.4
+    y: 5.715
+  - reference: J9
+    pin: '7'
+    name: /MISO
+    net: /MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 25.4
+    y: 3.175
+  - reference: J3
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 15.24
+    y: 43.18
+  - reference: J3
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 17.78
+    y: 43.18
+  - reference: J3
+    pin: '3'
+    name: /SCL
+    net: /SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 20.32
+    y: 43.18
+  - reference: J3
+    pin: '4'
+    name: /SDA
+    net: /SDA
+    description: I2C data (inferred)
+    side: front
+    x: 22.86
+    y: 43.18
+  - reference: J5
+    pin: '1'
+    name: /D5
+    net: /D5
+    description: PCB net, function unverified
+    side: front
+    x: 30.48
+    y: 18.415
+  - reference: J5
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 30.48
+    y: 15.875
+  - reference: J6
+    pin: '1'
+    name: /D6
+    net: /D6
+    description: PCB net, function unverified
+    side: front
+    x: 35.56
+    y: 18.415
+  - reference: J6
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 35.56
+    y: 15.875
+  - reference: J4
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 2.54
+    y: 43.18
+  - reference: J4
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.08
+    y: 43.18
+  - reference: J4
+    pin: '3'
+    name: /SCL
+    net: /SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 7.62
+    y: 43.18
+  - reference: J4
+    pin: '4'
+    name: /SDA
+    net: /SDA
+    description: I2C data (inferred)
+    side: front
+    x: 10.16
+    y: 43.18
+  - reference: J7
+    pin: '1'
+    name: /A2
+    net: /A2
+    description: PCB net, function unverified
+    side: front
+    x: 40.64
+    y: 18.415
+  - reference: J7
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 40.64
+    y: 15.875
+  - reference: J1
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 40.64
+    y: 43.18
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 43.18
+    y: 43.18
+# END generated CAD

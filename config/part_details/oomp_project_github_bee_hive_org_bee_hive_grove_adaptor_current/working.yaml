@@ -62,3 +62,117 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 33d8fcc488e0029e5d7f034820af8b4792961cb8e07b4f79fff83dbdfec2a96c
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: ccd0ac2d19ed2a79f94e6d484587a71abbd15ad1d989d47b2e3c3a011beacdad
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: Conn_01x04
+    footprint: Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x04
+    footprint: Grove-Gas Sensor v1.4:4P-LEADED-2.0
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 14.5
+  height: 12.5
+  thickness: 1.6
+  origin:
+  - 172.5
+  - 89.5
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 12.5
+  - - - 0.0
+      - 12.5
+    - - 14.5
+      - 12.5
+  - - - 14.5
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 14.5
+      - 12.5
+    - - 14.5
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: Net-(J1-Pad1)
+    net: Net-(J1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 3.5
+    y: 8.0
+  - reference: J1
+    pin: '2'
+    name: Net-(J1-Pad2)
+    net: Net-(J1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 6.0
+    y: 8.0
+  - reference: J1
+    pin: '3'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 8.5
+    y: 8.0
+  - reference: J1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.0
+    y: 8.0
+  - reference: J2
+    pin: '1'
+    name: Net-(J1-Pad1)
+    net: Net-(J1-Pad1)
+    description: PCB net, function unverified
+    side: back
+    x: 4.0
+    y: 4.0
+  - reference: J2
+    pin: '2'
+    name: Net-(J1-Pad2)
+    net: Net-(J1-Pad2)
+    description: PCB net, function unverified
+    side: back
+    x: 6.0
+    y: 4.0
+  - reference: J2
+    pin: '3'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 8.0
+    y: 4.0
+  - reference: J2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 10.0
+    y: 4.0
+# END generated CAD

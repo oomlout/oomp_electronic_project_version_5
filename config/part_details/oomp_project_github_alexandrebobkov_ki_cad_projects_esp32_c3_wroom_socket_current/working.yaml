@@ -57,3 +57,666 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: b4e6907d2a594574ee2bc40fc0cb8b6c97bc3468ad49a012b71a601546d8e968
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: e1dd7e7e70c49458602fdc2c79b8db555e3286e448d2981f4339929a1e0f699d
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U1
+    value: ESP32-C3-WROOM-02-N4
+    footprint: Alexander Footprint Library:ESP32-C3-WROOM-02-H4
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW1
+    value: SW_Push_SMD_6x3.5
+    footprint: Alexander Footprint Library:SW_PUSH_6x3.5mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: USB-C_Receptacle_Data_16P_GCT-USB4085
+    footprint: Alexander Footprint Library:USB-C GCT CONN16_USB4085-GF-A
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_usb_c_surface_mount_16_pin
+  - reference: J2
+    value: '~'
+    footprint: Alexander Footprint Library:Conn_ESP32-C3-WROOM-02
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW2
+    value: SW_Push_SMD_6x3.5
+    footprint: Alexander Footprint Library:SW_PUSH_6x3.5mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R8
+    value: 2K2
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_1206_2200_ohm
+    candidate: null
+  - reference: LED1
+    value: LED-RED-GREEN-B1552USUG20D
+    footprint: Alexander Footprint Library:B1552_HVK-M
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R9
+    value: 5k1
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_1206_5100_ohm
+    candidate: null
+  - reference: R10
+    value: 5k1
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_1206_5100_ohm
+    candidate: null
+  - reference: R7
+    value: 2K2
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_1206_2200_ohm
+    candidate: null
+  - reference: U2
+    value: AMS1117-3V3
+    footprint: Package_TO_SOT_SMD:SOT-223-3_TabPin2
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10k
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_1206_10000_ohm
+    candidate: null
+  - reference: R4
+    value: 5k1
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_1206_5100_ohm
+    candidate: null
+  status: ready
+  width: 30.48
+  height: 25.4
+  thickness: 1.6
+  origin:
+  - 141.47
+  - 56.94
+  outline:
+  - - - 5.78
+      - 20.2243
+    - - 5.78
+      - 18.7257
+  - - - 5.78
+      - 23.2537
+    - - 5.78
+      - 22.4663
+  - - - 14.43
+      - 20.2243
+    - - 14.43
+      - 18.7257
+  - - - 14.43
+      - 23.2537
+    - - 14.43
+      - 22.4663
+  - - - 0.0
+      - 22.86
+    - - 0.0
+      - 2.54
+  - - - 2.54
+      - 0.0
+    - - 27.94
+      - 0.0
+  - - - 27.94
+      - 25.4
+    - - 2.54
+      - 25.4
+  - - - 30.48
+      - 2.54
+    - - 30.48
+      - 22.86
+  - - - 0.0
+      - 2.54
+    - - 0.0087
+      - 2.3302
+    - - 0.0346
+      - 2.1219
+    - - 0.0777
+      - 1.9165
+    - - 0.1376
+      - 1.7153
+    - - 0.2139
+      - 1.5197
+    - - 0.3061
+      - 1.3311
+    - - 0.4136
+      - 1.1508
+    - - 0.5356
+      - 0.9799
+    - - 0.6713
+      - 0.8197
+    - - 0.8197
+      - 0.6713
+    - - 0.9799
+      - 0.5356
+    - - 1.1508
+      - 0.4136
+    - - 1.3311
+      - 0.3061
+    - - 1.5197
+      - 0.2139
+    - - 1.7153
+      - 0.1376
+    - - 1.9165
+      - 0.0777
+    - - 2.1219
+      - 0.0346
+    - - 2.3302
+      - 0.0087
+    - - 2.54
+      - 0.0
+  - - - 2.54
+      - 25.4
+    - - 2.3302
+      - 25.3913
+    - - 2.1219
+      - 25.3654
+    - - 1.9165
+      - 25.3223
+    - - 1.7153
+      - 25.2624
+    - - 1.5197
+      - 25.1861
+    - - 1.3311
+      - 25.0939
+    - - 1.1508
+      - 24.9864
+    - - 0.9799
+      - 24.8644
+    - - 0.8197
+      - 24.7287
+    - - 0.6713
+      - 24.5803
+    - - 0.5356
+      - 24.4201
+    - - 0.4136
+      - 24.2492
+    - - 0.3061
+      - 24.0689
+    - - 0.2139
+      - 23.8803
+    - - 0.1376
+      - 23.6847
+    - - 0.0777
+      - 23.4835
+    - - 0.0346
+      - 23.2781
+    - - 0.0087
+      - 23.0698
+    - - 0.0
+      - 22.86
+  - - - 27.94
+      - 0.0
+    - - 28.1498
+      - 0.0087
+    - - 28.3581
+      - 0.0346
+    - - 28.5635
+      - 0.0777
+    - - 28.7647
+      - 0.1376
+    - - 28.9603
+      - 0.2139
+    - - 29.1489
+      - 0.3061
+    - - 29.3292
+      - 0.4136
+    - - 29.5001
+      - 0.5356
+    - - 29.6603
+      - 0.6713
+    - - 29.8087
+      - 0.8197
+    - - 29.9444
+      - 0.9799
+    - - 30.0664
+      - 1.1508
+    - - 30.1739
+      - 1.3311
+    - - 30.2661
+      - 1.5197
+    - - 30.3424
+      - 1.7153
+    - - 30.4023
+      - 1.9165
+    - - 30.4454
+      - 2.1219
+    - - 30.4713
+      - 2.3302
+    - - 30.48
+      - 2.54
+  - - - 30.48
+      - 22.86
+    - - 30.4713
+      - 23.0698
+    - - 30.4454
+      - 23.2781
+    - - 30.4023
+      - 23.4835
+    - - 30.3424
+      - 23.6847
+    - - 30.2661
+      - 23.8803
+    - - 30.1739
+      - 24.0689
+    - - 30.0664
+      - 24.2492
+    - - 29.9444
+      - 24.4201
+    - - 29.8087
+      - 24.5803
+    - - 29.6603
+      - 24.7287
+    - - 29.5001
+      - 24.8644
+    - - 29.3292
+      - 24.9864
+    - - 29.1489
+      - 25.0939
+    - - 28.9603
+      - 25.1861
+    - - 28.7647
+      - 25.2624
+    - - 28.5635
+      - 25.3223
+    - - 28.3581
+      - 25.3654
+    - - 28.1498
+      - 25.3913
+    - - 27.94
+      - 25.4
+  holes:
+  - reference: J4
+    role: locating
+    x: 5.78
+    y: 18.7257
+    drill_x: 0.6096
+    drill_y: 0.6096
+    plating: unplated
+  - reference: J4
+    role: locating
+    x: 5.78
+    y: 20.2243
+    drill_x: 0.6096
+    drill_y: 0.6096
+    plating: unplated
+  - reference: J4
+    role: locating
+    x: 5.78
+    y: 22.4663
+    drill_x: 0.6096
+    drill_y: 0.6096
+    plating: unplated
+  - reference: J4
+    role: locating
+    x: 5.78
+    y: 23.2537
+    drill_x: 0.6096
+    drill_y: 0.6096
+    plating: unplated
+  - reference: J4
+    role: locating
+    x: 14.43
+    y: 18.7257
+    drill_x: 0.6096
+    drill_y: 0.6096
+    plating: unplated
+  - reference: J4
+    role: locating
+    x: 14.43
+    y: 20.2243
+    drill_x: 0.6096
+    drill_y: 0.6096
+    plating: unplated
+  - reference: J4
+    role: locating
+    x: 14.43
+    y: 22.4663
+    drill_x: 0.6096
+    drill_y: 0.6096
+    plating: unplated
+  - reference: J4
+    role: locating
+    x: 14.43
+    y: 23.2537
+    drill_x: 0.6096
+    drill_y: 0.6096
+    plating: unplated
+  pins:
+  - reference: J4
+    pin: A1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.13
+    y: 18.495
+  - reference: J4
+    pin: A4
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 7.98
+    y: 18.495
+  - reference: J4
+    pin: A5
+    name: Net-(J4-CC1)
+    net: Net-(J4-CC1)
+    description: PCB net, function unverified
+    side: front
+    x: 8.83
+    y: 18.495
+  - reference: J4
+    pin: A6
+    name: USB_D+
+    net: USB_D+
+    description: PCB net, function unverified
+    side: front
+    x: 9.68
+    y: 18.495
+  - reference: J4
+    pin: A7
+    name: USB_D-
+    net: USB_D-
+    description: PCB net, function unverified
+    side: front
+    x: 10.53
+    y: 18.495
+  - reference: J4
+    pin: A8
+    name: unconnected-(J4-SBU1-PadA8)
+    net: unconnected-(J4-SBU1-PadA8)
+    description: No named connection in PCB
+    side: front
+    x: 11.38
+    y: 18.495
+  - reference: J4
+    pin: A9
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 12.23
+    y: 18.495
+  - reference: J4
+    pin: A12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.08
+    y: 18.495
+  - reference: J4
+    pin: B1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.08
+    y: 19.845
+  - reference: J4
+    pin: B4
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 12.23
+    y: 19.845
+  - reference: J4
+    pin: B5
+    name: Net-(J4-CC2)
+    net: Net-(J4-CC2)
+    description: PCB net, function unverified
+    side: front
+    x: 11.38
+    y: 19.845
+  - reference: J4
+    pin: B6
+    name: USB_D+
+    net: USB_D+
+    description: PCB net, function unverified
+    side: front
+    x: 10.53
+    y: 19.845
+  - reference: J4
+    pin: B7
+    name: USB_D-
+    net: USB_D-
+    description: PCB net, function unverified
+    side: front
+    x: 9.68
+    y: 19.845
+  - reference: J4
+    pin: B8
+    name: unconnected-(J4-SBU2-PadB8)
+    net: unconnected-(J4-SBU2-PadB8)
+    description: No named connection in PCB
+    side: front
+    x: 8.83
+    y: 19.845
+  - reference: J4
+    pin: B9
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 7.98
+    y: 19.845
+  - reference: J4
+    pin: B12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.13
+    y: 19.845
+  - reference: J4
+    pin: S1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.78
+    y: 22.86
+  - reference: J4
+    pin: S2
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 14.43
+    y: 22.86
+  - reference: J4
+    pin: S3
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.78
+    y: 19.475
+  - reference: J4
+    pin: S4
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 14.43
+    y: 19.475
+  - reference: J2
+    pin: '1'
+    name: 3V3
+    net: 3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 2.54
+    y: 2.54
+  - reference: J2
+    pin: '2'
+    name: EN
+    net: EN
+    description: Enable (inferred)
+    side: front
+    x: 2.54
+    y: 5.08
+  - reference: J2
+    pin: '3'
+    name: GPIO4
+    net: GPIO4
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 7.62
+  - reference: J2
+    pin: '4'
+    name: GPIO5
+    net: GPIO5
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 10.16
+  - reference: J2
+    pin: '5'
+    name: GPIO6
+    net: GPIO6
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 12.7
+  - reference: J2
+    pin: '6'
+    name: GPIO7
+    net: GPIO7
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 15.24
+  - reference: J2
+    pin: '7'
+    name: GPIO8
+    net: GPIO8
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 17.78
+  - reference: J2
+    pin: '8'
+    name: GPIO9
+    net: GPIO9
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 20.32
+  - reference: J2
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.54
+    y: 22.86
+  - reference: J2
+    pin: '10'
+    name: GPIO10
+    net: GPIO10
+    description: PCB net, function unverified
+    side: front
+    x: 27.94
+    y: 22.86
+  - reference: J2
+    pin: '11'
+    name: UART-RX
+    net: UART-RX
+    description: Serial receive (inferred)
+    side: front
+    x: 27.94
+    y: 20.32
+  - reference: J2
+    pin: '12'
+    name: UART-TX
+    net: UART-TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 27.94
+    y: 17.78
+  - reference: J2
+    pin: '13'
+    name: USB_D-
+    net: USB_D-
+    description: PCB net, function unverified
+    side: front
+    x: 27.94
+    y: 15.24
+  - reference: J2
+    pin: '14'
+    name: USB_D+
+    net: USB_D+
+    description: PCB net, function unverified
+    side: front
+    x: 27.94
+    y: 12.7
+  - reference: J2
+    pin: '15'
+    name: GPIO3
+    net: GPIO3
+    description: PCB net, function unverified
+    side: front
+    x: 27.94
+    y: 10.16
+  - reference: J2
+    pin: '16'
+    name: GPIO2
+    net: GPIO2
+    description: PCB net, function unverified
+    side: front
+    x: 27.94
+    y: 7.62
+  - reference: J2
+    pin: '17'
+    name: GPIO1
+    net: GPIO1
+    description: PCB net, function unverified
+    side: front
+    x: 27.94
+    y: 5.08
+  - reference: J2
+    pin: '18'
+    name: GPIO0
+    net: GPIO0
+    description: PCB net, function unverified
+    side: front
+    x: 27.94
+    y: 2.54
+# END generated CAD

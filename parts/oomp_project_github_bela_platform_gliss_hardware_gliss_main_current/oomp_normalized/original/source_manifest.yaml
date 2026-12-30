@@ -1,0 +1,32 @@
+format: kicad
+upstream_repository: https://github.com/BelaPlatform/gliss-hardware.git
+upstream_commit: b1a6499db3ea70daeddaa8500b2c74bb91a3cb13
+upstream_ref: b1a6499db3ea70daeddaa8500b2c74bb91a3cb13
+upstream_design: gliss_main/gliss_main
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/BelaPlatform/gliss-hardware/b1a6499db3ea70daeddaa8500b2c74bb91a3cb13/gliss_main/gliss_main.kicad_pcb
+  sha256: 07ca17cc47483ddedc8024d530e9633203ae0d33e67c4c57606fefd653018610
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/BelaPlatform/gliss-hardware/b1a6499db3ea70daeddaa8500b2c74bb91a3cb13/gliss_main/gliss_main.kicad_sch
+  sha256: dbe473c5e2864a8e5714ddfa78d404dcf1cea33355ca201007a89e203556189f
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/BelaPlatform/gliss-hardware/b1a6499db3ea70daeddaa8500b2c74bb91a3cb13/gliss_main/gliss_main.kicad_pro
+  sha256: faee5ff077517f69dffbf943555801cfdc8a4c805fe01af579c29ae5df4c666b
+- path: gliss_cv.kicad_sch
+  source_url: https://raw.githubusercontent.com/BelaPlatform/gliss-hardware/b1a6499db3ea70daeddaa8500b2c74bb91a3cb13/gliss_main/gliss_cv.kicad_sch
+  sha256: 886bc2dd9c7d4f946ad28ca83b0cd69a6d6bffb945c0eab0f43c18f335f0c0e7
+- path: cap_touch_psoc.kicad_sch
+  source_url: https://raw.githubusercontent.com/BelaPlatform/gliss-hardware/b1a6499db3ea70daeddaa8500b2c74bb91a3cb13/gliss_main/cap_touch_psoc.kicad_sch
+  sha256: 96cf8a5c3ecae24e30ed27167a0971137ad9ef4a96793f1bdd3962a07eb05cf6
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/BelaPlatform/gliss-hardware/b1a6499db3ea70daeddaa8500b2c74bb91a3cb13/gliss_main/fp-lib-table
+  sha256: 2f616716de3a748c13627425e7f1bb959553e1542674129da00a77a7264fb94c
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/BelaPlatform/gliss-hardware/b1a6499db3ea70daeddaa8500b2c74bb91a3cb13/gliss_main/sym-lib-table
+  sha256: 63c5774e085d19d9e2424402f22bcd6ac9b41dcde236d899aa4aeb00b53c0a71
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/BelaPlatform/gliss-hardware/b1a6499db3ea70daeddaa8500b2c74bb91a3cb13/README.md
+  sha256: 452ecad60867a31d9eeb55ff1047bda8425cf94eb4c80d0fb5a51287f053835e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
