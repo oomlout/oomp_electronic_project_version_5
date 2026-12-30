@@ -1,0 +1,40 @@
+format: kicad
+upstream_repository: https://github.com/computergeek1507/PB_16.git
+upstream_commit: f2ebd4d5c9b02e415ef449e06661d14dfca5787c
+upstream_ref: f2ebd4d5c9b02e415ef449e06661d14dfca5787c
+upstream_design: Diff_Expansion/Diff_Expansion
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Diff_Expansion/Diff_Expansion.kicad_pcb
+  sha256: d0c29da6c49c037d92f830a79292f7ec69b0efaf3923676d5a40796e4795ed8f
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Diff_Expansion/Diff_Expansion.kicad_sch
+  sha256: dbf028ee83ed366d675a14ade5e24f8885a33179d3aea0de70ce3775f82eadbf
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Diff_Expansion/Diff_Expansion.kicad_pro
+  sha256: a6e37c522474815048456964e825676e428ab460a8a7785ffbed81bddee6c9db
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Diff_Expansion/fp-lib-table
+  sha256: b361bee1eb0c00c93349a9f50b6ec729180daff548bc3873fad8dd9bb91d07d3
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Diff_Expansion/sym-lib-table
+  sha256: c88278299725ed5fc9adfed68ea30717e46bbc917eb89267b7555d769442c616
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Diff_Expansion/README.md
+  sha256: bbdce4aaebfaa968db517c7ac4e98adc151ac3064aefdbdc334676022b16afa9
+- path: upstream/2-LICENSE
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/LICENSE
+  sha256: 80b3c74490022dc3f5dc9b8c22aa6808744d2f84e3d8cae76a78702010a3139b
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/README.md
+  sha256: 880ad14401f1151bfe9037cd34cc5063bfa005185bbdd6e89fd7b1a94944f925
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - Diff_Expansion/fp-lib-table
+  - Diff_Expansion/sym-lib-table
+  footprints: 27
+  symbols: 48
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

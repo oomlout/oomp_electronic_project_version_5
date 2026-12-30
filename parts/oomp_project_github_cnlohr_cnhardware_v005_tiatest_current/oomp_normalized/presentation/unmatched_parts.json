@@ -1,0 +1,99 @@
+{
+  "count": 2,
+  "components": [
+    {
+      "reference": "D1",
+      "fields": {
+        "reference": "D1",
+        "value": "BPW34-SMD",
+        "footprint": "OptoDevice:Osram_BPW34S-SMD",
+        "library_id": "Sensor_Optical:BPW34-SMD",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "diode",
+          "package_size": null,
+          "value": "BPW34-SMD",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_diode_diac_do_35_stmicroelectronics_db4",
+            "score": 0.1058,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_rectifier_sma_m4",
+            "score": 0.1042,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_schottky_0402",
+            "score": 0.095,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_schottky_sod_123_ss14",
+            "score": 0.0947,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_diode_zener_do_41_st_semtech_1n4731a",
+            "score": 0.0933,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/D1.yaml"
+    },
+    {
+      "reference": "U3",
+      "fields": {
+        "reference": "U3",
+        "value": "~",
+        "footprint": "cnhardware:QFN-12-P0.4-WCH",
+        "library_id": "cnhardware:CH32V005D6U6",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "~",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U3.yaml"
+    }
+  ]
+}

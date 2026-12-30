@@ -1,0 +1,109 @@
+{
+  "count": 2,
+  "components": [
+    {
+      "reference": "R1",
+      "fields": {
+        "reference": "R1",
+        "value": "0603 2.2k Resistor",
+        "footprint": "Resistor_SMD:R_0603_1608Metric",
+        "library_id": "Device:R",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_0603_603_ohm",
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0603",
+          "value": "0603 2.2k Resistor",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_0603_0_ohm",
+            "score": 0.9984,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_560_ohm",
+            "score": 0.9982,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_680_ohm",
+            "score": 0.9981,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_10_ohm",
+            "score": 0.9976,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_1600_ohm",
+            "score": 0.9976,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R1.yaml"
+    },
+    {
+      "reference": "U1",
+      "fields": {
+        "reference": "U1",
+        "value": "PFC161-U06",
+        "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+        "library_id": "cnhardware:PFC161-U06",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "PFC161-U06",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U1.yaml"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+format: kicad
+upstream_repository: https://github.com/cnlohr/cnhardware.git
+upstream_commit: 61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f
+upstream_ref: 61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f
+upstream_design: ch570/ch570-led-halo/ch570-led-halo
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/cnlohr/cnhardware/61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f/ch570/ch570-led-halo/ch570-led-halo.kicad_pcb
+  sha256: fea38e47cc5d7fb8de1cf37e1b49d73e8016746f70432c28de6927775ded42b8
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/cnlohr/cnhardware/61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f/ch570/ch570-led-halo/ch570-led-halo.kicad_sch
+  sha256: c8ee1f9ab75c0416b9d283d7b1edaadbf5380278114de30d87acf40d340bb880
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/cnlohr/cnhardware/61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f/ch570/ch570-led-halo/ch570-led-halo.kicad_pro
+  sha256: 517f45ad179e1ce190cfaf25d8e6ec8b61393801ed8ae63ac7e048134bbdd049
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/cnlohr/cnhardware/61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f/LICENSE
+  sha256: c0cdc3a48b807caa83979fe3ebe781891564feebece9f8c378fe02e1c34be0da
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/cnlohr/cnhardware/61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f/README.md
+  sha256: 179640bcd70112962b67564031e83ee29bfa603ffead74cc287fb6c9dc71b19e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

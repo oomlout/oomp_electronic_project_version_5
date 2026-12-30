@@ -60,3 +60,135 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 50ac329cff83e2596367078f687e7fb96980cc39166d8f82609b15a95920e3c9
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: a4a1a25daf3071f0608cf63328cb459c9fe73bf17dc5ff2798d5b8480df5a420
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: SW2
+    value: SW_Push
+    footprint: Button_Switch_THT:SW_PUSH_6mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW4
+    value: SW_Push
+    footprint: Button_Switch_THT:SW_PUSH_6mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: DF02M
+    footprint: Diode_THT:Diode_Bridge_DIP-4_W7.62mm_P5.08mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: L7805
+    footprint: V_REG:OKI-78SR_Horz
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: 3V3 Con
+    footprint: Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW1
+    value: SW_Push
+    footprint: Button_Switch_THT:SW_PUSH_6mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW3
+    value: SW_Push
+    footprint: Button_Switch_THT:SW_PUSH_6mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: XIAO-ESP32-C6-DIP
+    footprint: Seeed Studio XIAO Series Library:XIAO-ESP32-C6-DIP
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: PWR IN
+    footprint: Connector_Phoenix_MC_HighVoltage:PhoenixContact_MCV_1,5_2-G-5.08_1x02_P5.08mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: AMS1117-5.0
+    footprint: Package_TO_SOT_SMD:SOT-223-3_TabPin2
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 45.8
+  height: 31.8
+  thickness: 1.6
+  origin:
+  - 156.1
+  - 81.2
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 45.8
+      - 0.0
+    - - 45.8
+      - 31.8
+    - - 0.0
+      - 31.8
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 28.1
+    y: 4.7
+  - reference: J1
+    pin: '2'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 25.6
+    y: 4.7
+  - reference: J2
+    pin: '1'
+    name: /AC+
+    net: /AC+
+    description: PCB net, function unverified
+    side: front
+    x: 39.9
+    y: 3.3
+  - reference: J2
+    pin: '2'
+    name: /AC-
+    net: /AC-
+    description: PCB net, function unverified
+    side: front
+    x: 39.9
+    y: 8.38
+# END generated CAD

@@ -62,3 +62,623 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 68afa006b21e7e11c83aecc62069242b3e2fdafb9eb4aeee1be1910f72afab2e
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 4a058104cf1bd7965d158e80c3f067684ce5b4c9e4e273eb8031f3e7482ac269
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: FPP Header
+    footprint: Connector_IDC:IDC-Header_2x20_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: 5V Jumper
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: J4
+    value: 5v Power Out
+    footprint: MKDS1_2-3.81:PHOENIX_MKDS1_2-3.81
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Flex Output
+    footprint: 302-S241:OST_302-S241
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 61.0
+  height: 61.0
+  thickness: 1.6
+  origin:
+  - 112.0
+  - 74.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 61.0
+      - 0.0
+  - - - 0.0
+      - 61.0
+    - - 0.0
+      - 0.0
+  - - - 61.0
+      - 0.0
+    - - 61.0
+      - 61.0
+  - - - 61.0
+      - 61.0
+    - - 0.0
+      - 61.0
+  holes:
+  - reference: H2
+    role: mounting
+    x: 5.0
+    y: 56.0
+    drill_x: 4.3
+    drill_y: 4.3
+    plating: unplated
+  - reference: H3
+    role: mounting
+    x: 56.0
+    y: 5.0
+    drill_x: 4.3
+    drill_y: 4.3
+    plating: unplated
+  - reference: H1
+    role: mounting
+    x: 5.0
+    y: 5.0
+    drill_x: 4.3
+    drill_y: 4.3
+    plating: unplated
+  - reference: H4
+    role: mounting
+    x: 56.0
+    y: 56.0
+    drill_x: 4.3
+    drill_y: 4.3
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: Net-(J1-Pad1)
+    net: Net-(J1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 22.9
+    y: 54.8
+  - reference: J1
+    pin: '2'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 20.36
+    y: 54.8
+  - reference: J1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.9
+    y: 52.26
+  - reference: J1
+    pin: '4'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 20.36
+    y: 52.26
+  - reference: J1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.9
+    y: 49.72
+  - reference: J1
+    pin: '6'
+    name: OUT1
+    net: OUT1
+    description: PCB net, function unverified
+    side: front
+    x: 20.36
+    y: 49.72
+  - reference: J1
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.9
+    y: 47.18
+  - reference: J1
+    pin: '8'
+    name: OUT2
+    net: OUT2
+    description: PCB net, function unverified
+    side: front
+    x: 20.36
+    y: 47.18
+  - reference: J1
+    pin: '9'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.9
+    y: 44.64
+  - reference: J1
+    pin: '10'
+    name: OUT3
+    net: OUT3
+    description: PCB net, function unverified
+    side: front
+    x: 20.36
+    y: 44.64
+  - reference: J1
+    pin: '11'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.9
+    y: 42.1
+  - reference: J1
+    pin: '12'
+    name: OUT4
+    net: OUT4
+    description: PCB net, function unverified
+    side: front
+    x: 20.36
+    y: 42.1
+  - reference: J1
+    pin: '13'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.9
+    y: 39.56
+  - reference: J1
+    pin: '14'
+    name: OUT5
+    net: OUT5
+    description: PCB net, function unverified
+    side: front
+    x: 20.36
+    y: 39.56
+  - reference: J1
+    pin: '15'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.9
+    y: 37.02
+  - reference: J1
+    pin: '16'
+    name: OUT6
+    net: OUT6
+    description: PCB net, function unverified
+    side: front
+    x: 20.36
+    y: 37.02
+  - reference: J1
+    pin: '17'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.9
+    y: 34.48
+  - reference: J1
+    pin: '18'
+    name: OUT7
+    net: OUT7
+    description: PCB net, function unverified
+    side: front
+    x: 20.36
+    y: 34.48
+  - reference: J1
+    pin: '19'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.9
+    y: 31.94
+  - reference: J1
+    pin: '20'
+    name: OUT8
+    net: OUT8
+    description: PCB net, function unverified
+    side: front
+    x: 20.36
+    y: 31.94
+  - reference: J1
+    pin: '21'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.9
+    y: 29.4
+  - reference: J1
+    pin: '22'
+    name: OUT9
+    net: OUT9
+    description: PCB net, function unverified
+    side: front
+    x: 20.36
+    y: 29.4
+  - reference: J1
+    pin: '23'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.9
+    y: 26.86
+  - reference: J1
+    pin: '24'
+    name: OUT10
+    net: OUT10
+    description: PCB net, function unverified
+    side: front
+    x: 20.36
+    y: 26.86
+  - reference: J1
+    pin: '25'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.9
+    y: 24.32
+  - reference: J1
+    pin: '26'
+    name: OUT11
+    net: OUT11
+    description: PCB net, function unverified
+    side: front
+    x: 20.36
+    y: 24.32
+  - reference: J1
+    pin: '27'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.9
+    y: 21.78
+  - reference: J1
+    pin: '28'
+    name: OUT12
+    net: OUT12
+    description: PCB net, function unverified
+    side: front
+    x: 20.36
+    y: 21.78
+  - reference: J1
+    pin: '29'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.9
+    y: 19.24
+  - reference: J1
+    pin: '30'
+    name: Net-(J1-Pad30)
+    net: Net-(J1-Pad30)
+    description: PCB net, function unverified
+    side: front
+    x: 20.36
+    y: 19.24
+  - reference: J1
+    pin: '31'
+    name: OUT13
+    net: OUT13
+    description: PCB net, function unverified
+    side: front
+    x: 22.9
+    y: 16.7
+  - reference: J1
+    pin: '32'
+    name: OUT14
+    net: OUT14
+    description: PCB net, function unverified
+    side: front
+    x: 20.36
+    y: 16.7
+  - reference: J1
+    pin: '33'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.9
+    y: 14.16
+  - reference: J1
+    pin: '34'
+    name: OUT15
+    net: OUT15
+    description: PCB net, function unverified
+    side: front
+    x: 20.36
+    y: 14.16
+  - reference: J1
+    pin: '35'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.9
+    y: 11.62
+  - reference: J1
+    pin: '36'
+    name: OUT16
+    net: OUT16
+    description: PCB net, function unverified
+    side: front
+    x: 20.36
+    y: 11.62
+  - reference: J1
+    pin: '37'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.9
+    y: 9.08
+  - reference: J1
+    pin: '38'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 20.36
+    y: 9.08
+  - reference: J1
+    pin: '39'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 22.9
+    y: 6.54
+  - reference: J1
+    pin: '40'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 20.36
+    y: 6.54
+  - reference: J4
+    pin: '1'
+    name: PWR_HINKS
+    net: PWR_HINKS
+    description: PCB net, function unverified
+    side: front
+    x: 40.0944
+    y: 5.6505
+  - reference: J4
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 43.9044
+    y: 5.6505
+  - reference: J2
+    pin: '1'
+    name: PWR_HINKS
+    net: PWR_HINKS
+    description: PCB net, function unverified
+    side: front
+    x: 37.63
+    y: 17.83
+  - reference: J2
+    pin: '2'
+    name: PWR_HINKS
+    net: PWR_HINKS
+    description: PCB net, function unverified
+    side: front
+    x: 40.17
+    y: 17.83
+  - reference: J2
+    pin: '3'
+    name: Net-(J2-Pad3)
+    net: Net-(J2-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 37.63
+    y: 20.37
+  - reference: J2
+    pin: '4'
+    name: Net-(J2-Pad4)
+    net: Net-(J2-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 40.17
+    y: 20.37
+  - reference: J2
+    pin: '5'
+    name: Net-(J2-Pad5)
+    net: Net-(J2-Pad5)
+    description: PCB net, function unverified
+    side: front
+    x: 37.63
+    y: 22.91
+  - reference: J2
+    pin: '6'
+    name: Net-(J2-Pad6)
+    net: Net-(J2-Pad6)
+    description: PCB net, function unverified
+    side: front
+    x: 40.17
+    y: 22.91
+  - reference: J2
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 37.63
+    y: 25.45
+  - reference: J2
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 40.17
+    y: 25.45
+  - reference: J2
+    pin: '9'
+    name: OUT1
+    net: OUT1
+    description: PCB net, function unverified
+    side: front
+    x: 37.63
+    y: 27.99
+  - reference: J2
+    pin: '10'
+    name: OUT2
+    net: OUT2
+    description: PCB net, function unverified
+    side: front
+    x: 40.17
+    y: 27.99
+  - reference: J2
+    pin: '11'
+    name: OUT3
+    net: OUT3
+    description: PCB net, function unverified
+    side: front
+    x: 37.63
+    y: 30.53
+  - reference: J2
+    pin: '12'
+    name: OUT4
+    net: OUT4
+    description: PCB net, function unverified
+    side: front
+    x: 40.17
+    y: 30.53
+  - reference: J2
+    pin: '13'
+    name: OUT5
+    net: OUT5
+    description: PCB net, function unverified
+    side: front
+    x: 37.63
+    y: 33.07
+  - reference: J2
+    pin: '14'
+    name: OUT6
+    net: OUT6
+    description: PCB net, function unverified
+    side: front
+    x: 40.17
+    y: 33.07
+  - reference: J2
+    pin: '15'
+    name: OUT7
+    net: OUT7
+    description: PCB net, function unverified
+    side: front
+    x: 37.63
+    y: 35.61
+  - reference: J2
+    pin: '16'
+    name: OUT8
+    net: OUT8
+    description: PCB net, function unverified
+    side: front
+    x: 40.17
+    y: 35.61
+  - reference: J2
+    pin: '17'
+    name: OUT9
+    net: OUT9
+    description: PCB net, function unverified
+    side: front
+    x: 37.63
+    y: 38.15
+  - reference: J2
+    pin: '18'
+    name: OUT10
+    net: OUT10
+    description: PCB net, function unverified
+    side: front
+    x: 40.17
+    y: 38.15
+  - reference: J2
+    pin: '19'
+    name: OUT11
+    net: OUT11
+    description: PCB net, function unverified
+    side: front
+    x: 37.63
+    y: 40.69
+  - reference: J2
+    pin: '20'
+    name: OUT12
+    net: OUT12
+    description: PCB net, function unverified
+    side: front
+    x: 40.17
+    y: 40.69
+  - reference: J2
+    pin: '21'
+    name: OUT13
+    net: OUT13
+    description: PCB net, function unverified
+    side: front
+    x: 37.63
+    y: 43.23
+  - reference: J2
+    pin: '22'
+    name: OUT14
+    net: OUT14
+    description: PCB net, function unverified
+    side: front
+    x: 40.17
+    y: 43.23
+  - reference: J2
+    pin: '23'
+    name: OUT15
+    net: OUT15
+    description: PCB net, function unverified
+    side: front
+    x: 37.63
+    y: 45.77
+  - reference: J2
+    pin: '24'
+    name: OUT16
+    net: OUT16
+    description: PCB net, function unverified
+    side: front
+    x: 40.17
+    y: 45.77
+# END generated CAD

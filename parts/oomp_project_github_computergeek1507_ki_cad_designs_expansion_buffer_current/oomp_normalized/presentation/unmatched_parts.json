@@ -1,0 +1,99 @@
+{
+  "count": 2,
+  "components": [
+    {
+      "reference": "J1",
+      "fields": {
+        "reference": "J1",
+        "value": "Out",
+        "footprint": "Connector_PinSocket_2.54mm:PinSocket_2x20_P2.54mm_Vertical",
+        "library_id": "Connector_Generic:Conn_02x20_Odd_Even",
+        "mpn": "SBH11-PBPC-D20-ST-BK",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector_header",
+          "package_size": null,
+          "value": "Out",
+          "mpn": "SBH11-PBPC-D20-ST-BK"
+        },
+        "reasons": [
+          "The board uses a pin socket. A pin header alone does not establish the correct mating part."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/J1.yaml"
+    },
+    {
+      "reference": "J2",
+      "fields": {
+        "reference": "J2",
+        "value": "In",
+        "footprint": "Connector_IDC:IDC-Header_2x20_P2.54mm_Vertical",
+        "library_id": "Connector_Generic:Conn_02x20_Odd_Even",
+        "mpn": "SBH11-PBPC-D20-ST-BK",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "In",
+          "mpn": "SBH11-PBPC-D20-ST-BK"
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_gnss_header_2_mm_pitch_surface_mount_20_pin_plug_in_conn_02x10_gnss_plug_in_header",
+            "score": 0.1217,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_header_oobb_2_54_mm_pitch_vertical_2_row_4_position_2_contact",
+            "score": 0.1014,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_idc_box_header_2_mm_pitch_through_hole_dual_row_10_pin",
+            "score": 0.0994,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_header_oobb_2_54_mm_pitch_vertical_3_row_5_position_3_contact",
+            "score": 0.0979,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_header_oobb_2_54_mm_pitch_vertical_4_row_6_position_4_contact",
+            "score": 0.0979,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/J2.yaml"
+    }
+  ]
+}

@@ -59,3 +59,150 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: e79ab3bfd60a39f5c32c100a58b19d718c5c633f67e29b8327e26faacf5c00b4
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 057d87c5c043f4431ae71147d01d9f87749a92435fa159c42bbfa21fac96fe91
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R1
+    value: '33'
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_33_ohm
+    candidate: null
+  - reference: J1
+    value: In
+    footprint: Scotts:PhoenixContact_MCV_1,5_3-G-3.81_1x03_P3.81mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Out
+    footprint: Scotts:PhoenixContact_MCV_1,5_3-G-3.81_1x03_P3.81mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 0.1uF
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: U1
+    value: MCP1703A-SOT89
+    footprint: Package_TO_SOT_SMD:SOT-89-3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: '33'
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_33_ohm
+    candidate: null
+  - reference: U3
+    value: 74LVC2G14
+    footprint: Package_TO_SOT_SMD:SOT-23-6
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 1uF
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C2
+    value: 2.2uF
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_2_2_micro_farad
+    candidate: null
+  status: ready
+  width: 23.7
+  height: 13.1
+  thickness: 1.6
+  origin:
+  - 139.4
+  - 106.5
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 23.7
+      - 0.0
+  - - - 23.7
+      - 0.0
+    - - 23.7
+      - 13.1
+  - - - 23.7
+      - 13.1
+    - - 0.0
+      - 13.1
+  - - - 0.0
+      - 13.1
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.0675
+    y: 10.3425
+  - reference: J1
+    pin: '2'
+    name: Net-(J1-Pin_2)
+    net: Net-(J1-Pin_2)
+    description: PCB net, function unverified
+    side: front
+    x: 3.0675
+    y: 6.5325
+  - reference: J1
+    pin: '3'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 3.0675
+    y: 2.7225
+  - reference: J2
+    pin: '1'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 20.62
+    y: 2.76
+  - reference: J2
+    pin: '2'
+    name: Net-(J2-Pin_2)
+    net: Net-(J2-Pin_2)
+    description: PCB net, function unverified
+    side: front
+    x: 20.62
+    y: 6.57
+  - reference: J2
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 20.62
+    y: 10.38
+# END generated CAD

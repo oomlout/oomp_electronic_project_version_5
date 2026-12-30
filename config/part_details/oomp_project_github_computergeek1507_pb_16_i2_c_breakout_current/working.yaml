@@ -63,3 +63,114 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 55aa2bc4e4fe6f883bc99518202e452cf0a97f1d467ad73c138332ccb0a9660d
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 93eafed94f9d9beb9d569bebfef3183d8a4457484b62403dc208e2a3baa031cb
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R1
+    value: 4.7K
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_4700_ohm
+    candidate: null
+  - reference: R2
+    value: 4.7K
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_4700_ohm
+    candidate: null
+  - reference: U1
+    value: 24LC32
+    footprint: Package_DIP:DIP-8_W7.62mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Connector
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x05_P2.54mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 16.75
+  height: 17.5
+  thickness: 1.6
+  origin:
+  - 150.25
+  - 80.5
+  outline:
+  - - - 16.75
+      - 0.0
+    - - 16.75
+      - 17.5
+  - - - 0.0
+      - 17.5
+    - - 0.0
+      - 0.0
+  - - - 16.75
+      - 17.5
+    - - 0.0
+      - 17.5
+  - - - 0.0
+      - 0.0
+    - - 16.75
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: Net-(J1-Pad1)
+    net: Net-(J1-Pad1)
+    description: PCB net, function unverified
+    side: back
+    x: 14.05
+    y: 15.6
+  - reference: J1
+    pin: '2'
+    name: /SCL
+    net: /SCL
+    description: I2C clock (inferred)
+    side: back
+    x: 11.51
+    y: 15.6
+  - reference: J1
+    pin: '3'
+    name: /SDA
+    net: /SDA
+    description: I2C data (inferred)
+    side: back
+    x: 8.97
+    y: 15.6
+  - reference: J1
+    pin: '4'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 6.43
+    y: 15.6
+  - reference: J1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 3.89
+    y: 15.6
+# END generated CAD

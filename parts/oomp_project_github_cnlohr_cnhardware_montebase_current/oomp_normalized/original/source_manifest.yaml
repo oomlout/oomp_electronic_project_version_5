@@ -1,0 +1,26 @@
+format: kicad
+upstream_repository: https://github.com/cnlohr/cnhardware.git
+upstream_commit: 61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f
+upstream_ref: 61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f
+upstream_design: serpentinekeyboard/montebase/montebase
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/cnlohr/cnhardware/61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f/serpentinekeyboard/montebase/montebase.kicad_pcb
+  sha256: 6bd99ee94ca8414b4efe6ec52ffef727beec9d73923e6b63b2494f07d73398db
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/cnlohr/cnhardware/61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f/serpentinekeyboard/montebase/montebase.kicad_sch
+  sha256: ac2a4d1d288fc7fdd9c7b354a56270f7d82d6fcbc5e49f3c33fa7931d1cd3e7f
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/cnlohr/cnhardware/61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f/serpentinekeyboard/montebase/montebase.kicad_pro
+  sha256: e35b29ab757918407862265181eea843b26ffd1c6f0ac21b20da19d7eacc8145
+- path: test.pretty/testboard.kicad_mod
+  source_url: https://raw.githubusercontent.com/cnlohr/cnhardware/61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f/serpentinekeyboard/montebase/test.pretty/testboard.kicad_mod
+  sha256: 386aee0f964dfdfdac3d011bca0456a5ddfc55ea435254e3f022f8979638f68b
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/cnlohr/cnhardware/61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f/LICENSE
+  sha256: c0cdc3a48b807caa83979fe3ebe781891564feebece9f8c378fe02e1c34be0da
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/cnlohr/cnhardware/61f7f3edb9d4cb0a80a50fb90a4ad61bc006642f/README.md
+  sha256: 179640bcd70112962b67564031e83ee29bfa603ffead74cc287fb6c9dc71b19e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

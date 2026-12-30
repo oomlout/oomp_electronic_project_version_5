@@ -62,3 +62,667 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 833a97c9fa46539c54da8b73ede9691d434b9d123f737a251a781c395138ab30
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: aa1070bd567f24e1fffc6ab925ed9c0011cf65187df0a1c3fc43b933ee8f6e4f
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: v3 Header
+    footprint: Connector_IDC:IDC-Header_2x20_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: v4 Header
+    footprint: 302-S241:OST_302-S241
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 10uf
+    footprint: Capacitor_THT:CP_Radial_D5.0mm_P2.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 10uf
+    footprint: Capacitor_THT:CP_Radial_D5.0mm_P2.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: CLK_GND
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: R1
+    value: '100'
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_100_ohm
+    candidate: null
+  - reference: J4
+    value: 3p3_EN
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: U1
+    value: AMS1117-3.3
+    footprint: Package_TO_SOT_SMD:SOT-223-3_TabPin2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 61.0
+  height: 61.0
+  thickness: 1.6
+  origin:
+  - 112.0
+  - 74.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 61.0
+      - 0.0
+  - - - 0.0
+      - 61.0
+    - - 0.0
+      - 0.0
+  - - - 61.0
+      - 0.0
+    - - 61.0
+      - 61.0
+  - - - 61.0
+      - 61.0
+    - - 0.0
+      - 61.0
+  holes:
+  - reference: H2
+    role: mounting
+    x: 5.0
+    y: 56.0
+    drill_x: 4.3
+    drill_y: 4.3
+    plating: unplated
+  - reference: H3
+    role: mounting
+    x: 56.0
+    y: 5.0
+    drill_x: 4.3
+    drill_y: 4.3
+    plating: unplated
+  - reference: H1
+    role: mounting
+    x: 5.0
+    y: 5.0
+    drill_x: 4.3
+    drill_y: 4.3
+    plating: unplated
+  - reference: H4
+    role: mounting
+    x: 56.0
+    y: 56.0
+    drill_x: 4.3
+    drill_y: 4.3
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: Net-(J1-Pad1)
+    net: Net-(J1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 15.0
+    y: 6.4
+  - reference: J1
+    pin: '2'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 17.54
+    y: 6.4
+  - reference: J1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.0
+    y: 8.94
+  - reference: J1
+    pin: '4'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 17.54
+    y: 8.94
+  - reference: J1
+    pin: '5'
+    name: CLK_V3
+    net: CLK_V3
+    description: PCB net, function unverified
+    side: front
+    x: 15.0
+    y: 11.48
+  - reference: J1
+    pin: '6'
+    name: OUT1
+    net: OUT1
+    description: PCB net, function unverified
+    side: front
+    x: 17.54
+    y: 11.48
+  - reference: J1
+    pin: '7'
+    name: CLK_V3
+    net: CLK_V3
+    description: PCB net, function unverified
+    side: front
+    x: 15.0
+    y: 14.02
+  - reference: J1
+    pin: '8'
+    name: OUT2
+    net: OUT2
+    description: PCB net, function unverified
+    side: front
+    x: 17.54
+    y: 14.02
+  - reference: J1
+    pin: '9'
+    name: CLK_V3
+    net: CLK_V3
+    description: PCB net, function unverified
+    side: front
+    x: 15.0
+    y: 16.56
+  - reference: J1
+    pin: '10'
+    name: OUT3
+    net: OUT3
+    description: PCB net, function unverified
+    side: front
+    x: 17.54
+    y: 16.56
+  - reference: J1
+    pin: '11'
+    name: CLK_V3
+    net: CLK_V3
+    description: PCB net, function unverified
+    side: front
+    x: 15.0
+    y: 19.1
+  - reference: J1
+    pin: '12'
+    name: OUT4
+    net: OUT4
+    description: PCB net, function unverified
+    side: front
+    x: 17.54
+    y: 19.1
+  - reference: J1
+    pin: '13'
+    name: CLK_V3
+    net: CLK_V3
+    description: PCB net, function unverified
+    side: front
+    x: 15.0
+    y: 21.64
+  - reference: J1
+    pin: '14'
+    name: OUT5
+    net: OUT5
+    description: PCB net, function unverified
+    side: front
+    x: 17.54
+    y: 21.64
+  - reference: J1
+    pin: '15'
+    name: CLK_V3
+    net: CLK_V3
+    description: PCB net, function unverified
+    side: front
+    x: 15.0
+    y: 24.18
+  - reference: J1
+    pin: '16'
+    name: OUT6
+    net: OUT6
+    description: PCB net, function unverified
+    side: front
+    x: 17.54
+    y: 24.18
+  - reference: J1
+    pin: '17'
+    name: CLK_V3
+    net: CLK_V3
+    description: PCB net, function unverified
+    side: front
+    x: 15.0
+    y: 26.72
+  - reference: J1
+    pin: '18'
+    name: OUT7
+    net: OUT7
+    description: PCB net, function unverified
+    side: front
+    x: 17.54
+    y: 26.72
+  - reference: J1
+    pin: '19'
+    name: CLK_V3
+    net: CLK_V3
+    description: PCB net, function unverified
+    side: front
+    x: 15.0
+    y: 29.26
+  - reference: J1
+    pin: '20'
+    name: OUT8
+    net: OUT8
+    description: PCB net, function unverified
+    side: front
+    x: 17.54
+    y: 29.26
+  - reference: J1
+    pin: '21'
+    name: CLK_V3
+    net: CLK_V3
+    description: PCB net, function unverified
+    side: front
+    x: 15.0
+    y: 31.8
+  - reference: J1
+    pin: '22'
+    name: OUT9
+    net: OUT9
+    description: PCB net, function unverified
+    side: front
+    x: 17.54
+    y: 31.8
+  - reference: J1
+    pin: '23'
+    name: CLK_V3
+    net: CLK_V3
+    description: PCB net, function unverified
+    side: front
+    x: 15.0
+    y: 34.34
+  - reference: J1
+    pin: '24'
+    name: OUT10
+    net: OUT10
+    description: PCB net, function unverified
+    side: front
+    x: 17.54
+    y: 34.34
+  - reference: J1
+    pin: '25'
+    name: CLK_V3
+    net: CLK_V3
+    description: PCB net, function unverified
+    side: front
+    x: 15.0
+    y: 36.88
+  - reference: J1
+    pin: '26'
+    name: OUT11
+    net: OUT11
+    description: PCB net, function unverified
+    side: front
+    x: 17.54
+    y: 36.88
+  - reference: J1
+    pin: '27'
+    name: CLK_V3
+    net: CLK_V3
+    description: PCB net, function unverified
+    side: front
+    x: 15.0
+    y: 39.42
+  - reference: J1
+    pin: '28'
+    name: OUT12
+    net: OUT12
+    description: PCB net, function unverified
+    side: front
+    x: 17.54
+    y: 39.42
+  - reference: J1
+    pin: '29'
+    name: CLK_V3
+    net: CLK_V3
+    description: PCB net, function unverified
+    side: front
+    x: 15.0
+    y: 41.96
+  - reference: J1
+    pin: '30'
+    name: CLK_V3
+    net: CLK_V3
+    description: PCB net, function unverified
+    side: front
+    x: 17.54
+    y: 41.96
+  - reference: J1
+    pin: '31'
+    name: OUT13
+    net: OUT13
+    description: PCB net, function unverified
+    side: front
+    x: 15.0
+    y: 44.5
+  - reference: J1
+    pin: '32'
+    name: OUT14
+    net: OUT14
+    description: PCB net, function unverified
+    side: front
+    x: 17.54
+    y: 44.5
+  - reference: J1
+    pin: '33'
+    name: CLK_V3
+    net: CLK_V3
+    description: PCB net, function unverified
+    side: front
+    x: 15.0
+    y: 47.04
+  - reference: J1
+    pin: '34'
+    name: OUT15
+    net: OUT15
+    description: PCB net, function unverified
+    side: front
+    x: 17.54
+    y: 47.04
+  - reference: J1
+    pin: '35'
+    name: CLK_V3
+    net: CLK_V3
+    description: PCB net, function unverified
+    side: front
+    x: 15.0
+    y: 49.58
+  - reference: J1
+    pin: '36'
+    name: OUT16
+    net: OUT16
+    description: PCB net, function unverified
+    side: front
+    x: 17.54
+    y: 49.58
+  - reference: J1
+    pin: '37'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.0
+    y: 52.12
+  - reference: J1
+    pin: '38'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 17.54
+    y: 52.12
+  - reference: J1
+    pin: '39'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 15.0
+    y: 54.66
+  - reference: J1
+    pin: '40'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 17.54
+    y: 54.66
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 36.73
+    y: 17.03
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 39.27
+    y: 17.03
+  - reference: J2
+    pin: '3'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 36.73
+    y: 19.57
+  - reference: J2
+    pin: '4'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 39.27
+    y: 19.57
+  - reference: J2
+    pin: '5'
+    name: OUT1
+    net: OUT1
+    description: PCB net, function unverified
+    side: front
+    x: 36.73
+    y: 22.11
+  - reference: J2
+    pin: '6'
+    name: OUT2
+    net: OUT2
+    description: PCB net, function unverified
+    side: front
+    x: 39.27
+    y: 22.11
+  - reference: J2
+    pin: '7'
+    name: OUT3
+    net: OUT3
+    description: PCB net, function unverified
+    side: front
+    x: 36.73
+    y: 24.65
+  - reference: J2
+    pin: '8'
+    name: OUT4
+    net: OUT4
+    description: PCB net, function unverified
+    side: front
+    x: 39.27
+    y: 24.65
+  - reference: J2
+    pin: '9'
+    name: OUT5
+    net: OUT5
+    description: PCB net, function unverified
+    side: front
+    x: 36.73
+    y: 27.19
+  - reference: J2
+    pin: '10'
+    name: OUT6
+    net: OUT6
+    description: PCB net, function unverified
+    side: front
+    x: 39.27
+    y: 27.19
+  - reference: J2
+    pin: '11'
+    name: OUT7
+    net: OUT7
+    description: PCB net, function unverified
+    side: front
+    x: 36.73
+    y: 29.73
+  - reference: J2
+    pin: '12'
+    name: OUT8
+    net: OUT8
+    description: PCB net, function unverified
+    side: front
+    x: 39.27
+    y: 29.73
+  - reference: J2
+    pin: '13'
+    name: OUT9
+    net: OUT9
+    description: PCB net, function unverified
+    side: front
+    x: 36.73
+    y: 32.27
+  - reference: J2
+    pin: '14'
+    name: OUT10
+    net: OUT10
+    description: PCB net, function unverified
+    side: front
+    x: 39.27
+    y: 32.27
+  - reference: J2
+    pin: '15'
+    name: OUT11
+    net: OUT11
+    description: PCB net, function unverified
+    side: front
+    x: 36.73
+    y: 34.81
+  - reference: J2
+    pin: '16'
+    name: OUT12
+    net: OUT12
+    description: PCB net, function unverified
+    side: front
+    x: 39.27
+    y: 34.81
+  - reference: J2
+    pin: '17'
+    name: OUT13
+    net: OUT13
+    description: PCB net, function unverified
+    side: front
+    x: 36.73
+    y: 37.35
+  - reference: J2
+    pin: '18'
+    name: OUT14
+    net: OUT14
+    description: PCB net, function unverified
+    side: front
+    x: 39.27
+    y: 37.35
+  - reference: J2
+    pin: '19'
+    name: OUT15
+    net: OUT15
+    description: PCB net, function unverified
+    side: front
+    x: 36.73
+    y: 39.89
+  - reference: J2
+    pin: '20'
+    name: OUT16
+    net: OUT16
+    description: PCB net, function unverified
+    side: front
+    x: 39.27
+    y: 39.89
+  - reference: J2
+    pin: '21'
+    name: CLK
+    net: CLK
+    description: PCB net, function unverified
+    side: front
+    x: 36.73
+    y: 42.43
+  - reference: J2
+    pin: '22'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 39.27
+    y: 42.43
+  - reference: J2
+    pin: '23'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 36.73
+    y: 44.97
+  - reference: J2
+    pin: '24'
+    name: Net-(J2-Pad24)
+    net: Net-(J2-Pad24)
+    description: PCB net, function unverified
+    side: front
+    x: 39.27
+    y: 44.97
+  - reference: J3
+    pin: '1'
+    name: CLK_V3
+    net: CLK_V3
+    description: PCB net, function unverified
+    side: front
+    x: 28.0
+    y: 57.0
+  - reference: J3
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 30.54
+    y: 57.0
+  - reference: J4
+    pin: '1'
+    name: /3p_IN
+    net: /3p_IN
+    description: PCB net, function unverified
+    side: front
+    x: 33.0
+    y: 3.0
+  - reference: J4
+    pin: '2'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 30.46
+    y: 3.0
+# END generated CAD

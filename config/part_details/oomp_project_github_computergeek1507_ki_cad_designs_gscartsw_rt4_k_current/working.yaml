@@ -60,3 +60,177 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 82af294388d830ae006884eac215c510b0507545ef1027d06d058fbae2f7e743
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: c1985995d56e9fc61b6e828d02b85e521c38840786b507d4521a2b0a2f2b01f3
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: Conn_02x04_Top_Bottom
+    footprint: scott:PinSocket_2x04_P2.54mm_Horizontal_SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: SJ-3524-SMT-PI
+    footprint: SJ_3524_SMT_TR_PI:CUI_SJ-3524-SMT-PI
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: ATtiny85-20S
+    footprint: Package_SO:SOIC-8W_5.3x5.3mm_P1.27mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  status: ready
+  width: 21.1
+  height: 11.75
+  thickness: 1.6
+  origin:
+  - 125.9
+  - 103.25
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 11.75
+  - - - 0.0
+      - 11.75
+    - - 21.1
+      - 11.75
+  - - - 21.1
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 21.1
+      - 11.75
+    - - 21.1
+      - 0.0
+  holes:
+  - reference: J3
+    role: locating
+    x: 3.6
+    y: 5.95
+    drill_x: 1.7
+    drill_y: 1.7
+    plating: unplated
+  - reference: J3
+    role: locating
+    x: 10.6
+    y: 5.95
+    drill_x: 1.7
+    drill_y: 1.7
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.1
+    y: 1.95
+  - reference: J1
+    pin: '2'
+    name: unconnected-(J1-Pin_2-Pad2)
+    net: unconnected-(J1-Pin_2-Pad2)
+    description: No named connection in PCB
+    side: front
+    x: 19.1
+    y: 4.49
+  - reference: J1
+    pin: '3'
+    name: unconnected-(J1-Pin_3-Pad3)
+    net: unconnected-(J1-Pin_3-Pad3)
+    description: No named connection in PCB
+    side: front
+    x: 19.1
+    y: 7.03
+  - reference: J1
+    pin: '4'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 19.1
+    y: 9.57
+  - reference: J1
+    pin: '5'
+    name: IN_BIT0
+    net: IN_BIT0
+    description: PCB net, function unverified
+    side: back
+    x: 19.1
+    y: 1.95
+  - reference: J1
+    pin: '6'
+    name: IN_BIT1
+    net: IN_BIT1
+    description: PCB net, function unverified
+    side: back
+    x: 19.1
+    y: 4.49
+  - reference: J1
+    pin: '7'
+    name: IN_BIT2
+    net: IN_BIT2
+    description: PCB net, function unverified
+    side: back
+    x: 19.1
+    y: 7.03
+  - reference: J1
+    pin: '8'
+    name: RESET
+    net: RESET
+    description: Reset (inferred)
+    side: back
+    x: 19.1
+    y: 9.57
+  - reference: J3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.5
+    y: 9.65
+  - reference: J3
+    pin: '2'
+    name: TX
+    net: TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 11.9
+    y: 9.65
+  - reference: J3
+    pin: '3'
+    name: RX
+    net: RX
+    description: Serial receive (inferred)
+    side: front
+    x: 4.5
+    y: 2.25
+  - reference: J3
+    pin: '4'
+    name: unconnected-(J3-Pad4)
+    net: unconnected-(J3-Pad4)
+    description: No named connection in PCB
+    side: front
+    x: 15.9
+    y: 5.2
+# END generated CAD

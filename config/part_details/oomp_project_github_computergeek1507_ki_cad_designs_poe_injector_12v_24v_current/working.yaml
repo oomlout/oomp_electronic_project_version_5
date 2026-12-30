@@ -58,3 +58,351 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 659dcc7d8b95ca920cf0ab796987f3b81213d03b8f11244f1d3b7637a8de2282
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 868b2b8aaa9025611f31f71248a7b70f16a1d7bccf816d91964de0d518cff339
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R3
+    value: 4.7k
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_4700_ohm
+    candidate: null
+  - reference: J1
+    value: 12V IN
+    footprint: TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 100uF 25V
+    footprint: Capacitor_SMD:CP_Elec_8x10
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 10uF 50V X7R
+    footprint: Capacitor_SMD:C_1210_3225Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1210_10_micro_farad
+    candidate: null
+  - reference: U1
+    value: XL6009E1
+    footprint: Package_TO_SOT_SMD:TO-263-5_TabPin3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: DATA IN
+    footprint: Connector_RJ:RJ45_Amphenol_54602-x08_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 220uF 35V low-ESR
+    footprint: Capacitor_SMD:CP_Elec_10x10
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R5
+    value: 100k
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_100000_ohm
+    candidate: null
+  - reference: D3
+    value: Green
+    footprint: LED_SMD:LED_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805_green
+    candidate: null
+  - reference: F1
+    value: 2A slow-blow
+    footprint: Fuse:Fuse_1812_4532Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: BZT52C10
+    footprint: Diode_SMD:D_SOD-123
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_zener_sod_123
+  - reference: R2
+    value: 1k 1%
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_1000_ohm
+    candidate: null
+  - reference: R1
+    value: 18.2k 1%
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_0805_18200_ohm
+  - reference: Q1
+    value: AO3401A
+    footprint: Package_TO_SOT_SMD:SOT-23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: PoE OUT
+    footprint: Connector_RJ:RJ45_Amphenol_54602-x08_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: L1
+    value: 33uH 4A
+    footprint: Inductor_SMD:L_12x12mm_H8mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: SS54
+    footprint: Diode_SMD:D_SMC
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 10uF 25V X7R
+    footprint: Capacitor_SMD:C_1206_3216Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1206_10_micro_farad
+    candidate: null
+  status: ready
+  width: 40.0
+  height: 64.6
+  thickness: 1.6
+  origin:
+  - 100.0
+  - 60.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 40.0
+      - 0.0
+  - - - 40.0
+      - 64.6
+    - - 0.0
+      - 64.6
+  - - - 0.0
+      - 64.6
+    - - 0.0
+      - 0.0
+  - - - 40.0
+      - 0.0
+    - - 40.0
+      - 64.6
+  holes:
+  - reference: H2
+    role: mounting
+    x: 36.5
+    y: 43.2
+    drill_x: 2.7
+    drill_y: 2.7
+    plating: unplated
+  - reference: J2
+    role: locating
+    x: 4.03
+    y: 56.95
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: J2
+    role: locating
+    x: 15.46
+    y: 56.95
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: J3
+    role: locating
+    x: 20.53
+    y: 56.95
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: J3
+    role: locating
+    x: 31.96
+    y: 56.95
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: H1
+    role: mounting
+    x: 3.2
+    y: 43.25
+    drill_x: 2.7
+    drill_y: 2.7
+    plating: unplated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: VIN_RAW
+    net: VIN_RAW
+    description: PCB net, function unverified
+    side: front
+    x: 9.0
+    y: 6.0
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.92
+    y: 6.0
+  - reference: J2
+    pin: '1'
+    name: ETH_1
+    net: ETH_1
+    description: PCB net, function unverified
+    side: front
+    x: 5.3
+    y: 50.6
+  - reference: J2
+    pin: '2'
+    name: ETH_2
+    net: ETH_2
+    description: PCB net, function unverified
+    side: front
+    x: 6.57
+    y: 48.06
+  - reference: J2
+    pin: '3'
+    name: ETH_3
+    net: ETH_3
+    description: PCB net, function unverified
+    side: front
+    x: 7.84
+    y: 50.6
+  - reference: J2
+    pin: '4'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 9.11
+    y: 48.06
+  - reference: J2
+    pin: '5'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 10.38
+    y: 50.6
+  - reference: J2
+    pin: '6'
+    name: ETH_6
+    net: ETH_6
+    description: PCB net, function unverified
+    side: front
+    x: 11.65
+    y: 48.06
+  - reference: J2
+    pin: '7'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 12.92
+    y: 50.6
+  - reference: J2
+    pin: '8'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 14.19
+    y: 48.06
+  - reference: J3
+    pin: '1'
+    name: ETH_1
+    net: ETH_1
+    description: PCB net, function unverified
+    side: front
+    x: 21.8
+    y: 50.6
+  - reference: J3
+    pin: '2'
+    name: ETH_2
+    net: ETH_2
+    description: PCB net, function unverified
+    side: front
+    x: 23.07
+    y: 48.06
+  - reference: J3
+    pin: '3'
+    name: ETH_3
+    net: ETH_3
+    description: PCB net, function unverified
+    side: front
+    x: 24.34
+    y: 50.6
+  - reference: J3
+    pin: '4'
+    name: +24V
+    net: +24V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 25.61
+    y: 48.06
+  - reference: J3
+    pin: '5'
+    name: +24V
+    net: +24V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 26.88
+    y: 50.6
+  - reference: J3
+    pin: '6'
+    name: ETH_6
+    net: ETH_6
+    description: PCB net, function unverified
+    side: front
+    x: 28.15
+    y: 48.06
+  - reference: J3
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 29.42
+    y: 50.6
+  - reference: J3
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 30.69
+    y: 48.06
+# END generated CAD

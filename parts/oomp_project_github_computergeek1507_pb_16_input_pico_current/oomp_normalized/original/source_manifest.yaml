@@ -1,0 +1,43 @@
+format: kicad
+upstream_repository: https://github.com/computergeek1507/PB_16.git
+upstream_commit: f2ebd4d5c9b02e415ef449e06661d14dfca5787c
+upstream_ref: f2ebd4d5c9b02e415ef449e06661d14dfca5787c
+upstream_design: Input_Pico_SMD/Input_Pico
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Input_Pico_SMD/Input_Pico.kicad_pcb
+  sha256: 8465d9d743ee4b374f293aeb8f7a5d7d1cfbc132ee35bd7ba577b68f9512c7c7
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Input_Pico_SMD/Input_Pico.kicad_sch
+  sha256: fef529906f65bf42a63f4b8af8cce7bd62e9b80db14c2f849aa67e35eb7afe0f
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Input_Pico_SMD/Input_Pico.kicad_pro
+  sha256: 157445f5ba9a854cf9a686a1a8cac54ed9468eb267472326d9711819e2d22141
+- path: micro.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Input_Pico_SMD/micro.kicad_sch
+  sha256: b808cc920f9ae7f1084bd6f6b3ef13426837ad3eefba2f7746c92578457967fe
+- path: input.kicad_sch
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Input_Pico_SMD/input.kicad_sch
+  sha256: 5ac7b3fcc2c4bf566cfe81e81f21b097d648da1e5128c8e5d13a394943d2ebdf
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Input_Pico_SMD/fp-lib-table
+  sha256: 2a2a49c86bbbdc1452e0bbce10bb6775233dea701607e7cb40222a0f2d0ae456
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/Input_Pico_SMD/sym-lib-table
+  sha256: 5685153775a7bad3b500c3f3b0dcb8b051cbe2ab04bfeac35172129941962726
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/LICENSE
+  sha256: 80b3c74490022dc3f5dc9b8c22aa6808744d2f84e3d8cae76a78702010a3139b
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/computergeek1507/PB_16/f2ebd4d5c9b02e415ef449e06661d14dfca5787c/README.md
+  sha256: 880ad14401f1151bfe9037cd34cc5063bfa005185bbdd6e89fd7b1a94944f925
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - Input_Pico_SMD/fp-lib-table
+  - Input_Pico_SMD/sym-lib-table
+  footprints: 47
+  symbols: 84
+  sheets: 3
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

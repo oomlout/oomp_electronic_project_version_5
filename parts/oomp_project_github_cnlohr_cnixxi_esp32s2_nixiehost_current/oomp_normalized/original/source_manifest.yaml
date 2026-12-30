@@ -1,0 +1,23 @@
+format: kicad
+upstream_repository: https://github.com/cnlohr/cnixxi.git
+upstream_commit: 8085760c18378c95cc7722e2e7581d3a0647b9eb
+upstream_ref: 8085760c18378c95cc7722e2e7581d3a0647b9eb
+upstream_design: esp32s2-nixiehost/esp32s2-nixiehost
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/cnlohr/cnixxi/8085760c18378c95cc7722e2e7581d3a0647b9eb/esp32s2-nixiehost/esp32s2-nixiehost.kicad_pcb
+  sha256: b34fe43302f87dc2330e23a293588fa23e54276556af6662833a9bc678c52ea6
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/cnlohr/cnixxi/8085760c18378c95cc7722e2e7581d3a0647b9eb/esp32s2-nixiehost/esp32s2-nixiehost.kicad_sch
+  sha256: bf2558744d5ac5a02e110c49e190ef154597e9f9d788fb920265f823672ae0ab
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/cnlohr/cnixxi/8085760c18378c95cc7722e2e7581d3a0647b9eb/esp32s2-nixiehost/esp32s2-nixiehost.kicad_pro
+  sha256: f3126e155e306b231b53f459c37626ef337e7dfb1db4ed5dd5d765a18d693ebe
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/cnlohr/cnixxi/8085760c18378c95cc7722e2e7581d3a0647b9eb/LICENSE
+  sha256: a211c55b443f3d6c0267a54c8e49a7ab13515c4a7c2606242ebf67b882f415e1
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/cnlohr/cnixxi/8085760c18378c95cc7722e2e7581d3a0647b9eb/README.md
+  sha256: 909b94fd33715a6ccfeaf10cbdb37483932e84fe639945c9f5353ca401a65619
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
