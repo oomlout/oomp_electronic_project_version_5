@@ -52,3 +52,487 @@ catalogue_expansion:
   linked_cad: true
   batch: 32
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 78ef89eb7e2ddec0dbad390715ea0bfbf061c20d9f2cbddcdb3ff38bfa7be058
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: f66f279de710e83ede3ce0621fad2e31f0588adb37c1ff2e8dc4834daffa650a
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: D5
+    value: Green
+    footprint: LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_led_1206_green
+    candidate: null
+  - reference: R9
+    value: 330R
+    footprint: Resistor_SMD:R_0402_1005Metric_Pad0.72x0.64mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_330_ohm
+    candidate: null
+  - reference: R7
+    value: 330R
+    footprint: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_330_ohm
+    candidate: null
+  - reference: D7
+    value: Blue
+    footprint: LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_blue
+    candidate: null
+  - reference: D9
+    value: Yellow
+    footprint: LED_SMD:LED_0402_1005Metric_Pad0.77x0.64mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_led_0402_yellow
+    candidate: null
+  - reference: SW2
+    value: 'On'
+    footprint: solderingChallenge:MSK12C02
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R6
+    value: 330R
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_330_ohm
+    candidate: null
+  - reference: D6
+    value: Red
+    footprint: LED_SMD:LED_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805_red
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: U1
+    value: PY32F002AA15M6TU
+    footprint: solderingChallenge:PY32F002AA15M
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R5
+    value: 330R
+    footprint: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_1206_330_ohm
+    candidate: null
+  - reference: J2
+    value: SWD
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: BT1
+    value: Battery_Cell
+    footprint: solderingChallenge:BAT-HLD-001
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW1
+    value: SW_RST
+    footprint: Button_Switch_SMD:SW_SPST_TL3342
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 33.4715
+  height: 33.4715
+  thickness: 1.6
+  origin:
+  - 125.6642
+  - 62.4892
+  outline:
+  - - - 33.4715
+      - 16.7358
+    - - 33.4144
+      - 18.1178
+    - - 33.2433
+      - 19.4904
+    - - 32.9594
+      - 20.8441
+    - - 32.5647
+      - 22.1699
+    - - 32.0619
+      - 23.4584
+    - - 31.4544
+      - 24.7011
+    - - 30.7464
+      - 25.8894
+    - - 29.9426
+      - 27.0151
+    - - 29.0487
+      - 28.0706
+    - - 28.0706
+      - 29.0487
+    - - 27.0151
+      - 29.9426
+    - - 25.8894
+      - 30.7464
+    - - 24.7011
+      - 31.4544
+    - - 23.4584
+      - 32.0619
+    - - 22.1699
+      - 32.5647
+    - - 20.8441
+      - 32.9594
+    - - 19.4904
+      - 33.2433
+    - - 18.1178
+      - 33.4144
+    - - 16.7358
+      - 33.4715
+    - - 16.7358
+      - 33.4715
+    - - 15.3537
+      - 33.4144
+    - - 13.9811
+      - 33.2433
+    - - 12.6274
+      - 32.9594
+    - - 11.3017
+      - 32.5647
+    - - 10.0131
+      - 32.0619
+    - - 8.7704
+      - 31.4544
+    - - 7.5822
+      - 30.7464
+    - - 6.4564
+      - 29.9426
+    - - 5.4009
+      - 29.0487
+    - - 4.4229
+      - 28.0706
+    - - 3.5289
+      - 27.0151
+    - - 2.7251
+      - 25.8894
+    - - 2.0171
+      - 24.7011
+    - - 1.4096
+      - 23.4584
+    - - 0.9068
+      - 22.1699
+    - - 0.5121
+      - 20.8441
+    - - 0.2283
+      - 19.4904
+    - - 0.0572
+      - 18.1178
+    - - 0.0
+      - 16.7358
+    - - 0.0
+      - 16.7358
+    - - 0.0572
+      - 15.3537
+    - - 0.2283
+      - 13.9811
+    - - 0.5121
+      - 12.6274
+    - - 0.9068
+      - 11.3017
+    - - 1.4096
+      - 10.0131
+    - - 2.0171
+      - 8.7704
+    - - 2.7251
+      - 7.5822
+    - - 3.5289
+      - 6.4564
+    - - 4.4229
+      - 5.4009
+    - - 5.4009
+      - 4.4229
+    - - 6.4564
+      - 3.5289
+    - - 7.5822
+      - 2.7251
+    - - 8.7704
+      - 2.0171
+    - - 10.0131
+      - 1.4096
+    - - 11.3017
+      - 0.9068
+    - - 12.6274
+      - 0.5121
+    - - 13.9811
+      - 0.2283
+    - - 15.3537
+      - 0.0572
+    - - 16.7358
+      - 0.0
+    - - 16.7358
+      - 0.0
+    - - 18.1178
+      - 0.0572
+    - - 19.4904
+      - 0.2283
+    - - 20.8441
+      - 0.5121
+    - - 22.1699
+      - 0.9068
+    - - 23.4584
+      - 1.4096
+    - - 24.7011
+      - 2.0171
+    - - 25.8894
+      - 2.7251
+    - - 27.0151
+      - 3.5289
+    - - 28.0706
+      - 4.4229
+    - - 29.0487
+      - 5.4009
+    - - 29.9426
+      - 6.4564
+    - - 30.7464
+      - 7.5822
+    - - 31.4544
+      - 8.7704
+    - - 32.0619
+      - 10.0131
+    - - 32.5647
+      - 11.3017
+    - - 32.9594
+      - 12.6274
+    - - 33.2433
+      - 13.9811
+    - - 33.4144
+      - 15.3537
+    - - 33.4715
+      - 16.7358
+  - - - 18.9358
+      - 2.9791
+    - - 18.9282
+      - 3.1608
+    - - 18.9058
+      - 3.3412
+    - - 18.8684
+      - 3.5192
+    - - 18.8166
+      - 3.6934
+    - - 18.7505
+      - 3.8628
+    - - 18.6706
+      - 4.0262
+    - - 18.5775
+      - 4.1824
+    - - 18.4719
+      - 4.3304
+    - - 18.3544
+      - 4.4691
+    - - 18.2258
+      - 4.5977
+    - - 18.087
+      - 4.7152
+    - - 17.939
+      - 4.8209
+    - - 17.7828
+      - 4.9139
+    - - 17.6195
+      - 4.9938
+    - - 17.4501
+      - 5.0599
+    - - 17.2758
+      - 5.1118
+    - - 17.0979
+      - 5.1491
+    - - 16.9174
+      - 5.1716
+    - - 16.7358
+      - 5.1791
+    - - 16.7358
+      - 5.1791
+    - - 16.5541
+      - 5.1716
+    - - 16.3737
+      - 5.1491
+    - - 16.1957
+      - 5.1118
+    - - 16.0214
+      - 5.0599
+    - - 15.852
+      - 4.9938
+    - - 15.6887
+      - 4.9139
+    - - 15.5325
+      - 4.8209
+    - - 15.3845
+      - 4.7152
+    - - 15.2457
+      - 4.5977
+    - - 15.1172
+      - 4.4691
+    - - 14.9996
+      - 4.3304
+    - - 14.894
+      - 4.1824
+    - - 14.8009
+      - 4.0262
+    - - 14.7211
+      - 3.8628
+    - - 14.655
+      - 3.6934
+    - - 14.6031
+      - 3.5192
+    - - 14.5658
+      - 3.3412
+    - - 14.5433
+      - 3.1608
+    - - 14.5358
+      - 2.9791
+    - - 14.5358
+      - 2.9791
+    - - 14.5433
+      - 2.7974
+    - - 14.5658
+      - 2.617
+    - - 14.6031
+      - 2.439
+    - - 14.655
+      - 2.2648
+    - - 14.7211
+      - 2.0954
+    - - 14.8009
+      - 1.932
+    - - 14.894
+      - 1.7758
+    - - 14.9996
+      - 1.6278
+    - - 15.1172
+      - 1.4891
+    - - 15.2457
+      - 1.3605
+    - - 15.3845
+      - 1.243
+    - - 15.5325
+      - 1.1373
+    - - 15.6887
+      - 1.0442
+    - - 15.852
+      - 0.9644
+    - - 16.0214
+      - 0.8983
+    - - 16.1957
+      - 0.8464
+    - - 16.3737
+      - 0.8091
+    - - 16.5541
+      - 0.7866
+    - - 16.7358
+      - 0.7791
+    - - 16.7358
+      - 0.7791
+    - - 16.9174
+      - 0.7866
+    - - 17.0979
+      - 0.8091
+    - - 17.2758
+      - 0.8464
+    - - 17.4501
+      - 0.8983
+    - - 17.6195
+      - 0.9644
+    - - 17.7828
+      - 1.0442
+    - - 17.939
+      - 1.1373
+    - - 18.087
+      - 1.243
+    - - 18.2258
+      - 1.3605
+    - - 18.3544
+      - 1.4891
+    - - 18.4719
+      - 1.6278
+    - - 18.5775
+      - 1.7758
+    - - 18.6706
+      - 1.932
+    - - 18.7505
+      - 2.0954
+    - - 18.8166
+      - 2.2648
+    - - 18.8684
+      - 2.439
+    - - 18.9058
+      - 2.617
+    - - 18.9282
+      - 2.7974
+    - - 18.9358
+      - 2.9791
+  holes:
+  - reference: SW2
+    role: locating
+    x: 9.7745
+    y: 3.9904
+    drill_x: 0.85
+    drill_y: 0.85
+    plating: unplated
+  - reference: SW2
+    role: locating
+    x: 7.317
+    y: 5.7111
+    drill_x: 0.85
+    drill_y: 0.85
+    plating: unplated
+  pins:
+  - reference: J2
+    pin: '1'
+    name: +3.3V
+    net: +3.3V
+    description: PCB net, function unverified
+    side: back
+    x: 29.1428
+    y: 8.6578
+  - reference: J2
+    pin: '2'
+    name: /SWDIO
+    net: /SWDIO
+    description: PCB net, function unverified
+    side: back
+    x: 27.3467
+    y: 6.8617
+  - reference: J2
+    pin: '3'
+    name: /SWCLK
+    net: /SWCLK
+    description: PCB net, function unverified
+    side: back
+    x: 25.5507
+    y: 5.0657
+  - reference: J2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 23.7546
+    y: 3.2696
+# END generated CAD

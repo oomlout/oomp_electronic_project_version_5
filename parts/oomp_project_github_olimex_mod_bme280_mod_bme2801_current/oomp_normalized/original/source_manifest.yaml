@@ -1,0 +1,26 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/MOD-BME280.git
+upstream_commit: cf39995acf25daec19ccee03dedf27dda2ef8ca7
+upstream_ref: cf39995acf25daec19ccee03dedf27dda2ef8ca7
+upstream_design: HARDWARE/MOD-BME280-Rev.B1/MOD-BME280_RevB1
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/MOD-BME280/cf39995acf25daec19ccee03dedf27dda2ef8ca7/HARDWARE/MOD-BME280-Rev.B1/MOD-BME280_RevB1.kicad_pcb
+  sha256: d93de4d08598da30fcedf997fbbcbee8e9b5f4b65c0a8411647f0fbefa1fc086
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/MOD-BME280/cf39995acf25daec19ccee03dedf27dda2ef8ca7/HARDWARE/MOD-BME280-Rev.B1/MOD-BME280_RevB1.kicad_sch
+  sha256: 0b8c61469ca7ddd1a455658212f2038fb316a5492f357c8c2bf62c976b15ffde
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/MOD-BME280/cf39995acf25daec19ccee03dedf27dda2ef8ca7/HARDWARE/MOD-BME280-Rev.B1/MOD-BME280_RevB1.kicad_pro
+  sha256: ac0318b0200d0d08d8b1e1998366fc0e5250bea35d8296e8f470e4d7b429450d
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/OLIMEX/MOD-BME280/cf39995acf25daec19ccee03dedf27dda2ef8ca7/HARDWARE/MOD-BME280-Rev.B1/sym-lib-table
+  sha256: c4d8ed355262cfac83ec78a2ed95b5bf1d811a38c811e17139a8d834c50d9e35
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/MOD-BME280/cf39995acf25daec19ccee03dedf27dda2ef8ca7/LICENSE
+  sha256: 8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/MOD-BME280/cf39995acf25daec19ccee03dedf27dda2ef8ca7/README.md
+  sha256: ec50e6eb822e8b4203a62a80c2570deebbfbbd5c0163661a5fb7f77947376c6f
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

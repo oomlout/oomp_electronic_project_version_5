@@ -48,3 +48,182 @@ catalogue_expansion:
   linked_cad: true
   batch: 36
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: f39b1643504acd4449ecbe259105f5f3400b86614806dd6fb25f203d912d4d9a
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: d14b78b3a3a9be1810910f11f7fbb8d035e6191f7fdffdb8ff32e66de141c9c8
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: K2
+    value: easyC-SMD
+    footprint: e-radionica.com footprinti:easyC-connector
+    side: front
+    status: matched
+    oomp_id: electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf
+    candidate: null
+  - reference: K1
+    value: easyC-SMD
+    footprint: e-radionica.com footprinti:easyC-connector
+    side: front
+    status: matched
+    oomp_id: electronic_connector_easyc_1_25_mm_pitch_surface_mount_right_angle_4_pin_jst_sm04b_gh_tf
+    candidate: null
+  - reference: K3
+    value: HEADER_MALE_4X1
+    footprint: e-radionica.com footprinti:HEADER_MALE_4X1
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  status: ready
+  width: 22.0
+  height: 11.0
+  thickness: 1.6
+  origin:
+  - 140.0
+  - 119.0
+  outline:
+  - - - 0.0
+      - 11.0
+    - - 22.0
+      - 11.0
+    - - 22.0
+      - 0.0
+    - - 0.0
+      - 0.0
+    - - 0.0
+      - 11.0
+  holes: []
+  pins:
+  - reference: K2
+    pin: '1'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 16.75
+    y: 4.0
+  - reference: K2
+    pin: '2'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 16.75
+    y: 5.0
+  - reference: K2
+    pin: '3'
+    name: 3V3
+    net: 3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 16.75
+    y: 6.0
+  - reference: K2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 16.75
+    y: 7.0
+  - reference: K2
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 21.05
+    y: 2.9
+  - reference: K2
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 21.05
+    y: 8.1
+  - reference: K1
+    pin: '1'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 5.25
+    y: 7.0
+  - reference: K1
+    pin: '2'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 5.25
+    y: 6.0
+  - reference: K1
+    pin: '3'
+    name: 3V3
+    net: 3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.25
+    y: 5.0
+  - reference: K1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.25
+    y: 4.0
+  - reference: K1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 0.95
+    y: 2.9
+  - reference: K1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 0.95
+    y: 8.1
+  - reference: K3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 7.19
+    y: 1.5
+  - reference: K3
+    pin: '2'
+    name: 3V3
+    net: 3V3
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 9.73
+    y: 1.5
+  - reference: K3
+    pin: '3'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: back
+    x: 12.27
+    y: 1.5
+  - reference: K3
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: back
+    x: 14.81
+    y: 1.5
+# END generated CAD

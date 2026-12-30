@@ -1,0 +1,35 @@
+format: kicad
+upstream_repository: https://github.com/myriadrf/lc-b3-mpa.git
+upstream_commit: 7e39d80acb3e0a2a17931aafb89231d17c613a29
+upstream_ref: 7e39d80acb3e0a2a17931aafb89231d17c613a29
+upstream_design: hardware/0v1/lc-b3-mpa
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/myriadrf/lc-b3-mpa/7e39d80acb3e0a2a17931aafb89231d17c613a29/hardware/0v1/lc-b3-mpa.kicad_pcb
+  sha256: 918aa5d6ae1c547103b7265e5a35d63935ca74cbe59550348052384a110d7b2a
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/myriadrf/lc-b3-mpa/7e39d80acb3e0a2a17931aafb89231d17c613a29/hardware/0v1/lc-b3-mpa.kicad_sch
+  sha256: 2635d885c4d90b55d4742c2b6fcc39a53079d119419897aa22c85f3a5871de03
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/myriadrf/lc-b3-mpa/7e39d80acb3e0a2a17931aafb89231d17c613a29/hardware/0v1/lc-b3-mpa.kicad_pro
+  sha256: bb03030ebe31e5e191620f7b9fb258b7822e4ffd3480b223c4a889c379384f21
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/myriadrf/lc-b3-mpa/7e39d80acb3e0a2a17931aafb89231d17c613a29/hardware/0v1/fp-lib-table
+  sha256: eb140b1584fe9a289e22098875cf8d12f2860fafa6fcb727fec81daca00284f3
+- path: lc-b3-mpa.pretty/BGY2016.kicad_mod
+  source_url: https://raw.githubusercontent.com/myriadrf/lc-b3-mpa/7e39d80acb3e0a2a17931aafb89231d17c613a29/hardware/0v1/lc-b3-mpa.pretty/BGY2016.kicad_mod
+  sha256: 24ee9e31425e41d617b15ed4a7b449315160b0abff8795d0533b512d4daeb00c
+- path: lc-b3-mpa.pretty/Wurth_WR-SMA_60312202114514.kicad_mod
+  source_url: https://raw.githubusercontent.com/myriadrf/lc-b3-mpa/7e39d80acb3e0a2a17931aafb89231d17c613a29/hardware/0v1/lc-b3-mpa.pretty/Wurth_WR-SMA_60312202114514.kicad_mod
+  sha256: 23c7e434d5480c805f65484b216e083e3e6041217016cd8bcfc3ebffe8f069ca
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/myriadrf/lc-b3-mpa/7e39d80acb3e0a2a17931aafb89231d17c613a29/hardware/0v1/sym-lib-table
+  sha256: ed0a52b5a9309657cd392fb95dc445674d6f0f9bcc7171ddf390f622f48a95d4
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/myriadrf/lc-b3-mpa/7e39d80acb3e0a2a17931aafb89231d17c613a29/LICENSE
+  sha256: 786ca26e3c28652f943aef5dfd2fbc0856c8c1d562dc080228c52818c12bc02f
+- path: upstream/2-README.rst
+  source_url: https://raw.githubusercontent.com/myriadrf/lc-b3-mpa/7e39d80acb3e0a2a17931aafb89231d17c613a29/README.rst
+  sha256: 4bbe7860cd6444988be0294b365c7446f8495f5f4cd63e1eac6d6cd94cc535bd
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

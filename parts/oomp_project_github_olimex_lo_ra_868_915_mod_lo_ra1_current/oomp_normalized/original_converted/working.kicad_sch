@@ -1,0 +1,3110 @@
+(kicad_sch (version 20230121) (generator eeschema)
+
+  (uuid e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416)
+
+  (paper "A4")
+
+  (title_block
+    (title "MOD-LoRa")
+    (date "2026-08-26")
+    (rev "C1")
+    (company "Olimex Ltd.")
+  )
+
+  (lib_symbols
+    (symbol "MOD-LoRa_RevB:CRYSTAL_4P-BB-LoRa1276_RevB" (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+      (property "Reference" "X" (at 0 6.35 0)
+        (effects (font (size 1.524 1.524)))
+      )
+      (property "Value" "MOD-LoRa_RevB_CRYSTAL_4P-BB-LoRa1276_RevB" (at 0 -5.08 0)
+        (effects (font (size 1.524 1.524)))
+      )
+      (property "Footprint" "" (at 0 0 0)
+        (effects (font (size 1.524 1.524)) hide)
+      )
+      (property "Datasheet" "" (at 0 0 0)
+        (effects (font (size 1.524 1.524)) hide)
+      )
+      (symbol "CRYSTAL_4P-BB-LoRa1276_RevB_0_1"
+        (rectangle (start -5.08 3.81) (end 5.08 -3.81)
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (rectangle (start -1.27 2.54) (end 1.27 -2.54)
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (polyline
+          (pts
+            (xy -2.54 1.27)
+            (xy -2.54 -1.27)
+          )
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (polyline
+          (pts
+            (xy 2.54 1.27)
+            (xy 2.54 -1.27)
+          )
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (polyline
+          (pts
+            (xy -2.54 0)
+            (xy -3.81 0)
+            (xy -3.81 -1.27)
+            (xy -5.08 -1.27)
+          )
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (polyline
+          (pts
+            (xy 2.54 0)
+            (xy 3.81 0)
+            (xy 3.81 1.27)
+            (xy 5.08 1.27)
+          )
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+      )
+      (symbol "CRYSTAL_4P-BB-LoRa1276_RevB_1_1"
+        (pin input line (at -10.16 -1.27 0) (length 5.08)
+          (name "~" (effects (font (size 1.27 1.27))))
+          (number "1" (effects (font (size 1.27 1.27))))
+        )
+        (pin passive line (at 10.16 -1.27 180) (length 5.08)
+          (name "~" (effects (font (size 1.27 1.27))))
+          (number "2" (effects (font (size 1.27 1.27))))
+        )
+        (pin bidirectional line (at 10.16 1.27 180) (length 5.08)
+          (name "~" (effects (font (size 1.27 1.27))))
+          (number "3" (effects (font (size 1.27 1.27))))
+        )
+        (pin passive line (at -10.16 1.27 0) (length 5.08)
+          (name "~" (effects (font (size 1.27 1.27))))
+          (number "4" (effects (font (size 1.27 1.27))))
+        )
+      )
+    )
+    (symbol "MOD-LoRa_RevB:C_Small-BB-LoRa1276_RevB" (pin_numbers hide) (pin_names (offset 0.254) hide) (in_bom yes) (on_board yes)
+      (property "Reference" "C" (at 0.254 1.778 0)
+        (effects (font (size 1.27 1.27)) (justify left))
+      )
+      (property "Value" "MOD-LoRa_RevB_C_Small-BB-LoRa1276_RevB" (at 0.254 -2.032 0)
+        (effects (font (size 1.27 1.27)) (justify left))
+      )
+      (property "Footprint" "" (at 0 0 0)
+        (effects (font (size 1.524 1.524)))
+      )
+      (property "Datasheet" "" (at 0 0 0)
+        (effects (font (size 1.524 1.524)))
+      )
+      (property "ki_fp_filters" "C? C_????_* C_???? SMD*_c Capacitor*" (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide)
+      )
+      (symbol "C_Small-BB-LoRa1276_RevB_0_1"
+        (polyline
+          (pts
+            (xy -1.524 -0.508)
+            (xy 1.524 -0.508)
+          )
+          (stroke (width 0.3302) (type solid))
+          (fill (type none))
+        )
+        (polyline
+          (pts
+            (xy -1.524 0.508)
+            (xy 1.524 0.508)
+          )
+          (stroke (width 0.3048) (type solid))
+          (fill (type none))
+        )
+      )
+      (symbol "C_Small-BB-LoRa1276_RevB_1_1"
+        (pin passive line (at 0 2.54 270) (length 1.905)
+          (name "~" (effects (font (size 1.016 1.016))))
+          (number "1" (effects (font (size 1.016 1.016))))
+        )
+        (pin passive line (at 0 -2.54 90) (length 2.032)
+          (name "~" (effects (font (size 1.016 1.016))))
+          (number "2" (effects (font (size 1.016 1.016))))
+        )
+      )
+    )
+    (symbol "MOD-LoRa_RevB:GND-BB-LoRa1276_RevB" (power) (pin_names (offset 0)) (in_bom yes) (on_board yes)
+      (property "Reference" "#PWR" (at 0 -6.35 0)
+        (effects (font (size 1.27 1.27)) hide)
+      )
+      (property "Value" "MOD-LoRa_RevB_GND-BB-LoRa1276_RevB" (at 0 -3.81 0)
+        (effects (font (size 1.27 1.27)))
+      )
+      (property "Footprint" "" (at 0 0 0)
+        (effects (font (size 1.524 1.524)))
+      )
+      (property "Datasheet" "" (at 0 0 0)
+        (effects (font (size 1.524 1.524)))
+      )
+      (symbol "GND-BB-LoRa1276_RevB_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 -1.27)
+            (xy 1.27 -1.27)
+            (xy 0 -2.54)
+            (xy -1.27 -1.27)
+            (xy 0 -1.27)
+          )
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+      )
+      (symbol "GND-BB-LoRa1276_RevB_1_1"
+        (pin power_in line (at 0 0 270) (length 0) hide
+          (name "GND" (effects (font (size 1.27 1.27))))
+          (number "1" (effects (font (size 1.27 1.27))))
+        )
+      )
+    )
+    (symbol "MOD-LoRa_RevB:Ind_Small-BB-LoRa1276_RevB" (pin_numbers hide) (pin_names (offset 0.254) hide) (in_bom yes) (on_board yes)
+      (property "Reference" "L" (at -1.27 1.27 0)
+        (effects (font (size 0.9906 0.9906)) (justify left))
+      )
+      (property "Value" "MOD-LoRa_RevB_Ind_Small-BB-LoRa1276_RevB" (at -1.524 -0.762 0)
+        (effects (font (size 0.6096 0.6096) italic) (justify left))
+      )
+      (property "Footprint" "" (at 0.508 0 90)
+        (effects (font (size 1.524 1.524)))
+      )
+      (property "Datasheet" "" (at 0.508 0 90)
+        (effects (font (size 1.524 1.524)))
+      )
+      (property "ki_fp_filters" "CP* SM*" (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide)
+      )
+      (symbol "Ind_Small-BB-LoRa1276_RevB_0_1"
+        (arc (start -0.508 0) (mid -1.016 0.508) (end -1.524 0)
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (polyline
+          (pts
+            (xy -2.032 0)
+            (xy -1.524 0)
+          )
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (polyline
+          (pts
+            (xy 2.032 0)
+            (xy 1.524 0)
+          )
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (arc (start 0.508 0) (mid 0 0.508) (end -0.508 0)
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (arc (start 1.524 0) (mid 1.016 0.508) (end 0.508 0)
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+      )
+      (symbol "Ind_Small-BB-LoRa1276_RevB_1_1"
+        (pin passive line (at -2.54 0 0) (length 0.508)
+          (name "1" (effects (font (size 1.016 1.016))))
+          (number "1" (effects (font (size 1.016 1.016))))
+        )
+        (pin passive line (at 2.54 0 180) (length 0.508)
+          (name "2" (effects (font (size 1.016 1.016))))
+          (number "2" (effects (font (size 1.016 1.016))))
+        )
+      )
+    )
+    (symbol "MOD-LoRa_RevB:SMA_F_ST_PCB-BB-LoRa1276_RevB" (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+      (property "Reference" "EXT_ANT" (at -6.35 3.81 0)
+        (effects (font (size 1.27 1.27)) (justify left bottom))
+      )
+      (property "Value" "MOD-LoRa_RevB_SMA_F_ST_PCB-BB-LoRa1276_RevB" (at -8.89 -5.08 0)
+        (effects (font (size 1.27 1.27)) (justify left bottom))
+      )
+      (property "Footprint" "" (at 7.493 9.779 0)
+        (effects (font (size 0.508 0.508)) hide)
+      )
+      (property "Datasheet" "" (at 0 0 0)
+        (effects (font (size 1.524 1.524)) hide)
+      )
+      (property "ki_fp_filters" "*A1944*" (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide)
+      )
+      (symbol "SMA_F_ST_PCB-BB-LoRa1276_RevB_1_0"
+        (polyline
+          (pts
+            (xy -2.54 0.254)
+            (xy -0.762 0.254)
+          )
+          (stroke (width 0.254) (type solid))
+          (fill (type none))
+        )
+        (polyline
+          (pts
+            (xy -0.762 -0.254)
+            (xy -2.54 -0.254)
+          )
+          (stroke (width 0.254) (type solid))
+          (fill (type none))
+        )
+        (polyline
+          (pts
+            (xy -0.762 0.254)
+            (xy -0.508 0)
+          )
+          (stroke (width 0.254) (type solid))
+          (fill (type none))
+        )
+        (polyline
+          (pts
+            (xy -0.508 0)
+            (xy -0.762 -0.254)
+          )
+          (stroke (width 0.254) (type solid))
+          (fill (type none))
+        )
+        (polyline
+          (pts
+            (xy 0 -2.54)
+            (xy -0.762 -1.778)
+          )
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy -0.508 0)
+          )
+          (stroke (width 0.254) (type solid))
+          (fill (type none))
+        )
+      )
+      (symbol "SMA_F_ST_PCB-BB-LoRa1276_RevB_1_1"
+        (arc (start -2.54 -2.54) (mid 0 0) (end -2.54 2.54)
+          (stroke (width 0.254) (type solid))
+          (fill (type none))
+        )
+        (pin passive line (at 2.54 0 180) (length 2.54)
+          (name "~" (effects (font (size 1.016 1.016))))
+          (number "1" (effects (font (size 1.016 1.016))))
+        )
+        (pin power_in line (at 2.54 -2.54 180) (length 2.54)
+          (name "~" (effects (font (size 1.016 1.016))))
+          (number "2" (effects (font (size 1.016 1.016))))
+        )
+        (pin power_in line (at 2.54 -2.54 180) (length 2.54) hide
+          (name "~" (effects (font (size 1.016 1.016))))
+          (number "3" (effects (font (size 1.016 1.016))))
+        )
+        (pin power_in line (at 2.54 -2.54 180) (length 2.54) hide
+          (name "~" (effects (font (size 1.016 1.016))))
+          (number "4" (effects (font (size 1.016 1.016))))
+        )
+        (pin power_in line (at 2.54 -2.54 180) (length 2.54) hide
+          (name "~" (effects (font (size 1.016 1.016))))
+          (number "5" (effects (font (size 1.016 1.016))))
+        )
+      )
+    )
+    (symbol "MOD-LoRa_RevB:SX1276-BB-LoRa1276_RevB" (pin_names (offset 1.016)) (in_bom yes) (on_board yes)
+      (property "Reference" "U" (at 21.59 16.51 0)
+        (effects (font (size 1.27 1.27)))
+      )
+      (property "Value" "MOD-LoRa_RevB_SX1276-BB-LoRa1276_RevB" (at 24.13 13.97 0)
+        (effects (font (size 1.27 1.27)))
+      )
+      (property "Footprint" "" (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide)
+      )
+      (property "Datasheet" "" (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide)
+      )
+      (symbol "SX1276-BB-LoRa1276_RevB_0_1"
+        (rectangle (start -16.51 16.51) (end 16.51 -16.51)
+          (stroke (width 0) (type solid))
+          (fill (type background))
+        )
+      )
+      (symbol "SX1276-BB-LoRa1276_RevB_1_1"
+        (pin input line (at -19.05 7.62 0) (length 2.54)
+          (name "RFI_LF" (effects (font (size 1.27 1.27))))
+          (number "1" (effects (font (size 1.27 1.27))))
+        )
+        (pin bidirectional line (at -2.54 -19.05 90) (length 2.54)
+          (name "DIO2/DATA" (effects (font (size 1.27 1.27))))
+          (number "10" (effects (font (size 1.27 1.27))))
+        )
+        (pin bidirectional line (at 0 -19.05 90) (length 2.54)
+          (name "DIO3" (effects (font (size 1.27 1.27))))
+          (number "11" (effects (font (size 1.27 1.27))))
+        )
+        (pin bidirectional line (at 2.54 -19.05 90) (length 2.54)
+          (name "DIO4" (effects (font (size 1.27 1.27))))
+          (number "12" (effects (font (size 1.27 1.27))))
+        )
+        (pin bidirectional line (at 5.08 -19.05 90) (length 2.54)
+          (name "DIO5" (effects (font (size 1.27 1.27))))
+          (number "13" (effects (font (size 1.27 1.27))))
+        )
+        (pin power_in line (at 7.62 -19.05 90) (length 2.54)
+          (name "VBAT_DIG" (effects (font (size 1.27 1.27))))
+          (number "14" (effects (font (size 1.27 1.27))))
+        )
+        (pin power_in line (at 19.05 -7.62 180) (length 2.54)
+          (name "GND" (effects (font (size 1.27 1.27))))
+          (number "15" (effects (font (size 1.27 1.27))))
+        )
+        (pin input line (at 19.05 -5.08 180) (length 2.54)
+          (name "SCK" (effects (font (size 1.27 1.27))))
+          (number "16" (effects (font (size 1.27 1.27))))
+        )
+        (pin output line (at 19.05 -2.54 180) (length 2.54)
+          (name "MISO" (effects (font (size 1.27 1.27))))
+          (number "17" (effects (font (size 1.27 1.27))))
+        )
+        (pin input line (at 19.05 0 180) (length 2.54)
+          (name "MOSI" (effects (font (size 1.27 1.27))))
+          (number "18" (effects (font (size 1.27 1.27))))
+        )
+        (pin input line (at 19.05 2.54 180) (length 2.54)
+          (name "NSS" (effects (font (size 1.27 1.27))))
+          (number "19" (effects (font (size 1.27 1.27))))
+        )
+        (pin power_in line (at -19.05 5.08 0) (length 2.54)
+          (name "VR_ANA" (effects (font (size 1.27 1.27))))
+          (number "2" (effects (font (size 1.27 1.27))))
+        )
+        (pin output line (at 19.05 5.08 180) (length 2.54)
+          (name "RXTX/RF_MOD" (effects (font (size 1.27 1.27))))
+          (number "20" (effects (font (size 1.27 1.27))))
+        )
+        (pin input line (at 19.05 7.62 180) (length 2.54)
+          (name "RFI_HF" (effects (font (size 1.27 1.27))))
+          (number "21" (effects (font (size 1.27 1.27))))
+        )
+        (pin output line (at 7.62 19.05 270) (length 2.54)
+          (name "RFO_HF" (effects (font (size 1.27 1.27))))
+          (number "22" (effects (font (size 1.27 1.27))))
+        )
+        (pin power_in line (at 5.08 19.05 270) (length 2.54)
+          (name "GND" (effects (font (size 1.27 1.27))))
+          (number "23" (effects (font (size 1.27 1.27))))
+        )
+        (pin power_in line (at 2.54 19.05 270) (length 2.54)
+          (name "VBAT_RF" (effects (font (size 1.27 1.27))))
+          (number "24" (effects (font (size 1.27 1.27))))
+        )
+        (pin power_in line (at 0 19.05 270) (length 2.54)
+          (name "VR_PA" (effects (font (size 1.27 1.27))))
+          (number "25" (effects (font (size 1.27 1.27))))
+        )
+        (pin power_in line (at -2.54 19.05 270) (length 2.54)
+          (name "GND" (effects (font (size 1.27 1.27))))
+          (number "26" (effects (font (size 1.27 1.27))))
+        )
+        (pin output line (at -5.08 19.05 270) (length 2.54)
+          (name "PA_BOOST" (effects (font (size 1.27 1.27))))
+          (number "27" (effects (font (size 1.27 1.27))))
+        )
+        (pin output line (at -7.62 19.05 270) (length 2.54)
+          (name "RFO_LF" (effects (font (size 1.27 1.27))))
+          (number "28" (effects (font (size 1.27 1.27))))
+        )
+        (pin power_in line (at 0 2.54 0) (length 2.54)
+          (name "GND" (effects (font (size 1.27 1.27))))
+          (number "29" (effects (font (size 1.27 1.27))))
+        )
+        (pin power_in line (at -19.05 2.54 0) (length 2.54)
+          (name "VBAT_ANA" (effects (font (size 1.27 1.27))))
+          (number "3" (effects (font (size 1.27 1.27))))
+        )
+        (pin power_in line (at -19.05 0 0) (length 2.54)
+          (name "VR_DIG" (effects (font (size 1.27 1.27))))
+          (number "4" (effects (font (size 1.27 1.27))))
+        )
+        (pin bidirectional line (at -19.05 -2.54 0) (length 2.54)
+          (name "XTA" (effects (font (size 1.27 1.27))))
+          (number "5" (effects (font (size 1.27 1.27))))
+        )
+        (pin bidirectional line (at -19.05 -5.08 0) (length 2.54)
+          (name "XTB" (effects (font (size 1.27 1.27))))
+          (number "6" (effects (font (size 1.27 1.27))))
+        )
+        (pin bidirectional line (at -19.05 -7.62 0) (length 2.54)
+          (name "NRESET" (effects (font (size 1.27 1.27))))
+          (number "7" (effects (font (size 1.27 1.27))))
+        )
+        (pin bidirectional line (at -7.62 -19.05 90) (length 2.54)
+          (name "DIO0" (effects (font (size 1.27 1.27))))
+          (number "8" (effects (font (size 1.27 1.27))))
+        )
+        (pin bidirectional line (at -5.08 -19.05 90) (length 2.54)
+          (name "DIO1/DCLK" (effects (font (size 1.27 1.27))))
+          (number "9" (effects (font (size 1.27 1.27))))
+        )
+      )
+    )
+    (symbol "MOD-LoRa_RevB:VAA-BB-LoRa1276_RevB" (power) (pin_names (offset 0)) (in_bom yes) (on_board yes)
+      (property "Reference" "#PWR" (at 0 -3.81 0)
+        (effects (font (size 1.27 1.27)) hide)
+      )
+      (property "Value" "MOD-LoRa_RevB_VAA-BB-LoRa1276_RevB" (at 0 3.81 0)
+        (effects (font (size 1.27 1.27)))
+      )
+      (property "Footprint" "" (at 0 0 0)
+        (effects (font (size 1.524 1.524)))
+      )
+      (property "Datasheet" "" (at 0 0 0)
+        (effects (font (size 1.524 1.524)))
+      )
+      (symbol "VAA-BB-LoRa1276_RevB_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 1.27)
+          )
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (circle (center 0 1.905) (radius 0.635)
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+      )
+      (symbol "VAA-BB-LoRa1276_RevB_1_1"
+        (pin power_in line (at 0 0 90) (length 0) hide
+          (name "VAA" (effects (font (size 1.27 1.27))))
+          (number "1" (effects (font (size 1.27 1.27))))
+        )
+      )
+    )
+    (symbol "OLIMEX_Connectors:BH10S" (pin_names (offset 1.016) hide) (in_bom yes) (on_board yes)
+      (property "Reference" "CON" (at 0 10.16 0)
+        (effects (font (size 1.524 1.524)))
+      )
+      (property "Value" "P-B-V-10-LF" (at 0 -10.16 0)
+        (effects (font (size 1.524 1.524)))
+      )
+      (property "Footprint" "OLIMEX_Connectors-FP:GBH-254-SMT-10" (at 0 -12.7 0)
+        (effects (font (size 1.524 1.524)) hide)
+      )
+      (property "Datasheet" "" (at -0.2032 -1.1938 0)
+        (effects (font (size 1.524 1.524)) hide)
+      )
+      (property "Note" "PB-Free" (at 0 -17.78 0)
+        (effects (font (size 1.27 1.27)) hide)
+      )
+      (property "ki_keywords" "Connector 2x5" (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide)
+      )
+      (property "ki_description" "Connector 10 pins 2x5" (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide)
+      )
+      (symbol "BH10S_0_0"
+        (rectangle (start -3.1242 -4.8514) (end -0.5588 -5.3086)
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (rectangle (start -3.1242 -2.3368) (end -0.5588 -2.794)
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (rectangle (start -3.0988 0.254) (end -0.5334 -0.2032)
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (rectangle (start -3.0734 2.7686) (end -0.508 2.3114)
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (rectangle (start -3.048 5.334) (end -0.4826 4.8768)
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (polyline
+          (pts
+            (xy -3.0226 -5.0038)
+            (xy -0.5842 -5.0038)
+            (xy -0.5842 -5.2324)
+            (xy -2.9972 -5.2578)
+            (xy -3.0226 -5.08)
+            (xy -0.7112 -5.08)
+            (xy -0.7112 -5.1562)
+            (xy -2.9972 -5.1054)
+          )
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (polyline
+          (pts
+            (xy -3.0226 0.1016)
+            (xy -0.5842 0.1016)
+            (xy -0.5842 -0.127)
+            (xy -2.9972 -0.1524)
+            (xy -3.0226 0.0254)
+            (xy -0.7112 0.0254)
+            (xy -0.7112 -0.0508)
+            (xy -2.9972 0)
+          )
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (polyline
+          (pts
+            (xy -2.9972 -2.4638)
+            (xy -0.5588 -2.4638)
+            (xy -0.5588 -2.6924)
+            (xy -2.9718 -2.7178)
+            (xy -2.9972 -2.54)
+            (xy -0.6858 -2.54)
+            (xy -0.6858 -2.6162)
+            (xy -2.9718 -2.5654)
+          )
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (polyline
+          (pts
+            (xy -2.9718 2.667)
+            (xy -0.5334 2.667)
+            (xy -0.5334 2.4384)
+            (xy -2.9464 2.413)
+            (xy -2.9718 2.5908)
+            (xy -0.6604 2.5908)
+            (xy -0.6604 2.5146)
+            (xy -2.9464 2.5654)
+          )
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (polyline
+          (pts
+            (xy -2.9464 5.2324)
+            (xy -0.508 5.2324)
+            (xy -0.508 5.0038)
+            (xy -2.921 4.9784)
+            (xy -2.9464 5.1562)
+            (xy -0.635 5.1562)
+            (xy -0.635 5.08)
+            (xy -2.921 5.1308)
+          )
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (polyline
+          (pts
+            (xy 0.5588 0.1016)
+            (xy 2.9972 0.1016)
+            (xy 2.9972 -0.127)
+            (xy 0.5842 -0.1524)
+            (xy 0.5588 0.0254)
+            (xy 2.8702 0.0254)
+            (xy 2.8702 -0.0508)
+            (xy 0.5842 0)
+          )
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (polyline
+          (pts
+            (xy 0.5842 -2.4384)
+            (xy 3.0226 -2.4384)
+            (xy 3.0226 -2.667)
+            (xy 0.6096 -2.6924)
+            (xy 0.5842 -2.5146)
+            (xy 2.8956 -2.5146)
+            (xy 2.8956 -2.5908)
+            (xy 0.6096 -2.54)
+          )
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (polyline
+          (pts
+            (xy 0.5842 2.667)
+            (xy 3.0226 2.667)
+            (xy 3.0226 2.4384)
+            (xy 0.6096 2.413)
+            (xy 0.5842 2.5908)
+            (xy 2.8956 2.5908)
+            (xy 2.8956 2.5146)
+            (xy 0.6096 2.5654)
+          )
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (polyline
+          (pts
+            (xy 0.635 -4.953)
+            (xy 3.0734 -4.953)
+            (xy 3.0734 -5.1816)
+            (xy 0.6604 -5.207)
+            (xy 0.635 -5.0292)
+            (xy 2.9464 -5.0292)
+            (xy 2.9464 -5.1054)
+            (xy 0.6604 -5.0546)
+          )
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (polyline
+          (pts
+            (xy 0.6858 5.2324)
+            (xy 3.1242 5.2324)
+            (xy 3.1242 5.0038)
+            (xy 0.7112 4.9784)
+            (xy 0.6858 5.1562)
+            (xy 2.9972 5.1562)
+            (xy 2.9972 5.08)
+            (xy 0.7112 5.1308)
+          )
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (rectangle (start 0.508 -2.3114) (end 3.0734 -2.7686)
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (rectangle (start 0.508 0.2286) (end 3.0734 -0.2286)
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (rectangle (start 0.5334 2.7686) (end 3.0988 2.3114)
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (rectangle (start 0.5588 -4.8514) (end 3.1242 -5.3086)
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (rectangle (start 0.5588 5.334) (end 3.1242 4.8768)
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+      )
+      (symbol "BH10S_0_1"
+        (polyline
+          (pts
+            (xy -3.81 -5.08)
+            (xy -3.048 -5.08)
+          )
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (polyline
+          (pts
+            (xy -3.81 -2.54)
+            (xy -3.048 -2.54)
+          )
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (polyline
+          (pts
+            (xy -3.81 0)
+            (xy -3.048 0)
+          )
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (polyline
+          (pts
+            (xy -3.81 2.54)
+            (xy -3.048 2.54)
+          )
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (polyline
+          (pts
+            (xy -3.81 5.08)
+            (xy -3.048 5.08)
+          )
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (polyline
+          (pts
+            (xy 3.81 -5.08)
+            (xy 3.048 -5.08)
+          )
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (polyline
+          (pts
+            (xy 3.81 -2.54)
+            (xy 3.048 -2.54)
+          )
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (polyline
+          (pts
+            (xy 3.81 0)
+            (xy 3.048 0)
+          )
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (polyline
+          (pts
+            (xy 3.81 2.54)
+            (xy 3.048 2.54)
+          )
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (polyline
+          (pts
+            (xy 3.81 5.08)
+            (xy 3.048 5.08)
+          )
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+      )
+      (symbol "BH10S_1_1"
+        (rectangle (start -3.81 7.62) (end 3.81 -7.62)
+          (stroke (width 0.254) (type solid))
+          (fill (type background))
+        )
+        (pin passive line (at -7.62 5.08 0) (length 3.7084)
+          (name "1" (effects (font (size 1.27 1.27))))
+          (number "1" (effects (font (size 1.27 1.27))))
+        )
+        (pin passive line (at 7.62 -5.08 180) (length 3.7084)
+          (name "10" (effects (font (size 1.27 1.27))))
+          (number "10" (effects (font (size 1.27 1.27))))
+        )
+        (pin passive line (at 7.62 5.08 180) (length 3.7084)
+          (name "2" (effects (font (size 1.27 1.27))))
+          (number "2" (effects (font (size 1.27 1.27))))
+        )
+        (pin passive line (at -7.62 2.54 0) (length 3.7084)
+          (name "3" (effects (font (size 1.27 1.27))))
+          (number "3" (effects (font (size 1.27 1.27))))
+        )
+        (pin passive line (at 7.62 2.54 180) (length 3.7084)
+          (name "4" (effects (font (size 1.27 1.27))))
+          (number "4" (effects (font (size 1.27 1.27))))
+        )
+        (pin passive line (at -7.62 0 0) (length 3.7084)
+          (name "5" (effects (font (size 1.27 1.27))))
+          (number "5" (effects (font (size 1.27 1.27))))
+        )
+        (pin passive line (at 7.62 0 180) (length 3.7084)
+          (name "6" (effects (font (size 1.27 1.27))))
+          (number "6" (effects (font (size 1.27 1.27))))
+        )
+        (pin passive line (at -7.62 -2.54 0) (length 3.7084)
+          (name "7" (effects (font (size 1.27 1.27))))
+          (number "7" (effects (font (size 1.27 1.27))))
+        )
+        (pin passive line (at 7.62 -2.54 180) (length 3.7084)
+          (name "8" (effects (font (size 1.27 1.27))))
+          (number "8" (effects (font (size 1.27 1.27))))
+        )
+        (pin passive line (at -7.62 -5.08 0) (length 3.7084)
+          (name "9" (effects (font (size 1.27 1.27))))
+          (number "9" (effects (font (size 1.27 1.27))))
+        )
+      )
+    )
+    (symbol "OLIMEX_OTHER:Fiducial" (pin_numbers hide) (pin_names (offset 0) hide) (in_bom yes) (on_board yes)
+      (property "Reference" "FID" (at -1.905 3.175 0)
+        (effects (font (size 1.27 1.27)) (justify left bottom))
+      )
+      (property "Value" "Fiducial" (at -3.81 -4.445 0)
+        (effects (font (size 1.27 1.27)) (justify left bottom))
+      )
+      (property "Footprint" "OLIMEX_Other-FP:Fiducial1x3" (at 0.254 -5.715 0)
+        (effects (font (size 0.508 0.508)) hide)
+      )
+      (property "Datasheet" "" (at -1.27 0 90)
+        (effects (font (size 1.524 1.524)))
+      )
+      (property "Sim.Enable" "0" (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide)
+      )
+      (property "ki_fp_filters" "*TEST_PAD40/70/SQUARE* *TESTPAD50/80* *TESPAD28/40* *TESTPAD32/56* *TESTPAD34/60* *TESTPAD311_1* *TESTPAD40/66/SQUARE* *TESTPAD40/66* *TESTPAD* *TESTPAD2* *TESTPAD43/80* *SMD50/40* *TESTPAD50/80* *TESTPAD50/80_SQUARE* *TESTPAD60/110* *TESTPAD311* *SMD80/30* *SMD80/40* *SMD80/50* *TESTPAD80/130* *TESTPAD90/69* *SMD100/40* *TESTPAD100/150* *SMD250/80* *TESTPAD40/OBLONG* *TESTPAD_RPM* *TESTPAD60/90_WITHOUT_MASK*" (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide)
+      )
+      (symbol "Fiducial_0_1"
+        (polyline
+          (pts
+            (xy -1.778 -1.778)
+            (xy 1.778 1.778)
+          )
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (polyline
+          (pts
+            (xy 1.778 -1.778)
+            (xy -1.778 1.778)
+          )
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (circle (center 0 0) (radius 0.635)
+          (stroke (width 0) (type solid))
+          (fill (type outline))
+        )
+        (circle (center 0 0) (radius 2.54)
+          (stroke (width 0) (type solid))
+          (fill (type background))
+        )
+      )
+      (symbol "Fiducial_1_1"
+        (pin no_connect line (at 0 0 90) (length 0)
+          (name "FID*" (effects (font (size 1.27 1.27))))
+          (number "Fid1" (effects (font (size 1.27 1.27))))
+        )
+      )
+    )
+    (symbol "OLIMEX_OTHER:TESTPAD" (pin_numbers hide) (pin_names (offset 0) hide) (in_bom yes) (on_board yes)
+      (property "Reference" "TESTPAD" (at -2.54 1.524 0)
+        (effects (font (size 1.27 1.27)) (justify left bottom))
+      )
+      (property "Value" "TESTPAD" (at -2.54 -2.921 0)
+        (effects (font (size 1.27 1.27)) (justify left bottom) hide)
+      )
+      (property "Footprint" "" (at -6.096 -1.905 0)
+        (effects (font (size 0.508 0.508)) hide)
+      )
+      (property "Datasheet" "" (at 0 0 90)
+        (effects (font (size 1.524 1.524)))
+      )
+      (property "Sim.Enable" "0" (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide)
+      )
+      (property "ki_fp_filters" "*TEST_PAD40/70/SQUARE* *TESTPAD50/80* *TESPAD28/40* *TESTPAD32/56* *TESTPAD34/60* *TESTPAD311_1* *TESTPAD40/66/SQUARE* *TESTPAD40/66* *TESTPAD* *TESTPAD2* *TESTPAD43/80* *SMD50/40* *TESTPAD50/80* *TESTPAD50/80_SQUARE* *TESTPAD60/110* *TESTPAD311* *SMD80/30* *SMD80/40* *SMD80/50* *TESTPAD80/130* *TESTPAD90/69* *SMD100/40* *TESTPAD100/150* *SMD250/80* *TESTPAD40/OBLONG* *TESTPAD_RPM* *TESTPAD60/90_WITHOUT_MASK*" (at 0 0 0)
+        (effects (font (size 1.27 1.27)) hide)
+      )
+      (symbol "TESTPAD_1_0"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 1.27 -1.27)
+          )
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (polyline
+          (pts
+            (xy 1.27 -1.27)
+            (xy 2.54 0)
+          )
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (polyline
+          (pts
+            (xy 1.27 1.27)
+            (xy 0 0)
+          )
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (polyline
+          (pts
+            (xy 2.54 0)
+            (xy 1.27 1.27)
+          )
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+      )
+      (symbol "TESTPAD_1_1"
+        (circle (center 1.27 0) (radius 0.635)
+          (stroke (width 0) (type solid))
+          (fill (type none))
+        )
+        (pin passive line (at -2.54 0 0) (length 2.54)
+          (name "Pad" (effects (font (size 1.016 1.016))))
+          (number "1" (effects (font (size 1.016 1.016))))
+        )
+      )
+    )
+  )
+
+  (junction (at 144.78 95.25) (diameter 0) (color 0 0 0 0)
+    (uuid 18f9ec7b-c725-405d-a875-6bb7ae8896b8)
+  )
+  (junction (at 151.13 156.21) (diameter 0) (color 0 0 0 0)
+    (uuid 54d79e9f-6fde-489e-92f2-894036847358)
+  )
+  (junction (at 151.13 110.49) (diameter 0) (color 0 0 0 0)
+    (uuid 578e830b-7a1f-46e6-97b6-9ac501eab267)
+  )
+  (junction (at 189.23 120.65) (diameter 0) (color 0 0 0 0)
+    (uuid 5b935b78-1004-415c-8e76-b75488fef10c)
+  )
+  (junction (at 74.93 100.33) (diameter 0) (color 0 0 0 0)
+    (uuid 6bc38084-139b-4ab8-af53-3c73cb9b436b)
+  )
+  (junction (at 151.13 92.71) (diameter 0) (color 0 0 0 0)
+    (uuid 6fa48a2d-c0b2-46df-97c6-10a5864b637f)
+  )
+  (junction (at 118.11 43.18) (diameter 0) (color 0 0 0 0)
+    (uuid 799c009a-9ef7-4ea9-8ebc-a661bf3748e1)
+  )
+  (junction (at 151.13 118.11) (diameter 0) (color 0 0 0 0)
+    (uuid 8cf8ec47-2386-4367-ba81-b2487c0bc0d6)
+  )
+  (junction (at 189.23 110.49) (diameter 0) (color 0 0 0 0)
+    (uuid 92ddace5-3564-4395-ab57-af71891ade86)
+  )
+  (junction (at 199.39 120.65) (diameter 0) (color 0 0 0 0)
+    (uuid 9408c14b-1fad-4607-8924-89e1017d3c67)
+  )
+  (junction (at 88.9 49.53) (diameter 0) (color 0 0 0 0)
+    (uuid 98694cec-a4a3-4e44-b81e-5e436e7010df)
+  )
+  (junction (at 151.13 90.17) (diameter 0) (color 0 0 0 0)
+    (uuid ada1c6fb-504d-4b52-8c2d-24b3d0843cba)
+  )
+  (junction (at 179.07 110.49) (diameter 0) (color 0 0 0 0)
+    (uuid bcacfc0a-0f3a-4f75-aabe-9428839b1433)
+  )
+  (junction (at 111.76 59.69) (diameter 0) (color 0 0 0 0)
+    (uuid bd61fb91-7d57-4850-b408-724915f7576c)
+  )
+  (junction (at 133.35 97.79) (diameter 0) (color 0 0 0 0)
+    (uuid c91bbda5-5083-4c3a-9087-688608fff35f)
+  )
+  (junction (at 162.56 90.17) (diameter 0) (color 0 0 0 0)
+    (uuid e6c0ccee-9f55-4be6-bccd-c7ffa1f89aba)
+  )
+  (junction (at 83.82 100.33) (diameter 0) (color 0 0 0 0)
+    (uuid fb9beb92-cc25-4862-8e73-d6a7135fc21b)
+  )
+
+  (no_connect (at 128.27 87.63) (uuid 11c547fa-3419-4ce3-bff0-e5032d126e54))
+  (no_connect (at 90.17 92.71) (uuid 1b0af151-91ba-4489-a954-073752f2e31b))
+  (no_connect (at 114.3 111.76) (uuid 28fd97fb-e673-438a-a407-35cd125a20f4))
+  (no_connect (at 128.27 85.09) (uuid 32f16e41-8df1-4d0b-aee0-f02f12c78063))
+  (no_connect (at 115.57 158.75) (uuid 35f0fede-1721-41fd-aec9-301a38a09f72))
+  (no_connect (at 116.84 73.66) (uuid 4a3a61d6-e140-4d74-9696-9d5efe33c193))
+  (no_connect (at 90.17 95.25) (uuid 52dcc65d-43f2-404f-962f-1baaa7b3d704))
+  (no_connect (at 100.33 158.75) (uuid 87aa0b79-f143-486b-a17e-00eda9f4e840))
+  (no_connect (at 90.17 97.79) (uuid 9d4dbe9e-f089-44e4-ae00-0c3650053e95))
+
+  (wire (pts (xy 101.6 111.76) (xy 101.6 115.57))
+    (stroke (width 0) (type default))
+    (uuid 0174ab53-21ac-4bde-9f6d-1cda3357a789)
+  )
+  (wire (pts (xy 154.94 83.82) (xy 151.13 83.82))
+    (stroke (width 0) (type default))
+    (uuid 03830882-7bd3-4436-a4b2-e1c10e7ffa63)
+  )
+  (wire (pts (xy 199.39 120.65) (xy 189.23 120.65))
+    (stroke (width 0) (type default))
+    (uuid 0d6f7fe1-ccfd-488c-aa50-4f880f3e27e0)
+  )
+  (wire (pts (xy 125.73 43.18) (xy 127 43.18))
+    (stroke (width 0) (type default))
+    (uuid 0d988cbb-a05e-4cb9-bac3-8c17cf86fcb5)
+  )
+  (polyline (pts (xy 54.61 59.69) (xy 54.61 83.82))
+    (stroke (width 0) (type dash))
+    (uuid 0ea01248-1c9f-4527-9169-8b732df2dd6e)
+  )
+
+  (wire (pts (xy 133.35 90.17) (xy 128.27 90.17))
+    (stroke (width 0) (type default))
+    (uuid 12bcd670-0b2c-4eca-9661-2f75ddbe7bdc)
+  )
+  (wire (pts (xy 160.02 90.17) (xy 162.56 90.17))
+    (stroke (width 0) (type default))
+    (uuid 12ce4580-1586-4285-ab30-b73ce5740bf2)
+  )
+  (wire (pts (xy 111.76 73.66) (xy 111.76 59.69))
+    (stroke (width 0) (type default))
+    (uuid 16fbe052-278e-4c80-8b5e-9c9cfdc47df3)
+  )
+  (wire (pts (xy 83.82 109.22) (xy 83.82 115.57))
+    (stroke (width 0) (type default))
+    (uuid 29737ebf-7155-4512-83da-50e36430edc9)
+  )
+  (wire (pts (xy 123.19 66.04) (xy 124.46 66.04))
+    (stroke (width 0) (type default))
+    (uuid 29be96fb-d75a-474d-8ec5-08355cee7826)
+  )
+  (wire (pts (xy 151.13 156.21) (xy 151.13 158.75))
+    (stroke (width 0) (type default))
+    (uuid 2ce2ddf1-57e5-4ff1-ba1f-2aa78bb6e046)
+  )
+  (wire (pts (xy 128.27 92.71) (xy 151.13 92.71))
+    (stroke (width 0) (type default))
+    (uuid 2ce334ba-a55c-4ca9-af1e-986208772eb4)
+  )
+  (polyline (pts (xy 40.64 83.82) (xy 40.64 59.69))
+    (stroke (width 0) (type dash))
+    (uuid 2f1b4b60-34b1-478b-84fd-22eb1c586fdb)
+  )
+
+  (wire (pts (xy 151.13 111.76) (xy 151.13 110.49))
+    (stroke (width 0) (type default))
+    (uuid 31286d73-b6bb-4cbb-b09d-9ca9aab52569)
+  )
+  (wire (pts (xy 100.33 153.67) (xy 78.74 153.67))
+    (stroke (width 0) (type default))
+    (uuid 36742884-6b5e-4d08-a83c-efe5ae407609)
+  )
+  (wire (pts (xy 115.57 161.29) (xy 139.7 161.29))
+    (stroke (width 0) (type default))
+    (uuid 38a18603-fc08-4f8a-a973-40e44603bb61)
+  )
+  (wire (pts (xy 151.13 83.82) (xy 151.13 90.17))
+    (stroke (width 0) (type default))
+    (uuid 3d833467-0029-4878-a7a7-8722508ecbcd)
+  )
+  (wire (pts (xy 133.35 90.17) (xy 133.35 97.79))
+    (stroke (width 0) (type default))
+    (uuid 3d9abdb6-e540-4015-95e1-8a0f97107c8b)
+  )
+  (wire (pts (xy 111.76 111.76) (xy 111.76 134.62))
+    (stroke (width 0) (type default))
+    (uuid 44f0e22d-2cd1-4a83-8ab1-84b9e9026444)
+  )
+  (wire (pts (xy 101.6 72.39) (xy 72.39 72.39))
+    (stroke (width 0) (type default))
+    (uuid 4544483d-35b2-468b-b3df-c95593bf2e6a)
+  )
+  (wire (pts (xy 106.68 49.53) (xy 106.68 73.66))
+    (stroke (width 0) (type default))
+    (uuid 4603368d-f4b6-43bd-9308-1ee9d5f676f8)
+  )
+  (wire (pts (xy 130.81 100.33) (xy 130.81 110.49))
+    (stroke (width 0) (type default))
+    (uuid 47701f08-ac31-431c-a8e1-0be36d7da452)
+  )
+  (wire (pts (xy 74.93 104.14) (xy 74.93 100.33))
+    (stroke (width 0) (type default))
+    (uuid 4ea059f0-c129-455a-8760-a9d0aa5af88c)
+  )
+  (wire (pts (xy 151.13 92.71) (xy 151.13 104.14))
+    (stroke (width 0) (type default))
+    (uuid 54756a75-6545-4183-ac7c-e9ca41a3ebac)
+  )
+  (wire (pts (xy 151.13 124.46) (xy 151.13 125.73))
+    (stroke (width 0) (type default))
+    (uuid 54dad95e-2845-4ddb-af97-87394adf9eba)
+  )
+  (wire (pts (xy 189.23 110.49) (xy 200.66 110.49))
+    (stroke (width 0) (type default))
+    (uuid 558ab17b-b30e-462c-89b4-5f9598602d3c)
+  )
+  (wire (pts (xy 118.11 49.53) (xy 118.11 43.18))
+    (stroke (width 0) (type default))
+    (uuid 560b83b5-0f22-4157-a781-3dd492ad7691)
+  )
+  (wire (pts (xy 151.13 110.49) (xy 162.56 110.49))
+    (stroke (width 0) (type default))
+    (uuid 5ae5af4c-b4ba-46d5-a61a-bbc7af735aa4)
+  )
+  (wire (pts (xy 128.27 100.33) (xy 130.81 100.33))
+    (stroke (width 0) (type default))
+    (uuid 5b9f2018-7d7b-4a6c-a4f9-56860d0105df)
+  )
+  (wire (pts (xy 146.05 95.25) (xy 144.78 95.25))
+    (stroke (width 0) (type default))
+    (uuid 6029cdb7-139b-4854-81c2-e092e4443023)
+  )
+  (wire (pts (xy 189.23 110.49) (xy 189.23 113.03))
+    (stroke (width 0) (type default))
+    (uuid 63a82c41-28d8-4db3-970a-1a5ac1c50e87)
+  )
+  (polyline (pts (xy 54.61 83.82) (xy 40.64 83.82))
+    (stroke (width 0) (type dash))
+    (uuid 63e3ea4a-28b7-4ed2-97b0-1bcb934a11dd)
+  )
+
+  (wire (pts (xy 114.3 66.04) (xy 118.11 66.04))
+    (stroke (width 0) (type default))
+    (uuid 64eb7e30-8985-4429-b4c0-2bbfa81633c5)
+  )
+  (wire (pts (xy 74.93 100.33) (xy 83.82 100.33))
+    (stroke (width 0) (type default))
+    (uuid 6d98831c-1c3f-49aa-a183-2f12f1965ae2)
+  )
+  (wire (pts (xy 189.23 118.11) (xy 189.23 120.65))
+    (stroke (width 0) (type default))
+    (uuid 704639f5-2c3a-456d-b766-6253f1658f2d)
+  )
+  (wire (pts (xy 133.35 97.79) (xy 133.35 104.14))
+    (stroke (width 0) (type default))
+    (uuid 735ea306-55a6-43c6-bc8c-db5456d3f1ae)
+  )
+  (wire (pts (xy 90.17 85.09) (xy 72.39 85.09))
+    (stroke (width 0) (type default))
+    (uuid 74113f5e-ae01-4883-a14f-f4357faa0688)
+  )
+  (wire (pts (xy 115.57 153.67) (xy 151.13 153.67))
+    (stroke (width 0) (type default))
+    (uuid 769b71fb-9b76-4c14-a353-edcacafbe595)
+  )
+  (wire (pts (xy 160.02 83.82) (xy 162.56 83.82))
+    (stroke (width 0) (type default))
+    (uuid 76db4b18-ad08-4a14-962a-4dcff011105e)
+  )
+  (wire (pts (xy 104.14 111.76) (xy 104.14 127))
+    (stroke (width 0) (type default))
+    (uuid 77bf4a27-9848-495e-aab7-5debd5e697e6)
+  )
+  (wire (pts (xy 88.9 45.72) (xy 88.9 49.53))
+    (stroke (width 0) (type default))
+    (uuid 7955fb3e-5421-4c29-9011-51d351975a10)
+  )
+  (wire (pts (xy 151.13 109.22) (xy 151.13 110.49))
+    (stroke (width 0) (type default))
+    (uuid 7be4ded7-0016-44dd-965d-77ec7d6a0ca1)
+  )
+  (wire (pts (xy 92.71 45.72) (xy 88.9 45.72))
+    (stroke (width 0) (type default))
+    (uuid 7c869066-a1e0-48ca-a600-1ed339afe60a)
+  )
+  (wire (pts (xy 167.64 110.49) (xy 171.45 110.49))
+    (stroke (width 0) (type default))
+    (uuid 816ea571-30ac-4a52-89c0-5d7aff252202)
+  )
+  (wire (pts (xy 123.19 59.69) (xy 124.46 59.69))
+    (stroke (width 0) (type default))
+    (uuid 820b752f-3b61-4286-aaf9-6c2af19048f1)
+  )
+  (wire (pts (xy 101.6 73.66) (xy 101.6 72.39))
+    (stroke (width 0) (type default))
+    (uuid 8502415c-dc96-449f-8af5-4557eb591f71)
+  )
+  (wire (pts (xy 162.56 83.82) (xy 162.56 90.17))
+    (stroke (width 0) (type default))
+    (uuid 85a3c3d4-b72b-4759-80a1-6c8a9317e9c6)
+  )
+  (wire (pts (xy 151.13 119.38) (xy 151.13 118.11))
+    (stroke (width 0) (type default))
+    (uuid 85df141e-716d-4e80-854b-2d2a79d6fff6)
+  )
+  (wire (pts (xy 128.27 97.79) (xy 133.35 97.79))
+    (stroke (width 0) (type default))
+    (uuid 8b0efd05-5083-4bff-930a-03515813b376)
+  )
+  (wire (pts (xy 88.9 50.8) (xy 88.9 49.53))
+    (stroke (width 0) (type default))
+    (uuid 8c3a48a4-c7c6-4145-8a3b-ddc1c22afd69)
+  )
+  (wire (pts (xy 115.57 156.21) (xy 139.7 156.21))
+    (stroke (width 0) (type default))
+    (uuid 8cc529eb-deff-4e24-9670-67dbfd4af841)
+  )
+  (wire (pts (xy 101.6 115.57) (xy 96.52 115.57))
+    (stroke (width 0) (type default))
+    (uuid 907cd372-02af-4535-a94a-c203bc3ec4c1)
+  )
+  (wire (pts (xy 110.49 91.44) (xy 111.76 91.44))
+    (stroke (width 0) (type default))
+    (uuid 919730db-3400-4e6d-a4a0-0461cb840cae)
+  )
+  (wire (pts (xy 128.27 95.25) (xy 144.78 95.25))
+    (stroke (width 0) (type default))
+    (uuid 9273b203-2bb1-4bd4-b49a-a4d41605a6d5)
+  )
+  (wire (pts (xy 115.57 163.83) (xy 139.7 163.83))
+    (stroke (width 0) (type default))
+    (uuid 98cbfc58-8cb4-46bd-95ea-55810456f81f)
+  )
+  (wire (pts (xy 109.22 53.34) (xy 109.22 73.66))
+    (stroke (width 0) (type default))
+    (uuid 9b53bc0f-968f-4875-a8a4-6f3a53117db2)
+  )
+  (wire (pts (xy 151.13 153.67) (xy 151.13 156.21))
+    (stroke (width 0) (type default))
+    (uuid 9c4e7eaf-5652-46ab-88a9-1afeaba1742c)
+  )
+  (wire (pts (xy 90.17 100.33) (xy 83.82 100.33))
+    (stroke (width 0) (type default))
+    (uuid 9c59d9f6-4f6a-43bf-8088-50f98cc81038)
+  )
+  (wire (pts (xy 144.78 101.6) (xy 144.78 104.14))
+    (stroke (width 0) (type default))
+    (uuid 9f7fa247-4e13-4b63-a3a3-9b39e1916b89)
+  )
+  (wire (pts (xy 96.52 115.57) (xy 96.52 116.84))
+    (stroke (width 0) (type default))
+    (uuid a1d770d7-1d12-4ea6-bd3e-67d1237fa22d)
+  )
+  (wire (pts (xy 200.66 113.03) (xy 199.39 113.03))
+    (stroke (width 0) (type default))
+    (uuid a1e6f576-c35d-4474-92ad-9c51da984bb8)
+  )
+  (wire (pts (xy 116.84 111.76) (xy 116.84 118.11))
+    (stroke (width 0) (type default))
+    (uuid a3a8d38e-7094-4827-8904-898b9beff3c4)
+  )
+  (wire (pts (xy 199.39 113.03) (xy 199.39 120.65))
+    (stroke (width 0) (type default))
+    (uuid a4f31245-f669-46a2-ad0b-ec69bba5d54a)
+  )
+  (wire (pts (xy 118.11 43.18) (xy 113.03 43.18))
+    (stroke (width 0) (type default))
+    (uuid ad402a14-7e9b-4f43-9734-eabfb82f6d68)
+  )
+  (wire (pts (xy 100.33 156.21) (xy 78.74 156.21))
+    (stroke (width 0) (type default))
+    (uuid adbdede0-4e96-44f2-8ab6-6a85794ad4ab)
+  )
+  (wire (pts (xy 106.68 111.76) (xy 106.68 129.54))
+    (stroke (width 0) (type default))
+    (uuid addd630e-39cb-45ab-9da0-5919b65fca04)
+  )
+  (wire (pts (xy 179.07 118.11) (xy 179.07 120.65))
+    (stroke (width 0) (type default))
+    (uuid b38e2fd4-85e6-42ca-a2dd-007f52143bda)
+  )
+  (wire (pts (xy 123.19 53.34) (xy 124.46 53.34))
+    (stroke (width 0) (type default))
+    (uuid b430668c-a6b0-4773-86e5-b76b86b7068c)
+  )
+  (wire (pts (xy 181.61 110.49) (xy 179.07 110.49))
+    (stroke (width 0) (type default))
+    (uuid b47cbde0-33a4-4686-bbd5-e4dd5664ffd2)
+  )
+  (wire (pts (xy 88.9 55.88) (xy 88.9 57.15))
+    (stroke (width 0) (type default))
+    (uuid b5395d5e-de28-4f5e-81b3-2c64c72a55c7)
+  )
+  (wire (pts (xy 118.11 53.34) (xy 109.22 53.34))
+    (stroke (width 0) (type default))
+    (uuid b61ca72b-2dd0-4aa0-a649-2e7820bd42a9)
+  )
+  (wire (pts (xy 179.07 113.03) (xy 179.07 110.49))
+    (stroke (width 0) (type default))
+    (uuid b7cd7b6a-afe7-40b6-abdf-fc46e5de5ddf)
+  )
+  (polyline (pts (xy 40.64 59.69) (xy 54.61 59.69))
+    (stroke (width 0) (type dash))
+    (uuid b8a487c6-f02d-4776-b4bf-f766dbe92f06)
+  )
+
+  (wire (pts (xy 176.53 110.49) (xy 179.07 110.49))
+    (stroke (width 0) (type default))
+    (uuid b8b2c3c4-1409-44d1-81ec-d236041d3b43)
+  )
+  (wire (pts (xy 130.81 110.49) (xy 151.13 110.49))
+    (stroke (width 0) (type default))
+    (uuid ba941a5d-2f8c-492f-9097-1e19f61a2ee1)
+  )
+  (wire (pts (xy 114.3 73.66) (xy 114.3 66.04))
+    (stroke (width 0) (type default))
+    (uuid bc5de9cd-5a48-4559-86b3-c3aed3a5002f)
+  )
+  (wire (pts (xy 116.84 118.11) (xy 151.13 118.11))
+    (stroke (width 0) (type default))
+    (uuid bdfdb32d-3a0d-4f6c-bf8a-8c14a5d3389f)
+  )
+  (wire (pts (xy 153.67 156.21) (xy 151.13 156.21))
+    (stroke (width 0) (type default))
+    (uuid c07416e7-3596-4dbc-adf9-db32a1d6b964)
+  )
+  (wire (pts (xy 88.9 49.53) (xy 104.14 49.53))
+    (stroke (width 0) (type default))
+    (uuid c39b58e2-1c4c-4d94-8743-62cb6b0e4110)
+  )
+  (wire (pts (xy 104.14 49.53) (xy 104.14 73.66))
+    (stroke (width 0) (type default))
+    (uuid c4804aee-bc0a-4c96-8068-aa8a409cf44e)
+  )
+  (wire (pts (xy 88.9 43.18) (xy 92.71 43.18))
+    (stroke (width 0) (type default))
+    (uuid c7202f53-5301-49d3-92e0-3077edbc2c32)
+  )
+  (wire (pts (xy 151.13 92.71) (xy 151.13 90.17))
+    (stroke (width 0) (type default))
+    (uuid c9305bb9-89c5-4711-8f72-f615d059f87c)
+  )
+  (wire (pts (xy 90.17 90.17) (xy 72.39 90.17))
+    (stroke (width 0) (type default))
+    (uuid cc37606d-5864-4e31-87aa-50dba156e334)
+  )
+  (wire (pts (xy 100.33 161.29) (xy 78.74 161.29))
+    (stroke (width 0) (type default))
+    (uuid d2810cae-05a2-4534-a353-cafddfd0fa05)
+  )
+  (wire (pts (xy 114.3 45.72) (xy 113.03 45.72))
+    (stroke (width 0) (type default))
+    (uuid d30b1958-3b6c-4d50-ad14-b6e8f529b516)
+  )
+  (wire (pts (xy 111.76 91.44) (xy 111.76 92.71))
+    (stroke (width 0) (type default))
+    (uuid d501efb0-efb8-4480-bab9-3cea0afdd349)
+  )
+  (wire (pts (xy 151.13 118.11) (xy 151.13 116.84))
+    (stroke (width 0) (type default))
+    (uuid d6d656c5-54bb-4172-8225-76c41a4d7581)
+  )
+  (wire (pts (xy 106.68 49.53) (xy 118.11 49.53))
+    (stroke (width 0) (type default))
+    (uuid db81a024-b469-4571-81fb-7309436bddcf)
+  )
+  (wire (pts (xy 186.69 110.49) (xy 189.23 110.49))
+    (stroke (width 0) (type default))
+    (uuid deb24f5c-2e1c-42a3-9499-f9f448d68efc)
+  )
+  (wire (pts (xy 151.13 90.17) (xy 154.94 90.17))
+    (stroke (width 0) (type default))
+    (uuid df3148b2-05ea-4b87-905b-af0d18ac42cd)
+  )
+  (wire (pts (xy 199.39 123.19) (xy 199.39 120.65))
+    (stroke (width 0) (type default))
+    (uuid e1184f3d-209b-4070-838d-8e9e96a4979f)
+  )
+  (wire (pts (xy 100.33 163.83) (xy 78.74 163.83))
+    (stroke (width 0) (type default))
+    (uuid e25a12d8-27aa-4745-84b9-92a61d8195f2)
+  )
+  (wire (pts (xy 74.93 109.22) (xy 74.93 115.57))
+    (stroke (width 0) (type default))
+    (uuid e3e00194-8fdd-44f7-b69b-9cde15384bc4)
+  )
+  (wire (pts (xy 90.17 87.63) (xy 72.39 87.63))
+    (stroke (width 0) (type default))
+    (uuid e6a668d4-33b9-4e79-a180-eee09cc06a1f)
+  )
+  (wire (pts (xy 162.56 90.17) (xy 162.56 95.25))
+    (stroke (width 0) (type default))
+    (uuid e8363a66-aca3-4920-9e34-6bb3b846d01a)
+  )
+  (wire (pts (xy 109.22 111.76) (xy 109.22 132.08))
+    (stroke (width 0) (type default))
+    (uuid e84c6353-4226-40f6-bfe5-789896f9f1e7)
+  )
+  (wire (pts (xy 111.76 59.69) (xy 118.11 59.69))
+    (stroke (width 0) (type default))
+    (uuid eb66bbaf-5036-43c7-bd4a-b7f9c6233d54)
+  )
+  (wire (pts (xy 189.23 120.65) (xy 179.07 120.65))
+    (stroke (width 0) (type default))
+    (uuid edd5f06d-c463-47ef-98ee-efe12ac0d397)
+  )
+  (wire (pts (xy 83.82 100.33) (xy 83.82 104.14))
+    (stroke (width 0) (type default))
+    (uuid f0992446-161a-49b8-b1ba-4dd1eef27300)
+  )
+  (wire (pts (xy 66.04 100.33) (xy 74.93 100.33))
+    (stroke (width 0) (type default))
+    (uuid f4ae4d0f-b625-42ee-9703-ca788b127f75)
+  )
+  (wire (pts (xy 120.65 43.18) (xy 118.11 43.18))
+    (stroke (width 0) (type default))
+    (uuid fad114bf-20a6-4c56-9364-7ce075781035)
+  )
+  (wire (pts (xy 111.76 58.42) (xy 111.76 59.69))
+    (stroke (width 0) (type default))
+    (uuid fd6dbec0-4901-43fe-b746-9b20dbb9287f)
+  )
+  (wire (pts (xy 144.78 95.25) (xy 144.78 96.52))
+    (stroke (width 0) (type default))
+    (uuid fde92d2a-355d-48ed-b263-450c4944555b)
+  )
+
+  (image (at 257.81 173.99)
+    (uuid 96d2ea7f-f438-47ac-9e82-78802d7b21ef)
+    (data
+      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
+    )
+  )
+
+  (text "DIO0\nDIO1\nDIO2\nRESET\nMOSI\nMISO\nSCK\nNSS" (at 44.45 80.01 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid 17a9e7ab-e1e1-4eb8-ab99-10cb9ed1f52d)
+  )
+  (text "Freq: 868/915 MHz\nL5   8.2nH  6.2nH\nC13  4.2pF  1.8pF"
+    (at 204.47 104.14 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid 8eeb6eca-c4be-4346-9234-9fe1f697e4f9)
+  )
+
+  (label "SCK" (at 104.14 119.38 90)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid 0847aff9-6cfd-4f9e-8877-97f260b556bb)
+  )
+  (label "DIO2" (at 76.2 90.17 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid 249ed965-a8a3-41e5-b5ff-4192af51d3df)
+  )
+  (label "MISO" (at 87.63 161.29 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid 42478053-69e9-4ce7-bd6a-54088a2ff7bc)
+  )
+  (label "DIO1" (at 76.2 87.63 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid 4bc2768c-7010-46af-b0f7-7b4d7c5e121d)
+  )
+  (label "DIO0" (at 87.63 156.21 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid 50f44b16-2fbd-4bc2-a8b8-16e0aba5ceeb)
+  )
+  (label "RESET" (at 76.2 72.39 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid 525808e7-3060-4eb0-b537-2a18b0a2cf8b)
+  )
+  (label "MOSI" (at 118.11 161.29 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid 535c9787-1054-4ebb-9169-8e71a8d2bc70)
+  )
+  (label "MISO" (at 106.68 119.38 90)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid 673a1729-bcab-4d40-9e11-cf94d07220ba)
+  )
+  (label "3.3V" (at 87.63 153.67 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid 74dce158-bc1b-4908-b0f4-cc1621b212f0)
+  )
+  (label "3.3V" (at 68.58 100.33 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid 8b773dae-f76f-4023-8fd8-db29b92900e9)
+  )
+  (label "MOSI" (at 109.22 119.38 90)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid a7e981e4-0ee2-470b-a7e0-dd5bbc8d159c)
+  )
+  (label "NSS" (at 118.11 163.83 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid acf66026-c88e-4b43-bdce-e3d27a5f11a5)
+  )
+  (label "NSS" (at 111.76 119.38 90)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid ada3caab-4db8-431a-bec8-8eef4b7ad62a)
+  )
+  (label "DIO1" (at 118.11 156.21 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid b17514c7-1098-4318-a201-c337610e9233)
+  )
+  (label "SCK" (at 87.63 163.83 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid d99a8fc3-b387-41b8-baf5-4cd0a5abec15)
+  )
+  (label "DIO0" (at 76.2 85.09 0)
+    (effects (font (size 1.27 1.27)) (justify left bottom))
+    (uuid faedf82e-5710-4caf-a46c-fb0b7e2bb3d8)
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:SX1276-BB-LoRa1276_RevB") (at 109.22 92.71 270) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005b98a226)
+    (property "Reference" "U1" (at 128.27 77.47 90)
+      (effects (font (size 1.27 1.27)) (justify left))
+    )
+    (property "Value" "SX1276IMLTRT" (at 127 80.01 90)
+      (effects (font (size 1.27 1.27)) (justify left))
+    )
+    (property "Footprint" "OLIMEX_IC-FP:QFN-28_EP_6x6_Pitch0.65mm" (at 109.22 92.71 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Datasheet" "" (at 109.22 92.71 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (pin "22" (uuid 82335cec-64c7-47c0-a29b-d9e02e0b5d10))
+    (pin "10" (uuid 9a6fb7d1-ee95-4ccb-9c53-e154247a5bf6))
+    (pin "26" (uuid edcc7081-709e-40ef-88f2-4eb7ccac9f02))
+    (pin "17" (uuid 9d835e2b-3d32-40e5-a760-329bf56d49b8))
+    (pin "29" (uuid cf998290-9c15-47af-aa91-1f868cb284ec))
+    (pin "9" (uuid dc18d76f-994c-452a-86c8-ae7ffa76641f))
+    (pin "28" (uuid 57f9f4ad-eacd-41f7-8b87-fce98bd9bfac))
+    (pin "25" (uuid dc81625b-0d5b-4211-a728-b89968372143))
+    (pin "27" (uuid 28dad4b8-b286-4309-a3a5-9e12276192a0))
+    (pin "11" (uuid b42d3fa6-5f63-4dad-b8c2-56eca3bcc626))
+    (pin "21" (uuid d0297791-a339-4343-a40d-e27634034e32))
+    (pin "3" (uuid 0d86c1a0-fce6-4775-99e5-4767979d73e4))
+    (pin "12" (uuid b25ee2c8-8959-4a71-ad8c-5279a51c3a93))
+    (pin "6" (uuid e6589ce0-4147-4e38-a030-b8c9aa0fa52a))
+    (pin "15" (uuid 71b3f918-e841-4d1b-a1b5-4e1a299d88a2))
+    (pin "20" (uuid f530610e-0c7b-4cc0-9d2a-c60b4f280eae))
+    (pin "18" (uuid 5d071664-d526-487b-9b9c-e685f7a11a05))
+    (pin "2" (uuid afbad18e-31ca-4f0b-a7d4-e7a9b96ac8b3))
+    (pin "1" (uuid 24628d6b-5a0b-4f94-896d-cd47210962cf))
+    (pin "16" (uuid 8ae88ce3-6c64-4de3-a4fc-591a08d993e2))
+    (pin "19" (uuid c3f18b80-aeba-4ffc-9fb0-2c18343ca579))
+    (pin "5" (uuid c2298aac-b9c6-442e-88b0-14bc2876f18d))
+    (pin "8" (uuid 8e30688b-dfe3-4a8b-aa94-78a5bb11c4ce))
+    (pin "4" (uuid bea81525-32bb-40fd-8312-3f70d7eb5ef0))
+    (pin "7" (uuid ce0b9913-36b7-40e1-b1bc-93be1833fc63))
+    (pin "13" (uuid 08ea1667-af12-41aa-ade0-dfd9febf70c0))
+    (pin "23" (uuid c1bb330c-67b1-43ef-98f7-b078726a10cd))
+    (pin "14" (uuid 2ddf5827-3f26-4403-bae1-b0ea5ce5f0d6))
+    (pin "24" (uuid 4a41800d-9177-4e4c-a192-331e987df664))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "U1") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:GND-BB-LoRa1276_RevB") (at 110.49 91.44 270) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005b98a26f)
+    (property "Reference" "#PWR010" (at 104.14 91.44 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Value" "GND" (at 107.2388 91.567 90)
+      (effects (font (size 1.27 1.27)) (justify right))
+    )
+    (property "Footprint" "" (at 110.49 91.44 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (property "Datasheet" "" (at 110.49 91.44 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid 6562ab1a-a91d-48af-8cfd-77a848864851))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "#PWR010") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:C_Small-BB-LoRa1276_RevB") (at 144.78 99.06 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005b98a579)
+    (property "Reference" "C20" (at 147.32 104.14 90)
+      (effects (font (size 1.27 1.27)) (justify left))
+    )
+    (property "Value" "100nF/10V/X5R/20%" (at 140.97 110.49 90)
+      (effects (font (size 1.016 1.016)) (justify left))
+    )
+    (property "Footprint" "OLIMEX_RLC-FP:C_0402_5MIL_DWS" (at 144.78 99.06 0)
+      (effects (font (size 1.524 1.524)) hide)
+    )
+    (property "Datasheet" "" (at 144.78 99.06 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid 21f69cbd-5605-484e-8a3c-0cfdea760295))
+    (pin "2" (uuid ddd4bcda-c378-46ed-add7-896778f7cb8e))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "C20") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:GND-BB-LoRa1276_RevB") (at 144.78 104.14 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005b98a781)
+    (property "Reference" "#PWR017" (at 144.78 110.49 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Value" "GND" (at 144.907 108.5342 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "" (at 144.78 104.14 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (property "Datasheet" "" (at 144.78 104.14 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid 693ddbec-962c-4de8-b468-592990b29413))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "#PWR017") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:C_Small-BB-LoRa1276_RevB") (at 157.48 83.82 270) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005b98a79c)
+    (property "Reference" "C8" (at 157.48 78.0034 90)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Value" "10nF/X7R/50VDC/10%" (at 157.48 80.3148 90)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "OLIMEX_RLC-FP:C_0402_5MIL_DWS" (at 157.48 83.82 0)
+      (effects (font (size 1.524 1.524)) hide)
+    )
+    (property "Datasheet" "" (at 157.48 83.82 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid 51b1f279-188c-483a-a3e4-2e23eae09dd2))
+    (pin "2" (uuid e0909958-46b9-495b-87b2-422392eeb148))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "C8") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:C_Small-BB-LoRa1276_RevB") (at 157.48 90.17 270) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005b98a7e2)
+    (property "Reference" "C7" (at 153.67 88.9 90)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Value" "47pF/C0G/50VDC/5%" (at 162.56 93.98 90)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "OLIMEX_RLC-FP:C_0402_5MIL_DWS" (at 157.48 90.17 0)
+      (effects (font (size 1.524 1.524)) hide)
+    )
+    (property "Datasheet" "" (at 157.48 90.17 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid 2045ae07-7e38-47b3-b1f8-a51d0c2ff366))
+    (pin "2" (uuid f4a6e1d1-a341-4d36-afd5-45a5b0c764fa))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "C7") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:GND-BB-LoRa1276_RevB") (at 162.56 95.25 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005b98b638)
+    (property "Reference" "#PWR021" (at 162.56 101.6 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Value" "GND" (at 162.687 99.6442 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "" (at 162.56 95.25 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (property "Datasheet" "" (at 162.56 95.25 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid 3f1cad6c-9c26-4faa-963e-332b10bbc2b4))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "#PWR021") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:Ind_Small-BB-LoRa1276_RevB") (at 151.13 106.68 270) (mirror x) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005b9a1bf5)
+    (property "Reference" "L2" (at 152.3492 106.045 90)
+      (effects (font (size 0.9906 0.9906)) (justify left))
+    )
+    (property "Value" "33nH/5%" (at 152.3492 107.6452 90)
+      (effects (font (size 1.016 1.016) italic) (justify left))
+    )
+    (property "Footprint" "OLIMEX_RLC-FP:L_0402_5MIL_DWS" (at 151.13 106.172 90)
+      (effects (font (size 1.524 1.524)) hide)
+    )
+    (property "Datasheet" "" (at 151.13 106.172 90)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid 5f010a6c-3e82-4b3d-9820-fee87b879451))
+    (pin "2" (uuid 9b1c442d-aeb2-4850-8978-266d369a22f5))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "L2") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:C_Small-BB-LoRa1276_RevB") (at 151.13 114.3 0) (mirror x) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005b9a1bff)
+    (property "Reference" "C19" (at 148.8186 113.1316 0)
+      (effects (font (size 1.27 1.27)) (justify right))
+    )
+    (property "Value" "2.2pF/C0G/±0.1pF" (at 148.8186 115.443 0)
+      (effects (font (size 1.27 1.27)) (justify right))
+    )
+    (property "Footprint" "OLIMEX_RLC-FP:C_0402_5MIL_DWS" (at 151.13 114.3 0)
+      (effects (font (size 1.524 1.524)) hide)
+    )
+    (property "Datasheet" "" (at 151.13 114.3 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid 7265c476-dd4e-4516-85fc-6ed68a3d18d7))
+    (pin "2" (uuid 3f74fce0-594c-48b6-87b9-7e9352d6276b))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "C19") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:Ind_Small-BB-LoRa1276_RevB") (at 151.13 121.92 270) (mirror x) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005b9a1c08)
+    (property "Reference" "L3" (at 152.3238 121.285 90)
+      (effects (font (size 0.9906 0.9906)) (justify left))
+    )
+    (property "Value" "6.8nH/5%" (at 152.3238 122.8852 90)
+      (effects (font (size 1.016 1.016) italic) (justify left))
+    )
+    (property "Footprint" "OLIMEX_RLC-FP:L_0402_5MIL_DWS" (at 151.13 121.412 90)
+      (effects (font (size 1.524 1.524)) hide)
+    )
+    (property "Datasheet" "" (at 151.13 121.412 90)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid e65e87a5-804d-4a6b-aa34-317e1628f654))
+    (pin "2" (uuid 6ed80c14-18ce-4eba-9ee5-2f2b1d7a6ddd))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "L3") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:GND-BB-LoRa1276_RevB") (at 151.13 125.73 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005b9ac596)
+    (property "Reference" "#PWR020" (at 151.13 132.08 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Value" "GND" (at 151.257 130.1242 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "" (at 151.13 125.73 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (property "Datasheet" "" (at 151.13 125.73 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid 9cd30b22-d36e-4883-a349-0896d3c298f1))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "#PWR020") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:C_Small-BB-LoRa1276_RevB") (at 165.1 110.49 270) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005b9ac947)
+    (property "Reference" "C9" (at 165.1 106.68 90)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Value" "33pF/50V/5%/C0G" (at 165.1 114.3 90)
+      (effects (font (size 1.016 1.016)))
+    )
+    (property "Footprint" "OLIMEX_RLC-FP:C_0402_5MIL_DWS" (at 165.1 110.49 0)
+      (effects (font (size 1.524 1.524)) hide)
+    )
+    (property "Datasheet" "" (at 165.1 110.49 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid f35c22c7-9e38-4b6d-a501-403c3608d7cd))
+    (pin "2" (uuid b0494ae9-38b0-4430-a15e-3f3f8f0154d5))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "C9") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:Ind_Small-BB-LoRa1276_RevB") (at 173.99 110.49 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005b9ac952)
+    (property "Reference" "L4" (at 173.99 107.0356 0)
+      (effects (font (size 0.9906 0.9906)))
+    )
+    (property "Value" "10nH/LQP15MN10NG02D" (at 173.99 108.585 0)
+      (effects (font (size 0.762 0.762) italic))
+    )
+    (property "Footprint" "OLIMEX_RLC-FP:L_0402_5MIL_DWS" (at 174.498 110.49 90)
+      (effects (font (size 1.524 1.524)) hide)
+    )
+    (property "Datasheet" "" (at 174.498 110.49 90)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid eafaf431-13e7-438e-9501-5888f004f851))
+    (pin "2" (uuid b4eb2de6-5a9c-4608-9bf1-515b8278fa97))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "L4") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:C_Small-BB-LoRa1276_RevB") (at 179.07 115.57 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005b9ac95a)
+    (property "Reference" "C11" (at 180.975 120.65 90)
+      (effects (font (size 1.27 1.27)) (justify left))
+    )
+    (property "Value" "4.7pF/C0G/50VDC/±0.1pF" (at 175.895 132.715 90)
+      (effects (font (size 1.016 1.016)) (justify left))
+    )
+    (property "Footprint" "OLIMEX_RLC-FP:C_0402_5MIL_DWS" (at 179.07 115.57 0)
+      (effects (font (size 1.524 1.524)) hide)
+    )
+    (property "Datasheet" "" (at 179.07 115.57 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid be25712f-9ac0-42e4-ad67-3dcf451cf83e))
+    (pin "2" (uuid 196912a4-d7df-4b6e-b859-e784f3c74dcc))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "C11") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:C_Small-BB-LoRa1276_RevB") (at 189.23 115.57 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005b9ac96c)
+    (property "Reference" "C13" (at 187.325 120.65 90)
+      (effects (font (size 1.27 1.27)) (justify left))
+    )
+    (property "Value" "4.2pF/NP0/25VDC/±0.1pF/±0.25pF" (at 192.405 139.7 90)
+      (effects (font (size 1.016 1.016)) (justify left))
+    )
+    (property "Footprint" "OLIMEX_RLC-FP:C_0402_5MIL_DWS" (at 189.23 115.57 0)
+      (effects (font (size 1.524 1.524)) hide)
+    )
+    (property "Datasheet" "" (at 189.23 115.57 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "2" (uuid ed503c3b-e968-4d28-bc8e-9f4efae04b9d))
+    (pin "1" (uuid 8d0568ef-2275-4bfa-82b8-d5a2af473a79))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "C13") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:Ind_Small-BB-LoRa1276_RevB") (at 184.15 110.49 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005b9ac974)
+    (property "Reference" "L5" (at 184.15 107.0356 0)
+      (effects (font (size 0.9906 0.9906)))
+    )
+    (property "Value" "8.2nH/±0.3nH" (at 186.69 108.585 0)
+      (effects (font (size 0.762 0.762) italic))
+    )
+    (property "Footprint" "OLIMEX_RLC-FP:L_0402_5MIL_DWS" (at 184.658 110.49 90)
+      (effects (font (size 1.524 1.524)) hide)
+    )
+    (property "Datasheet" "" (at 184.658 110.49 90)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid b4cf6914-e33e-492e-adc3-71741a6ccdb6))
+    (pin "2" (uuid ed68472c-06e0-4f6e-b7f2-3e00ea479402))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "L5") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:SMA_F_ST_PCB-BB-LoRa1276_RevB") (at 203.2 110.49 0) (mirror y) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005b9ac9bc)
+    (property "Reference" "EXT_ANT1" (at 206.502 109.4486 0)
+      (effects (font (size 1.27 1.27)) (justify right))
+    )
+    (property "Value" "U.FL-R-SMT-1" (at 206.502 111.76 0)
+      (effects (font (size 1.27 1.27)) (justify right))
+    )
+    (property "Footprint" "OLIMEX_Connectors-FP:U.FL-R-SMT-1" (at 195.707 100.711 0)
+      (effects (font (size 0.508 0.508)) hide)
+    )
+    (property "Datasheet" "" (at 203.2 110.49 0)
+      (effects (font (size 1.524 1.524)) hide)
+    )
+    (pin "1" (uuid 390ad1c9-a751-489c-8aa3-e82a51598436))
+    (pin "2" (uuid fb10bc14-7a7b-4019-b87e-d8253097a409))
+    (pin "3" (uuid 2733e7b7-8655-4361-8510-9d8470b789c8))
+    (pin "5" (uuid 43b8aba3-558d-4c2a-9b0d-8ee5bf2fe231))
+    (pin "4" (uuid 7e3f39a8-cd37-4c12-b065-477329a1a532))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "EXT_ANT1") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:GND-BB-LoRa1276_RevB") (at 199.39 123.19 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005b9ac9cf)
+    (property "Reference" "#PWR022" (at 199.39 129.54 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Value" "GND" (at 199.517 127.5842 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "" (at 199.39 123.19 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (property "Datasheet" "" (at 199.39 123.19 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid 38285705-4a36-4203-9146-f8f308c58c48))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "#PWR022") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:CRYSTAL_4P-BB-LoRa1276_RevB") (at 102.87 44.45 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005b9b6643)
+    (property "Reference" "X1" (at 102.87 35.8902 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (property "Value" "32.000MHz/10ppm/10pF/4P/2016" (at 102.87 38.5826 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "OLIMEX_Crystal-FP:SMD2016_4p" (at 102.87 44.45 0)
+      (effects (font (size 1.524 1.524)) hide)
+    )
+    (property "Datasheet" "" (at 102.87 44.45 0)
+      (effects (font (size 1.524 1.524)) hide)
+    )
+    (pin "4" (uuid 79b32328-7109-4e45-a985-4d5607a2c4a1))
+    (pin "1" (uuid 9abc27c7-7b34-44b4-8a2e-ee769acb8551))
+    (pin "2" (uuid ceead10f-0a7d-4212-9231-f03fd33b22d6))
+    (pin "3" (uuid ec346d32-df27-43b5-831e-d8fefc7fafbd))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "X1") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:GND-BB-LoRa1276_RevB") (at 88.9 43.18 270) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005b9c96cb)
+    (property "Reference" "#PWR05" (at 82.55 43.18 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Value" "GND" (at 85.6488 43.307 90)
+      (effects (font (size 1.27 1.27)) (justify right))
+    )
+    (property "Footprint" "" (at 88.9 43.18 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (property "Datasheet" "" (at 88.9 43.18 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid 949126d2-1889-4ae9-a5d4-848ecf021e86))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "#PWR05") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:GND-BB-LoRa1276_RevB") (at 114.3 45.72 90) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005b9c9836)
+    (property "Reference" "#PWR012" (at 120.65 45.72 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Value" "GND" (at 111.76 48.26 90)
+      (effects (font (size 1.27 1.27)) (justify right))
+    )
+    (property "Footprint" "" (at 114.3 45.72 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (property "Datasheet" "" (at 114.3 45.72 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid ad9cb7b6-3f57-4073-96c2-23b80f629f35))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "#PWR012") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:C_Small-BB-LoRa1276_RevB") (at 88.9 53.34 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005b9ce655)
+    (property "Reference" "C1" (at 85.725 51.435 0)
+      (effects (font (size 1.27 1.27)) (justify left))
+    )
+    (property "Value" "15pF/50V/5%/C0G" (at 69.215 55.88 0)
+      (effects (font (size 1.27 1.27)) (justify left))
+    )
+    (property "Footprint" "OLIMEX_RLC-FP:C_0402_5MIL_DWS" (at 88.9 53.34 0)
+      (effects (font (size 1.524 1.524)) hide)
+    )
+    (property "Datasheet" "" (at 88.9 53.34 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid a76de90d-bc61-42b4-9a1f-a63190ded8a0))
+    (pin "2" (uuid 81a7d35a-4451-4e71-9ed3-b3a9b75d2204))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "C1") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:C_Small-BB-LoRa1276_RevB") (at 123.19 43.18 90) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005b9ce77b)
+    (property "Reference" "C2" (at 123.19 37.3634 90)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Value" "15pF/50V/5%/C0G" (at 131.445 40.005 90)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "OLIMEX_RLC-FP:C_0402_5MIL_DWS" (at 123.19 43.18 0)
+      (effects (font (size 1.524 1.524)) hide)
+    )
+    (property "Datasheet" "" (at 123.19 43.18 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid fc9b4ef9-f598-44d5-83a0-756d8ae491df))
+    (pin "2" (uuid a76b0b16-a7bc-4f69-b7a5-33baf9f6784e))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "C2") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:GND-BB-LoRa1276_RevB") (at 88.9 57.15 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005b9d3704)
+    (property "Reference" "#PWR06" (at 88.9 63.5 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Value" "GND" (at 89.027 61.5442 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "" (at 88.9 57.15 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (property "Datasheet" "" (at 88.9 57.15 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid 457b512a-6f35-48b0-81a6-8c2a9e026f88))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "#PWR06") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:GND-BB-LoRa1276_RevB") (at 127 43.18 90) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005b9d87d3)
+    (property "Reference" "#PWR016" (at 133.35 43.18 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Value" "GND" (at 132.08 43.18 90)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "" (at 127 43.18 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (property "Datasheet" "" (at 127 43.18 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid 20343313-7bb4-430e-86cb-86b78ea44518))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "#PWR016") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "OLIMEX_OTHER:TESTPAD") (at 156.21 156.21 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005ba05a0c)
+    (property "Reference" "SHIELD1" (at 159.4612 156.21 0)
+      (effects (font (size 1.27 1.27)) (justify left))
+    )
+    (property "Value" "TESTPAD" (at 153.67 159.131 0)
+      (effects (font (size 1.27 1.27)) (justify left bottom) hide)
+    )
+    (property "Footprint" "OLIMEX_Cases-FP:Shield1620_LoRa" (at 150.114 158.115 0)
+      (effects (font (size 0.508 0.508)) hide)
+    )
+    (property "Datasheet" "" (at 156.21 156.21 90)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid 6274451a-1970-4d23-9315-dc35320f80c5))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "SHIELD1") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:GND-BB-LoRa1276_RevB") (at 151.13 158.75 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005ba0b3ec)
+    (property "Reference" "#PWR0101" (at 151.13 165.1 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Value" "GND" (at 151.257 163.1442 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "" (at 151.13 158.75 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (property "Datasheet" "" (at 151.13 158.75 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid cbf4c63c-d118-4c42-92c2-7e986fce942d))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "#PWR0101") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:C_Small-BB-LoRa1276_RevB") (at 120.65 53.34 90) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005ba0cc45)
+    (property "Reference" "C5" (at 118.11 52.07 90)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Value" "100nF/10V/X5R/20%" (at 125.095 55.88 90)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "OLIMEX_RLC-FP:C_0402_5MIL_DWS" (at 120.65 53.34 0)
+      (effects (font (size 1.524 1.524)) hide)
+    )
+    (property "Datasheet" "" (at 120.65 53.34 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "2" (uuid 2c05ea8a-02e0-44d8-920a-8dc4e5a63dd7))
+    (pin "1" (uuid 89c78407-7c61-404f-82dc-2e9c7f3de7e7))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "C5") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:GND-BB-LoRa1276_RevB") (at 124.46 53.34 90) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005ba0cc4c)
+    (property "Reference" "#PWR013" (at 130.81 53.34 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Value" "GND" (at 129.54 53.34 90)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "" (at 124.46 53.34 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (property "Datasheet" "" (at 124.46 53.34 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid e39a00fd-3839-4584-8461-6e33d88f9016))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "#PWR013") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:C_Small-BB-LoRa1276_RevB") (at 120.65 59.69 90) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005ba121b7)
+    (property "Reference" "C3" (at 118.11 58.42 90)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Value" "100nF/10V/X5R/20%" (at 125.095 62.23 90)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "OLIMEX_RLC-FP:C_0402_5MIL_DWS" (at 120.65 59.69 0)
+      (effects (font (size 1.524 1.524)) hide)
+    )
+    (property "Datasheet" "" (at 120.65 59.69 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "2" (uuid 8803d683-998d-4300-b3f9-9f8d7eff2900))
+    (pin "1" (uuid 8df72f6b-6933-41fb-b10c-8a639a66dd32))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "C3") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:GND-BB-LoRa1276_RevB") (at 124.46 59.69 90) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005ba121be)
+    (property "Reference" "#PWR014" (at 130.81 59.69 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Value" "GND" (at 129.54 59.69 90)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "" (at 124.46 59.69 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (property "Datasheet" "" (at 124.46 59.69 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid 5824c535-69a3-427a-944b-ae7b060b07d3))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "#PWR014") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:C_Small-BB-LoRa1276_RevB") (at 120.65 66.04 90) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005ba178dc)
+    (property "Reference" "C4" (at 118.11 64.77 90)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Value" "100nF/10V/X5R/20%" (at 125.095 69.215 90)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "OLIMEX_RLC-FP:C_0402_5MIL_DWS" (at 120.65 66.04 0)
+      (effects (font (size 1.524 1.524)) hide)
+    )
+    (property "Datasheet" "" (at 120.65 66.04 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid 70069d7f-6155-4e89-a365-697c86d9c229))
+    (pin "2" (uuid 9c418b24-28e9-41ae-90a5-be09ccf50380))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "C4") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:GND-BB-LoRa1276_RevB") (at 124.46 66.04 90) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005ba178e3)
+    (property "Reference" "#PWR015" (at 130.81 66.04 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Value" "GND" (at 129.54 66.04 90)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "" (at 124.46 66.04 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (property "Datasheet" "" (at 124.46 66.04 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid ce412044-348a-4ff7-bc1c-a3a1dbc221b5))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "#PWR015") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:VAA-BB-LoRa1276_RevB") (at 111.76 58.42 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005ba2fccd)
+    (property "Reference" "#PWR011" (at 111.76 62.23 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Value" "VAA" (at 111.76 54.61 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "" (at 111.76 58.42 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (property "Datasheet" "" (at 111.76 58.42 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid 6f37f236-076d-4ac7-82bd-550628db08cf))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "#PWR011") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:C_Small-BB-LoRa1276_RevB") (at 83.82 106.68 0) (mirror y) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005ba3c9e2)
+    (property "Reference" "C6" (at 82.55 109.22 90)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Value" "100nF/10V/X5R/20%" (at 87.63 111.76 90)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "OLIMEX_RLC-FP:C_0402_5MIL_DWS" (at 83.82 106.68 0)
+      (effects (font (size 1.524 1.524)) hide)
+    )
+    (property "Datasheet" "" (at 83.82 106.68 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid 347856f6-1860-4227-a770-417d9a1a5bd4))
+    (pin "2" (uuid 42eaf038-4803-4b00-8165-b7f7b8d57fcd))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "C6") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:GND-BB-LoRa1276_RevB") (at 83.82 115.57 0) (mirror y) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005ba3c9e9)
+    (property "Reference" "#PWR04" (at 83.82 121.92 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Value" "GND" (at 83.693 119.9642 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "" (at 83.82 115.57 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (property "Datasheet" "" (at 83.82 115.57 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid 27a28333-bce7-4c64-9dec-3c747fec9e33))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "#PWR04") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:VAA-BB-LoRa1276_RevB") (at 146.05 95.25 270) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005ba5df71)
+    (property "Reference" "#PWR018" (at 142.24 95.25 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Value" "VAA" (at 146.05 97.79 90)
+      (effects (font (size 1.27 1.27)) (justify left))
+    )
+    (property "Footprint" "" (at 146.05 95.25 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (property "Datasheet" "" (at 146.05 95.25 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid 13cf5cc7-94d9-40f6-808b-73ede990454f))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "#PWR018") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:GND-BB-LoRa1276_RevB") (at 96.52 116.84 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005bac0b38)
+    (property "Reference" "#PWR09" (at 96.52 123.19 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Value" "GND" (at 96.647 121.2342 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "" (at 96.52 116.84 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (property "Datasheet" "" (at 96.52 116.84 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid 06d6843d-8f90-4e60-8621-ddf7623994c4))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "#PWR09") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:C_Small-BB-LoRa1276_RevB") (at 74.93 106.68 0) (mirror y) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005bb62760)
+    (property "Reference" "C10" (at 73.66 110.49 90)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Value" "22uF/6.3V/20%/X5R" (at 78.74 111.76 90)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "OLIMEX_RLC-FP:C_0603_5MIL_DWS" (at 74.93 106.68 0)
+      (effects (font (size 1.524 1.524)) hide)
+    )
+    (property "Datasheet" "" (at 74.93 106.68 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid 32a7e95c-1599-4d55-b526-2d53f90a8b52))
+    (pin "2" (uuid 91696116-a5d2-47ae-96f8-9998a804eb6a))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "C10") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:GND-BB-LoRa1276_RevB") (at 74.93 115.57 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005bb732e8)
+    (property "Reference" "#PWR01" (at 74.93 121.92 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Value" "GND" (at 75.057 119.9642 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "" (at 74.93 115.57 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (property "Datasheet" "" (at 74.93 115.57 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid 65ec402e-b34d-401f-81ba-46958aabcb58))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "#PWR01") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "OLIMEX_Connectors:BH10S") (at 107.95 158.75 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005bbe9bbb)
+    (property "Reference" "UEXT1" (at 107.95 148.59 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (property "Value" "FK-DK-2X05-LF" (at 107.95 168.91 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (property "Footprint" "OLIMEX_Connectors-FP:UEXTF" (at 107.7468 159.9438 0)
+      (effects (font (size 1.524 1.524)) hide)
+    )
+    (property "Datasheet" "" (at 107.7468 159.9438 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "8" (uuid 9d3e7d46-493f-4d00-afe1-ea9abfdc4a25))
+    (pin "1" (uuid a43cea21-8c24-4ebe-928e-61d1a67a84c3))
+    (pin "10" (uuid 66056a5e-0590-47a8-a748-77544a1348ca))
+    (pin "2" (uuid 38296520-5285-468a-acb3-0f32750a964c))
+    (pin "3" (uuid f8fddfd4-734b-4b36-befe-42cef4291f8a))
+    (pin "4" (uuid ff87fa58-721a-46fe-aee2-9e5f62513b59))
+    (pin "9" (uuid e62cb1b6-e64a-42cb-b768-b6a50f6809a2))
+    (pin "5" (uuid 3af38b7e-695f-4874-9772-06fc09953016))
+    (pin "6" (uuid ed4ac393-9619-4fe4-a6a5-badf4a0594f4))
+    (pin "7" (uuid e126a758-95e7-4f9c-ab18-516255ac6326))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "UEXT1") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:GND-BB-LoRa1276_RevB") (at 133.35 104.14 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-00005c53a983)
+    (property "Reference" "#PWR0102" (at 133.35 110.49 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Value" "GND" (at 133.477 108.5342 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "" (at 133.35 104.14 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (property "Datasheet" "" (at 133.35 104.14 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid 1b89d3bf-c16e-4941-b4be-f437dd678893))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "#PWR0102") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "MOD-LoRa_RevB:VAA-BB-LoRa1276_RevB") (at 74.93 100.33 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-000060dcdcdd)
+    (property "Reference" "#PWR0103" (at 74.93 104.14 0)
+      (effects (font (size 1.27 1.27)) hide)
+    )
+    (property "Value" "VAA" (at 75.3618 95.9358 0)
+      (effects (font (size 1.27 1.27)))
+    )
+    (property "Footprint" "" (at 74.93 100.33 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (property "Datasheet" "" (at 74.93 100.33 0)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "1" (uuid e86bf11c-60f1-4cb7-9e2d-fcfe97eec8de))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "#PWR0103") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "OLIMEX_OTHER:Fiducial") (at 198.12 149.86 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-0000664d29bc)
+    (property "Reference" "FID1" (at 201.3712 148.6916 0)
+      (effects (font (size 1.27 1.27)) (justify left))
+    )
+    (property "Value" "Fiducial" (at 201.3712 151.003 0)
+      (effects (font (size 1.27 1.27)) (justify left))
+    )
+    (property "Footprint" "OLIMEX_Other-FP:Fiducial1x3" (at 198.374 155.575 0)
+      (effects (font (size 0.508 0.508)) hide)
+    )
+    (property "Datasheet" "" (at 196.85 149.86 90)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "Fid1" (uuid 08912204-9e30-48c7-a9b3-2b70df3a95f6))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "FID1") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "OLIMEX_OTHER:Fiducial") (at 218.44 149.86 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-0000664d34d5)
+    (property "Reference" "FID2" (at 221.6912 148.6916 0)
+      (effects (font (size 1.27 1.27)) (justify left))
+    )
+    (property "Value" "Fiducial" (at 221.6912 151.003 0)
+      (effects (font (size 1.27 1.27)) (justify left))
+    )
+    (property "Footprint" "OLIMEX_Other-FP:Fiducial1x3_Past" (at 218.694 155.575 0)
+      (effects (font (size 0.508 0.508)) hide)
+    )
+    (property "Datasheet" "" (at 217.17 149.86 90)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "Fid1" (uuid f2d8219d-b0e1-4961-9527-3eaa2eb97bcb))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "FID2") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "OLIMEX_OTHER:Fiducial") (at 198.12 160.02 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-0000664daa1e)
+    (property "Reference" "FID3" (at 201.3712 158.8516 0)
+      (effects (font (size 1.27 1.27)) (justify left))
+    )
+    (property "Value" "Fiducial" (at 201.3712 161.163 0)
+      (effects (font (size 1.27 1.27)) (justify left))
+    )
+    (property "Footprint" "OLIMEX_Other-FP:Fiducial1x3" (at 198.374 165.735 0)
+      (effects (font (size 0.508 0.508)) hide)
+    )
+    (property "Datasheet" "" (at 196.85 160.02 90)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "Fid1" (uuid 27378e9f-5f11-44c7-8e77-3b25c05414c4))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "FID3") (unit 1)
+        )
+      )
+    )
+  )
+
+  (symbol (lib_id "OLIMEX_OTHER:Fiducial") (at 218.44 160.02 0) (unit 1)
+    (in_bom yes) (on_board yes) (dnp no)
+    (uuid 00000000-0000-0000-0000-0000664daa28)
+    (property "Reference" "FID4" (at 221.6912 158.8516 0)
+      (effects (font (size 1.27 1.27)) (justify left))
+    )
+    (property "Value" "Fiducial" (at 221.6912 161.163 0)
+      (effects (font (size 1.27 1.27)) (justify left))
+    )
+    (property "Footprint" "OLIMEX_Other-FP:Fiducial1x3_Past" (at 218.694 165.735 0)
+      (effects (font (size 0.508 0.508)) hide)
+    )
+    (property "Datasheet" "" (at 217.17 160.02 90)
+      (effects (font (size 1.524 1.524)))
+    )
+    (pin "Fid1" (uuid 99201afe-f962-439f-a191-1cfc8f031ee0))
+    (instances
+      (project "MOD-LoRa_Rev_C"
+        (path "/e204ddb4-7ac1-4ca6-b8be-a07f1b7aa416"
+          (reference "FID4") (unit 1)
+        )
+      )
+    )
+  )
+
+  (sheet_instances
+    (path "/" (page "1"))
+  )
+)

@@ -1,0 +1,26 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/ESP32-H2-DevKit-Lipo.git
+upstream_commit: ae20af9e8300acc85063bb902e91a34b20a95e2a
+upstream_ref: ae20af9e8300acc85063bb902e91a34b20a95e2a
+upstream_design: HARDWARE/ESP32-H2-DevKit-Lipo-Rev.A/ESP32-H2-DevKit-LiPo_Rev_A
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-H2-DevKit-Lipo/ae20af9e8300acc85063bb902e91a34b20a95e2a/HARDWARE/ESP32-H2-DevKit-Lipo-Rev.A/ESP32-H2-DevKit-LiPo_Rev_A.kicad_pcb
+  sha256: 14309ff9c5ab20f9e765886dd7413d5632454855ab2528e810214039bdf2cb69
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-H2-DevKit-Lipo/ae20af9e8300acc85063bb902e91a34b20a95e2a/HARDWARE/ESP32-H2-DevKit-Lipo-Rev.A/ESP32-H2-DevKit-LiPo_Rev_A.kicad_sch
+  sha256: 5648cac2270274758e714cc4b4bcf2d4b90379c8ed9905673c25ff261e30e936
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-H2-DevKit-Lipo/ae20af9e8300acc85063bb902e91a34b20a95e2a/HARDWARE/ESP32-H2-DevKit-Lipo-Rev.A/ESP32-H2-DevKit-LiPo_Rev_A.kicad_pro
+  sha256: a369c979173803aa9786a10a93d52d6966343b9f3c4a149f5c1e08bcf88e9ea2
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-H2-DevKit-Lipo/ae20af9e8300acc85063bb902e91a34b20a95e2a/HARDWARE/ESP32-H2-DevKit-Lipo-Rev.A/fp-lib-table
+  sha256: 11215d8ac5af4329e8d46d0fde09f37b9aff82c11c6e53a6fa6b54bb623802a7
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-H2-DevKit-Lipo/ae20af9e8300acc85063bb902e91a34b20a95e2a/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-H2-DevKit-Lipo/ae20af9e8300acc85063bb902e91a34b20a95e2a/README.md
+  sha256: d7f15045b00943a87778dfe25a2a01cc60e371ad547ca84116a69a873e7b246e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

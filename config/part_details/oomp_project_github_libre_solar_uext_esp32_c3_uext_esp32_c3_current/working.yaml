@@ -48,3 +48,330 @@ catalogue_expansion:
   linked_cad: true
   batch: 32
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 79c20cad4b8bcec2fea907e38f3acf3f10b1912d9dd49db49482333958f8609f
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 3630bdd91bc9795135f0a2c98cf07a9f9b129c86af902c992848094e1f8ab52c
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C4
+    value: 10uF
+    footprint: LibreSolar:C_0805_2012
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C5
+    value: 100nF
+    footprint: LibreSolar:C_0603_1608
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: C3
+    value: 1uF
+    footprint: LibreSolar:C_0603_1608
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: R2
+    value: 10k
+    footprint: LibreSolar:R_0603_1608
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: LED1
+    value: LED
+    footprint: LED_SMD:LED_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: R1
+    value: 1k
+    footprint: LibreSolar:R_0603_1608
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: C2
+    value: 2.2u
+    footprint: LibreSolar:C_0603_1608
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_2_2_micro_farad
+    candidate: null
+  - reference: U2
+    value: NUP4202
+    footprint: Package_TO_SOT_SMD:SOT-363_SC-70-6
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: ESP32-C3-MINI-1
+    footprint: Espressif:ESP32-C3-MINI-1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 2.2u
+    footprint: LibreSolar:C_0603_1608
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_2_2_micro_farad
+    candidate: null
+  - reference: J1
+    value: USB_B_Micro
+    footprint: LibreSolar:USB_Micro-B_10103594-0001LF
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: AP2210-3.3
+    footprint: Package_TO_SOT_SMD:SOT-23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: UEXT
+    footprint: Connector_PinSocket_2.54mm:PinSocket_2x05_P2.54mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 14.0
+  height: 32.0
+  thickness: 1.6
+  origin:
+  - 142.5
+  - 79.5
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 32.0
+  - - - 14.0
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 0.0
+      - 32.0
+    - - 14.0
+      - 32.0
+  - - - 14.0
+      - 32.0
+    - - 14.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 8.2
+    y: 26.5
+  - reference: J1
+    pin: '2'
+    name: /USB_D-
+    net: /USB_D-
+    description: PCB net, function unverified
+    side: front
+    x: 8.85
+    y: 26.5
+  - reference: J1
+    pin: '3'
+    name: /USB_D+
+    net: /USB_D+
+    description: PCB net, function unverified
+    side: front
+    x: 9.5
+    y: 26.5
+  - reference: J1
+    pin: '4'
+    name: unconnected-(J1-Pad4)
+    net: unconnected-(J1-Pad4)
+    description: No named connection in PCB
+    side: front
+    x: 10.15
+    y: 26.5
+  - reference: J1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.8
+    y: 26.5
+  - reference: J1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.775
+    y: 29.0
+  - reference: J1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.225
+    y: 29.0
+  - reference: J1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.46
+    y: 29.62
+  - reference: J1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.08
+    y: 26.3
+  - reference: J1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.77
+    y: 29.38
+  - reference: J1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.3
+    y: 26.9
+  - reference: J1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.7
+    y: 26.9
+  - reference: J1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 12.23
+    y: 29.38
+  - reference: J1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.92
+    y: 26.3
+  - reference: J1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.54
+    y: 29.62
+  - reference: J2
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 1.95
+    y: 4.29
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 1.95
+    y: 1.75
+  - reference: J2
+    pin: '3'
+    name: /UEXT_TX
+    net: /UEXT_TX
+    description: Serial transmit (inferred)
+    side: back
+    x: 4.49
+    y: 4.29
+  - reference: J2
+    pin: '4'
+    name: /UEXT_RX
+    net: /UEXT_RX
+    description: Serial receive (inferred)
+    side: back
+    x: 4.49
+    y: 1.75
+  - reference: J2
+    pin: '5'
+    name: unconnected-(J2-Pad5)
+    net: unconnected-(J2-Pad5)
+    description: No named connection in PCB
+    side: back
+    x: 7.03
+    y: 4.29
+  - reference: J2
+    pin: '6'
+    name: unconnected-(J2-Pad6)
+    net: unconnected-(J2-Pad6)
+    description: No named connection in PCB
+    side: back
+    x: 7.03
+    y: 1.75
+  - reference: J2
+    pin: '7'
+    name: unconnected-(J2-Pad7)
+    net: unconnected-(J2-Pad7)
+    description: No named connection in PCB
+    side: back
+    x: 9.57
+    y: 4.29
+  - reference: J2
+    pin: '8'
+    name: unconnected-(J2-Pad8)
+    net: unconnected-(J2-Pad8)
+    description: No named connection in PCB
+    side: back
+    x: 9.57
+    y: 1.75
+  - reference: J2
+    pin: '9'
+    name: unconnected-(J2-Pad9)
+    net: unconnected-(J2-Pad9)
+    description: No named connection in PCB
+    side: back
+    x: 12.11
+    y: 4.29
+  - reference: J2
+    pin: '10'
+    name: unconnected-(J2-Pad10)
+    net: unconnected-(J2-Pad10)
+    description: No named connection in PCB
+    side: back
+    x: 12.11
+    y: 1.75
+# END generated CAD

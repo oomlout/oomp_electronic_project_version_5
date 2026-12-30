@@ -1,0 +1,32 @@
+format: kicad
+upstream_repository: https://github.com/ElectronicCats/PicoWAN.git
+upstream_commit: 39132c949f0076e0015f1eaf160e1224de1f1935
+upstream_ref: 39132c949f0076e0015f1eaf160e1224de1f1935
+upstream_design: Hardware/PicoWAN
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ElectronicCats/PicoWAN/39132c949f0076e0015f1eaf160e1224de1f1935/Hardware/PicoWAN.kicad_pcb
+  sha256: a2f4e0f27051d790aa885878ab84a4993e66ff9d00039e18d93d182a5327169a
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/ElectronicCats/PicoWAN/39132c949f0076e0015f1eaf160e1224de1f1935/Hardware/PicoWAN.kicad_sch
+  sha256: ff4fce46c992048b9db2ca11a571ad1bc269d8b9c81e026a9364161d662d5165
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/ElectronicCats/PicoWAN/39132c949f0076e0015f1eaf160e1224de1f1935/Hardware/PicoWAN.kicad_pro
+  sha256: 42fbbb1634e0853eb01673442f7f008d643bfbd249803e72b606506555ee0ece
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/ElectronicCats/PicoWAN/39132c949f0076e0015f1eaf160e1224de1f1935/Hardware/fp-lib-table
+  sha256: fd87220382fa1bc0ba838f3db7d628ad023312ad7d4697344919b1680541c9b3
+- path: hunter-cat-nfc.pretty/PSON50P200X300X50-9N.kicad_mod
+  source_url: https://raw.githubusercontent.com/ElectronicCats/PicoWAN/39132c949f0076e0015f1eaf160e1224de1f1935/Hardware/hunter-cat-nfc.pretty/PSON50P200X300X50-9N.kicad_mod
+  sha256: 6f9071bf469bd22e293548947e2b8d0092ad1d4a557ff23c8cb302a50ab7aae6
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/ElectronicCats/PicoWAN/39132c949f0076e0015f1eaf160e1224de1f1935/Hardware/sym-lib-table
+  sha256: 9e9a0ef12687030916357f20e8f46e85fe368d3bc8305355f086041b84b74b60
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ElectronicCats/PicoWAN/39132c949f0076e0015f1eaf160e1224de1f1935/LICENSE
+  sha256: 0a7df7afe7e646ee534015106890e74fc70935e1860d02c63531610cfb970792
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ElectronicCats/PicoWAN/39132c949f0076e0015f1eaf160e1224de1f1935/README.md
+  sha256: 9bea9e2870211c9a2e8c101155feb5a7752d3a01e74cc902f6263d188148dc20
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

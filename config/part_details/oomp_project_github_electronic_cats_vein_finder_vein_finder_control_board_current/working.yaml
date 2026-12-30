@@ -58,3 +58,531 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 260104ed8e913a07e6494749ebc2547efd476aa97bccdee80c49946444394dbb
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 710ec4717542990aee639f87616cccaf9859f4a440a7557063715bca1a8dbacc
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U3
+    value: PIC16F15323
+    footprint: Package_SO:SOIC-14_3.9x8.7mm_P1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW3
+    value: BR_UP
+    footprint: Button_Switch_SMD:SW_Push_1P1T_NO_6x6mm_H9.5mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 5.1K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_5100_ohm
+    candidate: null
+  - reference: R11
+    value: '470'
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_470_ohm
+    candidate: null
+  - reference: R10
+    value: 10K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: SW4
+    value: BR_DOWN
+    footprint: Button_Switch_SMD:SW_Push_1P1T_NO_6x6mm_H9.5mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R7
+    value: '330'
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_330_ohm
+    candidate: null
+  - reference: D4
+    value: ORAN_EN
+    footprint: LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: R2
+    value: 5.1K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_5100_ohm
+    candidate: null
+  - reference: C3
+    value: 10uF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: D1
+    value: MBR120
+    footprint: Diode_SMD:D_SOD-123F
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_123
+  - reference: U1
+    value: AP2112K-3.3
+    footprint: Package_TO_SOT_SMD:SOT-23-5
+    side: front
+    status: matched
+    oomp_id: electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3
+    candidate: null
+  - reference: R5
+    value: '330'
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_330_ohm
+    candidate: null
+  - reference: SW1
+    value: S_ON
+    footprint: Vein_Finder:OS102011MA1QN1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: ICSP
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin
+    candidate: null
+  - reference: R9
+    value: 100K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_100000_ohm
+    candidate: null
+  - reference: SW2
+    value: SELEC
+    footprint: Button_Switch_SMD:SW_Push_1P1T_NO_6x6mm_H9.5mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C5
+    value: 10nF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_nano_farad
+    candidate: null
+  - reference: J1
+    value: USB_C
+    footprint: Vein_Finder:SMD_USBC
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_usb_c_surface_mount_16_pin
+  - reference: C1
+    value: 10uF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: J5
+    value: Conn_01x03_MountingPin
+    footprint: Connector_JST:JST_SH_SM03B-SRSS-TB_1x03-1MP_P1.00mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 10uF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: Q2
+    value: DMG3402L
+    footprint: Package_TO_SOT_SMD:SOT-23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: MCP73831
+    footprint: Package_TO_SOT_SMD:SOT-23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: Q3
+    value: DMG3402L
+    footprint: Package_TO_SOT_SMD:SOT-23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D3
+    value: RED_EN
+    footprint: LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805_red
+    candidate: null
+  - reference: R6
+    value: '330'
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_330_ohm
+    candidate: null
+  - reference: R4
+    value: 2K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_2000_ohm
+    candidate: null
+  - reference: D2
+    value: "CHR\t"
+    footprint: LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: Q1
+    value: DMG3415U-7
+    footprint: Package_TO_SOT_SMD:SOT-23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R8
+    value: 100K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_100000_ohm
+    candidate: null
+  - reference: R3
+    value: 100K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_100000_ohm
+    candidate: null
+  - reference: J2
+    value: Batt_conn
+    footprint: Vein_Finder:JST_PHR-2
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 40.0
+  height: 40.0
+  thickness: 1.6
+  origin:
+  - 180.72
+  - 68.85
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 40.0
+      - 0.0
+    - - 40.0
+      - 40.0
+    - - 0.0
+      - 40.0
+    - - 0.0
+      - 0.0
+  holes:
+  - reference: REF**
+    role: mounting
+    x: 36.0
+    y: 4.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: REF**
+    role: mounting
+    x: 36.0
+    y: 36.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: REF**
+    role: mounting
+    x: 4.0
+    y: 36.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: REF**
+    role: mounting
+    x: 4.0
+    y: 4.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  pins:
+  - reference: J3
+    pin: '1'
+    name: /VPP{slash}MCLR
+    net: /VPP{slash}MCLR
+    description: PCB net, function unverified
+    side: front
+    x: 18.455
+    y: 34.325
+  - reference: J3
+    pin: '2'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 18.455
+    y: 36.865
+  - reference: J3
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.915
+    y: 34.325
+  - reference: J3
+    pin: '4'
+    name: /ICSPDAT
+    net: /ICSPDAT
+    description: PCB net, function unverified
+    side: front
+    x: 15.915
+    y: 36.865
+  - reference: J3
+    pin: '5'
+    name: /ICSPCLK
+    net: /ICSPCLK
+    description: PCB net, function unverified
+    side: front
+    x: 13.375
+    y: 34.325
+  - reference: J3
+    pin: '6'
+    name: unconnected-(J3-Pin_6-Pad6)
+    net: unconnected-(J3-Pin_6-Pad6)
+    description: No named connection in PCB
+    side: front
+    x: 13.375
+    y: 36.865
+  - reference: J1
+    pin: A1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 32.0215
+    y: 16.392
+  - reference: J1
+    pin: A1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 32.0215
+    y: 9.992
+  - reference: J1
+    pin: A4
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 32.0215
+    y: 15.592
+  - reference: J1
+    pin: A4
+    name: VBUS
+    net: VBUS
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 32.0215
+    y: 10.792
+  - reference: J1
+    pin: A5
+    name: Net-(J1-CC)
+    net: Net-(J1-CC)
+    description: PCB net, function unverified
+    side: front
+    x: 32.0215
+    y: 14.442
+  - reference: J1
+    pin: A6
+    name: unconnected-(J1-D+-PadA6)_0
+    net: unconnected-(J1-D+-PadA6)_0
+    description: No named connection in PCB
+    side: front
+    x: 32.0215
+    y: 13.442
+  - reference: J1
+    pin: A6
+    name: unconnected-(J1-D+-PadA6)
+    net: unconnected-(J1-D+-PadA6)
+    description: No named connection in PCB
+    side: front
+    x: 32.0215
+    y: 12.442
+  - reference: J1
+    pin: A7
+    name: unconnected-(J1-D--PadA7)
+    net: unconnected-(J1-D--PadA7)
+    description: No named connection in PCB
+    side: front
+    x: 32.0215
+    y: 13.942
+  - reference: J1
+    pin: A7
+    name: unconnected-(J1-D--PadA7)_0
+    net: unconnected-(J1-D--PadA7)_0
+    description: No named connection in PCB
+    side: front
+    x: 32.0215
+    y: 12.942
+  - reference: J1
+    pin: A8
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 32.0215
+    y: 14.942
+  - reference: J1
+    pin: B5
+    name: Net-(J1-VCONN)
+    net: Net-(J1-VCONN)
+    description: PCB net, function unverified
+    side: front
+    x: 32.0215
+    y: 11.442
+  - reference: J1
+    pin: B8
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 32.0215
+    y: 11.942
+  - reference: J1
+    pin: S1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 32.8465
+    y: 17.512
+  - reference: J1
+    pin: S1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 36.9965
+    y: 17.512
+  - reference: J1
+    pin: S1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 32.8465
+    y: 8.872
+  - reference: J1
+    pin: S1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 36.9965
+    y: 8.872
+  - reference: J5
+    pin: '1'
+    name: Net-(J5-Pin_1)
+    net: Net-(J5-Pin_1)
+    description: PCB net, function unverified
+    side: front
+    x: 16.28
+    y: 6.15
+  - reference: J5
+    pin: '2'
+    name: VBAT
+    net: VBAT
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 15.28
+    y: 6.15
+  - reference: J5
+    pin: '3'
+    name: Net-(J5-Pin_3)
+    net: Net-(J5-Pin_3)
+    description: PCB net, function unverified
+    side: front
+    x: 14.28
+    y: 6.15
+  - reference: J5
+    pin: MP
+    name: unconnected-(J5-MountPin-PadMP)_0
+    net: unconnected-(J5-MountPin-PadMP)_0
+    description: No named connection in PCB
+    side: front
+    x: 17.58
+    y: 2.275
+  - reference: J5
+    pin: MP
+    name: unconnected-(J5-MountPin-PadMP)
+    net: unconnected-(J5-MountPin-PadMP)
+    description: No named connection in PCB
+    side: front
+    x: 12.98
+    y: 2.275
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 3.08
+    y: 11.7
+  - reference: J2
+    pin: '2'
+    name: VBAT
+    net: VBAT
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 3.08
+    y: 9.7
+# END generated CAD

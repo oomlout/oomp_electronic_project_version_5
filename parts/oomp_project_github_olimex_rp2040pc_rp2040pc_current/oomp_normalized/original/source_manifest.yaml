@@ -1,0 +1,26 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/RP2040pc.git
+upstream_commit: 3d81895af984d1bc2bd8709f7901a7cf84ba2084
+upstream_ref: 3d81895af984d1bc2bd8709f7901a7cf84ba2084
+upstream_design: HARDWARE/RP2040pc-REV.B/RP2040pc_Rev_B
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/RP2040pc/3d81895af984d1bc2bd8709f7901a7cf84ba2084/HARDWARE/RP2040pc-REV.B/RP2040pc_Rev_B.kicad_pcb
+  sha256: e0da67769fd9eead3bef4f3baa91350e8c61705e3ecb90668fb11d6a9b6e6752
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/RP2040pc/3d81895af984d1bc2bd8709f7901a7cf84ba2084/HARDWARE/RP2040pc-REV.B/RP2040pc_Rev_B.kicad_sch
+  sha256: 65c9f90e0cd548e192d67b9bc86637615eef6fcc4116f6daa3a4345f5b34617a
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/RP2040pc/3d81895af984d1bc2bd8709f7901a7cf84ba2084/HARDWARE/RP2040pc-REV.B/RP2040pc_Rev_B.kicad_pro
+  sha256: 59f77c6bfe0911e690596977e23b9fdddc487330107fe36e9133ecf809bee748
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/OLIMEX/RP2040pc/3d81895af984d1bc2bd8709f7901a7cf84ba2084/HARDWARE/RP2040pc-REV.B/fp-lib-table
+  sha256: 11215d8ac5af4329e8d46d0fde09f37b9aff82c11c6e53a6fa6b54bb623802a7
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/RP2040pc/3d81895af984d1bc2bd8709f7901a7cf84ba2084/LICENSE
+  sha256: e8c72ca498b4124a0c92c50626e23ac7a9bed80f84d3adff5b88079c70ed279e
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/RP2040pc/3d81895af984d1bc2bd8709f7901a7cf84ba2084/README.md
+  sha256: 9164741ee6321752fa52aa0b27ab39444d3bc630c7d43253407af4ac8673a15a
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

@@ -1,0 +1,23 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/Neo6502pc.git
+upstream_commit: 71f1adfca3236d90d386e85826eff35913309481
+upstream_ref: 71f1adfca3236d90d386e85826eff35913309481
+upstream_design: HARDWARE/Neo6502pc-CPU-rev.B/Neo6502PC-CPU_Rev_B
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/Neo6502pc/71f1adfca3236d90d386e85826eff35913309481/HARDWARE/Neo6502pc-CPU-rev.B/Neo6502PC-CPU_Rev_B.kicad_pcb
+  sha256: 4aa3e4c178665db1478fc9244eb726f1945f07c098d9f159f7e104d600650232
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/Neo6502pc/71f1adfca3236d90d386e85826eff35913309481/HARDWARE/Neo6502pc-CPU-rev.B/Neo6502PC-CPU_Rev_B.kicad_sch
+  sha256: 5015a1685f8190993aea68feb914abd02719b28a28564357d638239acd51ccf8
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/Neo6502pc/71f1adfca3236d90d386e85826eff35913309481/HARDWARE/Neo6502pc-CPU-rev.B/Neo6502PC-CPU_Rev_B.kicad_pro
+  sha256: e092e74dc052751d83931fb99fe011a7d68d66b3bdea94066e3b1245f266a0b8
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/Neo6502pc/71f1adfca3236d90d386e85826eff35913309481/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/Neo6502pc/71f1adfca3236d90d386e85826eff35913309481/README.md
+  sha256: 4a0695190d2e74a7d613746caf84077ce9759064eee21bbe1c9824954be6a16f
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

@@ -1,0 +1,105 @@
+{
+  "count": 2,
+  "components": [
+    {
+      "reference": "R4",
+      "fields": {
+        "reference": "R4",
+        "value": "2.5K",
+        "footprint": "Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder",
+        "library_id": "Device:R",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_0805_2500_ohm",
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0805",
+          "value": "2.5K",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_2400_ohm",
+            "score": 0.7198,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_2700_ohm",
+            "score": 0.7088,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_2200_ohm",
+            "score": 0.6933,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_2000_ohm",
+            "score": 0.6643,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0805_200_ohm",
+            "score": 0.6548,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_directory": "components/R4"
+    },
+    {
+      "reference": "U1",
+      "fields": {
+        "reference": "U1",
+        "value": "MCP73831-2-OT",
+        "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+        "library_id": "Battery_Management:MCP73831-2-OT",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "MCP73831-2-OT",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_directory": "components/U1"
+    }
+  ]
+}

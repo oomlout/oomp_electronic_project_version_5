@@ -1,0 +1,32 @@
+format: kicad
+upstream_repository: https://github.com/openenergymonitor/emonhp_v1.git
+upstream_commit: 83e82f0a7a91f2a7a8c3a82eca17fa95b3de040b
+upstream_ref: 83e82f0a7a91f2a7a8c3a82eca17fa95b3de040b
+upstream_design: hardware/emonhp_v1
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emonhp_v1/83e82f0a7a91f2a7a8c3a82eca17fa95b3de040b/hardware/emonhp_v1.kicad_pcb
+  sha256: d0d3a740b546e183c0999dbdd726b8ec1bca7336a78cfcc5fc25ac91d6c5fac8
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emonhp_v1/83e82f0a7a91f2a7a8c3a82eca17fa95b3de040b/hardware/emonhp_v1.kicad_sch
+  sha256: 96e61757f00f7f7d83791281149310b282dfe48d0a6279fde055853dd0c32ba9
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emonhp_v1/83e82f0a7a91f2a7a8c3a82eca17fa95b3de040b/hardware/emonhp_v1.kicad_pro
+  sha256: 4f1812164a92d7441c7cb398e84415489ea30428570d06f6875debe2bb3a8473
+- path: emonhp_v1.kicad_dru
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emonhp_v1/83e82f0a7a91f2a7a8c3a82eca17fa95b3de040b/hardware/emonhp_v1.kicad_dru
+  sha256: fdf48cc0aada1de6cf6bfadce9789bfe01594121506ab7e8d5a4d48291ad4138
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emonhp_v1/83e82f0a7a91f2a7a8c3a82eca17fa95b3de040b/hardware/fp-lib-table
+  sha256: 37634a17b7a599eb528ae098d97edbb902dad953000423411970fa0a045745df
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emonhp_v1/83e82f0a7a91f2a7a8c3a82eca17fa95b3de040b/hardware/sym-lib-table
+  sha256: cc1f2ffb2f8094843a1991a5b2b225a65506ad56723d329d94903d97975f3092
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emonhp_v1/83e82f0a7a91f2a7a8c3a82eca17fa95b3de040b/LICENSE
+  sha256: 3f941b3b89cf7b8370ceb83cc76d2120d471b58735d8ca60238a751a48d7f72f
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emonhp_v1/83e82f0a7a91f2a7a8c3a82eca17fa95b3de040b/README.md
+  sha256: 841a5c5ece8722baf9c0d99915be7ad276e1d5679cde5dd71338463e496928d9
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

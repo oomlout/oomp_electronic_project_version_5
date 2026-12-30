@@ -1,0 +1,29 @@
+format: kicad
+upstream_repository: https://github.com/openenergymonitor/emonTH3.git
+upstream_commit: edd5e72b680e5c9a61cdc97cd3cffb524fea6c26
+upstream_ref: edd5e72b680e5c9a61cdc97cd3cffb524fea6c26
+upstream_design: emonTH
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emonTH3/edd5e72b680e5c9a61cdc97cd3cffb524fea6c26/emonTH.kicad_pcb
+  sha256: ad2b62e66643e42ea064fe619b7974ae9f9cba89149451e4ee9394c19a0209b4
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emonTH3/edd5e72b680e5c9a61cdc97cd3cffb524fea6c26/emonTH.kicad_sch
+  sha256: f988f015097b45c64ec69c8b6b0cd5295fbda4ab446030b989a11283c64a5d86
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emonTH3/edd5e72b680e5c9a61cdc97cd3cffb524fea6c26/emonTH.kicad_pro
+  sha256: 3351860bef12ca8047783cda0e236e065b1357ee98d384c765ce62ca0faceb8c
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emonTH3/edd5e72b680e5c9a61cdc97cd3cffb524fea6c26/fp-lib-table
+  sha256: da44309484dd5469f0188c3821c8eb9192d2cc8b64bac0d31114836cc7d2b260
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emonTH3/edd5e72b680e5c9a61cdc97cd3cffb524fea6c26/sym-lib-table
+  sha256: e492eb2e1e71492f5c354a774ffb7b4b476371b8340a347b9acb45906bca1551
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emonTH3/edd5e72b680e5c9a61cdc97cd3cffb524fea6c26/LICENSE
+  sha256: 2b64c391732259a1b3c7101433ec8e25ccc7321f5585b4683cb29b284158f00d
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emonTH3/edd5e72b680e5c9a61cdc97cd3cffb524fea6c26/README.md
+  sha256: 4cb565eed3a8afbc7af5772b20822da0a1c53e8d247aee820e1bff12bc341825
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

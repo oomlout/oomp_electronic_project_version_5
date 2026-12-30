@@ -57,3 +57,395 @@ hardware_intake:
   notices: 1
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 2e6d8b3618a085a8c0f11d8966e879148067d42794eef85f79163bab39a7660f
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: c1117e397cd76486ba1902e65d1445057da4d61d0c9c4491fce3e55a8155592f
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J2
+    value: L_Terminal
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: C1
+    value: 1uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: SW1
+    value: SW_RST
+    footprint: Button_Switch_SMD:SW_SPST_TL3342
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: D1
+    value: 'ON'
+    footprint: LED_SMD:LED_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: J3
+    value: R_Terminal
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: U1
+    value: PY32F002AA15M6TU
+    footprint: Librarie:PY32F002AA15M
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: SWD
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: R1
+    value: 330R
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_330_ohm
+    candidate: null
+  - reference: C2
+    value: 1uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: U2
+    value: AP2112K-3.3TRG1
+    footprint: Package_TO_SOT_SMD:TSOT-23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  status: ready
+  width: 19.304
+  height: 31.75
+  thickness: 1.6
+  origin:
+  - 109.728
+  - 59.69
+  outline:
+  - - - 2.0
+      - 31.75
+    - - 2.0
+      - 31.75
+    - - 1.8348
+      - 31.7432
+    - - 1.6708
+      - 31.7227
+    - - 1.509
+      - 31.6888
+    - - 1.3506
+      - 31.6416
+    - - 1.1966
+      - 31.5815
+    - - 1.0481
+      - 31.5089
+    - - 0.9061
+      - 31.4243
+    - - 0.7716
+      - 31.3283
+    - - 0.6454
+      - 31.2214
+    - - 0.5286
+      - 31.1046
+    - - 0.4217
+      - 30.9784
+    - - 0.3257
+      - 30.8439
+    - - 0.2411
+      - 30.7019
+    - - 0.1685
+      - 30.5534
+    - - 0.1084
+      - 30.3994
+    - - 0.0612
+      - 30.241
+    - - 0.0273
+      - 30.0792
+    - - 0.0068
+      - 29.9152
+    - - 0.0
+      - 29.75
+    - - 0.0
+      - 29.75
+  - - - 17.304
+      - 0.0
+    - - 17.304
+      - 0.0
+    - - 17.4692
+      - 0.0068
+    - - 17.6332
+      - 0.0273
+    - - 17.795
+      - 0.0612
+    - - 17.9534
+      - 0.1084
+    - - 18.1074
+      - 0.1685
+    - - 18.2559
+      - 0.2411
+    - - 18.3979
+      - 0.3257
+    - - 18.5324
+      - 0.4217
+    - - 18.6586
+      - 0.5286
+    - - 18.7754
+      - 0.6454
+    - - 18.8823
+      - 0.7716
+    - - 18.9783
+      - 0.9061
+    - - 19.0629
+      - 1.0481
+    - - 19.1355
+      - 1.1966
+    - - 19.1956
+      - 1.3506
+    - - 19.2428
+      - 1.509
+    - - 19.2767
+      - 1.6708
+    - - 19.2972
+      - 1.8348
+    - - 19.304
+      - 2.0
+    - - 19.304
+      - 2.0
+  - - - 17.304
+      - 31.75
+    - - 2.0
+      - 31.75
+  - - - 0.0
+      - 2.0
+    - - 0.0
+      - 2.0
+    - - 0.0068
+      - 1.8348
+    - - 0.0273
+      - 1.6708
+    - - 0.0612
+      - 1.509
+    - - 0.1084
+      - 1.3506
+    - - 0.1685
+      - 1.1966
+    - - 0.2411
+      - 1.0481
+    - - 0.3257
+      - 0.9061
+    - - 0.4217
+      - 0.7716
+    - - 0.5286
+      - 0.6454
+    - - 0.6454
+      - 0.5286
+    - - 0.7716
+      - 0.4217
+    - - 0.9061
+      - 0.3257
+    - - 1.0481
+      - 0.2411
+    - - 1.1966
+      - 0.1685
+    - - 1.3506
+      - 0.1084
+    - - 1.509
+      - 0.0612
+    - - 1.6708
+      - 0.0273
+    - - 1.8348
+      - 0.0068
+    - - 2.0
+      - 0.0
+    - - 2.0
+      - 0.0
+  - - - 2.0
+      - 0.0
+    - - 17.304
+      - 0.0
+  - - - 19.304
+      - 2.0
+    - - 19.304
+      - 29.75
+  - - - 19.304
+      - 29.75
+    - - 19.304
+      - 29.75
+    - - 19.2972
+      - 29.9152
+    - - 19.2767
+      - 30.0792
+    - - 19.2428
+      - 30.241
+    - - 19.1956
+      - 30.3994
+    - - 19.1355
+      - 30.5534
+    - - 19.0629
+      - 30.7019
+    - - 18.9783
+      - 30.8439
+    - - 18.8823
+      - 30.9784
+    - - 18.7754
+      - 31.1046
+    - - 18.6586
+      - 31.2214
+    - - 18.5324
+      - 31.3283
+    - - 18.3979
+      - 31.4243
+    - - 18.2559
+      - 31.5089
+    - - 18.1074
+      - 31.5815
+    - - 17.9534
+      - 31.6416
+    - - 17.795
+      - 31.6888
+    - - 17.6332
+      - 31.7227
+    - - 17.4692
+      - 31.7432
+    - - 17.304
+      - 31.75
+    - - 17.304
+      - 31.75
+  - - - 0.0
+      - 29.75
+    - - 0.0
+      - 2.0
+  holes: []
+  pins:
+  - reference: J2
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 2.072
+    y: 2.11
+  - reference: J2
+    pin: '2'
+    name: /PA1
+    net: /PA1
+    description: PCB net, function unverified
+    side: front
+    x: 2.072
+    y: 4.65
+  - reference: J2
+    pin: '3'
+    name: /PA7
+    net: /PA7
+    description: PCB net, function unverified
+    side: front
+    x: 2.072
+    y: 7.19
+  - reference: J2
+    pin: '4'
+    name: /PA6
+    net: /PA6
+    description: PCB net, function unverified
+    side: front
+    x: 2.072
+    y: 9.73
+  - reference: J3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 17.312
+    y: 2.11
+  - reference: J3
+    pin: '2'
+    name: /NRST
+    net: /NRST
+    description: PCB net, function unverified
+    side: front
+    x: 17.312
+    y: 4.65
+  - reference: J3
+    pin: '3'
+    name: /PA5
+    net: /PA5
+    description: PCB net, function unverified
+    side: front
+    x: 17.312
+    y: 7.19
+  - reference: J3
+    pin: '4'
+    name: /PF0
+    net: /PF0
+    description: PCB net, function unverified
+    side: front
+    x: 17.312
+    y: 9.73
+  - reference: J1
+    pin: '1'
+    name: +3.3V
+    net: +3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 9.632
+    y: 29.01
+  - reference: J1
+    pin: '2'
+    name: /SWCLK
+    net: /SWCLK
+    description: PCB net, function unverified
+    side: front
+    x: 7.092
+    y: 29.01
+  - reference: J1
+    pin: '3'
+    name: /SWDIO
+    net: /SWDIO
+    description: PCB net, function unverified
+    side: front
+    x: 4.552
+    y: 29.01
+  - reference: J1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.012
+    y: 29.01
+# END generated CAD

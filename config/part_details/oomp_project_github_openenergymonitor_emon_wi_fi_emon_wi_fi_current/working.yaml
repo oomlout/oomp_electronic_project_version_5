@@ -59,3 +59,515 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: c86c430086ca9e858eeedacf085282f261ca65e4515745500375072abcfdcda4
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 08afb9b8ea6fba6efdb9045adaf47be791bcc62fb8e091fe971ec8950a239472
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C3
+    value: 100n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R5
+    value: 5K1
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_5100_ohm
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: D1
+    value: LED
+    footprint: LED_SMD:LED_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: SW1
+    value: SW_Push
+    footprint: Button_Switch_SMD:SW_Tactile_SPST_NO_Straight_CK_PTS636Sx25SMTRLFS
+    side: front
+    status: matched
+    oomp_id: electronic_switch_tactile_surface_mount_xunpu_ts_1088_ar02016
+    candidate: null
+  - reference: C1
+    value: 100n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: R4
+    value: 10K
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: R6
+    value: 5K1
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_5100_ohm
+    candidate: null
+  - reference: U1
+    value: ESP32-C3-MINI-1
+    footprint: PCM_Espressif:ESP32-C3-MINI-1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: AP2112K-3.3
+    footprint: Package_TO_SOT_SMD:SOT-23-5
+    side: front
+    status: matched
+    oomp_id: electronic_ic_power_management_linear_voltage_regulator_sot_23_5_diodes_ap2112k_3_3
+    candidate: null
+  - reference: C5
+    value: 4u7
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_4_7_micro_farad
+    candidate: null
+  - reference: J2
+    value: USB_C_Receptacle_USB2.0
+    footprint: Connector_USB:USB_C_Receptacle_GCT_USB4110
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_usb_c_surface_mount_16_pin
+  - reference: C4
+    value: 4u7
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_4_7_micro_farad
+    candidate: null
+  - reference: R1
+    value: 1K
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1000_ohm
+    candidate: null
+  - reference: J4
+    value: Conn_01x06
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: Conn_01x05
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x05_P2.54mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_02x05_Odd_Even
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_10_pin
+  status: ready
+  width: 33.5
+  height: 22.0
+  thickness: 1.6
+  origin:
+  - 139.0
+  - 75.0
+  outline:
+  - - - 31.0
+      - 9.0
+    - - 33.5
+      - 9.0
+  - - - 31.0
+      - 9.0
+    - - 31.0
+      - 22.0
+  - - - 33.5
+      - 0.0
+    - - 33.5
+      - 9.0
+  - - - 0.0
+      - 0.0
+    - - 33.5
+      - 0.0
+  - - - 0.0
+      - 22.0
+    - - 0.0
+      - 0.0
+  - - - 31.0
+      - 22.0
+    - - 0.0
+      - 22.0
+  holes:
+  - reference: J2
+    role: locating
+    x: 24.895
+    y: 17.89
+    drill_x: 0.65
+    drill_y: 0.65
+    plating: unplated
+  - reference: J2
+    role: locating
+    x: 24.895
+    y: 12.11
+    drill_x: 0.65
+    drill_y: 0.65
+    plating: unplated
+  pins:
+  - reference: J2
+    pin: A1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 23.82
+    y: 18.2
+  - reference: J2
+    pin: A4
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 23.82
+    y: 17.4
+  - reference: J2
+    pin: A5
+    name: Net-(J2-CC1)
+    net: Net-(J2-CC1)
+    description: PCB net, function unverified
+    side: front
+    x: 23.82
+    y: 16.25
+  - reference: J2
+    pin: A6
+    name: /USB_DP
+    net: /USB_DP
+    description: PCB net, function unverified
+    side: front
+    x: 23.82
+    y: 15.25
+  - reference: J2
+    pin: A7
+    name: /USB_DN
+    net: /USB_DN
+    description: PCB net, function unverified
+    side: front
+    x: 23.82
+    y: 14.75
+  - reference: J2
+    pin: A8
+    name: unconnected-(J2-SBU1-PadA8)
+    net: unconnected-(J2-SBU1-PadA8)
+    description: No named connection in PCB
+    side: front
+    x: 23.82
+    y: 13.75
+  - reference: J2
+    pin: A9
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 23.82
+    y: 12.6
+  - reference: J2
+    pin: A12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 23.82
+    y: 11.8
+  - reference: J2
+    pin: B1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 23.82
+    y: 11.8
+  - reference: J2
+    pin: B4
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 23.82
+    y: 12.6
+  - reference: J2
+    pin: B5
+    name: Net-(J2-CC2)
+    net: Net-(J2-CC2)
+    description: PCB net, function unverified
+    side: front
+    x: 23.82
+    y: 13.25
+  - reference: J2
+    pin: B6
+    name: /USB_DP
+    net: /USB_DP
+    description: PCB net, function unverified
+    side: front
+    x: 23.82
+    y: 14.25
+  - reference: J2
+    pin: B7
+    name: /USB_DN
+    net: /USB_DN
+    description: PCB net, function unverified
+    side: front
+    x: 23.82
+    y: 15.75
+  - reference: J2
+    pin: B8
+    name: unconnected-(J2-SBU2-PadB8)
+    net: unconnected-(J2-SBU2-PadB8)
+    description: No named connection in PCB
+    side: front
+    x: 23.82
+    y: 16.75
+  - reference: J2
+    pin: B9
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 23.82
+    y: 17.4
+  - reference: J2
+    pin: B12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 23.82
+    y: 18.2
+  - reference: J2
+    pin: S1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 24.395
+    y: 20.11
+  - reference: J2
+    pin: S1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 28.325
+    y: 20.11
+  - reference: J2
+    pin: S1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 24.395
+    y: 9.89
+  - reference: J2
+    pin: S1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 28.325
+    y: 9.89
+  - reference: J4
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 2.0
+    y: 6.3
+  - reference: J4
+    pin: '2'
+    name: unconnected-(J4-Pin_2-Pad2)
+    net: unconnected-(J4-Pin_2-Pad2)
+    description: No named connection in PCB
+    side: back
+    x: 2.0
+    y: 8.84
+  - reference: J4
+    pin: '3'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 2.0
+    y: 11.38
+  - reference: J4
+    pin: '4'
+    name: /UART_TX
+    net: /UART_TX
+    description: Serial transmit (inferred)
+    side: back
+    x: 2.0
+    y: 13.92
+  - reference: J4
+    pin: '5'
+    name: /UART_RX
+    net: /UART_RX
+    description: Serial receive (inferred)
+    side: back
+    x: 2.0
+    y: 16.46
+  - reference: J4
+    pin: '6'
+    name: unconnected-(J4-Pin_6-Pad6)
+    net: unconnected-(J4-Pin_6-Pad6)
+    description: No named connection in PCB
+    side: back
+    x: 2.0
+    y: 19.0
+  - reference: J3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 31.55
+    y: 6.975
+  - reference: J3
+    pin: '2'
+    name: unconnected-(J3-Pin_2-Pad2)
+    net: unconnected-(J3-Pin_2-Pad2)
+    description: No named connection in PCB
+    side: back
+    x: 29.01
+    y: 6.975
+  - reference: J3
+    pin: '3'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 26.47
+    y: 6.975
+  - reference: J3
+    pin: '4'
+    name: /UART_TX
+    net: /UART_TX
+    description: Serial transmit (inferred)
+    side: back
+    x: 23.93
+    y: 6.975
+  - reference: J3
+    pin: '5'
+    name: /UART_RX
+    net: /UART_RX
+    description: Serial receive (inferred)
+    side: back
+    x: 21.39
+    y: 6.975
+  - reference: J1
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 31.54
+    y: 4.54
+  - reference: J1
+    pin: '2'
+    name: unconnected-(J1-Pin_2-Pad2)
+    net: unconnected-(J1-Pin_2-Pad2)
+    description: No named connection in PCB
+    side: back
+    x: 31.54
+    y: 2.0
+  - reference: J1
+    pin: '3'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 29.0
+    y: 4.54
+  - reference: J1
+    pin: '4'
+    name: unconnected-(J1-Pin_4-Pad4)
+    net: unconnected-(J1-Pin_4-Pad4)
+    description: No named connection in PCB
+    side: back
+    x: 29.0
+    y: 2.0
+  - reference: J1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 26.46
+    y: 4.54
+  - reference: J1
+    pin: '6'
+    name: unconnected-(J1-Pin_6-Pad6)
+    net: unconnected-(J1-Pin_6-Pad6)
+    description: No named connection in PCB
+    side: back
+    x: 26.46
+    y: 2.0
+  - reference: J1
+    pin: '7'
+    name: /UART_TX
+    net: /UART_TX
+    description: Serial transmit (inferred)
+    side: back
+    x: 23.92
+    y: 4.54
+  - reference: J1
+    pin: '8'
+    name: unconnected-(J1-Pin_8-Pad8)
+    net: unconnected-(J1-Pin_8-Pad8)
+    description: No named connection in PCB
+    side: back
+    x: 23.92
+    y: 2.0
+  - reference: J1
+    pin: '9'
+    name: /UART_RX
+    net: /UART_RX
+    description: Serial receive (inferred)
+    side: back
+    x: 21.38
+    y: 4.54
+  - reference: J1
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 21.38
+    y: 2.0
+# END generated CAD

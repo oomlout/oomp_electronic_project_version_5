@@ -1,0 +1,46 @@
+format: kicad
+upstream_repository: https://github.com/openenergymonitor/emonHP.git
+upstream_commit: 6dc841cfc268cc3276311302a6dc4871eeda5af6
+upstream_ref: 6dc841cfc268cc3276311302a6dc4871eeda5af6
+upstream_design: pcb/emonHP
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emonHP/6dc841cfc268cc3276311302a6dc4871eeda5af6/pcb/emonHP.kicad_pcb
+  sha256: c6be96bd157a921343b344a6b011caf4420ef69b110cf0aecd823b0fb27e9f4b
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emonHP/6dc841cfc268cc3276311302a6dc4871eeda5af6/pcb/emonHP.kicad_sch
+  sha256: d68af3fe8186821755360d5b978da57da3ebc20b25bac4fea71ebdc7e930bc9a
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emonHP/6dc841cfc268cc3276311302a6dc4871eeda5af6/pcb/emonHP.kicad_pro
+  sha256: 942d5be42b8ca14d3adc6b1bdee8db79d628fffd87ffdf4cd4ad77aeaefe868a
+- path: boost.kicad_sch
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emonHP/6dc841cfc268cc3276311302a6dc4871eeda5af6/pcb/boost.kicad_sch
+  sha256: 4c0bbd26714c12930bd1211458dd8d1e6bc6e84e1edef5460fe991efd259f732
+- path: RS485.kicad_sch
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emonHP/6dc841cfc268cc3276311302a6dc4871eeda5af6/pcb/RS485.kicad_sch
+  sha256: 94e16bbe1715c1a32d9d373135ca5d7d4e577f736c1815ab93a1efc7cf3fa308
+- path: mbus.kicad_sch
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emonHP/6dc841cfc268cc3276311302a6dc4871eeda5af6/pcb/mbus.kicad_sch
+  sha256: 73ddab9855be4ea5ad9cd0024d374a09799b528d2b3eaf8c5c80f01b4ff56653
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emonHP/6dc841cfc268cc3276311302a6dc4871eeda5af6/pcb/fp-lib-table
+  sha256: 855015882178152dd05a380aa04503bac19bf8c164a45cec25067df1db6523ef
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emonHP/6dc841cfc268cc3276311302a6dc4871eeda5af6/pcb/sym-lib-table
+  sha256: 5153b24e795c2d6c85a9642a90fe74fe05a9b73481e534f3183dc79cfbb5cb38
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emonHP/6dc841cfc268cc3276311302a6dc4871eeda5af6/LICENSE
+  sha256: 2b64c391732259a1b3c7101433ec8e25ccc7321f5585b4683cb29b284158f00d
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/openenergymonitor/emonHP/6dc841cfc268cc3276311302a6dc4871eeda5af6/README.md
+  sha256: 7f1218774dc77b23b7f8c59e48e949d17257ce18ed2531952f58a130d5141786
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - pcb/fp-lib-table
+  - pcb/sym-lib-table
+  footprints: 139
+  symbols: 248
+  sheets: 4
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

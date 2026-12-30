@@ -52,3 +52,224 @@ catalogue_expansion:
   linked_cad: true
   batch: 32
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: c44b97c900ab0bdba54063b8c9ce5ed797fe8ccbc2d756484b47e2a13c430f95
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 918aa5d6ae1c547103b7265e5a35d63935ca74cbe59550348052384a110d7b2a
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 10uF
+    footprint: Capacitor_SMD:CP_Elec_5x5.4
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 10nF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_nano_farad
+    candidate: null
+  - reference: C3
+    value: 100pF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_pico_farad
+    candidate: null
+  - reference: C4
+    value: 10pF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_pico_farad
+    candidate: null
+  - reference: C5
+    value: 10uF
+    footprint: Capacitor_SMD:CP_Elec_5x5.4
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C6
+    value: 10nF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_nano_farad
+    candidate: null
+  - reference: C7
+    value: 100pF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_pico_farad
+    candidate: null
+  - reference: C8
+    value: 10pF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_pico_farad
+    candidate: null
+  - reference: FB1
+    value: FB
+    footprint: Inductor_THT:L_Axial_L5.3mm_D2.2mm_P7.62mm_Horizontal_Vishay_IM-1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: FB2
+    value: FB
+    footprint: Inductor_THT:L_Axial_L5.3mm_D2.2mm_P7.62mm_Horizontal_Vishay_IM-1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Wurth SMA
+    footprint: BGY2016 Amplifier:Wurth_WR-SMA_60312202114514
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Wurth SMA
+    footprint: BGY2016 Amplifier:Wurth_WR-SMA_60312202114514
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10R
+    footprint: Resistor_SMD:R_2512_6332Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_2512_10_ohm
+  - reference: R2
+    value: 10R
+    footprint: Resistor_SMD:R_2512_6332Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_2512_10_ohm
+  - reference: U1
+    value: BGY2016
+    footprint: BGY2016 Amplifier:BGY2016
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 90.0
+  height: 43.0
+  thickness: 1.6
+  origin:
+  - 100.0
+  - 127.0
+  outline:
+  - - - 0.0
+      - 43.0
+    - - 0.0
+      - 0.0
+  - - - 0.0
+      - 0.0
+    - - 90.0
+      - 0.0
+  - - - 0.0
+      - 43.0
+    - - 90.0
+      - 43.0
+  - - - 90.0
+      - 0.0
+    - - 90.0
+      - 43.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: Net-(J1-Pad1)
+    net: Net-(J1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 0.0506
+    y: 21.5
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 0.0506
+    y: 25.95
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 0.0506
+    y: 17.05
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 0.0506
+    y: 17.05
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 0.0506
+    y: 25.95
+  - reference: J2
+    pin: '1'
+    name: Net-(J2-Pad1)
+    net: Net-(J2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 90.0
+    y: 21.5
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 90.0
+    y: 25.95
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 90.0
+    y: 17.05
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 90.0
+    y: 17.05
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 90.0
+    y: 25.95
+# END generated CAD

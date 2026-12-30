@@ -48,3 +48,828 @@ catalogue_expansion:
   linked_cad: true
   batch: 33
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 4fe4002ddc33bb9d86441a2f0a3b962485247a3ceeead5b1bf3fbf08729f5633
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: dab2e22be4f508594091f25e4ba1a9b39da5fe8f75f0acf80d0a410ae23da291
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 22uF/6.3V/20%/X5R/C0603
+    footprint: OLIMEX_RLC-FP:C_0603_5MIL_DWS
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_22_micro_farad
+    candidate: null
+  - reference: R12
+    value: 10k/R0402
+    footprint: OLIMEX_RLC-FP:R_0402_5MIL_DWS
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: R13
+    value: 2.2k/R0402
+    footprint: OLIMEX_RLC-FP:R_0402_5MIL_DWS
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_2200_ohm
+    candidate: null
+  - reference: D2
+    value: 1N5819S4/SOD123
+    footprint: OLIMEX_Diodes-FP:SOD-123_1C-2A_KA
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_123
+  - reference: BAT1
+    value: DW02S
+    footprint: OLIMEX_Connectors-FP:LIPO_BAT_VERTICAL_DW02S
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R15
+    value: 33k/R0402
+    footprint: OLIMEX_RLC-FP:R_0402_5MIL_DWS
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_33000_ohm
+    candidate: null
+  - reference: LED1
+    value: LED/Green/0603
+    footprint: OLIMEX_LEDs-FP:LED_0603_KA
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_green
+    candidate: null
+  - reference: U3
+    value: ESP32-C3-MINI-1-N4
+    footprint: OLIMEX_Cases-FP:ESP32-­C3-­MINI­-1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: 1N5819S4/SOD123
+    footprint: OLIMEX_Diodes-FP:SOD-123_1C-2A_KA
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_diode_schottky_sod_123
+  - reference: CHARGING1
+    value: LED/YELLOW/0603
+    footprint: OLIMEX_LEDs-FP:LED_0603_KA
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_yellow
+    candidate: null
+  - reference: BUT1
+    value: YTS-A016-X
+    footprint: OLIMEX_Buttons-FP:YTS-A016-X
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: TP4054-42-SOT25-R
+    footprint: OLIMEX_IC-FP:SOT-23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C7
+    value: 1uF/10V/10%/X5R/C0603
+    footprint: OLIMEX_RLC-FP:C_0603_5MIL_DWS
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: USB-C1
+    value: USB-C-16P-F(A40-00119-A52-12)
+    footprint: OLIMEX_Connectors-FP:USB2.0_TYPE-C(A40-00119-A52-12)
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_usb_c_surface_mount_16_pin
+  - reference: UEXT1
+    value: P-B-V-10-LF
+    footprint: OLIMEX_Connectors-FP:GBH-254-SMT-10
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: BAT_PWR_E1
+    value: Opened
+    footprint: OLIMEX_Jumpers-FP:SJ_1_SMALLER
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R6
+    value: 470k/R0402
+    footprint: OLIMEX_RLC-FP:R_0402_5MIL_DWS
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_470000_ohm
+    candidate: null
+  - reference: R8
+    value: 220k/R0402
+    footprint: OLIMEX_RLC-FP:R_0402_5MIL_DWS
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_220000_ohm
+    candidate: null
+  - reference: R10
+    value: 220k/R0402
+    footprint: OLIMEX_RLC-FP:R_0402_5MIL_DWS
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_220000_ohm
+    candidate: null
+  - reference: L1
+    value: 2.2uH/NRS3015T2R2MNGH/1.5A/3.00x3.00x1.50mm
+    footprint: OLIMEX_RLC-FP:CD32
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10k/R0402
+    footprint: OLIMEX_RLC-FP:R_0402_5MIL_DWS
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: R11
+    value: 49.9k/1%/R0402
+    footprint: OLIMEX_RLC-FP:R_0402_5MIL_DWS
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_49900_ohm
+    candidate: null
+  - reference: C3
+    value: 100nF/10V/10%/X7R/C0402
+    footprint: OLIMEX_RLC-FP:C_0402_5MIL_DWS
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: BAT_SENS_E1
+    value: Opened
+    footprint: OLIMEX_Jumpers-FP:SJ_1_SMALLER
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R7
+    value: 470k/R0402
+    footprint: OLIMEX_RLC-FP:R_0402_5MIL_DWS
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_470000_ohm
+    candidate: null
+  - reference: R9
+    value: 470k/R0402
+    footprint: OLIMEX_RLC-FP:R_0402_5MIL_DWS
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_470000_ohm
+    candidate: null
+  - reference: PWR_SENS_E1
+    value: Opened
+    footprint: OLIMEX_Jumpers-FP:SJ_1_SMALLER
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R5
+    value: 10k/R0402
+    footprint: OLIMEX_RLC-FP:R_0402_5MIL_DWS
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: FET1
+    value: IRLML6402TRPbF
+    footprint: OLIMEX_Transistors-FP:SOT23
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 22uF/6.3V/20%/X5R/C0603
+    footprint: OLIMEX_RLC-FP:C_0603_5MIL_DWS
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_22_micro_farad
+    candidate: null
+  - reference: C5
+    value: 22uF/6.3V/20%/X5R/C0603
+    footprint: OLIMEX_RLC-FP:C_0603_5MIL_DWS
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_22_micro_farad
+    candidate: null
+  - reference: C6
+    value: 100nF/10V/10%/X7R/C0402
+    footprint: OLIMEX_RLC-FP:C_0402_5MIL_DWS
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: EXT1
+    value: HN1x9
+    footprint: OLIMEX_Connectors-FP:HN1x9
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: EXT2
+    value: HN1x9
+    footprint: OLIMEX_Connectors-FP:HN1x9
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 5.1k/R0402
+    footprint: OLIMEX_RLC-FP:R_0402_5MIL_DWS
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_5100_ohm
+    candidate: null
+  - reference: R4
+    value: 5.1k/R0402
+    footprint: OLIMEX_RLC-FP:R_0402_5MIL_DWS
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_5100_ohm
+    candidate: null
+  - reference: R14
+    value: 33k/R0402
+    footprint: OLIMEX_RLC-FP:R_0402_5MIL_DWS
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_33000_ohm
+    candidate: null
+  - reference: U2
+    value: SY8089AAAC(SOT23-5)
+    footprint: OLIMEX_Regulators-FP:SOT-23-5
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 2.2k/R0402
+    footprint: OLIMEX_RLC-FP:R_0402_5MIL_DWS
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_2200_ohm
+    candidate: null
+  - reference: C4
+    value: 22uF/6.3V/20%/X5R/C0603
+    footprint: OLIMEX_RLC-FP:C_0603_5MIL_DWS
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_22_micro_farad
+    candidate: null
+  - reference: R16
+    value: 100R/R0402
+    footprint: OLIMEX_RLC-FP:R_0402_5MIL_DWS
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_100_ohm
+    candidate: null
+  - reference: R18
+    value: 2.2k/R0402
+    footprint: OLIMEX_RLC-FP:R_0402_5MIL_DWS
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_2200_ohm
+    candidate: null
+  - reference: R17
+    value: 2.2k/R0402
+    footprint: OLIMEX_RLC-FP:R_0402_5MIL_DWS
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0402_2200_ohm
+    candidate: null
+  status: ready
+  width: 27.94
+  height: 38.1
+  thickness: 1.6
+  origin:
+  - 129.54
+  - 77.47
+  outline:
+  - - - 27.94
+      - 38.1
+    - - 27.94
+      - 0.0
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 38.1
+  - - - 0.0
+      - 38.1
+    - - 27.94
+      - 38.1
+  - - - 27.94
+      - 0.0
+    - - 0.0
+      - 0.0
+  holes:
+  - reference: MH1
+    role: mounting
+    x: 3.81
+    y: 34.29
+    drill_x: 3.3
+    drill_y: 3.3
+    plating: unplated
+  - reference: MH2
+    role: mounting
+    x: 24.13
+    y: 34.29
+    drill_x: 3.3
+    drill_y: 3.3
+    plating: unplated
+  - reference: MH3
+    role: mounting
+    x: 24.13
+    y: 3.81
+    drill_x: 3.3
+    drill_y: 3.3
+    plating: unplated
+  - reference: MH4
+    role: mounting
+    x: 3.81
+    y: 3.81
+    drill_x: 3.3
+    drill_y: 3.3
+    plating: unplated
+  - reference: USB-C1
+    role: locating
+    x: 17.749
+    y: 32.014
+    drill_x: 0.6
+    drill_y: 0.6
+    plating: unplated
+  - reference: USB-C1
+    role: locating
+    x: 11.969
+    y: 32.014
+    drill_x: 0.6
+    drill_y: 0.6
+    plating: unplated
+  - reference: UEXT1
+    role: locating
+    x: 10.16
+    y: 18.415
+    drill_x: 1.2
+    drill_y: 1.2
+    plating: unplated
+  - reference: UEXT1
+    role: locating
+    x: 17.78
+    y: 18.415
+    drill_x: 1.2
+    drill_y: 1.2
+    plating: unplated
+  pins:
+  - reference: BAT1
+    pin: '1'
+    name: VBAT
+    net: VBAT
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 6.8453
+    y: 27.5773
+  - reference: BAT1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.8158
+    y: 27.5799
+  - reference: USB-C1
+    pin: '0'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.7866
+    y: 31.514
+  - reference: USB-C1
+    pin: '0'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.179
+    y: 31.514
+  - reference: USB-C1
+    pin: '0'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.539
+    y: 31.514
+  - reference: USB-C1
+    pin: '0'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.9314
+    y: 31.514
+  - reference: USB-C1
+    pin: '0'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.7866
+    y: 35.694
+  - reference: USB-C1
+    pin: '0'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.179
+    y: 35.694
+  - reference: USB-C1
+    pin: '0'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.539
+    y: 35.694
+  - reference: USB-C1
+    pin: '0'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.9314
+    y: 35.694
+  - reference: USB-C1
+    pin: A1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.534
+    y: 30.612
+  - reference: USB-C1
+    pin: A4
+    name: +5V_USB
+    net: +5V_USB
+    description: PCB net, function unverified
+    side: front
+    x: 12.334
+    y: 30.612
+  - reference: USB-C1
+    pin: A5
+    name: /CC1
+    net: /CC1
+    description: PCB net, function unverified
+    side: front
+    x: 13.609
+    y: 30.612
+  - reference: USB-C1
+    pin: A6
+    name: /USB_DP
+    net: /USB_DP
+    description: PCB net, function unverified
+    side: front
+    x: 14.609
+    y: 30.612
+  - reference: USB-C1
+    pin: A7
+    name: /USB_DN
+    net: /USB_DN
+    description: PCB net, function unverified
+    side: front
+    x: 15.109
+    y: 30.612
+  - reference: USB-C1
+    pin: A8
+    name: unconnected-(USB-C1-SBU1-PadA8)
+    net: unconnected-(USB-C1-SBU1-PadA8)
+    description: No named connection in PCB
+    side: front
+    x: 16.109
+    y: 30.612
+  - reference: USB-C1
+    pin: A9
+    name: +5V_USB
+    net: +5V_USB
+    description: PCB net, function unverified
+    side: front
+    x: 17.384
+    y: 30.612
+  - reference: USB-C1
+    pin: A12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 18.184
+    y: 30.612
+  - reference: USB-C1
+    pin: B1
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 17.934
+    y: 30.612
+  - reference: USB-C1
+    pin: B4
+    name: +5V_USB
+    net: +5V_USB
+    description: PCB net, function unverified
+    side: front
+    x: 17.134
+    y: 30.612
+  - reference: USB-C1
+    pin: B5
+    name: /CC2
+    net: /CC2
+    description: PCB net, function unverified
+    side: front
+    x: 16.609
+    y: 30.612
+  - reference: USB-C1
+    pin: B6
+    name: /USB_DP
+    net: /USB_DP
+    description: PCB net, function unverified
+    side: front
+    x: 15.609
+    y: 30.612
+  - reference: USB-C1
+    pin: B7
+    name: /USB_DN
+    net: /USB_DN
+    description: PCB net, function unverified
+    side: front
+    x: 14.109
+    y: 30.612
+  - reference: USB-C1
+    pin: B8
+    name: unconnected-(USB-C1-SBU2-PadB8)
+    net: unconnected-(USB-C1-SBU2-PadB8)
+    description: No named connection in PCB
+    side: front
+    x: 13.109
+    y: 30.612
+  - reference: USB-C1
+    pin: B9
+    name: +5V_USB
+    net: +5V_USB
+    description: PCB net, function unverified
+    side: front
+    x: 12.584
+    y: 30.612
+  - reference: USB-C1
+    pin: B12
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 11.784
+    y: 30.612
+  - reference: UEXT1
+    pin: '1'
+    name: +3.3V
+    net: +3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 8.89
+    y: 21.54
+  - reference: UEXT1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.89
+    y: 15.29
+  - reference: UEXT1
+    pin: '3'
+    name: /GPIO21\U0TXD
+    net: /GPIO21\U0TXD
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 21.54
+  - reference: UEXT1
+    pin: '4'
+    name: /GPIO20\U0RXD
+    net: /GPIO20\U0RXD
+    description: PCB net, function unverified
+    side: front
+    x: 11.43
+    y: 15.29
+  - reference: UEXT1
+    pin: '5'
+    name: /GPIO3\I2C_SCK
+    net: /GPIO3\I2C_SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 13.97
+    y: 21.54
+  - reference: UEXT1
+    pin: '6'
+    name: /GPIO7\I2C_SDA
+    net: /GPIO7\I2C_SDA
+    description: I2C data (inferred)
+    side: front
+    x: 13.97
+    y: 15.29
+  - reference: UEXT1
+    pin: '7'
+    name: /GPIO2\FSPIQ
+    net: /GPIO2\FSPIQ
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 21.54
+  - reference: UEXT1
+    pin: '8'
+    name: /GPIO4\FSPIHD
+    net: /GPIO4\FSPIHD
+    description: PCB net, function unverified
+    side: front
+    x: 16.51
+    y: 15.29
+  - reference: UEXT1
+    pin: '9'
+    name: /GPIO6\FSPICLK
+    net: /GPIO6\FSPICLK
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 21.54
+  - reference: UEXT1
+    pin: '10'
+    name: /GPIO10\FSPICS0
+    net: /GPIO10\FSPICS0
+    description: PCB net, function unverified
+    side: front
+    x: 19.05
+    y: 15.29
+  - reference: EXT1
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 1.27
+    y: 8.89
+  - reference: EXT1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 1.27
+    y: 11.43
+  - reference: EXT1
+    pin: '3'
+    name: /GPIO0
+    net: /GPIO0
+    description: PCB net, function unverified
+    side: back
+    x: 1.27
+    y: 13.97
+  - reference: EXT1
+    pin: '4'
+    name: /GPIO1\EXT_PWR_SENSE
+    net: /GPIO1\EXT_PWR_SENSE
+    description: PCB net, function unverified
+    side: back
+    x: 1.27
+    y: 16.51
+  - reference: EXT1
+    pin: '5'
+    name: /GPIO2\FSPIQ
+    net: /GPIO2\FSPIQ
+    description: PCB net, function unverified
+    side: back
+    x: 1.27
+    y: 19.05
+  - reference: EXT1
+    pin: '6'
+    name: /GPIO3\I2C_SCK
+    net: /GPIO3\I2C_SCK
+    description: Serial clock (inferred)
+    side: back
+    x: 1.27
+    y: 21.59
+  - reference: EXT1
+    pin: '7'
+    name: /GPIO4\FSPIHD
+    net: /GPIO4\FSPIHD
+    description: PCB net, function unverified
+    side: back
+    x: 1.27
+    y: 24.13
+  - reference: EXT1
+    pin: '8'
+    name: /GPIO5\BAT_MEASURE
+    net: /GPIO5\BAT_MEASURE
+    description: PCB net, function unverified
+    side: back
+    x: 1.27
+    y: 26.67
+  - reference: EXT1
+    pin: '9'
+    name: /GPIO6\FSPICLK
+    net: /GPIO6\FSPICLK
+    description: PCB net, function unverified
+    side: back
+    x: 1.27
+    y: 29.21
+  - reference: EXT2
+    pin: '1'
+    name: +3.3V
+    net: +3.3V
+    description: PCB net, function unverified
+    side: back
+    x: 26.67
+    y: 8.89
+  - reference: EXT2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 26.67
+    y: 11.43
+  - reference: EXT2
+    pin: '3'
+    name: /ESP_EN
+    net: /ESP_EN
+    description: Enable (inferred)
+    side: back
+    x: 26.67
+    y: 13.97
+  - reference: EXT2
+    pin: '4'
+    name: /GPIO21\U0TXD
+    net: /GPIO21\U0TXD
+    description: PCB net, function unverified
+    side: back
+    x: 26.67
+    y: 16.51
+  - reference: EXT2
+    pin: '5'
+    name: /GPIO20\U0RXD
+    net: /GPIO20\U0RXD
+    description: PCB net, function unverified
+    side: back
+    x: 26.67
+    y: 19.05
+  - reference: EXT2
+    pin: '6'
+    name: /GPIO10\FSPICS0
+    net: /GPIO10\FSPICS0
+    description: PCB net, function unverified
+    side: back
+    x: 26.67
+    y: 21.59
+  - reference: EXT2
+    pin: '7'
+    name: /GPIO9\USER_BUT
+    net: /GPIO9\USER_BUT
+    description: PCB net, function unverified
+    side: back
+    x: 26.67
+    y: 24.13
+  - reference: EXT2
+    pin: '8'
+    name: /GPIO8\USER_LED
+    net: /GPIO8\USER_LED
+    description: PCB net, function unverified
+    side: back
+    x: 26.67
+    y: 26.67
+  - reference: EXT2
+    pin: '9'
+    name: /GPIO7\I2C_SDA
+    net: /GPIO7\I2C_SDA
+    description: I2C data (inferred)
+    side: back
+    x: 26.67
+    y: 29.21
+# END generated CAD
