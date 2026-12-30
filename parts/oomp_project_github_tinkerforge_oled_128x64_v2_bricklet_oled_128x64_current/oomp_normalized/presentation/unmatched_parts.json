@@ -1,0 +1,504 @@
+{
+  "count": 11,
+  "components": [
+    {
+      "reference": "P1",
+      "fields": {
+        "reference": "P1",
+        "value": "CON-SENSOR2",
+        "footprint": "kicad-libraries:CON-SENSOR2",
+        "library_id": "tinkerforge:CON-SENSOR2",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "CON-SENSOR2",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/P1.yaml"
+    },
+    {
+      "reference": "P2",
+      "fields": {
+        "reference": "P2",
+        "value": "DEBUG",
+        "footprint": "kicad-libraries:DEBUG_PAD",
+        "library_id": "tinkerforge:CONN_01X01",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "DEBUG",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/P2.yaml"
+    },
+    {
+      "reference": "RP1",
+      "fields": {
+        "reference": "RP1",
+        "value": "2k2",
+        "footprint": "kicad-libraries:0603X4",
+        "library_id": "tinkerforge:R_PACK4",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0603",
+          "value": "2k2",
+          "mpn": null
+        },
+        "reasons": [
+          "PCB pad count or mounting type conflicts with the inferred part."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/RP1.yaml"
+    },
+    {
+      "reference": "RP2",
+      "fields": {
+        "reference": "RP2",
+        "value": "82",
+        "footprint": "kicad-libraries:4X0402",
+        "library_id": "tinkerforge:R_PACK4",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0402",
+          "value": "82",
+          "mpn": null
+        },
+        "reasons": [
+          "PCB pad count or mounting type conflicts with the inferred part."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/RP2.yaml"
+    },
+    {
+      "reference": "U1",
+      "fields": {
+        "reference": "U1",
+        "value": "XMC130024",
+        "footprint": "kicad-libraries:QFN24-4x4mm-0.5mm",
+        "library_id": "tinkerforge:XMC1XXX24",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "XMC130024",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U1.yaml"
+    },
+    {
+      "reference": "U3",
+      "fields": {
+        "reference": "U3",
+        "value": "OLED013",
+        "footprint": "kicad-libraries:ER-CON30HT-1",
+        "library_id": "tinkerforge:OLED013",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "led",
+          "package_size": null,
+          "value": "OLED013",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_led_0201",
+            "score": 0.2265,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_led_0603",
+            "score": 0.2265,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_led_0402",
+            "score": 0.1996,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_led_0805",
+            "score": 0.1996,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_led_1206",
+            "score": 0.1996,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/U3.yaml"
+    },
+    {
+      "reference": "U4",
+      "fields": {
+        "reference": "U4",
+        "value": "DRILL",
+        "footprint": "kicad-libraries:DRILL_NP",
+        "library_id": "tinkerforge:DRILL",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "mechanical_mounting_hole_2_99974_mm_round_unplated",
+        "inferred": {
+          "kind": "mounting_hole",
+          "package_size": null,
+          "value": "DRILL",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
+            "score": 0.4365,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "mechanical_mounting_hole_2_mm_round_unplated",
+            "score": 0.436,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "mechanical_mounting_hole_4_mm_round_unplated",
+            "score": 0.436,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "mechanical_mounting_hole_1_mm_round_unplated",
+            "score": 0.4285,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "mechanical_mounting_hole_2_2_mm_round_plated",
+            "score": 0.4285,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/U4.yaml"
+    },
+    {
+      "reference": "U5",
+      "fields": {
+        "reference": "U5",
+        "value": "DRILL",
+        "footprint": "kicad-libraries:DRILL_NP",
+        "library_id": "tinkerforge:DRILL",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "mechanical_mounting_hole_2_99974_mm_round_unplated",
+        "inferred": {
+          "kind": "mounting_hole",
+          "package_size": null,
+          "value": "DRILL",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
+            "score": 0.4365,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "mechanical_mounting_hole_2_mm_round_unplated",
+            "score": 0.436,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "mechanical_mounting_hole_4_mm_round_unplated",
+            "score": 0.436,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "mechanical_mounting_hole_1_mm_round_unplated",
+            "score": 0.4285,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "mechanical_mounting_hole_2_2_mm_round_plated",
+            "score": 0.4285,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/U5.yaml"
+    },
+    {
+      "reference": "U6",
+      "fields": {
+        "reference": "U6",
+        "value": "DRILL",
+        "footprint": "kicad-libraries:DRILL_NP",
+        "library_id": "tinkerforge:DRILL",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "mechanical_mounting_hole_2_99974_mm_round_unplated",
+        "inferred": {
+          "kind": "mounting_hole",
+          "package_size": null,
+          "value": "DRILL",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
+            "score": 0.4365,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "mechanical_mounting_hole_2_mm_round_unplated",
+            "score": 0.436,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "mechanical_mounting_hole_4_mm_round_unplated",
+            "score": 0.436,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "mechanical_mounting_hole_1_mm_round_unplated",
+            "score": 0.4285,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "mechanical_mounting_hole_2_2_mm_round_plated",
+            "score": 0.4285,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/U6.yaml"
+    },
+    {
+      "reference": "U7",
+      "fields": {
+        "reference": "U7",
+        "value": "DRILL",
+        "footprint": "kicad-libraries:DRILL_NP",
+        "library_id": "tinkerforge:DRILL",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "mechanical_mounting_hole_2_99974_mm_round_unplated",
+        "inferred": {
+          "kind": "mounting_hole",
+          "package_size": null,
+          "value": "DRILL",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "mechanical_mounting_hole_2_2_mm_round_unplated",
+            "score": 0.4365,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "mechanical_mounting_hole_2_mm_round_unplated",
+            "score": 0.436,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "mechanical_mounting_hole_4_mm_round_unplated",
+            "score": 0.436,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "mechanical_mounting_hole_1_mm_round_unplated",
+            "score": 0.4285,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "mechanical_mounting_hole_2_2_mm_round_plated",
+            "score": 0.4285,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/U7.yaml"
+    },
+    {
+      "reference": "VAL",
+      "fields": {
+        "reference": "VAL",
+        "value": "CE_5mm",
+        "footprint": "kicad-libraries:CE_5mm",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "CE_5mm",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/VAL.yaml"
+    }
+  ]
+}

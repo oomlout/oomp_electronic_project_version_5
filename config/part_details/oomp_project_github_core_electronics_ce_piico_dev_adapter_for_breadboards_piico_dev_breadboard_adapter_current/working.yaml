@@ -51,3 +51,165 @@ catalogue_expansion:
   linked_cad: true
   batch: 41
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 0fa7245d90f14d4d6cbf8407e0429bc7e256fa969697031447554d926125da48
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: b0cacf0e857980263c53224f8129abe3e7a01aec5152b00f0466f9a951d9aabd
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: Pins
+    footprint: CoreElectronics_Components:PinHeader_1x04_P2.54mm_Vertical_SMD_Symmetric
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J5
+    value: PiicoDev
+    footprint: Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 11.176
+  height: 13.0175
+  thickness: 1.6
+  origin:
+  - 121.158
+  - 65.7225
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 13.0175
+  - - - 0.0
+      - 13.0175
+    - - 11.176
+      - 13.0175
+  - - - 11.176
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 11.176
+      - 13.0175
+    - - 11.176
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: back
+    x: 9.398
+    y: 4.7665
+  - reference: J1
+    pin: '1'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: back
+    x: 9.398
+    y: 1.4565
+  - reference: J1
+    pin: '2'
+    name: /3V3
+    net: /3V3
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 6.858
+    y: 4.7665
+  - reference: J1
+    pin: '2'
+    name: /3V3
+    net: /3V3
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 6.858
+    y: 1.4565
+  - reference: J1
+    pin: '3'
+    name: /SDA
+    net: /SDA
+    description: I2C data (inferred)
+    side: back
+    x: 4.318
+    y: 4.7665
+  - reference: J1
+    pin: '3'
+    name: /SDA
+    net: /SDA
+    description: I2C data (inferred)
+    side: back
+    x: 4.318
+    y: 1.4565
+  - reference: J1
+    pin: '4'
+    name: /SCL
+    net: /SCL
+    description: I2C clock (inferred)
+    side: back
+    x: 1.778
+    y: 4.7665
+  - reference: J1
+    pin: '4'
+    name: /SCL
+    net: /SCL
+    description: I2C clock (inferred)
+    side: back
+    x: 1.778
+    y: 1.4565
+  - reference: J5
+    pin: '1'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: back
+    x: 7.102
+    y: 7.9695
+  - reference: J5
+    pin: '2'
+    name: /3V3
+    net: /3V3
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 6.102
+    y: 7.9695
+  - reference: J5
+    pin: '3'
+    name: /SDA
+    net: /SDA
+    description: I2C data (inferred)
+    side: back
+    x: 5.102
+    y: 7.9695
+  - reference: J5
+    pin: '4'
+    name: /SCL
+    net: /SCL
+    description: I2C clock (inferred)
+    side: back
+    x: 4.102
+    y: 7.9695
+  - reference: J5
+    pin: MP
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 8.402
+    y: 11.8445
+  - reference: J5
+    pin: MP
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 2.802
+    y: 11.8445
+# END generated CAD

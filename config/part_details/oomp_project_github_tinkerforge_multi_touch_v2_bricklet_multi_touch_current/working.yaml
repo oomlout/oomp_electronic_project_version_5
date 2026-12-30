@@ -49,3 +49,543 @@ catalogue_expansion:
   linked_cad: true
   batch: 39
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: b843aa7d63686908620f81f6b9be4ae3f40e0c7ad03adb0a49f1202e637304c5
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: c996909c6cb63f291b057fc184e33a4ec0e1bc59c2ebd7683e0af98548fb187d
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C2
+    value: 220pF
+    footprint: kicad-libraries:C0402F
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_220_pico_farad
+    candidate: null
+  - reference: C3
+    value: 10uF
+    footprint: kicad-libraries:C0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C4
+    value: 1uF
+    footprint: kicad-libraries:C0603F
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C5
+    value: 100nF
+    footprint: kicad-libraries:C0603F
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: D2
+    value: blue
+    footprint: kicad-libraries:D0603F
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_blue
+    candidate: null
+  - reference: P1
+    value: CON-SENSOR2
+    footprint: kicad-libraries:CON-SENSOR2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P2
+    value: DEBUG
+    footprint: kicad-libraries:DEBUG_PAD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P4
+    value: CONN_01X12
+    footprint: kicad-libraries:pin_array_6x2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R5
+    value: 1k
+    footprint: kicad-libraries:R0603F
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: RP1
+    value: '82'
+    footprint: kicad-libraries:4X0402
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: XMC1100
+    footprint: kicad-libraries:QFN24-4x4mm-0.5mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: RP2
+    value: 10k
+    footprint: kicad-libraries:4X0402
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: green
+    footprint: kicad-libraries:D0603F
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603_green
+    candidate: null
+  - reference: R1
+    value: 1k
+    footprint: kicad-libraries:R0603F
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: C1
+    value: 100nF
+    footprint: tinkerforge:C0603F
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: R2
+    value: 75k
+    footprint: tinkerforge:R0603F
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_75000_ohm
+    candidate: null
+  - reference: C6
+    value: 100nF
+    footprint: kicad-libraries:C0603F
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: U1
+    value: MPR121Q
+    footprint: tinkerforge:QFN20-3X3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 25.002
+  height: 30.0
+  thickness: 1.6002
+  origin:
+  - 42.9
+  - 27.3
+  outline:
+  - - - 2.5
+      - 30.0
+    - - 22.5
+      - 30.0
+  - - - 22.6
+      - 0.0
+    - - 2.5
+      - 0.0
+  - - - 25.0
+      - 27.5
+    - - 25.0
+      - 27.5
+    - - 24.9915
+      - 27.7064
+    - - 24.9659
+      - 27.9115
+    - - 24.9235
+      - 28.1137
+    - - 24.8645
+      - 28.3117
+    - - 24.7894
+      - 28.5042
+    - - 24.6987
+      - 28.6899
+    - - 24.5929
+      - 28.8674
+    - - 24.4729
+      - 29.0355
+    - - 24.3393
+      - 29.1932
+    - - 24.1932
+      - 29.3393
+    - - 24.0355
+      - 29.4729
+    - - 23.8674
+      - 29.5929
+    - - 23.6899
+      - 29.6987
+    - - 23.5042
+      - 29.7894
+    - - 23.3117
+      - 29.8645
+    - - 23.1137
+      - 29.9235
+    - - 22.9115
+      - 29.9659
+    - - 22.7064
+      - 29.9915
+    - - 22.5
+      - 30.0
+    - - 22.5
+      - 30.0
+  - - - 0.0
+      - 27.5
+    - - 0.0
+      - 2.5
+  - - - 25.0
+      - 2.6
+    - - 25.0
+      - 27.5
+  - - - 22.6
+      - 0.0
+    - - 22.8061
+      - 0.0168
+    - - 23.0101
+      - 0.0506
+    - - 23.2107
+      - 0.101
+    - - 23.4063
+      - 0.1679
+    - - 23.5958
+      - 0.2507
+    - - 23.7778
+      - 0.3489
+    - - 23.9511
+      - 0.4618
+    - - 24.1144
+      - 0.5886
+    - - 24.2668
+      - 0.7284
+    - - 24.407
+      - 0.8804
+    - - 24.5343
+      - 1.0434
+    - - 24.6476
+      - 1.2163
+    - - 24.7463
+      - 1.3981
+    - - 24.8296
+      - 1.5873
+    - - 24.897
+      - 1.7828
+    - - 24.948
+      - 1.9832
+    - - 24.9824
+      - 2.1871
+    - - 24.9997
+      - 2.3932
+    - - 25.002
+      - 2.5
+    - - 25.0
+      - 2.6
+  - - - 0.0
+      - 2.5
+    - - 0.0
+      - 2.5
+    - - 0.0085
+      - 2.2936
+    - - 0.0341
+      - 2.0885
+    - - 0.0765
+      - 1.8863
+    - - 0.1355
+      - 1.6883
+    - - 0.2106
+      - 1.4958
+    - - 0.3013
+      - 1.3101
+    - - 0.4071
+      - 1.1326
+    - - 0.5271
+      - 0.9645
+    - - 0.6607
+      - 0.8068
+    - - 0.8068
+      - 0.6607
+    - - 0.9645
+      - 0.5271
+    - - 1.1326
+      - 0.4071
+    - - 1.3101
+      - 0.3013
+    - - 1.4958
+      - 0.2106
+    - - 1.6883
+      - 0.1355
+    - - 1.8863
+      - 0.0765
+    - - 2.0885
+      - 0.0341
+    - - 2.2936
+      - 0.0085
+    - - 2.5
+      - 0.0
+    - - 2.5
+      - 0.0
+  - - - 2.5
+      - 30.0
+    - - 2.5
+      - 30.0
+    - - 2.2936
+      - 29.9915
+    - - 2.0885
+      - 29.9659
+    - - 1.8863
+      - 29.9235
+    - - 1.6883
+      - 29.8645
+    - - 1.4958
+      - 29.7894
+    - - 1.3101
+      - 29.6987
+    - - 1.1326
+      - 29.5929
+    - - 0.9645
+      - 29.4729
+    - - 0.8068
+      - 29.3393
+    - - 0.6607
+      - 29.1932
+    - - 0.5271
+      - 29.0355
+    - - 0.4071
+      - 28.8674
+    - - 0.3013
+      - 28.6899
+    - - 0.2106
+      - 28.5042
+    - - 0.1355
+      - 28.3117
+    - - 0.0765
+      - 28.1137
+    - - 0.0341
+      - 27.9115
+    - - 0.0085
+      - 27.7064
+    - - 0.0
+      - 27.5
+    - - 0.0
+      - 27.5
+  holes:
+  - reference: U3
+    role: locating
+    x: 22.5
+    y: 2.5
+    drill_x: 2.99974
+    drill_y: 2.99974
+    plating: unplated
+  - reference: U4
+    role: locating
+    x: 2.5
+    y: 27.5
+    drill_x: 2.99974
+    drill_y: 2.99974
+    plating: unplated
+  - reference: U5
+    role: locating
+    x: 22.5
+    y: 27.5
+    drill_x: 2.99974
+    drill_y: 2.99974
+    plating: unplated
+  - reference: U6
+    role: locating
+    x: 2.5
+    y: 2.5
+    drill_x: 2.99974
+    drill_y: 2.99974
+    plating: unplated
+  pins:
+  - reference: P1
+    pin: '1'
+    name: Net-(P1-Pad1)
+    net: Net-(P1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 4.6
+    y: 11.25
+  - reference: P1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.6
+    y: 12.5
+  - reference: P1
+    pin: '3'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 4.6
+    y: 13.75
+  - reference: P1
+    pin: '4'
+    name: Net-(P1-Pad4)
+    net: Net-(P1-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 4.6
+    y: 15.0
+  - reference: P1
+    pin: '5'
+    name: Net-(P1-Pad5)
+    net: Net-(P1-Pad5)
+    description: PCB net, function unverified
+    side: front
+    x: 4.6
+    y: 16.25
+  - reference: P1
+    pin: '6'
+    name: Net-(P1-Pad6)
+    net: Net-(P1-Pad6)
+    description: PCB net, function unverified
+    side: front
+    x: 4.6
+    y: 17.5
+  - reference: P1
+    pin: '7'
+    name: Net-(C2-Pad1)
+    net: Net-(C2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 4.6
+    y: 18.75
+  - reference: P1
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.2
+    y: 9.1
+  - reference: P1
+    pin: EP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.2
+    y: 20.9
+  - reference: P2
+    pin: '1'
+    name: Net-(P2-Pad1)
+    net: Net-(P2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 11.15
+    y: 24.65
+  - reference: P4
+    pin: '1'
+    name: Net-(P4-Pad1)
+    net: Net-(P4-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 20.27
+    y: 21.35
+  - reference: P4
+    pin: '2'
+    name: Net-(P4-Pad2)
+    net: Net-(P4-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 17.73
+    y: 21.35
+  - reference: P4
+    pin: '3'
+    name: Net-(P4-Pad3)
+    net: Net-(P4-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 20.27
+    y: 18.81
+  - reference: P4
+    pin: '4'
+    name: Net-(P4-Pad4)
+    net: Net-(P4-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 17.73
+    y: 18.81
+  - reference: P4
+    pin: '5'
+    name: Net-(P4-Pad5)
+    net: Net-(P4-Pad5)
+    description: PCB net, function unverified
+    side: front
+    x: 20.27
+    y: 16.27
+  - reference: P4
+    pin: '6'
+    name: Net-(P4-Pad6)
+    net: Net-(P4-Pad6)
+    description: PCB net, function unverified
+    side: front
+    x: 17.73
+    y: 16.27
+  - reference: P4
+    pin: '7'
+    name: Net-(P4-Pad7)
+    net: Net-(P4-Pad7)
+    description: PCB net, function unverified
+    side: front
+    x: 20.27
+    y: 13.73
+  - reference: P4
+    pin: '8'
+    name: Net-(P4-Pad8)
+    net: Net-(P4-Pad8)
+    description: PCB net, function unverified
+    side: front
+    x: 17.73
+    y: 13.73
+  - reference: P4
+    pin: '9'
+    name: Net-(P4-Pad9)
+    net: Net-(P4-Pad9)
+    description: PCB net, function unverified
+    side: front
+    x: 20.27
+    y: 11.19
+  - reference: P4
+    pin: '10'
+    name: Net-(P4-Pad10)
+    net: Net-(P4-Pad10)
+    description: PCB net, function unverified
+    side: front
+    x: 17.73
+    y: 11.19
+  - reference: P4
+    pin: '11'
+    name: Net-(P4-Pad11)
+    net: Net-(P4-Pad11)
+    description: PCB net, function unverified
+    side: front
+    x: 20.27
+    y: 8.65
+  - reference: P4
+    pin: '12'
+    name: Net-(P4-Pad12)
+    net: Net-(P4-Pad12)
+    description: PCB net, function unverified
+    side: front
+    x: 17.73
+    y: 8.65
+# END generated CAD

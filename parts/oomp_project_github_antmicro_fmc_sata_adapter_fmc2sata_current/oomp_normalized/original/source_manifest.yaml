@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/antmicro/fmc-sata-adapter.git
+upstream_commit: 866fb1306a17373578b81aa0f960f1993844c409
+upstream_ref: 866fb1306a17373578b81aa0f960f1993844c409
+upstream_design: fmc2sata
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/antmicro/fmc-sata-adapter/866fb1306a17373578b81aa0f960f1993844c409/fmc2sata.kicad_pcb
+  sha256: f0aaa768b37340fbc0552c2d603aeb4d6c3d9f086ac907ba6a98846542119ec3
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/antmicro/fmc-sata-adapter/866fb1306a17373578b81aa0f960f1993844c409/fmc2sata.sch
+  sha256: 431a8a2b6bc7b044bee389c812eb53e2ec756b65af271b323b12ba4931cf6c6d
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/antmicro/fmc-sata-adapter/866fb1306a17373578b81aa0f960f1993844c409/fmc2sata.pro
+  sha256: e8b6373ca1ce84128d9d96fe9200afe3ef868612f16a30ed52608fc984716fdf
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/antmicro/fmc-sata-adapter/866fb1306a17373578b81aa0f960f1993844c409/fmc2sata-cache.lib
+  sha256: 6336a1ba16ef2f1afd632388c7c5d3c15e0ccaf0ebbabf72d7b04fac230b7765
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/antmicro/fmc-sata-adapter/866fb1306a17373578b81aa0f960f1993844c409/LICENSE
+  sha256: 35211c11ea52ca733a501ca2281db7d42d79776df11d00e515ebdc71035568e9
+- path: upstream/2-README.rst
+  source_url: https://raw.githubusercontent.com/antmicro/fmc-sata-adapter/866fb1306a17373578b81aa0f960f1993844c409/README.rst
+  sha256: 707d467e9252db40218917b4078d9cf887c3d7454d41a2f8cf98f87ec3646ac4
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

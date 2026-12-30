@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/antmicro/gem2-adapter.git
+upstream_commit: fd825b909c102cf4a356239e40a03763ff69a492
+upstream_ref: fd825b909c102cf4a356239e40a03763ff69a492
+upstream_design: gem2-adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/antmicro/gem2-adapter/fd825b909c102cf4a356239e40a03763ff69a492/gem2-adapter.kicad_pcb
+  sha256: 3ef51f85b148213b09105b9ffd6a330e6b0c4a83ccb44bed9f82b5256923e98a
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/antmicro/gem2-adapter/fd825b909c102cf4a356239e40a03763ff69a492/gem2-adapter.sch
+  sha256: 8d6fab9fc25b70de5a5f24a13f8d4c0eef54db26ee6fb9e42edcc6c1b976e538
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/antmicro/gem2-adapter/fd825b909c102cf4a356239e40a03763ff69a492/gem2-adapter.pro
+  sha256: d2a3c1be493da7b447355285d5f6bb0bb71b61ca25197365e328298d3e8285aa
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/antmicro/gem2-adapter/fd825b909c102cf4a356239e40a03763ff69a492/gem2-adapter-cache.lib
+  sha256: f1f559c02ceec52b02af843abb6346be2077fe23dd6946aba01805bb17a79c43
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/antmicro/gem2-adapter/fd825b909c102cf4a356239e40a03763ff69a492/LICENSE
+  sha256: c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4
+- path: upstream/2-README.rst
+  source_url: https://raw.githubusercontent.com/antmicro/gem2-adapter/fd825b909c102cf4a356239e40a03763ff69a492/README.rst
+  sha256: 238dac0a28393353b10ef32654076d2e3f2253be1d0953b3852f0fd10df24b1c
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

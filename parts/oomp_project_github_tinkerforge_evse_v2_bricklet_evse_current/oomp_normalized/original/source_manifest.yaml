@@ -1,0 +1,33 @@
+format: kicad
+upstream_repository: https://github.com/Tinkerforge/evse-v2-bricklet.git
+upstream_commit: fa2d1fa7badde6948f17398d17b62603f01eabf3
+upstream_ref: fa2d1fa7badde6948f17398d17b62603f01eabf3
+upstream_design: hardware/evse-v2
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Tinkerforge/evse-v2-bricklet/fa2d1fa7badde6948f17398d17b62603f01eabf3/hardware/evse-v2.kicad_pcb
+  sha256: fc7bde69acde851f91fa4ec5c29a3919d42f5adf5e51648b5faa3f750d84666d
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/Tinkerforge/evse-v2-bricklet/fa2d1fa7badde6948f17398d17b62603f01eabf3/hardware/evse-v2.kicad_sch
+  sha256: cfaede981cf7a84f45a31f1958edb56700dba3e06939f052fb12668a97a3290b
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/Tinkerforge/evse-v2-bricklet/fa2d1fa7badde6948f17398d17b62603f01eabf3/hardware/evse-v2.kicad_pro
+  sha256: c441183c4ac9c1054d2b2331225721516462b440c6bce5611b5413d60432391d
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/evse-v2-bricklet/fa2d1fa7badde6948f17398d17b62603f01eabf3/hardware/sym-lib-table
+  sha256: 6949873d296e0253f75169f13176f965b5c78315033edd9c4d775ef8c6007288
+- path: upstream/1-README.rst
+  source_url: https://raw.githubusercontent.com/Tinkerforge/evse-v2-bricklet/fa2d1fa7badde6948f17398d17b62603f01eabf3/README.rst
+  sha256: c73f41256f5731c2bc8e0188587d0efb45bec72db94545afb0f4c41f77432a6e
+- path: upstream/2-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/Tinkerforge/evse-v2-bricklet/fa2d1fa7badde6948f17398d17b62603f01eabf3/hardware/LICENSE.txt
+  sha256: 70f40d43cea7878aa8df5ce46e980e6850be752c12206282b18b97912e296d65
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - hardware/sym-lib-table
+  footprints: 145
+  symbols: 262
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.
