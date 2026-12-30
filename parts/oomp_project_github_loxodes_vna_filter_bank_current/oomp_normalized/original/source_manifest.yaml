@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/loxodes/vna.git
+upstream_commit: 35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c
+upstream_ref: 35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c
+upstream_design: breakouts/filter_breakout/filter_bank
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/filter_breakout/filter_bank.kicad_pcb
+  sha256: 0e7214bf45c3c08df26f1728233130e827c0da641f8932bbce2c12546fe7a0fb
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/filter_breakout/filter_bank.sch
+  sha256: 891ef44431b4ff50e43cbf9476d9b85683d77aa73ee5366ac09b495c60128c2d
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/filter_breakout/filter_bank.pro
+  sha256: 6d485db543158ebbb212f32b7c3f9b6b9b559dcbfbb7aaa343c42f48c81a2522
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/filter_breakout/filter_bank-cache.lib
+  sha256: 41574aef931a848381f3c5a8e9051b432ff961cae3fb05fbcd3a3dc1888bafc3
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/README.md
+  sha256: 136fc6b2c0a662266c322d067de86e8b41f5d522781daf4dae85ebd8e84c98d6
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

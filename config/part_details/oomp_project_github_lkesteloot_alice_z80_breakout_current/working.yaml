@@ -61,3 +61,380 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 9bb5cebe3660ec7dc49bf7f04679c4f4e15612cb9b7f979387db26939b1ab467
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: c84dbae01d3fbda90cc435145be427dfc2b1060a04e48aa113a0ec7fecc6db1e
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: P1
+    value: CONN_01X20
+    footprint: Pin_Headers:Pin_Header_Straight_1x20
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P2
+    value: CONN_01X20
+    footprint: Pin_Headers:Pin_Header_Straight_1x20
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: Z80CPU-SMD
+    footprint: Housings_QFP:LQFP-44_10x10mm_Pitch0.8mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 22.86
+  height: 53.34
+  thickness: 1.6
+  origin:
+  - 124.46
+  - 53.34
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 53.34
+  - - - 0.0
+      - 53.34
+    - - 22.86
+      - 53.34
+  - - - 22.86
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 22.86
+      - 53.34
+    - - 22.86
+      - 0.0
+  holes: []
+  pins:
+  - reference: P1
+    pin: '1'
+    name: /~{IORQ}
+    net: /~{IORQ}
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 50.8
+  - reference: P1
+    pin: '2'
+    name: /~{MREQ}
+    net: /~{MREQ}
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 48.26
+  - reference: P1
+    pin: '3'
+    name: /~{HALT}
+    net: /~{HALT}
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 45.72
+  - reference: P1
+    pin: '4'
+    name: /~{NMI}
+    net: /~{NMI}
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 43.18
+  - reference: P1
+    pin: '5'
+    name: /~{INT}
+    net: /~{INT}
+    description: Interrupt (inferred)
+    side: front
+    x: 2.54
+    y: 40.64
+  - reference: P1
+    pin: '6'
+    name: /D1
+    net: /D1
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 38.1
+  - reference: P1
+    pin: '7'
+    name: /D0
+    net: /D0
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 35.56
+  - reference: P1
+    pin: '8'
+    name: /D7
+    net: /D7
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 33.02
+  - reference: P1
+    pin: '9'
+    name: /D2
+    net: /D2
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 30.48
+  - reference: P1
+    pin: '10'
+    name: /VCC
+    net: /VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 2.54
+    y: 27.94
+  - reference: P1
+    pin: '11'
+    name: /D6
+    net: /D6
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 25.4
+  - reference: P1
+    pin: '12'
+    name: /D5
+    net: /D5
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 22.86
+  - reference: P1
+    pin: '13'
+    name: /D3
+    net: /D3
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 20.32
+  - reference: P1
+    pin: '14'
+    name: /D4
+    net: /D4
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 17.78
+  - reference: P1
+    pin: '15'
+    name: /~{CLK}
+    net: /~{CLK}
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 15.24
+  - reference: P1
+    pin: '16'
+    name: /A15
+    net: /A15
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 12.7
+  - reference: P1
+    pin: '17'
+    name: /A14
+    net: /A14
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 10.16
+  - reference: P1
+    pin: '18'
+    name: /A13
+    net: /A13
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 7.62
+  - reference: P1
+    pin: '19'
+    name: /A12
+    net: /A12
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 5.08
+  - reference: P1
+    pin: '20'
+    name: /A11
+    net: /A11
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 2.54
+  - reference: P2
+    pin: '1'
+    name: /A10
+    net: /A10
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 2.54
+  - reference: P2
+    pin: '2'
+    name: /A9
+    net: /A9
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 5.08
+  - reference: P2
+    pin: '3'
+    name: /A8
+    net: /A8
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 7.62
+  - reference: P2
+    pin: '4'
+    name: /A7
+    net: /A7
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 10.16
+  - reference: P2
+    pin: '5'
+    name: /A6
+    net: /A6
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 12.7
+  - reference: P2
+    pin: '6'
+    name: /A5
+    net: /A5
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 15.24
+  - reference: P2
+    pin: '7'
+    name: /A4
+    net: /A4
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 17.78
+  - reference: P2
+    pin: '8'
+    name: /A3
+    net: /A3
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 20.32
+  - reference: P2
+    pin: '9'
+    name: /A2
+    net: /A2
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 22.86
+  - reference: P2
+    pin: '10'
+    name: /A1
+    net: /A1
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 25.4
+  - reference: P2
+    pin: '11'
+    name: /A0
+    net: /A0
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 27.94
+  - reference: P2
+    pin: '12'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 20.32
+    y: 30.48
+  - reference: P2
+    pin: '13'
+    name: /~{RFSH}
+    net: /~{RFSH}
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 33.02
+  - reference: P2
+    pin: '14'
+    name: /~{M1}
+    net: /~{M1}
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 35.56
+  - reference: P2
+    pin: '15'
+    name: /~{RESET}
+    net: /~{RESET}
+    description: Reset (inferred)
+    side: front
+    x: 20.32
+    y: 38.1
+  - reference: P2
+    pin: '16'
+    name: /~{BUSRQ}
+    net: /~{BUSRQ}
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 40.64
+  - reference: P2
+    pin: '17'
+    name: /~{WAIT}
+    net: /~{WAIT}
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 43.18
+  - reference: P2
+    pin: '18'
+    name: /~{BUSACK}
+    net: /~{BUSACK}
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 45.72
+  - reference: P2
+    pin: '19'
+    name: /~{WR}
+    net: /~{WR}
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 48.26
+  - reference: P2
+    pin: '20'
+    name: /~{RD}
+    net: /~{RD}
+    description: PCB net, function unverified
+    side: front
+    x: 20.32
+    y: 50.8
+# END generated CAD

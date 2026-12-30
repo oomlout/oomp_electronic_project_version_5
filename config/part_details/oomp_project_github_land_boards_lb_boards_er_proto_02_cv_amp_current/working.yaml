@@ -55,3 +55,801 @@ hardware_intake:
   notices: 0
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 1024c4c448c6a4fbd57d6f1ba3b7aa56785fd85fbc41eeeee830079591a26e33
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 55a308b1e5a4d6b2eaae0f4ce85079cb98e1135171786704f53988a8db2dd0c6
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R5
+    value: 10K
+    footprint: Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: 10K
+    footprint: Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J28
+    value: PROTO02_POTS
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_20_pin
+  - reference: R1
+    value: '10'
+    footprint: Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: BAT41
+    footprint: Diode_THT:D_DO-35_SOD27_P2.54mm_Vertical_KathodeUp
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J29
+    value: PROTO02_JACKS
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_16_pin
+  - reference: R2
+    value: '10'
+    footprint: Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: TL074
+    footprint: Package_DIP:DIP-14_W7.62mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J9
+    value: ER-PWR-2X5
+    footprint: Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R7
+    value: 10K
+    footprint: Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: BAT41
+    footprint: Diode_THT:D_DO-35_SOD27_P2.54mm_Vertical_KathodeUp
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J8
+    value: PROTO02_POTS
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_20_pin
+  - reference: J7
+    value: PROTO02_JACKS
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_16_pin
+  - reference: R8
+    value: 10K
+    footprint: Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R6
+    value: 10K
+    footprint: Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P2.54mm_Vertical
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 28.0
+  height: 108.5
+  thickness: 1.6
+  origin:
+  - 98.5
+  - 10.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 28.0
+      - 0.0
+    - - 28.0
+      - 108.5
+    - - 0.0
+      - 108.5
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J28
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 25.96
+    y: 10.32
+  - reference: J28
+    pin: '2'
+    name: /POT6-1
+    net: /POT6-1
+    description: PCB net, function unverified
+    side: back
+    x: 25.96
+    y: 7.78
+  - reference: J28
+    pin: '3'
+    name: /POT6-2
+    net: /POT6-2
+    description: PCB net, function unverified
+    side: back
+    x: 23.42
+    y: 10.32
+  - reference: J28
+    pin: '4'
+    name: /POT6-3
+    net: /POT6-3
+    description: PCB net, function unverified
+    side: back
+    x: 23.42
+    y: 7.78
+  - reference: J28
+    pin: '5'
+    name: /POT4-1
+    net: /POT4-1
+    description: PCB net, function unverified
+    side: back
+    x: 20.88
+    y: 10.32
+  - reference: J28
+    pin: '6'
+    name: /POT4-2
+    net: /POT4-2
+    description: PCB net, function unverified
+    side: back
+    x: 20.88
+    y: 7.78
+  - reference: J28
+    pin: '7'
+    name: /POT4-3
+    net: /POT4-3
+    description: PCB net, function unverified
+    side: back
+    x: 18.34
+    y: 10.32
+  - reference: J28
+    pin: '8'
+    name: /POT2-1
+    net: /POT2-1
+    description: PCB net, function unverified
+    side: back
+    x: 18.34
+    y: 7.78
+  - reference: J28
+    pin: '9'
+    name: /POT2-2
+    net: /POT2-2
+    description: PCB net, function unverified
+    side: back
+    x: 15.8
+    y: 10.32
+  - reference: J28
+    pin: '10'
+    name: /POT2-3
+    net: /POT2-3
+    description: PCB net, function unverified
+    side: back
+    x: 15.8
+    y: 7.78
+  - reference: J28
+    pin: '11'
+    name: /POT5-1
+    net: /POT5-1
+    description: PCB net, function unverified
+    side: back
+    x: 13.26
+    y: 10.32
+  - reference: J28
+    pin: '12'
+    name: /POT5-2
+    net: /POT5-2
+    description: PCB net, function unverified
+    side: back
+    x: 13.26
+    y: 7.78
+  - reference: J28
+    pin: '13'
+    name: /POT5-3
+    net: /POT5-3
+    description: PCB net, function unverified
+    side: back
+    x: 10.72
+    y: 10.32
+  - reference: J28
+    pin: '14'
+    name: /POT3-1
+    net: /POT3-1
+    description: PCB net, function unverified
+    side: back
+    x: 10.72
+    y: 7.78
+  - reference: J28
+    pin: '15'
+    name: /POT3-2
+    net: /POT3-2
+    description: PCB net, function unverified
+    side: back
+    x: 8.18
+    y: 10.32
+  - reference: J28
+    pin: '16'
+    name: /POT3-3
+    net: /POT3-3
+    description: PCB net, function unverified
+    side: back
+    x: 8.18
+    y: 7.78
+  - reference: J28
+    pin: '17'
+    name: /POT1-1
+    net: /POT1-1
+    description: PCB net, function unverified
+    side: back
+    x: 5.64
+    y: 10.32
+  - reference: J28
+    pin: '18'
+    name: /POT1-2
+    net: /POT1-2
+    description: PCB net, function unverified
+    side: back
+    x: 5.64
+    y: 7.78
+  - reference: J28
+    pin: '19'
+    name: /POT1-3
+    net: /POT1-3
+    description: PCB net, function unverified
+    side: back
+    x: 3.1
+    y: 10.32
+  - reference: J28
+    pin: '20'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 3.1
+    y: 7.78
+  - reference: J29
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 25.96
+    y: 91.6
+  - reference: J29
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 25.96
+    y: 89.06
+  - reference: J29
+    pin: '3'
+    name: /J6-R_N
+    net: /J6-R_N
+    description: PCB net, function unverified
+    side: back
+    x: 23.42
+    y: 91.6
+  - reference: J29
+    pin: '4'
+    name: /J6-T
+    net: /J6-T
+    description: PCB net, function unverified
+    side: back
+    x: 23.42
+    y: 89.06
+  - reference: J29
+    pin: '5'
+    name: /J4-R_N
+    net: /J4-R_N
+    description: PCB net, function unverified
+    side: back
+    x: 20.88
+    y: 91.6
+  - reference: J29
+    pin: '6'
+    name: /J4-T
+    net: /J4-T
+    description: PCB net, function unverified
+    side: back
+    x: 20.88
+    y: 89.06
+  - reference: J29
+    pin: '7'
+    name: /J2-R_N
+    net: /J2-R_N
+    description: PCB net, function unverified
+    side: back
+    x: 18.34
+    y: 91.6
+  - reference: J29
+    pin: '8'
+    name: /J2-T
+    net: /J2-T
+    description: PCB net, function unverified
+    side: back
+    x: 18.34
+    y: 89.06
+  - reference: J29
+    pin: '9'
+    name: /J1-R_N
+    net: /J1-R_N
+    description: PCB net, function unverified
+    side: back
+    x: 15.8
+    y: 91.6
+  - reference: J29
+    pin: '10'
+    name: /J1-T
+    net: /J1-T
+    description: PCB net, function unverified
+    side: back
+    x: 15.8
+    y: 89.06
+  - reference: J29
+    pin: '11'
+    name: /J3-R_N
+    net: /J3-R_N
+    description: PCB net, function unverified
+    side: back
+    x: 13.26
+    y: 91.6
+  - reference: J29
+    pin: '12'
+    name: /J3-T
+    net: /J3-T
+    description: PCB net, function unverified
+    side: back
+    x: 13.26
+    y: 89.06
+  - reference: J29
+    pin: '13'
+    name: /J5-R_N
+    net: /J5-R_N
+    description: PCB net, function unverified
+    side: back
+    x: 10.72
+    y: 91.6
+  - reference: J29
+    pin: '14'
+    name: /J5-T
+    net: /J5-T
+    description: PCB net, function unverified
+    side: back
+    x: 10.72
+    y: 89.06
+  - reference: J29
+    pin: '15'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 8.18
+    y: 91.6
+  - reference: J29
+    pin: '16'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 8.18
+    y: 89.06
+  - reference: J9
+    pin: '1'
+    name: -12VA
+    net: -12VA
+    description: PCB net, function unverified
+    side: back
+    x: 5.0
+    y: 103.2475
+  - reference: J9
+    pin: '2'
+    name: -12VA
+    net: -12VA
+    description: PCB net, function unverified
+    side: back
+    x: 5.0
+    y: 105.7875
+  - reference: J9
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 7.54
+    y: 103.2475
+  - reference: J9
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 7.54
+    y: 105.7875
+  - reference: J9
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 10.08
+    y: 103.2475
+  - reference: J9
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 10.08
+    y: 105.7875
+  - reference: J9
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 12.62
+    y: 103.2475
+  - reference: J9
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 12.62
+    y: 105.7875
+  - reference: J9
+    pin: '9'
+    name: +12VA
+    net: +12VA
+    description: PCB net, function unverified
+    side: back
+    x: 15.16
+    y: 103.2475
+  - reference: J9
+    pin: '10'
+    name: +12VA
+    net: +12VA
+    description: PCB net, function unverified
+    side: back
+    x: 15.16
+    y: 105.7875
+  - reference: J8
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 25.5
+    y: 4.5
+  - reference: J8
+    pin: '2'
+    name: /POT6-1
+    net: /POT6-1
+    description: PCB net, function unverified
+    side: back
+    x: 25.5
+    y: 1.96
+  - reference: J8
+    pin: '3'
+    name: /POT6-2
+    net: /POT6-2
+    description: PCB net, function unverified
+    side: back
+    x: 22.96
+    y: 4.5
+  - reference: J8
+    pin: '4'
+    name: /POT6-3
+    net: /POT6-3
+    description: PCB net, function unverified
+    side: back
+    x: 22.96
+    y: 1.96
+  - reference: J8
+    pin: '5'
+    name: /POT4-1
+    net: /POT4-1
+    description: PCB net, function unverified
+    side: back
+    x: 20.42
+    y: 4.5
+  - reference: J8
+    pin: '6'
+    name: /POT4-2
+    net: /POT4-2
+    description: PCB net, function unverified
+    side: back
+    x: 20.42
+    y: 1.96
+  - reference: J8
+    pin: '7'
+    name: /POT4-3
+    net: /POT4-3
+    description: PCB net, function unverified
+    side: back
+    x: 17.88
+    y: 4.5
+  - reference: J8
+    pin: '8'
+    name: /POT2-1
+    net: /POT2-1
+    description: PCB net, function unverified
+    side: back
+    x: 17.88
+    y: 1.96
+  - reference: J8
+    pin: '9'
+    name: /POT2-2
+    net: /POT2-2
+    description: PCB net, function unverified
+    side: back
+    x: 15.34
+    y: 4.5
+  - reference: J8
+    pin: '10'
+    name: /POT2-3
+    net: /POT2-3
+    description: PCB net, function unverified
+    side: back
+    x: 15.34
+    y: 1.96
+  - reference: J8
+    pin: '11'
+    name: /POT5-1
+    net: /POT5-1
+    description: PCB net, function unverified
+    side: back
+    x: 12.8
+    y: 4.5
+  - reference: J8
+    pin: '12'
+    name: /POT5-2
+    net: /POT5-2
+    description: PCB net, function unverified
+    side: back
+    x: 12.8
+    y: 1.96
+  - reference: J8
+    pin: '13'
+    name: /POT5-3
+    net: /POT5-3
+    description: PCB net, function unverified
+    side: back
+    x: 10.26
+    y: 4.5
+  - reference: J8
+    pin: '14'
+    name: /POT3-1
+    net: /POT3-1
+    description: PCB net, function unverified
+    side: back
+    x: 10.26
+    y: 1.96
+  - reference: J8
+    pin: '15'
+    name: /POT3-2
+    net: /POT3-2
+    description: PCB net, function unverified
+    side: back
+    x: 7.72
+    y: 4.5
+  - reference: J8
+    pin: '16'
+    name: /POT3-3
+    net: /POT3-3
+    description: PCB net, function unverified
+    side: back
+    x: 7.72
+    y: 1.96
+  - reference: J8
+    pin: '17'
+    name: /POT1-1
+    net: /POT1-1
+    description: PCB net, function unverified
+    side: back
+    x: 5.18
+    y: 4.5
+  - reference: J8
+    pin: '18'
+    name: /POT1-2
+    net: /POT1-2
+    description: PCB net, function unverified
+    side: back
+    x: 5.18
+    y: 1.96
+  - reference: J8
+    pin: '19'
+    name: /POT1-3
+    net: /POT1-3
+    description: PCB net, function unverified
+    side: back
+    x: 2.64
+    y: 4.5
+  - reference: J8
+    pin: '20'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 2.64
+    y: 1.96
+  - reference: J7
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 25.5
+    y: 98.0
+  - reference: J7
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 25.5
+    y: 95.46
+  - reference: J7
+    pin: '3'
+    name: /J6-R_N
+    net: /J6-R_N
+    description: PCB net, function unverified
+    side: back
+    x: 22.96
+    y: 98.0
+  - reference: J7
+    pin: '4'
+    name: /J6-T
+    net: /J6-T
+    description: PCB net, function unverified
+    side: back
+    x: 22.96
+    y: 95.46
+  - reference: J7
+    pin: '5'
+    name: /J4-R_N
+    net: /J4-R_N
+    description: PCB net, function unverified
+    side: back
+    x: 20.42
+    y: 98.0
+  - reference: J7
+    pin: '6'
+    name: /J4-T
+    net: /J4-T
+    description: PCB net, function unverified
+    side: back
+    x: 20.42
+    y: 95.46
+  - reference: J7
+    pin: '7'
+    name: /J2-R_N
+    net: /J2-R_N
+    description: PCB net, function unverified
+    side: back
+    x: 17.88
+    y: 98.0
+  - reference: J7
+    pin: '8'
+    name: /J2-T
+    net: /J2-T
+    description: PCB net, function unverified
+    side: back
+    x: 17.88
+    y: 95.46
+  - reference: J7
+    pin: '9'
+    name: /J1-R_N
+    net: /J1-R_N
+    description: PCB net, function unverified
+    side: back
+    x: 15.34
+    y: 98.0
+  - reference: J7
+    pin: '10'
+    name: /J1-T
+    net: /J1-T
+    description: PCB net, function unverified
+    side: back
+    x: 15.34
+    y: 95.46
+  - reference: J7
+    pin: '11'
+    name: /J3-R_N
+    net: /J3-R_N
+    description: PCB net, function unverified
+    side: back
+    x: 12.8
+    y: 98.0
+  - reference: J7
+    pin: '12'
+    name: /J3-T
+    net: /J3-T
+    description: PCB net, function unverified
+    side: back
+    x: 12.8
+    y: 95.46
+  - reference: J7
+    pin: '13'
+    name: /J5-R_N
+    net: /J5-R_N
+    description: PCB net, function unverified
+    side: back
+    x: 10.26
+    y: 98.0
+  - reference: J7
+    pin: '14'
+    name: /J5-T
+    net: /J5-T
+    description: PCB net, function unverified
+    side: back
+    x: 10.26
+    y: 95.46
+  - reference: J7
+    pin: '15'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 7.72
+    y: 98.0
+  - reference: J7
+    pin: '16'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 7.72
+    y: 95.46
+# END generated CAD

@@ -55,3 +55,425 @@ hardware_intake:
   notices: 0
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 5d758596ee73d2b7e18bd68d9181ef24ae78869d404954141b95f65785731da4
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: ddbb3fb42882a783f5a7156ebab90b3413298a7fef3286c9c7a62520fe479e58
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C11
+    value: 47uF
+    footprint: Capacitor_THT:CP_Radial_D5.0mm_P2.50mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C9
+    value: 47uF
+    footprint: Capacitor_THT:CP_Radial_D5.0mm_P2.50mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: BAT41
+    footprint: Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_01x16
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_16_pin
+    candidate: null
+  - reference: R3
+    value: 2.7K
+    footprint: Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 10nF
+    footprint: Capacitor_THT:C_Rect_L4.0mm_W2.5mm_P2.50mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R5
+    value: '220'
+    footprint: Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: BAT41
+    footprint: Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: MCP6232
+    footprint: Package_DIP:DIP-8_W7.62mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D3
+    value: BAT41
+    footprint: Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 10nF
+    footprint: Capacitor_THT:C_Rect_L4.0mm_W2.5mm_P2.50mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J5
+    value: HEADER, 2X8
+    footprint: Connector_IDC:IDC-Header_2x08_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: XIAO_RP2040
+    footprint: LandBoards_BoardOutlines:QT_Py
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 5.6K
+    footprint: Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R4
+    value: '220'
+    footprint: Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x03
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  status: ready
+  width: 28.0
+  height: 100.0
+  thickness: 1.6
+  origin:
+  - 51.0
+  - 5.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 28.0
+      - 0.0
+    - - 28.0
+      - 100.0
+    - - 0.0
+      - 100.0
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 26.0
+    y: 82.0
+  - reference: J1
+    pin: '2'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 26.0
+    y: 84.54
+  - reference: J1
+    pin: '3'
+    name: unconnected-(J1-Pad3)
+    net: unconnected-(J1-Pad3)
+    description: No named connection in PCB
+    side: front
+    x: 23.46
+    y: 82.0
+  - reference: J1
+    pin: '4'
+    name: /OCT_DN_PB
+    net: /OCT_DN_PB
+    description: PCB net, function unverified
+    side: front
+    x: 23.46
+    y: 84.54
+  - reference: J1
+    pin: '5'
+    name: /MOD_POT
+    net: /MOD_POT
+    description: PCB net, function unverified
+    side: front
+    x: 20.92
+    y: 82.0
+  - reference: J1
+    pin: '6'
+    name: /OCT_UP_PB
+    net: /OCT_UP_PB
+    description: PCB net, function unverified
+    side: front
+    x: 20.92
+    y: 84.54
+  - reference: J1
+    pin: '7'
+    name: /GATE_CTL
+    net: /GATE_CTL
+    description: PCB net, function unverified
+    side: front
+    x: 18.38
+    y: 82.0
+  - reference: J1
+    pin: '8'
+    name: /MODE_UP_PB
+    net: /MODE_UP_PB
+    description: PCB net, function unverified
+    side: front
+    x: 18.38
+    y: 84.54
+  - reference: J1
+    pin: '9'
+    name: /FREQ_POT
+    net: /FREQ_POT
+    description: PCB net, function unverified
+    side: front
+    x: 15.84
+    y: 82.0
+  - reference: J1
+    pin: '10'
+    name: /MODE_DN_PB
+    net: /MODE_DN_PB
+    description: PCB net, function unverified
+    side: front
+    x: 15.84
+    y: 84.54
+  - reference: J1
+    pin: '11'
+    name: /VPEROCT_CV
+    net: /VPEROCT_CV
+    description: PCB net, function unverified
+    side: front
+    x: 13.3
+    y: 82.0
+  - reference: J1
+    pin: '12'
+    name: /MOD_CV
+    net: /MOD_CV
+    description: PCB net, function unverified
+    side: front
+    x: 13.3
+    y: 84.54
+  - reference: J1
+    pin: '13'
+    name: /AUD_OUT
+    net: /AUD_OUT
+    description: PCB net, function unverified
+    side: front
+    x: 10.76
+    y: 82.0
+  - reference: J1
+    pin: '14'
+    name: /TIMBRE_PB
+    net: /TIMBRE_PB
+    description: PCB net, function unverified
+    side: front
+    x: 10.76
+    y: 84.54
+  - reference: J1
+    pin: '15'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.22
+    y: 82.0
+  - reference: J1
+    pin: '16'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.22
+    y: 84.54
+  - reference: J5
+    pin: '1'
+    name: unconnected-(J5-Pad1)
+    net: unconnected-(J5-Pad1)
+    description: No named connection in PCB
+    side: front
+    x: 22.8378
+    y: 94.1203
+  - reference: J5
+    pin: '2'
+    name: unconnected-(J5-Pad2)
+    net: unconnected-(J5-Pad2)
+    description: No named connection in PCB
+    side: front
+    x: 22.8378
+    y: 96.6603
+  - reference: J5
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 20.2978
+    y: 94.1203
+  - reference: J5
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 20.2978
+    y: 96.6603
+  - reference: J5
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 17.7578
+    y: 94.1203
+  - reference: J5
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 17.7578
+    y: 96.6603
+  - reference: J5
+    pin: '7'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.2178
+    y: 94.1203
+  - reference: J5
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 15.2178
+    y: 96.6603
+  - reference: J5
+    pin: '9'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 12.6778
+    y: 94.1203
+  - reference: J5
+    pin: '10'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 12.6778
+    y: 96.6603
+  - reference: J5
+    pin: '11'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 10.1378
+    y: 94.1203
+  - reference: J5
+    pin: '12'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 10.1378
+    y: 96.6603
+  - reference: J5
+    pin: '13'
+    name: /CV
+    net: /CV
+    description: PCB net, function unverified
+    side: front
+    x: 7.5978
+    y: 94.1203
+  - reference: J5
+    pin: '14'
+    name: /CV
+    net: /CV
+    description: PCB net, function unverified
+    side: front
+    x: 7.5978
+    y: 96.6603
+  - reference: J5
+    pin: '15'
+    name: /GATE
+    net: /GATE
+    description: PCB net, function unverified
+    side: front
+    x: 5.0578
+    y: 94.1203
+  - reference: J5
+    pin: '16'
+    name: /GATE
+    net: /GATE
+    description: PCB net, function unverified
+    side: front
+    x: 5.0578
+    y: 96.6603
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 9.5
+    y: 2.0
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 12.04
+    y: 2.0
+  - reference: J2
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 14.58
+    y: 2.0
+# END generated CAD

@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/loxodes/vna.git
+upstream_commit: 35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c
+upstream_ref: 35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c
+upstream_design: breakouts/clk_lo_buffer/clk_lo_buffer
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/clk_lo_buffer/clk_lo_buffer.kicad_pcb
+  sha256: c4d851b78303ded50decf121033611f4d63dfb32afe24fd284ab2877b14ce217
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/clk_lo_buffer/clk_lo_buffer.sch
+  sha256: d0f95363ed8d034795a931b3ef420ab43e6a2ecd659aae7cfa6c29429a247acd
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/clk_lo_buffer/clk_lo_buffer.pro
+  sha256: 8bae77a56022e0df3b825a0e568942a515778c6d1c40cd52cfd3b0a5fcda5ced
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/clk_lo_buffer/clk_lo_buffer-cache.lib
+  sha256: 78d96fe70f3e3737c621a3304b3b438a9590657b8a3c5eb3b82a4149f9e7de5e
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/README.md
+  sha256: 136fc6b2c0a662266c322d067de86e8b41f5d522781daf4dae85ebd8e84c98d6
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

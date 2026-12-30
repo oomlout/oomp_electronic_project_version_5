@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/Ledger-Donjon/scaffold.git
+upstream_commit: 7f9b4f8a715e3405f49bda5702b76ad847e1aff1
+upstream_ref: 7f9b4f8a715e3405f49bda5702b76ad847e1aff1
+upstream_design: daughter-boards/breadboard/breadboard
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Ledger-Donjon/scaffold/7f9b4f8a715e3405f49bda5702b76ad847e1aff1/daughter-boards/breadboard/breadboard.kicad_pcb
+  sha256: d6ee7dbc7c7c8b12b9f930ba6b6270b0f57173a3d378f05fa80862b7c8293181
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Ledger-Donjon/scaffold/7f9b4f8a715e3405f49bda5702b76ad847e1aff1/daughter-boards/breadboard/breadboard.sch
+  sha256: 71c3b599d7fb13322932e92f00a1e57914c1ba52742b15cec64b989ffd68afd9
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Ledger-Donjon/scaffold/7f9b4f8a715e3405f49bda5702b76ad847e1aff1/daughter-boards/breadboard/breadboard.pro
+  sha256: 1443f942eb12bfd6ee886808cbdc8840591fac689460cc71823d6db66fa26540
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/Ledger-Donjon/scaffold/7f9b4f8a715e3405f49bda5702b76ad847e1aff1/daughter-boards/breadboard/breadboard-cache.lib
+  sha256: 926ed24378f7ab516d4d8dd0ba7cf713df8ab8aa82277319812d2e6bf1ab3005
+- path: upstream/1-COPYING
+  source_url: https://raw.githubusercontent.com/Ledger-Donjon/scaffold/7f9b4f8a715e3405f49bda5702b76ad847e1aff1/COPYING
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/Ledger-Donjon/scaffold/7f9b4f8a715e3405f49bda5702b76ad847e1aff1/README.md
+  sha256: bfb8d76f7f90e5b324868b2399629d23b3557c82e80ac8a9132848439e3cdd38
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/loxodes/vna.git
+upstream_commit: 35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c
+upstream_ref: 35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c
+upstream_design: breakouts/launchpad_synthcontrol/launchpad_synthcontrol
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/launchpad_synthcontrol/launchpad_synthcontrol.kicad_pcb
+  sha256: 65c500e2b274d897baca73a34234e775e748cf5dfe29cee65a726757fe9aea50
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/launchpad_synthcontrol/launchpad_synthcontrol.sch
+  sha256: 895e2d0fff672535bc3fbf668a3919baf6de969ee17bbb3b5f2ceb78e149a613
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/launchpad_synthcontrol/launchpad_synthcontrol.pro
+  sha256: 397a8cdf90a37a7cbfc18843c8636b72c9798c9a3b37a087d353573b506f6030
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/launchpad_synthcontrol/launchpad_synthcontrol-cache.lib
+  sha256: 2e7d9c9fff3a3fa0d6d99d26504618fb3e1c789ca285eaedded37bbae216a78f
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/README.md
+  sha256: 136fc6b2c0a662266c322d067de86e8b41f5d522781daf4dae85ebd8e84c98d6
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

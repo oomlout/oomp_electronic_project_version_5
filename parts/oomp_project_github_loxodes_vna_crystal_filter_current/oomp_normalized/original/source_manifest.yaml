@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/loxodes/vna.git
+upstream_commit: 35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c
+upstream_ref: 35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c
+upstream_design: breakouts/crystal_filter/crystal_filter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/crystal_filter/crystal_filter.kicad_pcb
+  sha256: 205dae6bebe6726d54d2d39d76f3013f97b2b9746f3ca277f10d00f1c0400e33
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/crystal_filter/crystal_filter.sch
+  sha256: 6efbfca7a9a00364533cac3c069020c32d37ffb5f096a978d6ea80291d419fe2
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/crystal_filter/crystal_filter.pro
+  sha256: 52f8dab6acdaabe026ed78edabb6b7db4511d0214a1dc774ddb4e159bdd31001
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/crystal_filter/crystal_filter-cache.lib
+  sha256: bea493c33a81f1b29641adf15c326f42ebf91db0230b1a830eeb14f991081dc0
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/README.md
+  sha256: 136fc6b2c0a662266c322d067de86e8b41f5d522781daf4dae85ebd8e84c98d6
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

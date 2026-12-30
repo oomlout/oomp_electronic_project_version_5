@@ -59,3 +59,561 @@ hardware_intake:
   notices: 1
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 23eccec095e530777776cb579c2c76d9ec9e0730b1fda9ae6d02ac8cb9378d63
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: d899fded2263abfedf9b67c717f5e6e86e1db35e4d3432099d7d399e5cdbe650
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J101
+    value: Conn_Coaxial
+    footprint: vna_mm:sw_edge_oshpark_4layer
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J102
+    value: Conn_Coaxial
+    footprint: vna_mm:sw_edge_oshpark_4layer
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C101
+    value: 2.2 uF
+    footprint: Capacitors_SMD:C_0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_2_2_micro_farad
+    candidate: null
+  - reference: C102
+    value: 1000 pF
+    footprint: Capacitors_SMD:C_0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_nano_farad
+    candidate: null
+  - reference: C103
+    value: 100 pF
+    footprint: Capacitors_SMD:C_0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_pico_farad
+    candidate: null
+  - reference: C104
+    value: 100 pF
+    footprint: Capacitors_SMD:C_0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_pico_farad
+    candidate: null
+  - reference: C106
+    value: 2.2 uF
+    footprint: Capacitors_SMD:C_0805
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_2_2_micro_farad
+    candidate: null
+  - reference: J103
+    value: GND
+    footprint: vna_footprints:TURRET_MILLMAX_2101
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J104
+    value: VDD_1
+    footprint: vna_footprints:TURRET_MILLMAX_2101
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J105
+    value: VDD2
+    footprint: vna_footprints:TURRET_MILLMAX_2101
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J106
+    value: GND
+    footprint: vna_footprints:TURRET_MILLMAX_2101
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP101
+    value: JMP_VDDS
+    footprint: Resistors_SMD:R_0402
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U101
+    value: HMC576LC3B
+    footprint: vna_mm:LC3B
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C105
+    value: 1000 pF
+    footprint: Capacitors_SMD:C_0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_nano_farad
+    candidate: null
+  status: ready
+  width: 20.0
+  height: 23.0
+  thickness: 1.6
+  origin:
+  - 77.0
+  - 85.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 9.5
+  - - - 0.0
+      - 9.5
+    - - 0.0
+      - 23.0
+  - - - 0.0
+      - 23.0
+    - - 20.0
+      - 23.0
+  - - - 20.0
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 20.0
+      - 9.5
+    - - 20.0
+      - 0.0
+  - - - 20.0
+      - 23.0
+    - - 20.0
+      - 9.5
+  holes: []
+  pins:
+  - reference: J101
+    pin: '1'
+    name: Net-(J101-Pad1)
+    net: Net-(J101-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 0.75
+    y: 16.16
+  - reference: J101
+    pin: '1'
+    name: Net-(J101-Pad1)
+    net: Net-(J101-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 3.29
+    y: 16.16
+  - reference: J101
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 0.65
+    y: 21.96
+  - reference: J101
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 0.65
+    y: 20.96
+  - reference: J101
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.1
+    y: 20.935
+  - reference: J101
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.04
+    y: 20.835
+  - reference: J101
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 0.65
+    y: 19.96
+  - reference: J101
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 0.55
+    y: 19.56
+  - reference: J101
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 0.95
+    y: 19.56
+  - reference: J101
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 0.65
+    y: 18.96
+  - reference: J101
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 0.65
+    y: 17.96
+  - reference: J101
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 0.65
+    y: 16.96
+  - reference: J101
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 2.8
+    y: 16.16
+  - reference: J101
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 0.65
+    y: 15.16
+  - reference: J101
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 0.65
+    y: 14.16
+  - reference: J101
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 0.65
+    y: 13.16
+  - reference: J101
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 0.55
+    y: 12.76
+  - reference: J101
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 0.95
+    y: 12.76
+  - reference: J101
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 0.65
+    y: 12.16
+  - reference: J101
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.04
+    y: 11.485
+  - reference: J101
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.1
+    y: 11.385
+  - reference: J101
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 0.65
+    y: 11.16
+  - reference: J101
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 0.65
+    y: 10.16
+  - reference: J102
+    pin: '1'
+    name: Net-(J102-Pad1)
+    net: Net-(J102-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 19.25
+    y: 16.16
+  - reference: J102
+    pin: '1'
+    name: Net-(J102-Pad1)
+    net: Net-(J102-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 16.71
+    y: 16.16
+  - reference: J102
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.35
+    y: 10.36
+  - reference: J102
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.35
+    y: 11.36
+  - reference: J102
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 16.9
+    y: 11.385
+  - reference: J102
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 16.96
+    y: 11.485
+  - reference: J102
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.35
+    y: 12.36
+  - reference: J102
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.45
+    y: 12.76
+  - reference: J102
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.05
+    y: 12.76
+  - reference: J102
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.35
+    y: 13.36
+  - reference: J102
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.35
+    y: 14.36
+  - reference: J102
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.35
+    y: 15.36
+  - reference: J102
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 17.2
+    y: 16.16
+  - reference: J102
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.35
+    y: 17.16
+  - reference: J102
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.35
+    y: 18.16
+  - reference: J102
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.35
+    y: 19.16
+  - reference: J102
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.45
+    y: 19.56
+  - reference: J102
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.05
+    y: 19.56
+  - reference: J102
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.35
+    y: 20.16
+  - reference: J102
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 16.96
+    y: 20.835
+  - reference: J102
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 16.9
+    y: 20.935
+  - reference: J102
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.35
+    y: 21.16
+  - reference: J102
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 19.35
+    y: 22.16
+  - reference: J103
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.0
+    y: 3.0
+  - reference: J104
+    pin: '1'
+    name: Net-(C101-Pad1)
+    net: Net-(C101-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 6.5
+    y: 3.0
+  - reference: J105
+    pin: '1'
+    name: Net-(C104-Pad1)
+    net: Net-(C104-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 12.5
+    y: 3.0
+  - reference: J106
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 17.5
+    y: 3.0
+  - reference: JP101
+    pin: '1'
+    name: Net-(C101-Pad1)
+    net: Net-(C101-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 9.05
+    y: 6.0
+  - reference: JP101
+    pin: '2'
+    name: Net-(C104-Pad1)
+    net: Net-(C104-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 9.95
+    y: 6.0
+# END generated CAD

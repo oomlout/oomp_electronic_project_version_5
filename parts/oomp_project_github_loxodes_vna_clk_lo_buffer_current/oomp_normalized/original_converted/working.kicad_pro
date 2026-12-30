@@ -1,0 +1,51 @@
+{
+  "meta": {
+    "filename": "working.kicad_pro",
+    "version": 1
+  },
+  "board": {
+    "design_settings": {
+      "rules": {}
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.2,
+        "track_width": 0.25,
+        "via_diameter": 0.6,
+        "via_drill": 0.4,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1
+      },
+      {
+        "name": "CLK",
+        "clearance": 0.2,
+        "track_width": 0.25,
+        "via_diameter": 0.6,
+        "via_drill": 0.4,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "CLK",
+        "pattern": "/CLK1"
+      },
+      {
+        "netclass": "CLK",
+        "pattern": "/CLK2"
+      },
+      {
+        "netclass": "CLK",
+        "pattern": "/CLK3"
+      },
+      {
+        "netclass": "CLK",
+        "pattern": "/CLK4"
+      }
+    ]
+  }
+}

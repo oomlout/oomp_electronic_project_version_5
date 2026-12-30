@@ -1,0 +1,20 @@
+format: kicad
+upstream_repository: https://github.com/Ledger-Donjon/scaffold.git
+upstream_commit: 7f9b4f8a715e3405f49bda5702b76ad847e1aff1
+upstream_ref: 7f9b4f8a715e3405f49bda5702b76ad847e1aff1
+upstream_design: daughter-boards/atecc/atecc
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Ledger-Donjon/scaffold/7f9b4f8a715e3405f49bda5702b76ad847e1aff1/daughter-boards/atecc/atecc.kicad_pcb
+  sha256: 3aa98fc6dad02180811efa4763de4929acbd1da60998a7b348f7770558256542
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/Ledger-Donjon/scaffold/7f9b4f8a715e3405f49bda5702b76ad847e1aff1/daughter-boards/atecc/atecc.kicad_sch
+  sha256: d8c332824b5a486b8591cdb04cf8d64855037bece4edd32c36fffdf093cab117
+- path: upstream/1-COPYING
+  source_url: https://raw.githubusercontent.com/Ledger-Donjon/scaffold/7f9b4f8a715e3405f49bda5702b76ad847e1aff1/COPYING
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/Ledger-Donjon/scaffold/7f9b4f8a715e3405f49bda5702b76ad847e1aff1/README.md
+  sha256: bfb8d76f7f90e5b324868b2399629d23b3557c82e80ac8a9132848439e3cdd38
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

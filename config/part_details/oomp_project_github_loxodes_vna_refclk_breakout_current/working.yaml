@@ -59,3 +59,174 @@ hardware_intake:
   notices: 1
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: c50a5d68c1aaa30d6406c367b680bed03913876fc577c47088d761b9dedfe3d0
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 602254e58e550725c9307a7f35319a5bd2e7bb41b3767146dd839e6e7ffa6fd4
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 100 nF
+    footprint: Capacitors_SMD:C_0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C2
+    value: 1 uF
+    footprint: Capacitors_SMD:C_0402
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_1_micro_farad
+    candidate: null
+  - reference: C3
+    value: 10 uF
+    footprint: Capacitors_SMD:C_0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_micro_farad
+    candidate: null
+  - reference: D1
+    value: LED
+    footprint: LEDs:LED_0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: JP1
+    value: JUMPER3
+    footprint: Pin_Headers:Pin_Header_Straight_1x03
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: L1
+    value: L_Small
+    footprint: Resistors_SMD:R_0603
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P1
+    value: CONN_01X05
+    footprint: Pin_Headers:Pin_Header_Straight_1x05
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10k
+    footprint: Resistors_SMD:R_0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: R2
+    value: 10k
+    footprint: Resistors_SMD:R_0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: R3
+    value: 10k
+    footprint: Resistors_SMD:R_0402
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_10000_ohm
+    candidate: null
+  - reference: U1
+    value: LMK61E2
+    footprint: vna_footprints:QFM8
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: CONN_SMA
+    footprint: vna_footprints:732512200_SMA
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: CONN_SMA
+    footprint: vna_footprints:732512200_SMA
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 25.0
+  height: 20.5
+  thickness: 1.6
+  origin:
+  - 139.5
+  - 97.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 20.5
+  - - - 0.0
+      - 20.5
+    - - 25.0
+      - 20.5
+  - - - 25.0
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 25.0
+      - 19.0
+    - - 25.0
+      - 0.0
+  - - - 25.0
+      - 20.5
+    - - 25.0
+      - 19.0
+  holes: []
+  pins:
+  - reference: P1
+    pin: '1'
+    name: /SDA
+    net: /SDA
+    description: I2C data (inferred)
+    side: front
+    x: 12.58
+    y: 17.0
+  - reference: P1
+    pin: '2'
+    name: /SCL
+    net: /SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 10.04
+    y: 17.0
+  - reference: P1
+    pin: '3'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 7.5
+    y: 17.0
+  - reference: P1
+    pin: '4'
+    name: /OE
+    net: /OE
+    description: PCB net, function unverified
+    side: front
+    x: 4.96
+    y: 17.0
+  - reference: P1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.42
+    y: 17.0
+# END generated CAD

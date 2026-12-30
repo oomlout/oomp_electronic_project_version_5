@@ -59,3 +59,421 @@ hardware_intake:
   notices: 1
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 619848f177068c44fe0090fc15f0d268a3d2393193ac9e9db19359baa2c99b44
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 385f2bb40e37b2a0675df29b4ef8f352fe0174eb5daf0411b35426431c36c890
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C4
+    value: 2.2 uF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_2_2_micro_farad
+    candidate: null
+  - reference: U1
+    value: S27KL0641DABHI020
+    footprint: gkl_housings_bga:T-PBGA-24_6.0x8.0mm_Layout5x5_P1.0mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 100 nF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C3
+    value: 100 nF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: C2
+    value: 100 nF
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: J39
+    value: VERSA_J39
+    footprint: Connector_PinSocket_2.54mm:PinSocket_2x20_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 15.6
+  height: 51.4
+  thickness: 1.6
+  origin:
+  - 112.4
+  - 72.8
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 51.4
+  - - - 0.0
+      - 51.4
+    - - 6.0
+      - 51.4
+  - - - 6.0
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 6.0
+      - 0.0
+    - - 6.0
+      - 3.8
+  - - - 6.0
+      - 3.8
+    - - 15.6
+      - 3.8
+  - - - 6.0
+      - 20.6
+    - - 15.6
+      - 20.6
+  - - - 6.0
+      - 51.4
+    - - 6.0
+      - 20.6
+  - - - 15.6
+      - 3.8
+    - - 15.6
+      - 5.8
+  - - - 15.6
+      - 20.6
+    - - 15.6
+      - 5.8
+  holes: []
+  pins:
+  - reference: J39
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.295
+    y: 1.375
+  - reference: J39
+    pin: '2'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.755
+    y: 1.375
+  - reference: J39
+    pin: '3'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 4.295
+    y: 3.915
+  - reference: J39
+    pin: '4'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.755
+    y: 3.915
+  - reference: J39
+    pin: '5'
+    name: /CS#
+    net: /CS#
+    description: Chip select (inferred)
+    side: front
+    x: 4.295
+    y: 6.455
+  - reference: J39
+    pin: '6'
+    name: /RESET#
+    net: /RESET#
+    description: Reset (inferred)
+    side: front
+    x: 1.755
+    y: 6.455
+  - reference: J39
+    pin: '7'
+    name: /CK
+    net: /CK
+    description: PCB net, function unverified
+    side: front
+    x: 4.295
+    y: 8.995
+  - reference: J39
+    pin: '8'
+    name: /RWDS
+    net: /RWDS
+    description: PCB net, function unverified
+    side: front
+    x: 1.755
+    y: 8.995
+  - reference: J39
+    pin: '9'
+    name: /DQ0
+    net: /DQ0
+    description: PCB net, function unverified
+    side: front
+    x: 4.295
+    y: 11.535
+  - reference: J39
+    pin: '10'
+    name: /DQ2
+    net: /DQ2
+    description: PCB net, function unverified
+    side: front
+    x: 1.755
+    y: 11.535
+  - reference: J39
+    pin: '11'
+    name: /DQ3
+    net: /DQ3
+    description: PCB net, function unverified
+    side: front
+    x: 4.295
+    y: 14.075
+  - reference: J39
+    pin: '12'
+    name: /DQ1
+    net: /DQ1
+    description: PCB net, function unverified
+    side: front
+    x: 1.755
+    y: 14.075
+  - reference: J39
+    pin: '13'
+    name: /DQ7
+    net: /DQ7
+    description: PCB net, function unverified
+    side: front
+    x: 4.295
+    y: 16.615
+  - reference: J39
+    pin: '14'
+    name: /DQ4
+    net: /DQ4
+    description: PCB net, function unverified
+    side: front
+    x: 1.755
+    y: 16.615
+  - reference: J39
+    pin: '15'
+    name: /DQ5
+    net: /DQ5
+    description: PCB net, function unverified
+    side: front
+    x: 4.295
+    y: 19.155
+  - reference: J39
+    pin: '16'
+    name: /DQ6
+    net: /DQ6
+    description: PCB net, function unverified
+    side: front
+    x: 1.755
+    y: 19.155
+  - reference: J39
+    pin: '17'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 4.295
+    y: 21.695
+  - reference: J39
+    pin: '18'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.755
+    y: 21.695
+  - reference: J39
+    pin: '19'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 4.295
+    y: 24.235
+  - reference: J39
+    pin: '20'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.755
+    y: 24.235
+  - reference: J39
+    pin: '21'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 4.295
+    y: 26.775
+  - reference: J39
+    pin: '22'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.755
+    y: 26.775
+  - reference: J39
+    pin: '23'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 4.295
+    y: 29.315
+  - reference: J39
+    pin: '24'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.755
+    y: 29.315
+  - reference: J39
+    pin: '25'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 4.295
+    y: 31.855
+  - reference: J39
+    pin: '26'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.755
+    y: 31.855
+  - reference: J39
+    pin: '27'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 4.295
+    y: 34.395
+  - reference: J39
+    pin: '28'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.755
+    y: 34.395
+  - reference: J39
+    pin: '29'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 4.295
+    y: 36.935
+  - reference: J39
+    pin: '30'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.755
+    y: 36.935
+  - reference: J39
+    pin: '31'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 4.295
+    y: 39.475
+  - reference: J39
+    pin: '32'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.755
+    y: 39.475
+  - reference: J39
+    pin: '33'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 4.295
+    y: 42.015
+  - reference: J39
+    pin: '34'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.755
+    y: 42.015
+  - reference: J39
+    pin: '35'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 4.295
+    y: 44.555
+  - reference: J39
+    pin: '36'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.755
+    y: 44.555
+  - reference: J39
+    pin: '37'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 4.295
+    y: 47.095
+  - reference: J39
+    pin: '38'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.755
+    y: 47.095
+  - reference: J39
+    pin: '39'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 4.295
+    y: 49.635
+  - reference: J39
+    pin: '40'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.755
+    y: 49.635
+# END generated CAD
