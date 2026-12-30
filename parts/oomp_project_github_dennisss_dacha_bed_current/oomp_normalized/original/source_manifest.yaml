@@ -1,0 +1,38 @@
+format: kicad
+upstream_repository: https://github.com/dennisss/dacha.git
+upstream_commit: a090dd7d2dae969fee5ea5ee473b1de8bea0770f
+upstream_ref: a090dd7d2dae969fee5ea5ee473b1de8bea0770f
+upstream_design: pkg/cnc/machines/voron_0/boards/bed/r2/board-latest
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/cnc/machines/voron_0/boards/bed/r2/board-latest.kicad_pcb
+  sha256: 9391a9c28f26b5b133c8706c94afece416aea3c1f8d2741642160df208fda550
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/cnc/machines/voron_0/boards/bed/r2/board-latest.kicad_sch
+  sha256: 9d3ffff7d9cc0317f2647e648b9ba5a51c070d5be0fe9e2125b6b9384bbd6c10
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/cnc/machines/voron_0/boards/bed/r2/board-latest.kicad_pro
+  sha256: 6fae3f903e62ba16bb074f32cb832be039936d5e5b7b379ee7e66b4c540aacf5
+- path: temperature.kicad_sch
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/cnc/machines/voron_0/boards/bed/r2/temperature.kicad_sch
+  sha256: ca79168f46094ee73614b0a7af90b1a03fdb2481a73c4e6b1803f147668c01bb
+- path: power.kicad_sch
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/cnc/machines/voron_0/boards/bed/r2/power.kicad_sch
+  sha256: 96898b2cd73ba4d87862e695cc75d28ed6fc690e3de0512f7393b64702fe11e8
+- path: fan.kicad_sch
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/cnc/machines/voron_0/boards/bed/r2/fan.kicad_sch
+  sha256: 98e783d9565e52ceb8e0fb9f590a85ab2ad1f99e6d02bb7ad5f7cc85283a74bf
+- path: led.kicad_sch
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/cnc/machines/voron_0/boards/bed/r2/led.kicad_sch
+  sha256: 8f92dc1043ffb4a229e5ddf8c60be77ee40cfcf9d8644cd8ecffbb39197778e3
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/LICENSE
+  sha256: 94a2255a530799344edcd0bf45b1fea24c9ab8a2f1b77d127a024f5d37cd32f3
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/README.md
+  sha256: ffa97fe5f7c49e4cd2044d6b1c048f47f2ccb9ef192bce822066e408e71976be
+- path: upstream/3-LICENSE
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/cnc/machines/LICENSE
+  sha256: b01f00ae213578d3da2a93297048dd40a26d6732a8707c7e4a0a93b0f4dc2805
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

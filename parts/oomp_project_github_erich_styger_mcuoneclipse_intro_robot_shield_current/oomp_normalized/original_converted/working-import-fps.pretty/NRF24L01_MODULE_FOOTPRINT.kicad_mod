@@ -1,0 +1,271 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "NRF24L01_MODULE_FOOTPRINT"
+		(layer "F.Cu")
+		(descr "This module based on Nordic nRF24L01, highly integrated, ultra low power (ULP) 2Mbps RF transceiver for the 2.4GHz ISM (Industrial, Scientific and Medical) band.   Nordic nRF24L01+ integrates a complete 2.4GHz RF transceiver, RF synthesizer, and baseband logic including the Enhanced ShockBurst™ hardware protocol accelerator  supporting a high-speed SPI interface for the application controller.")
+		(property "Reference" "REF**"
+			(at -15.24 -8.255 0)
+			(layer "F.SilkS")
+			(uuid "ed4be45c-f197-499e-852e-f7b54fa70e02")
+			(effects
+				(font
+					(size 0.89408 0.89408)
+					(thickness 0.12192)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "ce30c937-4575-49eb-818e-a10606f12bff")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d926f878-d3ae-44dc-9a2d-3770c4b1761c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d0663c86-98aa-4fde-a6e3-93aa1892a13b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -15.24 -7.62)
+			(end -15.24 7.62)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "686036c2-c96f-4f25-8f52-cf822ad027dc")
+		)
+		(fp_line
+			(start -15.24 7.62)
+			(end 15.24 7.62)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "24ee9789-c6d4-4e11-985c-df1730354eeb")
+		)
+		(fp_line
+			(start 15.24 -7.62)
+			(end -15.24 -7.62)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "303e7e7f-0b3c-40c0-ba35-a62e593429fc")
+		)
+		(fp_line
+			(start 15.24 7.62)
+			(end 15.24 -7.62)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "3a2831c2-d17e-434c-b7ca-1a28ea6e8924")
+		)
+		(fp_text user "SCLK"
+			(at -17.526 -1.016 0)
+			(layer "F.SilkS")
+			(uuid "505d0d5c-6dd7-41b8-9efb-0c614e48ae41")
+			(effects
+				(font
+					(size 0.560832 0.560832)
+					(thickness 0.048768)
+				)
+				(justify left bottom)
+			)
+		)
+		(fp_text user "MISO"
+			(at -17.399 1.524 0)
+			(layer "F.SilkS")
+			(uuid "e81bd515-5ba6-44a3-ab03-7cd5f954d0a1")
+			(effects
+				(font
+					(size 0.560832 0.560832)
+					(thickness 0.048768)
+				)
+				(justify left bottom)
+			)
+		)
+		(fp_text user "GND"
+			(at -17.018 -6.096 0)
+			(layer "F.SilkS")
+			(uuid "2eaaeb04-f2c8-4c8e-9017-b347fd84599b")
+			(effects
+				(font
+					(size 0.560832 0.560832)
+					(thickness 0.048768)
+				)
+				(justify left bottom)
+			)
+		)
+		(fp_text user "CE"
+			(at -16.51 -3.556 0)
+			(layer "F.SilkS")
+			(uuid "98534ccd-735b-4f58-ba36-c3826e40270c")
+			(effects
+				(font
+					(size 0.560832 0.560832)
+					(thickness 0.048768)
+				)
+				(justify left bottom)
+			)
+		)
+		(fp_text user "3.3V"
+			(at -10.16 -6.096 0)
+			(layer "F.SilkS")
+			(uuid "1029acae-46d0-4fff-8e8a-28ed196cc7fa")
+			(effects
+				(font
+					(size 0.560832 0.560832)
+					(thickness 0.048768)
+				)
+				(justify left bottom)
+			)
+		)
+		(fp_text user "CSN"
+			(at -10.16 -3.556 0)
+			(layer "F.SilkS")
+			(uuid "5cc506a2-1548-48cc-ab3c-15b8fe862ad8")
+			(effects
+				(font
+					(size 0.560832 0.560832)
+					(thickness 0.048768)
+				)
+				(justify left bottom)
+			)
+		)
+		(fp_text user "MOSI"
+			(at -10.16 -1.016 0)
+			(layer "F.SilkS")
+			(uuid "2f258474-ad22-4e3b-8def-deccf0c366bf")
+			(effects
+				(font
+					(size 0.560832 0.560832)
+					(thickness 0.048768)
+				)
+				(justify left bottom)
+			)
+		)
+		(fp_text user "IRQ"
+			(at -10.16 1.524 0)
+			(layer "F.SilkS")
+			(uuid "3feae172-a01b-46e6-a22e-1a4b6d597676")
+			(effects
+				(font
+					(size 0.560832 0.560832)
+					(thickness 0.048768)
+				)
+				(justify left bottom)
+			)
+		)
+		(pad "3_3_V" thru_hole circle
+			(at -11.43 -6.35)
+			(size 1.778 1.778)
+			(drill 0.9)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "2b582d38-8916-4b08-8766-80e1d833c6ae")
+		)
+		(pad "CE" thru_hole circle
+			(at -13.97 -3.81)
+			(size 1.778 1.778)
+			(drill 0.9)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "4ab889ec-b08b-4639-bf84-642cc592660b")
+		)
+		(pad "CSN" thru_hole circle
+			(at -11.43 -3.81)
+			(size 1.778 1.778)
+			(drill 0.9)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "ecce84d7-012f-4856-9709-3a7a25268655")
+		)
+		(pad "GND" thru_hole rect
+			(at -13.97 -6.35)
+			(size 1.778 1.778)
+			(drill 0.9)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "3211f1a7-d820-4741-8fb6-162e7fb80d2d")
+		)
+		(pad "IRQ" thru_hole circle
+			(at -11.43 1.27)
+			(size 1.778 1.778)
+			(drill 0.9)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "87fc6961-0ef5-4cc2-a7c3-20645cecba9a")
+		)
+		(pad "MISO" thru_hole circle
+			(at -13.97 1.27)
+			(size 1.778 1.778)
+			(drill 0.9)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "c1f5be07-3fc4-4c92-bf0f-52936f9c4f8d")
+		)
+		(pad "MOSI" thru_hole circle
+			(at -11.43 -1.27)
+			(size 1.778 1.778)
+			(drill 0.9)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "997e54ae-28ea-472c-8beb-f04f2bf1409a")
+		)
+		(pad "SCLK" thru_hole circle
+			(at -13.97 -1.27)
+			(size 1.778 1.778)
+			(drill 0.9)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "40b8d7fd-31e9-4ad5-b6b7-f33d8aa33f06")
+		)
+		(embedded_fonts no)
+	)
+)

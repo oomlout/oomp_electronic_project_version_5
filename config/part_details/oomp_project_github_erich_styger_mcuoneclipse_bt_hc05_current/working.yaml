@@ -57,3 +57,95 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: a86329ac08cdd5c43f6a9a337323e2fda0ec8e4f6bd3ac7b5c72f53826e2c118
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 3c0b9428cc000f7c6a445aff4c39e514e4cc53f4dc5d347c63b50b005113df6f
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R3
+    value: 10K
+    footprint: working-import-fps:R0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: U1
+    value: HC_05
+    footprint: working-import-fps:BLUETOOTH_SMD
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: Pin Row
+    footprint: working-import-fps:MA07-1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED2
+    value: SMD LED
+    footprint: working-import-fps:CHIP-LED0805
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: U2
+    value: Pin Row
+    footprint: working-import-fps:MAR05-1
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: LED1
+    value: SMD LED
+    footprint: working-import-fps:CHIP-LED0805
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: R2
+    value: '470'
+    footprint: working-import-fps:R0805
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_470_ohm
+    candidate: null
+  - reference: R1
+    value: '470'
+    footprint: working-import-fps:R0805
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_470_ohm
+    candidate: null
+  status: ready
+  width: 24.435
+  height: 31.74
+  thickness: 1.6
+  origin:
+  - 197.777
+  - 132.6311
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 31.74
+  - - - 0.0
+      - 31.74
+    - - 24.435
+      - 31.74
+  - - - 24.435
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 24.435
+      - 31.74
+    - - 24.435
+      - 0.0
+  holes: []
+  pins: []
+# END generated CAD

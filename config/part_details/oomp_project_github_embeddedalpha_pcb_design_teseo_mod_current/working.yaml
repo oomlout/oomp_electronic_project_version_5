@@ -61,3 +61,264 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: f624b6ff2bee71d0ec037270785514762e7ba188a11ae2024c4ca0e990cd7e6c
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 6c896e14a29206b509104d2dc6ff66b95e92ed22b371109d2519440cde79b0ea
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 120pF
+    footprint: Capacitor_SMD:C_0201_0603Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0201_120_pico_farad
+  - reference: C2
+    value: 1nF
+    footprint: Capacitor_SMD:C_0201_0603Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0201_1_nano_farad
+  - reference: C3
+    value: 120pF
+    footprint: Capacitor_SMD:C_0201_0603Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0201_120_pico_farad
+  - reference: C5
+    value: 56pF
+    footprint: Capacitor_SMD:C_0201_0603Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0201_56_pico_farad
+  - reference: C6
+    value: 56pF
+    footprint: Capacitor_SMD:C_0201_0603Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0201_56_pico_farad
+  - reference: C7
+    value: 56pF
+    footprint: Capacitor_SMD:C_0201_0603Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0201_56_pico_farad
+  - reference: J1
+    value: SMA_Edge
+    footprint: ASSETS:SMA-J-P-H-ST-EM1
+    side: front
+    status: matched
+    oomp_id: electronic_connector_sma_edge_mount
+    candidate: null
+  - reference: J2
+    value: Conn_02x05_Counter_Clockwise
+    footprint: ASSETS:PinHeader_2x05_P2.54mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_10_pin
+  - reference: L1
+    value: 5nF
+    footprint: Inductor_SMD:L_0201_0603Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: L2
+    value: 27nH
+    footprint: Inductor_SMD:L_0201_0603Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_inductor_0201_27_nano_henry
+  - reference: U1
+    value: BGA725L6E6327FTSA1
+    footprint: ASSETS:TSLP_6_2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: B4327
+    footprint: ASSETS:B4327
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: TESEO-LIV3F
+    footprint: ASSETS:TESEO-LIV3F
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C4
+    value: 56pF
+    footprint: Capacitor_SMD:C_0201_0603Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0201_56_pico_farad
+  - reference: R1
+    value: 10K
+    footprint: Inductor_SMD:L_0201_0603Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0201_10000_ohm
+    candidate: null
+  status: ready
+  width: 33.0
+  height: 13.8
+  thickness: 1.6
+  origin:
+  - 33.6
+  - 76.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 33.0
+      - 0.0
+  - - - 0.0
+      - 13.8
+    - - 0.0
+      - 0.0
+  - - - 33.0
+      - 0.0
+    - - 33.0
+      - 13.8
+  - - - 33.0
+      - 13.8
+    - - 0.0
+      - 13.8
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: Net-(C1-Pad2)
+    net: Net-(C1-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 30.5
+    y: 6.8
+  - reference: J1
+    pin: '2_1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 30.7
+    y: 3.975
+  - reference: J1
+    pin: '2_2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 30.7
+    y: 3.975
+  - reference: J1
+    pin: '3_1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 30.7
+    y: 9.625
+  - reference: J1
+    pin: '3_2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 30.7
+    y: 9.625
+  - reference: J2
+    pin: '1'
+    name: V_BAT
+    net: V_BAT
+    description: PCB net, function unverified
+    side: front
+    x: 4.4
+    y: 12.0
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.86
+    y: 12.0
+  - reference: J2
+    pin: '3'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 4.4
+    y: 9.46
+  - reference: J2
+    pin: '4'
+    name: WAKE_UP
+    net: WAKE_UP
+    description: PCB net, function unverified
+    side: front
+    x: 1.86
+    y: 9.46
+  - reference: J2
+    pin: '5'
+    name: 1PPS
+    net: 1PPS
+    description: PCB net, function unverified
+    side: front
+    x: 4.4
+    y: 6.92
+  - reference: J2
+    pin: '6'
+    name: RX
+    net: RX
+    description: Serial receive (inferred)
+    side: front
+    x: 1.86
+    y: 6.92
+  - reference: J2
+    pin: '7'
+    name: TX
+    net: TX
+    description: Serial transmit (inferred)
+    side: front
+    x: 4.4
+    y: 4.38
+  - reference: J2
+    pin: '8'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 1.86
+    y: 4.38
+  - reference: J2
+    pin: '9'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 4.4
+    y: 1.84
+  - reference: J2
+    pin: '10'
+    name: SYS_RSTN
+    net: SYS_RSTN
+    description: PCB net, function unverified
+    side: front
+    x: 1.86
+    y: 1.84
+# END generated CAD

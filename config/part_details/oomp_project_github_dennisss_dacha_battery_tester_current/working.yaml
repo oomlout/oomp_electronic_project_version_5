@@ -59,3 +59,99 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 150b5de4ed385b30010c2ed88146485e9b63f475df6d47630982f7a667921dff
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 0e27dad66e3e150838e459afd51f9536ed696cca51857c8e28ab8c502cd84ad1
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: BT1
+    value: BK-912-TR
+    footprint: BK_912_TR:MPD_BK-912-TR
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: '270'
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_270_ohm
+    candidate: null
+  - reference: J1
+    value: Conn_01x03
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: C6
+    value: 100uF 16V
+    footprint: Capacitor_SMD:C_1210_3225Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1210_100_micro_farad
+    candidate: null
+  - reference: Q1
+    value: AO3400A
+    footprint: Package_TO_SOT_SMD:SOT-23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C5
+    value: 100uF 16V
+    footprint: Capacitor_SMD:C_1210_3225Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1210_100_micro_farad
+    candidate: null
+  status: ready
+  width: 28.0
+  height: 28.0
+  thickness: 1.6
+  origin:
+  - 100.0
+  - 100.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 28.0
+      - 0.0
+    - - 28.0
+      - 28.0
+    - - 0.0
+      - 28.0
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 23.535
+    y: 5.585
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 23.535
+    y: 8.125
+  - reference: J1
+    pin: '3'
+    name: LOAD_ON
+    net: LOAD_ON
+    description: PCB net, function unverified
+    side: front
+    x: 23.535
+    y: 10.665
+# END generated CAD

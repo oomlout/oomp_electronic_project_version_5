@@ -59,3 +59,101 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 7b13aa139f57040669392a1e4e9dbc9f8b538d8ec9e2708263c6e9a00df3257f
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: ca669360911e94be1afb194940f0c3e020348e9f57a2838e7b12db4ecbd991d5
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: IN
+    footprint: Components:PinHeader_Edge_1.27mm_3P
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: IN
+    footprint: Components:PinHeader_Edge_1.27mm_3P
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 116.0
+  height: 6.0
+  thickness: 1.6
+  origin:
+  - 42.0
+  - 105.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 6.0
+  - - - 116.0
+      - 0.0
+    - - 116.0
+      - 6.0
+  - - - 0.0
+      - 6.0
+    - - 116.0
+      - 6.0
+  - - - 116.0
+      - 0.0
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 111.73
+    y: 1.2
+  - reference: J1
+    pin: '2'
+    name: Net-(J1-Pin_2)
+    net: Net-(J1-Pin_2)
+    description: PCB net, function unverified
+    side: front
+    x: 113.0
+    y: 1.2
+  - reference: J1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 114.27
+    y: 1.2
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.73
+    y: 1.2
+  - reference: J2
+    pin: '2'
+    name: Net-(J1-Pin_2)
+    net: Net-(J1-Pin_2)
+    description: PCB net, function unverified
+    side: front
+    x: 3.0
+    y: 1.2
+  - reference: J2
+    pin: '3'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 4.27
+    y: 1.2
+# END generated CAD

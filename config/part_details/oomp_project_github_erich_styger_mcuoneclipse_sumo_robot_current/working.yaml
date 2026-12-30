@@ -60,3 +60,60 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: e311375992cfd65a7d4600ab4f848f08f3806095f7301209d33daa1a3d8349db
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: cf7e503deaa6efd1cfd1df9324cdfe2bd86f0bf59365c7ae5f3bc578a5ba3c9d
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: D1
+    value: LED
+    footprint: LEDs:LED_0805
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: R1
+    value: '300'
+    footprint: Resistors_SMD:R_0805
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_300_ohm
+    candidate: null
+  - reference: U1
+    value: tinyK20
+    footprint: Housings_DIP:DIP-32_W15.24mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 34.29
+  height: 46.99
+  thickness: 1.6
+  origin:
+  - 196.85
+  - 96.52
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 34.29
+      - 0.0
+  - - - 0.0
+      - 46.99
+    - - 0.0
+      - 0.0
+  - - - 34.29
+      - 0.0
+    - - 34.29
+      - 46.99
+  - - - 34.29
+      - 46.99
+    - - 0.0
+      - 46.99
+  holes: []
+  pins: []
+# END generated CAD

@@ -1,0 +1,35 @@
+format: kicad
+upstream_repository: https://github.com/dennisss/dacha.git
+upstream_commit: a090dd7d2dae969fee5ea5ee473b1de8bea0770f
+upstream_ref: a090dd7d2dae969fee5ea5ee473b1de8bea0770f
+upstream_design: doc/pi_rack/board-latest/board-latest
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/doc/pi_rack/board-latest/board-latest.kicad_pcb
+  sha256: ca2771aed1b0ac277bb69f629e93440a18a60ef36e03ba1ee2df4bec28bb2b9d
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/doc/pi_rack/board-latest/board-latest.kicad_sch
+  sha256: 81248cacd99ccbf4d90294d280b587ecc35828d2cf7c92051f9fdbfccbb3f128
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/doc/pi_rack/board-latest/board-latest.kicad_pro
+  sha256: 4e91e1104d95256a8924bb56f728b23426d760f79f69cccbaf7d59886178f18c
+- path: board-latest-rescue.kicad_sym
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/doc/pi_rack/board-latest/board-latest-rescue.kicad_sym
+  sha256: 665040ed395f96715ac7c6c9dace1d115f37bc83a438ab6a7b0e6f5e10856f58
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/doc/pi_rack/board-latest/sym-lib-table
+  sha256: f5540cc28dda4d0e3aa66309fe512d2572902a7244514f89a5b1d8b837f5c9c4
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/LICENSE
+  sha256: 94a2255a530799344edcd0bf45b1fea24c9ab8a2f1b77d127a024f5d37cd32f3
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/README.md
+  sha256: ffa97fe5f7c49e4cd2044d6b1c048f47f2ccb9ef192bce822066e408e71976be
+- path: upstream/3-LICENSE
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/doc/pi_rack/LICENSE
+  sha256: b01f00ae213578d3da2a93297048dd40a26d6732a8707c7e4a0a93b0f4dc2805
+- path: upstream/4-README.md
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/doc/pi_rack/README.md
+  sha256: e4685133dab4fa1380e7cde497d96c304b7e8437550e84dec8b86838a702ba1e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

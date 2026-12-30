@@ -1,0 +1,64 @@
+format: kicad
+upstream_repository: https://github.com/daniel360kim/OceanAI.git
+upstream_commit: 7738748245d90144e50d2031f58f34f666019928
+upstream_ref: 7738748245d90144e50d2031f58f34f666019928
+upstream_design: PCBs/main_board/main_board
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/daniel360kim/OceanAI/7738748245d90144e50d2031f58f34f666019928/PCBs/main_board/main_board.kicad_pcb
+  sha256: 1a79c6161e6d1189ab9fab47590534473dfaaabb64005a722d893faeeb112051
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/daniel360kim/OceanAI/7738748245d90144e50d2031f58f34f666019928/PCBs/main_board/main_board.kicad_sch
+  sha256: c16e8bf880215004374c1c993bd8d5b2271929b9b65032fe2514a1b0279d013f
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/daniel360kim/OceanAI/7738748245d90144e50d2031f58f34f666019928/PCBs/main_board/main_board.kicad_pro
+  sha256: bc4dd6e833ce942bb15dc6880c27fdadd76bf109cd66086c344af5318a759cf1
+- path: barometer.kicad_sch
+  source_url: https://raw.githubusercontent.com/daniel360kim/OceanAI/7738748245d90144e50d2031f58f34f666019928/PCBs/main_board/barometer.kicad_sch
+  sha256: b885a5a5414b0950af1f268d193cc801b6ad9c6221890f5b8a4f12490d7661c8
+- path: stpr_drv.kicad_sch
+  source_url: https://raw.githubusercontent.com/daniel360kim/OceanAI/7738748245d90144e50d2031f58f34f666019928/PCBs/main_board/stpr_drv.kicad_sch
+  sha256: 950e03694deee9ae37a2ca417f5e70931dd151a3ac5d761019e24ddba95f47fb
+- path: pow.kicad_sch
+  source_url: https://raw.githubusercontent.com/daniel360kim/OceanAI/7738748245d90144e50d2031f58f34f666019928/PCBs/main_board/pow.kicad_sch
+  sha256: 12ab704b338ab4191e8a5eda89188580544cff1116738b29a61d0557126eee23
+- path: IMU.kicad_sch
+  source_url: https://raw.githubusercontent.com/daniel360kim/OceanAI/7738748245d90144e50d2031f58f34f666019928/PCBs/main_board/IMU.kicad_sch
+  sha256: aa013179d8e8354feb9396480084767d100907361fd43bf82e9f29103c1b4234
+- path: led.kicad_sch
+  source_url: https://raw.githubusercontent.com/daniel360kim/OceanAI/7738748245d90144e50d2031f58f34f666019928/PCBs/main_board/led.kicad_sch
+  sha256: b15fee7b4c1fb0d5cc55d46dd24713312b3e2449a812ddce80502cceb3616d30
+- path: magnetometer.kicad_sch
+  source_url: https://raw.githubusercontent.com/daniel360kim/OceanAI/7738748245d90144e50d2031f58f34f666019928/PCBs/main_board/magnetometer.kicad_sch
+  sha256: 293581d47c8bc84c3980ded5d76166087233224a38145f7708f1e3aa9fb08a68
+- path: mcu.kicad_sch
+  source_url: https://raw.githubusercontent.com/daniel360kim/OceanAI/7738748245d90144e50d2031f58f34f666019928/PCBs/main_board/mcu.kicad_sch
+  sha256: 9a8af054a5b1e0b07330b61524d1fb8fb1b62886bd029da6ebce5ccd67db5755
+- path: TDS.kicad_sch
+  source_url: https://raw.githubusercontent.com/daniel360kim/OceanAI/7738748245d90144e50d2031f58f34f666019928/PCBs/main_board/TDS.kicad_sch
+  sha256: 07e7f7204d48720105bc3987b434823a65269634cee205fae2eeff61fc9bd8f2
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/daniel360kim/OceanAI/7738748245d90144e50d2031f58f34f666019928/PCBs/main_board/fp-lib-table
+  sha256: b370f96f9a7cd4848ca1f6c42ae880756ac6ee3657d2a0dc30bed6c2b98d4133
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/daniel360kim/OceanAI/7738748245d90144e50d2031f58f34f666019928/PCBs/main_board/sym-lib-table
+  sha256: 0b3168dd543b0c507d3a213272d6292d4000f441ee85501ca82e352ff63e5136
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/daniel360kim/OceanAI/7738748245d90144e50d2031f58f34f666019928/LICENSE.md
+  sha256: 36e7b781bc98685ca59522fa204d41564d27d3af1d0f3a70c4707492dae0825a
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/daniel360kim/OceanAI/7738748245d90144e50d2031f58f34f666019928/PCBs/README.md
+  sha256: b1e74c3b1044fce3b12b9144321b4bfdc91f2311f8005831bafa1be4f8f602f9
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/daniel360kim/OceanAI/7738748245d90144e50d2031f58f34f666019928/README.md
+  sha256: c69f24d16f219f7c3c9818b9992c5c5f100e4402ef663754c041eb2c45988f10
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - PCBs/main_board/fp-lib-table
+  - PCBs/main_board/sym-lib-table
+  footprints: 124
+  symbols: 182
+  sheets: 9
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

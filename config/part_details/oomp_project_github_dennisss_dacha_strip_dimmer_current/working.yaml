@@ -59,3 +59,196 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: cf28a574710aae55576a2a859b225c2d65713d45aa1b64b54b7f8f516cfd9c11
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 8c469e382307742147d7c776f454efaa17268508cf31fcd81800c62a9c1378c1
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: Q2
+    value: IRLB8721PBF
+    footprint: Package_TO_SOT_THT:TO-220-3_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J5
+    value: LED_STRIP
+    footprint: TerminalBlock_RND:TerminalBlock_RND_205-00003_1x04_P5.00mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: POWER_IN
+    footprint: TerminalBlock_RND:TerminalBlock_RND_205-00001_1x02_P5.00mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: SERIAL_OUT
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: Q1
+    value: IRLB8721PBF
+    footprint: Package_TO_SOT_THT:TO-220-3_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J6
+    value: SERIAL_IN
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+    candidate: null
+  - reference: J4
+    value: POWER_OUT
+    footprint: TerminalBlock_RND:TerminalBlock_RND_205-00001_1x02_P5.00mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: TPS70933DBVR
+    footprint: Package_TO_SOT_SMD:SOT-23-5_HandSoldering
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: ATtiny85-20S
+    footprint: Package_SO:SOIC-8W_5.3x5.3mm_P1.27mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 1uF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: C1
+    value: 2.2uF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_2_2_micro_farad
+    candidate: null
+  status: ready
+  width: 41.0
+  height: 20.0
+  thickness: 1.6
+  origin:
+  - 100.0
+  - 100.0
+  outline:
+  - - - 41.0
+      - 0.0
+    - - 41.0
+      - 20.0
+  - - - 41.0
+      - 20.0
+    - - 0.0
+      - 20.0
+  - - - 0.0
+      - 0.0
+    - - 41.0
+      - 0.0
+  - - - 0.0
+      - 20.0
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J5
+    pin: '1'
+    name: +24V
+    net: +24V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 13.0
+    y: 5.5
+  - reference: J5
+    pin: '2'
+    name: LED1_GND
+    net: LED1_GND
+    description: PCB net, function unverified
+    side: front
+    x: 18.0
+    y: 5.5
+  - reference: J5
+    pin: '3'
+    name: +24V
+    net: +24V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 23.0
+    y: 5.5
+  - reference: J5
+    pin: '4'
+    name: LED2_GND
+    net: LED2_GND
+    description: PCB net, function unverified
+    side: front
+    x: 28.0
+    y: 5.5
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.5
+    y: 8.0
+  - reference: J2
+    pin: '2'
+    name: +24V
+    net: +24V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.5
+    y: 3.0
+  - reference: J1
+    pin: '1'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 30.425
+    y: 18.15
+  - reference: J6
+    pin: '1'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 10.55
+    y: 18.15
+  - reference: J4
+    pin: '1'
+    name: +24V
+    net: +24V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 35.5
+    y: 3.0
+  - reference: J4
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 35.5
+    y: 8.0
+# END generated CAD

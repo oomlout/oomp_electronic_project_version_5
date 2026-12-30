@@ -60,3 +60,330 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 6ad43f49d5ce13ece250bb208e0eb80ecefa8bdba863bb84b294ab8c9b90ab01
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 71a4fb61afb568e7427a84fb5769c564d4a2d0aa8cc9f3ce7d1f612fe3d5a229
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C19
+    value: 1uF 24V
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: J5
+    value: FAN
+    footprint: Connector_JST:JST_PH_B4B-PH-SM4-TB_1x04-1MP_P2.00mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U4
+    value: TPS70950DBVR
+    footprint: Package_TO_SOT_SMD:SOT-23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J6
+    value: FAN
+    footprint: Connector_JST:JST_PH_B4B-PH-SM4-TB_1x04-1MP_P2.00mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 10nF 10V
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_nano_farad
+    candidate: null
+  - reference: J7
+    value: FAN
+    footprint: Connector_JST:JST_PH_B4B-PH-SM4-TB_1x04-1MP_P2.00mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C36
+    value: 1uF
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: U2
+    value: ATtiny402-SS
+    footprint: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 10nF 10V
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_nano_farad
+    candidate: null
+  - reference: R2
+    value: 4.7K
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: R1
+    value: 4.7K
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: C18
+    value: 1uF 24V
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: J8
+    value: FAN
+    footprint: Connector_JST:JST_PH_B4B-PH-SM4-TB_1x04-1MP_P2.00mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 4.7K
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: C1
+    value: 10nF 10V
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_nano_farad
+    candidate: null
+  status: ready
+  width: 135.0
+  height: 15.0
+  thickness: 1.6
+  origin:
+  - 101.0
+  - 101.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 135.0
+      - 0.0
+    - - 135.0
+      - 15.0
+    - - 0.0
+      - 15.0
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J5
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.75
+    y: 4.0
+  - reference: J5
+    pin: '2'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 4.75
+    y: 6.0
+  - reference: J5
+    pin: '3'
+    name: FAN_TACH_MAIN
+    net: FAN_TACH_MAIN
+    description: PCB net, function unverified
+    side: front
+    x: 4.75
+    y: 8.0
+  - reference: J5
+    pin: '4'
+    name: FAN_PWM
+    net: FAN_PWM
+    description: PCB net, function unverified
+    side: front
+    x: 4.75
+    y: 10.0
+  - reference: J5
+    pin: MP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.0
+    y: 1.6
+  - reference: J5
+    pin: MP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.0
+    y: 12.4
+  - reference: J6
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 25.5
+    y: 4.0
+  - reference: J6
+    pin: '2'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 25.5
+    y: 6.0
+  - reference: J6
+    pin: '3'
+    name: FAN1_TACH
+    net: FAN1_TACH
+    description: PCB net, function unverified
+    side: front
+    x: 25.5
+    y: 8.0
+  - reference: J6
+    pin: '4'
+    name: FAN_PWM
+    net: FAN_PWM
+    description: PCB net, function unverified
+    side: front
+    x: 25.5
+    y: 10.0
+  - reference: J6
+    pin: MP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 27.75
+    y: 1.6
+  - reference: J6
+    pin: MP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 27.75
+    y: 12.4
+  - reference: J7
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 77.0
+    y: 4.0
+  - reference: J7
+    pin: '2'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 77.0
+    y: 6.0
+  - reference: J7
+    pin: '3'
+    name: FAN2_TACH
+    net: FAN2_TACH
+    description: PCB net, function unverified
+    side: front
+    x: 77.0
+    y: 8.0
+  - reference: J7
+    pin: '4'
+    name: FAN_PWM
+    net: FAN_PWM
+    description: PCB net, function unverified
+    side: front
+    x: 77.0
+    y: 10.0
+  - reference: J7
+    pin: MP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 79.25
+    y: 1.6
+  - reference: J7
+    pin: MP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 79.25
+    y: 12.4
+  - reference: J8
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 128.5
+    y: 4.0
+  - reference: J8
+    pin: '2'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 128.5
+    y: 6.0
+  - reference: J8
+    pin: '3'
+    name: FAN3_TACH
+    net: FAN3_TACH
+    description: PCB net, function unverified
+    side: front
+    x: 128.5
+    y: 8.0
+  - reference: J8
+    pin: '4'
+    name: FAN_PWM
+    net: FAN_PWM
+    description: PCB net, function unverified
+    side: front
+    x: 128.5
+    y: 10.0
+  - reference: J8
+    pin: MP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 130.75
+    y: 1.6
+  - reference: J8
+    pin: MP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 130.75
+    y: 12.4
+# END generated CAD

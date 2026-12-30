@@ -1,0 +1,6525 @@
+{
+  "count": 130,
+  "components": [
+    {
+      "reference": "BT1",
+      "fields": {
+        "reference": "BT1",
+        "value": "BK-912-TR",
+        "footprint": "BU2032_1_HD_G:BAT_BU2032-1-HD-G",
+        "library_id": "BK_912_TR:BK-912-TR",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "BK-912-TR",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/BT1.yaml"
+    },
+    {
+      "reference": "C2",
+      "fields": {
+        "reference": "C2",
+        "value": "22uF 100V",
+        "footprint": "Capacitor_SMD:CP_Elec_8x10.5",
+        "library_id": "Device:C_Polarized_Small",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "capacitor",
+          "package_size": null,
+          "value": "22uF 100V",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_22_micro_farad_10_volt",
+            "score": 0.7097,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_22_micro_farad_10_volt_avx_taja226m010rnej",
+            "score": 0.7076,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_3528_avx_b_tantalum_22_micro_farad_10_volt_avx_tajb226k010rnej",
+            "score": 0.7076,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_4_mm_diameter_5_4_mm_tall_electrolytic_22_micro_farad_16_volt",
+            "score": 0.7066,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_22_micro_farad_6_3_volt_avx_taja226k006rnej",
+            "score": 0.7065,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/C2.yaml"
+    },
+    {
+      "reference": "C11",
+      "fields": {
+        "reference": "C11",
+        "value": "15uF 50V",
+        "footprint": "Capacitor_SMD:C_0805_2012Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_capacitor_0805_15_micro_farad",
+        "inferred": {
+          "kind": "capacitor",
+          "package_size": "0805",
+          "value": "15uF 50V",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_capacitor_10_mm_diameter_17_mm_tall_electrolytic_15_micro_farad_400_volt",
+            "score": 0.7301,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_0805_4_7_micro_farad",
+            "score": 0.6441,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_0805_4_7_micro_farad_16_volt",
+            "score": 0.6399,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_22_micro_farad_10_volt",
+            "score": 0.6166,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_4_mm_diameter_5_4_mm_tall_electrolytic_22_micro_farad_16_volt",
+            "score": 0.6123,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/C11.yaml"
+    },
+    {
+      "reference": "C16",
+      "fields": {
+        "reference": "C16",
+        "value": "47uF 16V",
+        "footprint": "Capacitor_SMD:C_1210_3225Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_capacitor_1210_47_micro_farad",
+        "inferred": {
+          "kind": "capacitor",
+          "package_size": "1210",
+          "value": "47uF 16V",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_capacitor_16_mm_diameter_25_mm_tall_electrolytic_47_micro_farad_450_volt",
+            "score": 0.7309,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_47_micro_farad_6_3_volt_avx_taja476k006rnej",
+            "score": 0.7306,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_6032_avx_c_tantalum_47_micro_farad_16_volt_avx_tajc476k016rnej",
+            "score": 0.7301,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_3528_avx_b_tantalum_47_micro_farad_6_3_volt_avx_tajb476k006rnej",
+            "score": 0.7298,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_3528_avx_b_tantalum_47_micro_farad_6_3_volt_avx_tajb476m006rnej",
+            "score": 0.7298,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/C16.yaml"
+    },
+    {
+      "reference": "C162",
+      "fields": {
+        "reference": "C162",
+        "value": "15uF 50V",
+        "footprint": "Capacitor_SMD:C_0805_2012Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_capacitor_0805_15_micro_farad",
+        "inferred": {
+          "kind": "capacitor",
+          "package_size": "0805",
+          "value": "15uF 50V",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_capacitor_10_mm_diameter_17_mm_tall_electrolytic_15_micro_farad_400_volt",
+            "score": 0.7301,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_0805_4_7_micro_farad",
+            "score": 0.6441,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_0805_4_7_micro_farad_16_volt",
+            "score": 0.6399,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_22_micro_farad_10_volt",
+            "score": 0.6166,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_4_mm_diameter_5_4_mm_tall_electrolytic_22_micro_farad_16_volt",
+            "score": 0.6123,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/C162.yaml"
+    },
+    {
+      "reference": "C167",
+      "fields": {
+        "reference": "C167",
+        "value": "47uF 16V",
+        "footprint": "Capacitor_SMD:C_1210_3225Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_capacitor_1210_47_micro_farad",
+        "inferred": {
+          "kind": "capacitor",
+          "package_size": "1210",
+          "value": "47uF 16V",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_capacitor_16_mm_diameter_25_mm_tall_electrolytic_47_micro_farad_450_volt",
+            "score": 0.7309,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_47_micro_farad_6_3_volt_avx_taja476k006rnej",
+            "score": 0.7306,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_6032_avx_c_tantalum_47_micro_farad_16_volt_avx_tajc476k016rnej",
+            "score": 0.7301,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_3528_avx_b_tantalum_47_micro_farad_6_3_volt_avx_tajb476k006rnej",
+            "score": 0.7298,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_3528_avx_b_tantalum_47_micro_farad_6_3_volt_avx_tajb476m006rnej",
+            "score": 0.7298,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/C167.yaml"
+    },
+    {
+      "reference": "C203",
+      "fields": {
+        "reference": "C203",
+        "value": "15uF 50V",
+        "footprint": "Capacitor_SMD:C_0805_2012Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_capacitor_0805_15_micro_farad",
+        "inferred": {
+          "kind": "capacitor",
+          "package_size": "0805",
+          "value": "15uF 50V",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_capacitor_10_mm_diameter_17_mm_tall_electrolytic_15_micro_farad_400_volt",
+            "score": 0.7301,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_0805_4_7_micro_farad",
+            "score": 0.6441,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_0805_4_7_micro_farad_16_volt",
+            "score": 0.6399,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_22_micro_farad_10_volt",
+            "score": 0.6166,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_4_mm_diameter_5_4_mm_tall_electrolytic_22_micro_farad_16_volt",
+            "score": 0.6123,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/C203.yaml"
+    },
+    {
+      "reference": "C208",
+      "fields": {
+        "reference": "C208",
+        "value": "47uF 16V",
+        "footprint": "Capacitor_SMD:C_1210_3225Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_capacitor_1210_47_micro_farad",
+        "inferred": {
+          "kind": "capacitor",
+          "package_size": "1210",
+          "value": "47uF 16V",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_capacitor_16_mm_diameter_25_mm_tall_electrolytic_47_micro_farad_450_volt",
+            "score": 0.7309,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_47_micro_farad_6_3_volt_avx_taja476k006rnej",
+            "score": 0.7306,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_6032_avx_c_tantalum_47_micro_farad_16_volt_avx_tajc476k016rnej",
+            "score": 0.7301,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_3528_avx_b_tantalum_47_micro_farad_6_3_volt_avx_tajb476k006rnej",
+            "score": 0.7298,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_3528_avx_b_tantalum_47_micro_farad_6_3_volt_avx_tajb476m006rnej",
+            "score": 0.7298,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/C208.yaml"
+    },
+    {
+      "reference": "C217",
+      "fields": {
+        "reference": "C217",
+        "value": "15uF 50V",
+        "footprint": "Capacitor_SMD:C_0805_2012Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_capacitor_0805_15_micro_farad",
+        "inferred": {
+          "kind": "capacitor",
+          "package_size": "0805",
+          "value": "15uF 50V",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_capacitor_10_mm_diameter_17_mm_tall_electrolytic_15_micro_farad_400_volt",
+            "score": 0.7301,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_0805_4_7_micro_farad",
+            "score": 0.6441,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_0805_4_7_micro_farad_16_volt",
+            "score": 0.6399,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_22_micro_farad_10_volt",
+            "score": 0.6166,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_4_mm_diameter_5_4_mm_tall_electrolytic_22_micro_farad_16_volt",
+            "score": 0.6123,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/C217.yaml"
+    },
+    {
+      "reference": "C222",
+      "fields": {
+        "reference": "C222",
+        "value": "15uF 50V",
+        "footprint": "Capacitor_SMD:C_0805_2012Metric",
+        "library_id": "Device:C_Small",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_capacitor_0805_15_micro_farad",
+        "inferred": {
+          "kind": "capacitor",
+          "package_size": "0805",
+          "value": "15uF 50V",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_capacitor_10_mm_diameter_17_mm_tall_electrolytic_15_micro_farad_400_volt",
+            "score": 0.7301,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_0805_4_7_micro_farad",
+            "score": 0.6441,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_0805_4_7_micro_farad_16_volt",
+            "score": 0.6399,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_22_micro_farad_10_volt",
+            "score": 0.6166,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_4_mm_diameter_5_4_mm_tall_electrolytic_22_micro_farad_16_volt",
+            "score": 0.6123,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/C222.yaml"
+    },
+    {
+      "reference": "C227",
+      "fields": {
+        "reference": "C227",
+        "value": "47uF 16V",
+        "footprint": "Capacitor_SMD:C_1210_3225Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_capacitor_1210_47_micro_farad",
+        "inferred": {
+          "kind": "capacitor",
+          "package_size": "1210",
+          "value": "47uF 16V",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_capacitor_16_mm_diameter_25_mm_tall_electrolytic_47_micro_farad_450_volt",
+            "score": 0.7309,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_47_micro_farad_6_3_volt_avx_taja476k006rnej",
+            "score": 0.7306,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_6032_avx_c_tantalum_47_micro_farad_16_volt_avx_tajc476k016rnej",
+            "score": 0.7301,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_3528_avx_b_tantalum_47_micro_farad_6_3_volt_avx_tajb476k006rnej",
+            "score": 0.7298,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_3528_avx_b_tantalum_47_micro_farad_6_3_volt_avx_tajb476m006rnej",
+            "score": 0.7298,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/C227.yaml"
+    },
+    {
+      "reference": "C230",
+      "fields": {
+        "reference": "C230",
+        "value": "22uF 100V",
+        "footprint": "Capacitor_SMD:CP_Elec_8x10.5",
+        "library_id": "Device:C_Polarized_Small",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "capacitor",
+          "package_size": null,
+          "value": "22uF 100V",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_22_micro_farad_10_volt",
+            "score": 0.7097,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_22_micro_farad_10_volt_avx_taja226m010rnej",
+            "score": 0.7076,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_3528_avx_b_tantalum_22_micro_farad_10_volt_avx_tajb226k010rnej",
+            "score": 0.7076,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_4_mm_diameter_5_4_mm_tall_electrolytic_22_micro_farad_16_volt",
+            "score": 0.7066,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_22_micro_farad_6_3_volt_avx_taja226k006rnej",
+            "score": 0.7065,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/C230.yaml"
+    },
+    {
+      "reference": "C232",
+      "fields": {
+        "reference": "C232",
+        "value": "15uF 50V",
+        "footprint": "Capacitor_SMD:C_0805_2012Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_capacitor_0805_15_micro_farad",
+        "inferred": {
+          "kind": "capacitor",
+          "package_size": "0805",
+          "value": "15uF 50V",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_capacitor_10_mm_diameter_17_mm_tall_electrolytic_15_micro_farad_400_volt",
+            "score": 0.7301,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_0805_4_7_micro_farad",
+            "score": 0.6441,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_0805_4_7_micro_farad_16_volt",
+            "score": 0.6399,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_22_micro_farad_10_volt",
+            "score": 0.6166,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_4_mm_diameter_5_4_mm_tall_electrolytic_22_micro_farad_16_volt",
+            "score": 0.6123,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/C232.yaml"
+    },
+    {
+      "reference": "C242",
+      "fields": {
+        "reference": "C242",
+        "value": "47uF 16V",
+        "footprint": "Capacitor_SMD:C_1210_3225Metric",
+        "library_id": "Device:C_Small",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_capacitor_1210_47_micro_farad",
+        "inferred": {
+          "kind": "capacitor",
+          "package_size": "1210",
+          "value": "47uF 16V",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_capacitor_16_mm_diameter_25_mm_tall_electrolytic_47_micro_farad_450_volt",
+            "score": 0.7309,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_47_micro_farad_6_3_volt_avx_taja476k006rnej",
+            "score": 0.7306,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_6032_avx_c_tantalum_47_micro_farad_16_volt_avx_tajc476k016rnej",
+            "score": 0.7301,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_3528_avx_b_tantalum_47_micro_farad_6_3_volt_avx_tajb476k006rnej",
+            "score": 0.7298,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_3528_avx_b_tantalum_47_micro_farad_6_3_volt_avx_tajb476m006rnej",
+            "score": 0.7298,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/C242.yaml"
+    },
+    {
+      "reference": "C243",
+      "fields": {
+        "reference": "C243",
+        "value": "47uF 16V",
+        "footprint": "Capacitor_SMD:C_1210_3225Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_capacitor_1210_47_micro_farad",
+        "inferred": {
+          "kind": "capacitor",
+          "package_size": "1210",
+          "value": "47uF 16V",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_capacitor_16_mm_diameter_25_mm_tall_electrolytic_47_micro_farad_450_volt",
+            "score": 0.7309,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_47_micro_farad_6_3_volt_avx_taja476k006rnej",
+            "score": 0.7306,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_6032_avx_c_tantalum_47_micro_farad_16_volt_avx_tajc476k016rnej",
+            "score": 0.7301,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_3528_avx_b_tantalum_47_micro_farad_6_3_volt_avx_tajb476k006rnej",
+            "score": 0.7298,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_3528_avx_b_tantalum_47_micro_farad_6_3_volt_avx_tajb476m006rnej",
+            "score": 0.7298,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/C243.yaml"
+    },
+    {
+      "reference": "IC1",
+      "fields": {
+        "reference": "IC1",
+        "value": "PI6CB33402ZHIEX",
+        "footprint": "PI6CB33402ZHIEX:QFN50P500X500X80-33N-D",
+        "library_id": "PI6CB33402ZHIEX:PI6CB33402ZHIEX",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "PI6CB33402ZHIEX",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/IC1.yaml"
+    },
+    {
+      "reference": "J1",
+      "fields": {
+        "reference": "J1",
+        "value": "COM_Express_Type7",
+        "footprint": "401-51501-51:4015150151",
+        "library_id": "com_express_7:COM_Express_Type7",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "COM_Express_Type7",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/J1.yaml"
+    },
+    {
+      "reference": "J3",
+      "fields": {
+        "reference": "J3",
+        "value": "MSD-1-A",
+        "footprint": "MSD_1_A:CUI_MSD-1-A",
+        "library_id": "MSD_1_A:MSD-1-A",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "MSD-1-A",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/J3.yaml"
+    },
+    {
+      "reference": "J7",
+      "fields": {
+        "reference": "J7",
+        "value": "SFP+",
+        "footprint": "Connector:Connector_SFP_and_Cage",
+        "library_id": "Interface_Optical:SFP+",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "SFP+",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/J7.yaml"
+    },
+    {
+      "reference": "J8",
+      "fields": {
+        "reference": "J8",
+        "value": "POWER_IN",
+        "footprint": "molex_microfit_2x2:CONN_SD-43045-008_04_MOL",
+        "library_id": "molex_microfit_2x2:430450423",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "POWER_IN",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_micro_sd_push_push_micro_sd_external_pin",
+            "score": 0.1432,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_micro_sd_friction_fit_micro_sd_friction_fit",
+            "score": 0.1348,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_header_oobb_2_54_mm_pitch_power_5_position_2_contact",
+            "score": 0.1257,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_sma_edge_mount",
+            "score": 0.1196,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_gnss_header_2_mm_pitch_surface_mount_20_pin_plug_in_conn_02x10_gnss_plug_in_header",
+            "score": 0.1158,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/J8.yaml"
+    },
+    {
+      "reference": "J9",
+      "fields": {
+        "reference": "J9",
+        "value": "SFP+",
+        "footprint": "Connector:Connector_SFP_and_Cage",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "SFP+",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/J9.yaml"
+    },
+    {
+      "reference": "J10",
+      "fields": {
+        "reference": "J10",
+        "value": "SFP+",
+        "footprint": "Connector:Connector_SFP_and_Cage",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "SFP+",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/J10.yaml"
+    },
+    {
+      "reference": "J11",
+      "fields": {
+        "reference": "J11",
+        "value": "SFP+",
+        "footprint": "Connector:Connector_SFP_and_Cage",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "SFP+",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/J11.yaml"
+    },
+    {
+      "reference": "J12",
+      "fields": {
+        "reference": "J12",
+        "value": "NanoSim",
+        "footprint": "SIM8055_6_1_14_00_A:GCT_SIM8055-6-1-14-00-A",
+        "library_id": "SIM8055_6_1_14_00_A:SIM8055-6-1-14-00-A",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "NanoSim",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/J12.yaml"
+    },
+    {
+      "reference": "J13",
+      "fields": {
+        "reference": "J13",
+        "value": "Cellular",
+        "footprint": "2199230_3:TE_2199230-3_Annotated",
+        "library_id": "Connector:Bus_M.2_Socket_B",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "Cellular",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/J13.yaml"
+    },
+    {
+      "reference": "J14",
+      "fields": {
+        "reference": "J14",
+        "value": "RADIO",
+        "footprint": "2199230_3:TE_2199230-3_Annotated",
+        "library_id": "Connector:Bus_M.2_Socket_B",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "RADIO",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/J14.yaml"
+    },
+    {
+      "reference": "J15",
+      "fields": {
+        "reference": "J15",
+        "value": "GPS",
+        "footprint": "2199230_3:TE_2199230-3_Annotated",
+        "library_id": "Connector:Bus_M.2_Socket_B",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "GPS",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/J15.yaml"
+    },
+    {
+      "reference": "J16",
+      "fields": {
+        "reference": "J16",
+        "value": "NONI",
+        "footprint": "SM3ZS067U310AER1200:JAE_SM3ZS067U310AER1200_Annotated",
+        "library_id": "SM3ZS067U310AER1200:SM3ZS067U310AER1200",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "NONI",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/J16.yaml"
+    },
+    {
+      "reference": "J17",
+      "fields": {
+        "reference": "J17",
+        "value": "Conn_01x02",
+        "footprint": "Components:ProbePoint",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "Conn_01x02",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_sma_edge_mount",
+            "score": 0.15,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_gnss_header_2_mm_pitch_surface_mount_20_pin_plug_in_conn_02x10_gnss_plug_in_header",
+            "score": 0.1218,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_5_pin",
+            "score": 0.1218,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_3_pin",
+            "score": 0.1187,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_6_pin",
+            "score": 0.1187,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/J17.yaml"
+    },
+    {
+      "reference": "J18",
+      "fields": {
+        "reference": "J18",
+        "value": "NONI",
+        "footprint": "SM3ZS067U310AER1200:JAE_SM3ZS067U310AER1200_Annotated",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "NONI",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/J18.yaml"
+    },
+    {
+      "reference": "J25",
+      "fields": {
+        "reference": "J25",
+        "value": "Conn_01x02",
+        "footprint": "Components:ProbePoint",
+        "library_id": "Connector_Generic:Conn_01x02",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "Conn_01x02",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic",
+            "score": 0.1628,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_sma_edge_mount",
+            "score": 0.1428,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_5_pin",
+            "score": 0.1187,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_gnss_header_2_mm_pitch_surface_mount_20_pin_plug_in_conn_02x10_gnss_plug_in_header",
+            "score": 0.118,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_3_pin",
+            "score": 0.116,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/J25.yaml"
+    },
+    {
+      "reference": "J28",
+      "fields": {
+        "reference": "J28",
+        "value": "Conn_01x02",
+        "footprint": "Components:ProbePoint",
+        "library_id": "Connector_Generic:Conn_01x02",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "Conn_01x02",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic",
+            "score": 0.1628,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_sma_edge_mount",
+            "score": 0.1428,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_5_pin",
+            "score": 0.1187,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_gnss_header_2_mm_pitch_surface_mount_20_pin_plug_in_conn_02x10_gnss_plug_in_header",
+            "score": 0.118,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_3_pin",
+            "score": 0.116,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/J28.yaml"
+    },
+    {
+      "reference": "J35",
+      "fields": {
+        "reference": "J35",
+        "value": "GSB4111312HR",
+        "footprint": "GSB4111312HR:AMPHENOL_GSB4111312HR",
+        "library_id": "GSB4111312HR:GSB4111312HR",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "GSB4111312HR",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/J35.yaml"
+    },
+    {
+      "reference": "J37",
+      "fields": {
+        "reference": "J37",
+        "value": "Conn_01x02",
+        "footprint": "Components:ProbePoint",
+        "library_id": "Connector_Generic:Conn_01x02",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "Conn_01x02",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic",
+            "score": 0.1628,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_sma_edge_mount",
+            "score": 0.1428,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_5_pin",
+            "score": 0.1187,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_gnss_header_2_mm_pitch_surface_mount_20_pin_plug_in_conn_02x10_gnss_plug_in_header",
+            "score": 0.118,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_3_pin",
+            "score": 0.116,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/J37.yaml"
+    },
+    {
+      "reference": "J38",
+      "fields": {
+        "reference": "J38",
+        "value": "Conn_01x02",
+        "footprint": "Components:ProbePoint",
+        "library_id": "Connector_Generic:Conn_01x02",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "Conn_01x02",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic",
+            "score": 0.1628,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_sma_edge_mount",
+            "score": 0.1428,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_5_pin",
+            "score": 0.1187,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_gnss_header_2_mm_pitch_surface_mount_20_pin_plug_in_conn_02x10_gnss_plug_in_header",
+            "score": 0.118,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_3_pin",
+            "score": 0.116,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/J38.yaml"
+    },
+    {
+      "reference": "J39",
+      "fields": {
+        "reference": "J39",
+        "value": "Conn_01x02",
+        "footprint": "Components:ProbePoint",
+        "library_id": "Connector_Generic:Conn_01x02",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "Conn_01x02",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic",
+            "score": 0.1628,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_sma_edge_mount",
+            "score": 0.1428,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_5_pin",
+            "score": 0.1187,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_gnss_header_2_mm_pitch_surface_mount_20_pin_plug_in_conn_02x10_gnss_plug_in_header",
+            "score": 0.118,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_3_pin",
+            "score": 0.116,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/J39.yaml"
+    },
+    {
+      "reference": "J40",
+      "fields": {
+        "reference": "J40",
+        "value": "Conn_01x02",
+        "footprint": "Components:ProbePoint",
+        "library_id": "Connector_Generic:Conn_01x02",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "Conn_01x02",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic",
+            "score": 0.1628,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_sma_edge_mount",
+            "score": 0.1428,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_5_pin",
+            "score": 0.1187,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_gnss_header_2_mm_pitch_surface_mount_20_pin_plug_in_conn_02x10_gnss_plug_in_header",
+            "score": 0.118,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_3_pin",
+            "score": 0.116,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/J40.yaml"
+    },
+    {
+      "reference": "J41",
+      "fields": {
+        "reference": "J41",
+        "value": "Conn_01x02",
+        "footprint": "Components:ProbePoint",
+        "library_id": "Connector_Generic:Conn_01x02",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "Conn_01x02",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_usb_c_surface_mount_12_pin_usb_c_12_pin_generic",
+            "score": 0.1628,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_sma_edge_mount",
+            "score": 0.1428,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_5_pin",
+            "score": 0.1187,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_gnss_header_2_mm_pitch_surface_mount_20_pin_plug_in_conn_02x10_gnss_plug_in_header",
+            "score": 0.118,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_xh_2_5_mm_pitch_through_hole_3_pin",
+            "score": 0.116,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/J41.yaml"
+    },
+    {
+      "reference": "L1",
+      "fields": {
+        "reference": "L1",
+        "value": "2.2uH",
+        "footprint": "wurth_we_xhmi:L_Wurth_WE-XHMI-4030",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "inductor",
+          "package_size": null,
+          "value": "2.2uH",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_inductor_0402_2_2_nano_henry",
+            "score": 0.172,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0805_2_2_micro_henry",
+            "score": 0.1706,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0806_2_2_micro_henry",
+            "score": 0.1706,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_1206_2_2_micro_henry",
+            "score": 0.1706,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0402_2_7_nano_henry",
+            "score": 0.1636,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/L1.yaml"
+    },
+    {
+      "reference": "L2",
+      "fields": {
+        "reference": "L2",
+        "value": "4.7uH",
+        "footprint": "Inductor_SMD:L_1008_2520Metric",
+        "library_id": "Device:L_Small",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "inductor",
+          "package_size": null,
+          "value": "4.7uH",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_inductor_0402_4_7_nano_henry",
+            "score": 0.1565,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0603_4_7_micro_henry",
+            "score": 0.1551,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_1206_4_7_micro_henry",
+            "score": 0.1551,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0603_30_ohm",
+            "score": 0.1083,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0402_2_7_nano_henry",
+            "score": 0.107,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/L2.yaml"
+    },
+    {
+      "reference": "L3",
+      "fields": {
+        "reference": "L3",
+        "value": "4.7uH",
+        "footprint": "Inductor_SMD:L_1008_2520Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "inductor",
+          "package_size": null,
+          "value": "4.7uH",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_inductor_0402_4_7_nano_henry",
+            "score": 0.172,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0603_4_7_micro_henry",
+            "score": 0.1706,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_1206_4_7_micro_henry",
+            "score": 0.1706,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0603_30_ohm",
+            "score": 0.1174,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0603_470_ohm",
+            "score": 0.1158,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/L3.yaml"
+    },
+    {
+      "reference": "L4",
+      "fields": {
+        "reference": "L4",
+        "value": "4.7uH",
+        "footprint": "Inductor_SMD:L_1008_2520Metric",
+        "library_id": "Device:L_Small",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "inductor",
+          "package_size": null,
+          "value": "4.7uH",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_inductor_0402_4_7_nano_henry",
+            "score": 0.1565,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0603_4_7_micro_henry",
+            "score": 0.1551,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_1206_4_7_micro_henry",
+            "score": 0.1551,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0603_30_ohm",
+            "score": 0.1083,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0402_2_7_nano_henry",
+            "score": 0.107,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/L4.yaml"
+    },
+    {
+      "reference": "L5",
+      "fields": {
+        "reference": "L5",
+        "value": "4.7uH",
+        "footprint": "Inductor_SMD:L_1008_2520Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "inductor",
+          "package_size": null,
+          "value": "4.7uH",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_inductor_0402_4_7_nano_henry",
+            "score": 0.172,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0603_4_7_micro_henry",
+            "score": 0.1706,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_1206_4_7_micro_henry",
+            "score": 0.1706,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0603_30_ohm",
+            "score": 0.1174,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0603_470_ohm",
+            "score": 0.1158,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/L5.yaml"
+    },
+    {
+      "reference": "L6",
+      "fields": {
+        "reference": "L6",
+        "value": "4.7uH",
+        "footprint": "Inductor_SMD:L_1008_2520Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "inductor",
+          "package_size": null,
+          "value": "4.7uH",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_inductor_0402_4_7_nano_henry",
+            "score": 0.172,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0603_4_7_micro_henry",
+            "score": 0.1706,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_1206_4_7_micro_henry",
+            "score": 0.1706,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0603_30_ohm",
+            "score": 0.1174,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0603_470_ohm",
+            "score": 0.1158,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/L6.yaml"
+    },
+    {
+      "reference": "L7",
+      "fields": {
+        "reference": "L7",
+        "value": "4.7uH",
+        "footprint": "Inductor_SMD:L_1008_2520Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "inductor",
+          "package_size": null,
+          "value": "4.7uH",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_inductor_0402_4_7_nano_henry",
+            "score": 0.172,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0603_4_7_micro_henry",
+            "score": 0.1706,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_1206_4_7_micro_henry",
+            "score": 0.1706,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0603_30_ohm",
+            "score": 0.1174,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0603_470_ohm",
+            "score": 0.1158,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/L7.yaml"
+    },
+    {
+      "reference": "L8",
+      "fields": {
+        "reference": "L8",
+        "value": "4.7uH",
+        "footprint": "Inductor_SMD:L_1008_2520Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "inductor",
+          "package_size": null,
+          "value": "4.7uH",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_inductor_0402_4_7_nano_henry",
+            "score": 0.172,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0603_4_7_micro_henry",
+            "score": 0.1706,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_1206_4_7_micro_henry",
+            "score": 0.1706,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0603_30_ohm",
+            "score": 0.1174,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0603_470_ohm",
+            "score": 0.1158,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/L8.yaml"
+    },
+    {
+      "reference": "L9",
+      "fields": {
+        "reference": "L9",
+        "value": "4.7uH",
+        "footprint": "Inductor_SMD:L_1008_2520Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "inductor",
+          "package_size": null,
+          "value": "4.7uH",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_inductor_0402_4_7_nano_henry",
+            "score": 0.172,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0603_4_7_micro_henry",
+            "score": 0.1706,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_1206_4_7_micro_henry",
+            "score": 0.1706,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0603_30_ohm",
+            "score": 0.1174,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0603_470_ohm",
+            "score": 0.1158,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/L9.yaml"
+    },
+    {
+      "reference": "L10",
+      "fields": {
+        "reference": "L10",
+        "value": "220 ohm",
+        "footprint": "Inductor_SMD:L_0603_1608Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": "0603",
+          "value": "220 ohm",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/L10.yaml"
+    },
+    {
+      "reference": "L11",
+      "fields": {
+        "reference": "L11",
+        "value": "220 ohm",
+        "footprint": "Inductor_SMD:L_0603_1608Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": "0603",
+          "value": "220 ohm",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/L11.yaml"
+    },
+    {
+      "reference": "L12",
+      "fields": {
+        "reference": "L12",
+        "value": "220 ohm",
+        "footprint": "Inductor_SMD:L_0603_1608Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": "0603",
+          "value": "220 ohm",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/L12.yaml"
+    },
+    {
+      "reference": "L13",
+      "fields": {
+        "reference": "L13",
+        "value": "220 ohm",
+        "footprint": "Inductor_SMD:L_0603_1608Metric",
+        "library_id": "Device:L_Small",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": "0603",
+          "value": "220 ohm",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/L13.yaml"
+    },
+    {
+      "reference": "L14",
+      "fields": {
+        "reference": "L14",
+        "value": "2.2uH",
+        "footprint": "wurth_we_xhmi:L_Wurth_WE-XHMI-4030",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "inductor",
+          "package_size": null,
+          "value": "2.2uH",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_inductor_0402_2_2_nano_henry",
+            "score": 0.172,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0805_2_2_micro_henry",
+            "score": 0.1706,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0806_2_2_micro_henry",
+            "score": 0.1706,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_1206_2_2_micro_henry",
+            "score": 0.1706,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0402_2_7_nano_henry",
+            "score": 0.1636,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/L14.yaml"
+    },
+    {
+      "reference": "L15",
+      "fields": {
+        "reference": "L15",
+        "value": "2.2uH",
+        "footprint": "wurth_we_xhmi:L_Wurth_WE-XHMI-4030",
+        "library_id": "Device:L_Small",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "inductor",
+          "package_size": null,
+          "value": "2.2uH",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_inductor_0402_2_2_nano_henry",
+            "score": 0.1565,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0805_2_2_micro_henry",
+            "score": 0.1551,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0806_2_2_micro_henry",
+            "score": 0.1551,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_1206_2_2_micro_henry",
+            "score": 0.1551,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0402_2_7_nano_henry",
+            "score": 0.1503,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/L15.yaml"
+    },
+    {
+      "reference": "L16",
+      "fields": {
+        "reference": "L16",
+        "value": "2.2uH",
+        "footprint": "wurth_we_xhmi:L_Wurth_WE-XHMI-4030",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "inductor",
+          "package_size": null,
+          "value": "2.2uH",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_inductor_0402_2_2_nano_henry",
+            "score": 0.172,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0805_2_2_micro_henry",
+            "score": 0.1706,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0806_2_2_micro_henry",
+            "score": 0.1706,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_1206_2_2_micro_henry",
+            "score": 0.1706,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0402_2_7_nano_henry",
+            "score": 0.1636,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/L16.yaml"
+    },
+    {
+      "reference": "L17",
+      "fields": {
+        "reference": "L17",
+        "value": "2.2uH",
+        "footprint": "wurth_we_xhmi:L_Wurth_WE-XHMI-4030",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "inductor",
+          "package_size": null,
+          "value": "2.2uH",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_inductor_0402_2_2_nano_henry",
+            "score": 0.172,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0805_2_2_micro_henry",
+            "score": 0.1706,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0806_2_2_micro_henry",
+            "score": 0.1706,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_1206_2_2_micro_henry",
+            "score": 0.1706,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0402_2_7_nano_henry",
+            "score": 0.1636,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/L17.yaml"
+    },
+    {
+      "reference": "L20",
+      "fields": {
+        "reference": "L20",
+        "value": "220 ohm",
+        "footprint": "Inductor_SMD:L_0603_1608Metric",
+        "library_id": "Device:L_Small",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": "0603",
+          "value": "220 ohm",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/L20.yaml"
+    },
+    {
+      "reference": "L21",
+      "fields": {
+        "reference": "L21",
+        "value": "220 ohm",
+        "footprint": "Inductor_SMD:L_0603_1608Metric",
+        "library_id": "Device:L_Small",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": "0603",
+          "value": "220 ohm",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/L21.yaml"
+    },
+    {
+      "reference": "L22",
+      "fields": {
+        "reference": "L22",
+        "value": "220 ohm",
+        "footprint": "Inductor_SMD:L_0603_1608Metric",
+        "library_id": "Device:L_Small",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": "0603",
+          "value": "220 ohm",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/L22.yaml"
+    },
+    {
+      "reference": "L23",
+      "fields": {
+        "reference": "L23",
+        "value": "2.2uH",
+        "footprint": "wurth_we_xhmi:L_Wurth_WE-XHMI-4030",
+        "library_id": "Device:L_Small",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "inductor",
+          "package_size": null,
+          "value": "2.2uH",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_inductor_0402_2_2_nano_henry",
+            "score": 0.1565,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0805_2_2_micro_henry",
+            "score": 0.1551,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0806_2_2_micro_henry",
+            "score": 0.1551,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_1206_2_2_micro_henry",
+            "score": 0.1551,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0402_2_7_nano_henry",
+            "score": 0.1503,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/L23.yaml"
+    },
+    {
+      "reference": "L24",
+      "fields": {
+        "reference": "L24",
+        "value": "2.2uH",
+        "footprint": "wurth_we_xhmi:L_Wurth_WE-XHMI-4030",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "inductor",
+          "package_size": null,
+          "value": "2.2uH",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_inductor_0402_2_2_nano_henry",
+            "score": 0.172,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0805_2_2_micro_henry",
+            "score": 0.1706,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0806_2_2_micro_henry",
+            "score": 0.1706,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_1206_2_2_micro_henry",
+            "score": 0.1706,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_inductor_0402_2_7_nano_henry",
+            "score": 0.1636,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/L24.yaml"
+    },
+    {
+      "reference": "L25",
+      "fields": {
+        "reference": "L25",
+        "value": "220 ohm",
+        "footprint": "Inductor_SMD:L_0603_1608Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": "0603",
+          "value": "220 ohm",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/L25.yaml"
+    },
+    {
+      "reference": "R11",
+      "fields": {
+        "reference": "R11",
+        "value": "11K 1%",
+        "footprint": "Resistor_SMD:R_0402_1005Metric",
+        "library_id": "Device:R_Small",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_0402_11000_ohm",
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0402",
+          "value": "11K 1%",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_12000_ohm",
+            "score": 0.7061,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_10000_ohm",
+            "score": 0.7036,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_8200_ohm",
+            "score": 0.6414,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_15000_ohm",
+            "score": 0.6383,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_7500_ohm",
+            "score": 0.6142,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R11.yaml"
+    },
+    {
+      "reference": "R13",
+      "fields": {
+        "reference": "R13",
+        "value": "45.3K 1%",
+        "footprint": "Resistor_SMD:R_0603_1608Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_0603_45300_ohm",
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0603",
+          "value": "45.3K 1%",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_47000_ohm",
+            "score": 0.7203,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_39000_ohm",
+            "score": 0.6848,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_53600_ohm",
+            "score": 0.6814,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_56000_ohm",
+            "score": 0.667,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_33000_ohm",
+            "score": 0.634,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R13.yaml"
+    },
+    {
+      "reference": "R15",
+      "fields": {
+        "reference": "R15",
+        "value": "0.33",
+        "footprint": "Resistor_SMD:R_0402_1005Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_0402_0_33_ohm",
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0402",
+          "value": "0.33",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_0402_0_27_ohm",
+            "score": 0.936,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0805_0_3_ohm",
+            "score": 0.7172,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_0_27_ohm",
+            "score": 0.6829,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_0_47_ohm",
+            "score": 0.6364,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0805_0_47_ohm",
+            "score": 0.6364,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R15.yaml"
+    },
+    {
+      "reference": "R16",
+      "fields": {
+        "reference": "R16",
+        "value": "0.33",
+        "footprint": "Resistor_SMD:R_0402_1005Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_0402_0_33_ohm",
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0402",
+          "value": "0.33",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_0402_0_27_ohm",
+            "score": 0.936,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0805_0_3_ohm",
+            "score": 0.7172,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_0_27_ohm",
+            "score": 0.6829,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_0_47_ohm",
+            "score": 0.6364,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0805_0_47_ohm",
+            "score": 0.6364,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R16.yaml"
+    },
+    {
+      "reference": "R17",
+      "fields": {
+        "reference": "R17",
+        "value": "0.33",
+        "footprint": "Resistor_SMD:R_0402_1005Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_0402_0_33_ohm",
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0402",
+          "value": "0.33",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_0402_0_27_ohm",
+            "score": 0.936,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0805_0_3_ohm",
+            "score": 0.7172,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_0_27_ohm",
+            "score": 0.6829,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_0_47_ohm",
+            "score": 0.6364,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0805_0_47_ohm",
+            "score": 0.6364,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R17.yaml"
+    },
+    {
+      "reference": "R18",
+      "fields": {
+        "reference": "R18",
+        "value": "0.33",
+        "footprint": "Resistor_SMD:R_0402_1005Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_0402_0_33_ohm",
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0402",
+          "value": "0.33",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_0402_0_27_ohm",
+            "score": 0.936,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0805_0_3_ohm",
+            "score": 0.7172,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_0_27_ohm",
+            "score": 0.6829,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_0_47_ohm",
+            "score": 0.6364,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0805_0_47_ohm",
+            "score": 0.6364,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R18.yaml"
+    },
+    {
+      "reference": "R19",
+      "fields": {
+        "reference": "R19",
+        "value": "0.33",
+        "footprint": "Resistor_SMD:R_0402_1005Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_0402_0_33_ohm",
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0402",
+          "value": "0.33",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_0402_0_27_ohm",
+            "score": 0.936,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0805_0_3_ohm",
+            "score": 0.7172,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_0_27_ohm",
+            "score": 0.6829,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_0_47_ohm",
+            "score": 0.6364,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0805_0_47_ohm",
+            "score": 0.6364,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R19.yaml"
+    },
+    {
+      "reference": "R20",
+      "fields": {
+        "reference": "R20",
+        "value": "0.33",
+        "footprint": "Resistor_SMD:R_0402_1005Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_0402_0_33_ohm",
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0402",
+          "value": "0.33",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_0402_0_27_ohm",
+            "score": 0.936,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0805_0_3_ohm",
+            "score": 0.7172,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_0_27_ohm",
+            "score": 0.6829,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_0_47_ohm",
+            "score": 0.6364,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0805_0_47_ohm",
+            "score": 0.6364,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R20.yaml"
+    },
+    {
+      "reference": "R23",
+      "fields": {
+        "reference": "R23",
+        "value": "11K 1%",
+        "footprint": "Resistor_SMD:R_0402_1005Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_0402_11000_ohm",
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0402",
+          "value": "11K 1%",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_12000_ohm",
+            "score": 0.7061,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_10000_ohm",
+            "score": 0.7036,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_8200_ohm",
+            "score": 0.6414,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_15000_ohm",
+            "score": 0.6383,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_7500_ohm",
+            "score": 0.6142,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R23.yaml"
+    },
+    {
+      "reference": "R26",
+      "fields": {
+        "reference": "R26",
+        "value": "11K 1%",
+        "footprint": "Resistor_SMD:R_0402_1005Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_0402_11000_ohm",
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0402",
+          "value": "11K 1%",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_12000_ohm",
+            "score": 0.7061,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_10000_ohm",
+            "score": 0.7036,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_8200_ohm",
+            "score": 0.6414,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_15000_ohm",
+            "score": 0.6383,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_7500_ohm",
+            "score": 0.6142,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R26.yaml"
+    },
+    {
+      "reference": "R29",
+      "fields": {
+        "reference": "R29",
+        "value": "11K 1%",
+        "footprint": "Resistor_SMD:R_0402_1005Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_0402_11000_ohm",
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0402",
+          "value": "11K 1%",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_12000_ohm",
+            "score": 0.7061,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_10000_ohm",
+            "score": 0.7036,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_8200_ohm",
+            "score": 0.6414,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_15000_ohm",
+            "score": 0.6383,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_7500_ohm",
+            "score": 0.6142,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R29.yaml"
+    },
+    {
+      "reference": "R37",
+      "fields": {
+        "reference": "R37",
+        "value": "45.3K 1%",
+        "footprint": "Resistor_SMD:R_0603_1608Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_0603_45300_ohm",
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0603",
+          "value": "45.3K 1%",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_47000_ohm",
+            "score": 0.7203,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_39000_ohm",
+            "score": 0.6848,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_53600_ohm",
+            "score": 0.6814,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_56000_ohm",
+            "score": 0.667,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_33000_ohm",
+            "score": 0.634,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R37.yaml"
+    },
+    {
+      "reference": "R42",
+      "fields": {
+        "reference": "R42",
+        "value": "Strap_Up",
+        "footprint": "Resistor_SMD:R_0402_1005Metric",
+        "library_id": "Device:R_Small",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0402",
+          "value": "Strap_Up",
+          "mpn": null
+        },
+        "reasons": [
+          "The component value could not be normalized into an OOMP ID."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_0402_0_ohm",
+            "score": 0.182,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_10_ohm",
+            "score": 0.1801,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_12_ohm",
+            "score": 0.1801,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_15_ohm",
+            "score": 0.1801,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_18_ohm",
+            "score": 0.1801,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R42.yaml"
+    },
+    {
+      "reference": "R43",
+      "fields": {
+        "reference": "R43",
+        "value": "Strap_Up",
+        "footprint": "Resistor_SMD:R_0402_1005Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0402",
+          "value": "Strap_Up",
+          "mpn": null
+        },
+        "reasons": [
+          "The component value could not be normalized into an OOMP ID."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_0402_0_ohm",
+            "score": 0.2037,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_10_ohm",
+            "score": 0.2018,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_12_ohm",
+            "score": 0.2018,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_15_ohm",
+            "score": 0.2018,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_18_ohm",
+            "score": 0.2018,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R43.yaml"
+    },
+    {
+      "reference": "R44",
+      "fields": {
+        "reference": "R44",
+        "value": "Strap_Up",
+        "footprint": "Resistor_SMD:R_0402_1005Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0402",
+          "value": "Strap_Up",
+          "mpn": null
+        },
+        "reasons": [
+          "The component value could not be normalized into an OOMP ID."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_0402_0_ohm",
+            "score": 0.2037,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_10_ohm",
+            "score": 0.2018,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_12_ohm",
+            "score": 0.2018,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_15_ohm",
+            "score": 0.2018,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_18_ohm",
+            "score": 0.2018,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R44.yaml"
+    },
+    {
+      "reference": "R45",
+      "fields": {
+        "reference": "R45",
+        "value": "Strap_Up",
+        "footprint": "Resistor_SMD:R_0402_1005Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0402",
+          "value": "Strap_Up",
+          "mpn": null
+        },
+        "reasons": [
+          "The component value could not be normalized into an OOMP ID."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_0402_0_ohm",
+            "score": 0.2037,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_10_ohm",
+            "score": 0.2018,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_12_ohm",
+            "score": 0.2018,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_15_ohm",
+            "score": 0.2018,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_18_ohm",
+            "score": 0.2018,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R45.yaml"
+    },
+    {
+      "reference": "R46",
+      "fields": {
+        "reference": "R46",
+        "value": "Strap_Down",
+        "footprint": "Resistor_SMD:R_0402_1005Metric",
+        "library_id": "Device:R_Small",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0402",
+          "value": "Strap_Down",
+          "mpn": null
+        },
+        "reasons": [
+          "The component value could not be normalized into an OOMP ID."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_0402_0_ohm",
+            "score": 0.1958,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_10_ohm",
+            "score": 0.1937,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_12_ohm",
+            "score": 0.1937,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_15_ohm",
+            "score": 0.1937,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_18_ohm",
+            "score": 0.1937,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R46.yaml"
+    },
+    {
+      "reference": "R47",
+      "fields": {
+        "reference": "R47",
+        "value": "Strap_Down",
+        "footprint": "Resistor_SMD:R_0402_1005Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0402",
+          "value": "Strap_Down",
+          "mpn": null
+        },
+        "reasons": [
+          "The component value could not be normalized into an OOMP ID."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_0402_0_ohm",
+            "score": 0.2175,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_10_ohm",
+            "score": 0.2154,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_12_ohm",
+            "score": 0.2154,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_15_ohm",
+            "score": 0.2154,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_18_ohm",
+            "score": 0.2154,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R47.yaml"
+    },
+    {
+      "reference": "R48",
+      "fields": {
+        "reference": "R48",
+        "value": "Strap_Down",
+        "footprint": "Resistor_SMD:R_0402_1005Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0402",
+          "value": "Strap_Down",
+          "mpn": null
+        },
+        "reasons": [
+          "The component value could not be normalized into an OOMP ID."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_0402_0_ohm",
+            "score": 0.2175,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_10_ohm",
+            "score": 0.2154,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_12_ohm",
+            "score": 0.2154,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_15_ohm",
+            "score": 0.2154,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_18_ohm",
+            "score": 0.2154,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R48.yaml"
+    },
+    {
+      "reference": "R49",
+      "fields": {
+        "reference": "R49",
+        "value": "Strap_Down",
+        "footprint": "Resistor_SMD:R_0402_1005Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0402",
+          "value": "Strap_Down",
+          "mpn": null
+        },
+        "reasons": [
+          "The component value could not be normalized into an OOMP ID."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_0402_0_ohm",
+            "score": 0.2175,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_10_ohm",
+            "score": 0.2154,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_12_ohm",
+            "score": 0.2154,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_15_ohm",
+            "score": 0.2154,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0402_18_ohm",
+            "score": 0.2154,
+            "reasons": [
+              "same component family",
+              "same package size"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R49.yaml"
+    },
+    {
+      "reference": "R62",
+      "fields": {
+        "reference": "R62",
+        "value": "45.3K 1%",
+        "footprint": "Resistor_SMD:R_0603_1608Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_0603_45300_ohm",
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0603",
+          "value": "45.3K 1%",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_47000_ohm",
+            "score": 0.7203,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_39000_ohm",
+            "score": 0.6848,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_53600_ohm",
+            "score": 0.6814,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_56000_ohm",
+            "score": 0.667,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_33000_ohm",
+            "score": 0.634,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R62.yaml"
+    },
+    {
+      "reference": "R65",
+      "fields": {
+        "reference": "R65",
+        "value": "45.3K 1%",
+        "footprint": "Resistor_SMD:R_0603_1608Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_0603_45300_ohm",
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0603",
+          "value": "45.3K 1%",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_47000_ohm",
+            "score": 0.7203,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_39000_ohm",
+            "score": 0.6848,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_53600_ohm",
+            "score": 0.6814,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_56000_ohm",
+            "score": 0.667,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_33000_ohm",
+            "score": 0.634,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R65.yaml"
+    },
+    {
+      "reference": "R67",
+      "fields": {
+        "reference": "R67",
+        "value": "66.5K 1%",
+        "footprint": "Resistor_SMD:R_0402_1005Metric",
+        "library_id": "Device:R_Small",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_0402_66500_ohm",
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0402",
+          "value": "66.5K 1%",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_68000_ohm",
+            "score": 0.7247,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_75000_ohm",
+            "score": 0.6938,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_56000_ohm",
+            "score": 0.6781,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_82000_ohm",
+            "score": 0.6666,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_53600_ohm",
+            "score": 0.6659,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R67.yaml"
+    },
+    {
+      "reference": "R84",
+      "fields": {
+        "reference": "R84",
+        "value": "0.33",
+        "footprint": "Resistor_SMD:R_0402_1005Metric",
+        "library_id": "Device:R_Small",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_0402_0_33_ohm",
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0402",
+          "value": "0.33",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_0402_0_27_ohm",
+            "score": 0.936,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0805_0_3_ohm",
+            "score": 0.7172,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_0_27_ohm",
+            "score": 0.6829,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_0_47_ohm",
+            "score": 0.6364,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0805_0_47_ohm",
+            "score": 0.6364,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R84.yaml"
+    },
+    {
+      "reference": "R86",
+      "fields": {
+        "reference": "R86",
+        "value": "0.33",
+        "footprint": "Resistor_SMD:R_0402_1005Metric",
+        "library_id": "Device:R_Small",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_0402_0_33_ohm",
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0402",
+          "value": "0.33",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_0402_0_27_ohm",
+            "score": 0.936,
+            "reasons": [
+              "same component family",
+              "same package size",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0805_0_3_ohm",
+            "score": 0.7172,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_0_27_ohm",
+            "score": 0.6829,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0603_0_47_ohm",
+            "score": 0.6364,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_0805_0_47_ohm",
+            "score": 0.6364,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R86.yaml"
+    },
+    {
+      "reference": "R96",
+      "fields": {
+        "reference": "R96",
+        "value": "12.7K 1%",
+        "footprint": "Resistor_SMD:R_0603_1608Metric",
+        "library_id": "Device:R_Small",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_0603_12700_ohm",
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0603",
+          "value": "12.7K 1%",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_12000_ohm",
+            "score": 0.7153,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_15000_ohm",
+            "score": 0.6809,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_10000_ohm",
+            "score": 0.6588,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_18000_ohm",
+            "score": 0.6254,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_8200_ohm",
+            "score": 0.5988,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R96.yaml"
+    },
+    {
+      "reference": "R100",
+      "fields": {
+        "reference": "R100",
+        "value": "45.3K 1%",
+        "footprint": "Resistor_SMD:R_0603_1608Metric",
+        "library_id": "Device:R_Small",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_0603_45300_ohm",
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0603",
+          "value": "45.3K 1%",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_47000_ohm",
+            "score": 0.7203,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_39000_ohm",
+            "score": 0.6848,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_53600_ohm",
+            "score": 0.6814,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_56000_ohm",
+            "score": 0.667,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_33000_ohm",
+            "score": 0.634,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R100.yaml"
+    },
+    {
+      "reference": "R103",
+      "fields": {
+        "reference": "R103",
+        "value": "45.3K 1%",
+        "footprint": "Resistor_SMD:R_0603_1608Metric",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": "electronic_resistor_0603_45300_ohm",
+        "inferred": {
+          "kind": "resistor",
+          "package_size": "0603",
+          "value": "45.3K 1%",
+          "mpn": null
+        },
+        "reasons": [
+          "The exact normalized component is not present in the OOMP parts directory."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_47000_ohm",
+            "score": 0.7203,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_39000_ohm",
+            "score": 0.6848,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_53600_ohm",
+            "score": 0.6814,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_56000_ohm",
+            "score": 0.667,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_resistor_quarter_watt_through_hole_33000_ohm",
+            "score": 0.634,
+            "reasons": [
+              "same component family",
+              "nearby normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/R103.yaml"
+    },
+    {
+      "reference": "U1",
+      "fields": {
+        "reference": "U1",
+        "value": "DP83867CSRGZR",
+        "footprint": "DP83867CSRGZR:XCVR_DP83867CSRGZR",
+        "library_id": "DP83867CSRGZR:DP83867CSRGZR",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "DP83867CSRGZR",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U1.yaml"
+    },
+    {
+      "reference": "U2",
+      "fields": {
+        "reference": "U2",
+        "value": "TPS56838RPAR",
+        "footprint": "TPS56838RPAR:CONV_TPS56838RPAR",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "TPS56838RPAR",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U2.yaml"
+    },
+    {
+      "reference": "U4",
+      "fields": {
+        "reference": "U4",
+        "value": "TPD4EUSB30",
+        "footprint": "Package_SON:USON-10_2.5x1.0mm_P0.5mm",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "TPD4EUSB30",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U4.yaml"
+    },
+    {
+      "reference": "U5",
+      "fields": {
+        "reference": "U5",
+        "value": "TPD4EUSB30",
+        "footprint": "Package_SON:USON-10_2.5x1.0mm_P0.5mm",
+        "library_id": "CM5IO:TPD4EUSB30",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "TPD4EUSB30",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U5.yaml"
+    },
+    {
+      "reference": "U6",
+      "fields": {
+        "reference": "U6",
+        "value": "TPD4EUSB30",
+        "footprint": "Package_SON:USON-10_2.5x1.0mm_P0.5mm",
+        "library_id": "CM5IO:TPD4EUSB30",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "TPD4EUSB30",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U6.yaml"
+    },
+    {
+      "reference": "U7",
+      "fields": {
+        "reference": "U7",
+        "value": "MagJack-A70-112-331N126",
+        "footprint": "CM5IO:TRJG0926HENL",
+        "library_id": "CM5IO:MagJack-A70-112-331N126",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "MagJack-A70-112-331N126",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U7.yaml"
+    },
+    {
+      "reference": "U8",
+      "fields": {
+        "reference": "U8",
+        "value": "TPD4EUSB30",
+        "footprint": "Package_SON:USON-10_2.5x1.0mm_P0.5mm",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "TPD4EUSB30",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U8.yaml"
+    },
+    {
+      "reference": "U9",
+      "fields": {
+        "reference": "U9",
+        "value": "MagJack-A70-112-331N126",
+        "footprint": "CM5IO:TRJG0926HENL",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "MagJack-A70-112-331N126",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U9.yaml"
+    },
+    {
+      "reference": "U10",
+      "fields": {
+        "reference": "U10",
+        "value": "DP83867CSRGZR",
+        "footprint": "DP83867CSRGZR:XCVR_DP83867CSRGZR",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "DP83867CSRGZR",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U10.yaml"
+    },
+    {
+      "reference": "U11",
+      "fields": {
+        "reference": "U11",
+        "value": "TPD4EUSB30",
+        "footprint": "Package_SON:USON-10_2.5x1.0mm_P0.5mm",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "TPD4EUSB30",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U11.yaml"
+    },
+    {
+      "reference": "U12",
+      "fields": {
+        "reference": "U12",
+        "value": "TPD4EUSB30",
+        "footprint": "Package_SON:USON-10_2.5x1.0mm_P0.5mm",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "TPD4EUSB30",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U12.yaml"
+    },
+    {
+      "reference": "U13",
+      "fields": {
+        "reference": "U13",
+        "value": "MagJack-A70-112-331N126",
+        "footprint": "CM5IO:TRJG0926HENL",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "MagJack-A70-112-331N126",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U13.yaml"
+    },
+    {
+      "reference": "U14",
+      "fields": {
+        "reference": "U14",
+        "value": "DP83867CSRGZR",
+        "footprint": "DP83867CSRGZR:XCVR_DP83867CSRGZR",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "DP83867CSRGZR",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U14.yaml"
+    },
+    {
+      "reference": "U15",
+      "fields": {
+        "reference": "U15",
+        "value": "TPD4EUSB30",
+        "footprint": "Package_SON:USON-10_2.5x1.0mm_P0.5mm",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "TPD4EUSB30",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U15.yaml"
+    },
+    {
+      "reference": "U16",
+      "fields": {
+        "reference": "U16",
+        "value": "TPD4EUSB30",
+        "footprint": "Package_SON:USON-10_2.5x1.0mm_P0.5mm",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "TPD4EUSB30",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U16.yaml"
+    },
+    {
+      "reference": "U17",
+      "fields": {
+        "reference": "U17",
+        "value": "MagJack-A70-112-331N126",
+        "footprint": "CM5IO:TRJG0926HENL",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "MagJack-A70-112-331N126",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U17.yaml"
+    },
+    {
+      "reference": "U18",
+      "fields": {
+        "reference": "U18",
+        "value": "DP83867CSRGZR",
+        "footprint": "DP83867CSRGZR:XCVR_DP83867CSRGZR",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "DP83867CSRGZR",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U18.yaml"
+    },
+    {
+      "reference": "U19",
+      "fields": {
+        "reference": "U19",
+        "value": "TPD4EUSB30",
+        "footprint": "Package_SON:USON-10_2.5x1.0mm_P0.5mm",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "TPD4EUSB30",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U19.yaml"
+    },
+    {
+      "reference": "U20",
+      "fields": {
+        "reference": "U20",
+        "value": "TPD4EUSB30",
+        "footprint": "Package_SON:USON-10_2.5x1.0mm_P0.5mm",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "TPD4EUSB30",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U20.yaml"
+    },
+    {
+      "reference": "U21",
+      "fields": {
+        "reference": "U21",
+        "value": "MagJack-A70-112-331N126",
+        "footprint": "CM5IO:TRJG0926HENL",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "MagJack-A70-112-331N126",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U21.yaml"
+    },
+    {
+      "reference": "U22",
+      "fields": {
+        "reference": "U22",
+        "value": "TPD4EUSB30",
+        "footprint": "Package_SON:USON-10_2.5x1.0mm_P0.5mm",
+        "library_id": "CM5IO:TPD4EUSB30",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "TPD4EUSB30",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U22.yaml"
+    },
+    {
+      "reference": "U23",
+      "fields": {
+        "reference": "U23",
+        "value": "TPD4EUSB30",
+        "footprint": "Package_SON:USON-10_2.5x1.0mm_P0.5mm",
+        "library_id": "CM5IO:TPD4EUSB30",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "TPD4EUSB30",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U23.yaml"
+    },
+    {
+      "reference": "U24",
+      "fields": {
+        "reference": "U24",
+        "value": "TPS56838RPAR",
+        "footprint": "TPS56838RPAR:CONV_TPS56838RPAR",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "TPS56838RPAR",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U24.yaml"
+    },
+    {
+      "reference": "U25",
+      "fields": {
+        "reference": "U25",
+        "value": "SN74LVC2G17DBVR",
+        "footprint": "SN74LVC2G17DBVR:SOT95P280X145-6N",
+        "library_id": "SN74LVC2G17DBVR:SN74LVC2G17DBVR",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "SN74LVC2G17DBVR",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U25.yaml"
+    },
+    {
+      "reference": "U26",
+      "fields": {
+        "reference": "U26",
+        "value": "TPS56838RPAR",
+        "footprint": "TPS56838RPAR:CONV_TPS56838RPAR",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "TPS56838RPAR",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U26.yaml"
+    },
+    {
+      "reference": "U27",
+      "fields": {
+        "reference": "U27",
+        "value": "TPS56838RPAR",
+        "footprint": "TPS56838RPAR:CONV_TPS56838RPAR",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "TPS56838RPAR",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U27.yaml"
+    },
+    {
+      "reference": "U28",
+      "fields": {
+        "reference": "U28",
+        "value": "SN74LVC2G17DBVR",
+        "footprint": "SN74LVC2G17DBVR:SOT95P280X145-6N",
+        "library_id": "SN74LVC2G17DBVR:SN74LVC2G17DBVR",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "SN74LVC2G17DBVR",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U28.yaml"
+    },
+    {
+      "reference": "U29",
+      "fields": {
+        "reference": "U29",
+        "value": "DS250DF230ZLST",
+        "footprint": "DS250DF230ZLST:NFBGA36_ZLS_TEX-M",
+        "library_id": "DS250DF230ZLST:DS250DF230ZLST",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "DS250DF230ZLST",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U29.yaml"
+    },
+    {
+      "reference": "U30",
+      "fields": {
+        "reference": "U30",
+        "value": "TPS3840DL42",
+        "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+        "library_id": "TPS3840PL30DBVRQ1:TPS3840PL30DBVRQ1",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "TPS3840DL42",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U30.yaml"
+    },
+    {
+      "reference": "U31",
+      "fields": {
+        "reference": "U31",
+        "value": "DS250DF230ZLST",
+        "footprint": "DS250DF230ZLST:NFBGA36_ZLS_TEX-M",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "DS250DF230ZLST",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U31.yaml"
+    },
+    {
+      "reference": "U34",
+      "fields": {
+        "reference": "U34",
+        "value": "TLV62569DRL",
+        "footprint": "Package_TO_SOT_SMD:SOT-563",
+        "library_id": "Regulator_Switching:TLV62569DRL",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "TLV62569DRL",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U34.yaml"
+    },
+    {
+      "reference": "U35",
+      "fields": {
+        "reference": "U35",
+        "value": "NCP186AMX250TAG",
+        "footprint": "NCP186AMX250TAG:XDFN8_1P7X1P3_ONS",
+        "library_id": "NCP186AMX250TAG:NCP186AMX250TAG",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "NCP186AMX250TAG",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U35.yaml"
+    },
+    {
+      "reference": "U36",
+      "fields": {
+        "reference": "U36",
+        "value": "NCP186AMX250TAG",
+        "footprint": "NCP186AMX250TAG:XDFN8_1P7X1P3_ONS",
+        "library_id": "NCP186AMX250TAG:NCP186AMX250TAG",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "NCP186AMX250TAG",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U36.yaml"
+    },
+    {
+      "reference": "U39",
+      "fields": {
+        "reference": "U39",
+        "value": "NCP163ASN180T1G",
+        "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+        "library_id": "Regulator_Linear:NCP163ASN180T1G",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "NCP163ASN180T1G",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U39.yaml"
+    },
+    {
+      "reference": "U45",
+      "fields": {
+        "reference": "U45",
+        "value": "TPS56838RPAR",
+        "footprint": "TPS56838RPAR:CONV_TPS56838RPAR",
+        "library_id": "TPS56838RPAR:TPS56838RPAR",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "TPS56838RPAR",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U45.yaml"
+    },
+    {
+      "reference": "U46",
+      "fields": {
+        "reference": "U46",
+        "value": "TPS56838RPAR",
+        "footprint": "TPS56838RPAR:CONV_TPS56838RPAR",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "TPS56838RPAR",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/U46.yaml"
+    },
+    {
+      "reference": "X1",
+      "fields": {
+        "reference": "X1",
+        "value": "ECS-2520MV-240-DN-TR",
+        "footprint": "Oscillator:Oscillator_SMD_ECS_2520MV-xxx-xx-4Pin_2.5x2.0mm",
+        "library_id": "Oscillator:ECS-2520MV-xxx-xx",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "ECS-2520MV-240-DN-TR",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/X1.yaml"
+    },
+    {
+      "reference": "Y1",
+      "fields": {
+        "reference": "Y1",
+        "value": "Crystal_GND24",
+        "footprint": "Oscillator:Oscillator_SMD_ECS_2520MV-xxx-xx-4Pin_2.5x2.0mm",
+        "library_id": "Device:Crystal_GND24",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "crystal",
+          "package_size": null,
+          "value": "Crystal_GND24",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_crystal_hc_49s_smd_surface_mount_2_pin_24_mhz_20_pf_35_ohm_esr",
+            "score": 0.1645,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_5032_surface_mount_2_pin_8_mhz_20_pf",
+            "score": 0.162,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_hc_49s_smd_surface_mount_2_pin_18_432_mhz_20_pf_45_ohm_esr",
+            "score": 0.1578,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_hc_49s_smd_surface_mount_2_pin_24_576_mhz_20_pf_35_ohm_esr",
+            "score": 0.1578,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_hc_49s_smd_surface_mount_2_pin_5_mhz_20_pf_80_ohm_esr",
+            "score": 0.1574,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/Y1.yaml"
+    },
+    {
+      "reference": "Y2",
+      "fields": {
+        "reference": "Y2",
+        "value": "Crystal_GND24",
+        "footprint": "Oscillator:Oscillator_SMD_ECS_2520MV-xxx-xx-4Pin_2.5x2.0mm",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "crystal",
+          "package_size": null,
+          "value": "Crystal_GND24",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_crystal_hc_49s_smd_surface_mount_2_pin_24_mhz_20_pf_35_ohm_esr",
+            "score": 0.1675,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_5032_surface_mount_2_pin_8_mhz_20_pf",
+            "score": 0.1648,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_hc_49s_smd_surface_mount_2_pin_18_432_mhz_20_pf_45_ohm_esr",
+            "score": 0.1606,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_hc_49s_smd_surface_mount_2_pin_24_576_mhz_20_pf_35_ohm_esr",
+            "score": 0.1606,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_hc_49s_smd_surface_mount_2_pin_5_mhz_20_pf_80_ohm_esr",
+            "score": 0.1604,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/Y2.yaml"
+    },
+    {
+      "reference": "Y3",
+      "fields": {
+        "reference": "Y3",
+        "value": "Crystal_GND24",
+        "footprint": "Oscillator:Oscillator_SMD_ECS_2520MV-xxx-xx-4Pin_2.5x2.0mm",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "crystal",
+          "package_size": null,
+          "value": "Crystal_GND24",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_crystal_hc_49s_smd_surface_mount_2_pin_24_mhz_20_pf_35_ohm_esr",
+            "score": 0.1675,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_5032_surface_mount_2_pin_8_mhz_20_pf",
+            "score": 0.1648,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_hc_49s_smd_surface_mount_2_pin_18_432_mhz_20_pf_45_ohm_esr",
+            "score": 0.1606,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_hc_49s_smd_surface_mount_2_pin_24_576_mhz_20_pf_35_ohm_esr",
+            "score": 0.1606,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_hc_49s_smd_surface_mount_2_pin_5_mhz_20_pf_80_ohm_esr",
+            "score": 0.1604,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/Y3.yaml"
+    },
+    {
+      "reference": "Y4",
+      "fields": {
+        "reference": "Y4",
+        "value": "Crystal_GND24",
+        "footprint": "Oscillator:Oscillator_SMD_ECS_2520MV-xxx-xx-4Pin_2.5x2.0mm",
+        "library_id": "",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "crystal",
+          "package_size": null,
+          "value": "Crystal_GND24",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_crystal_hc_49s_smd_surface_mount_2_pin_24_mhz_20_pf_35_ohm_esr",
+            "score": 0.1675,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_5032_surface_mount_2_pin_8_mhz_20_pf",
+            "score": 0.1648,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_hc_49s_smd_surface_mount_2_pin_18_432_mhz_20_pf_45_ohm_esr",
+            "score": 0.1606,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_hc_49s_smd_surface_mount_2_pin_24_576_mhz_20_pf_35_ohm_esr",
+            "score": 0.1606,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_crystal_hc_49s_smd_surface_mount_2_pin_5_mhz_20_pf_80_ohm_esr",
+            "score": 0.1604,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/Y4.yaml"
+    }
+  ]
+}

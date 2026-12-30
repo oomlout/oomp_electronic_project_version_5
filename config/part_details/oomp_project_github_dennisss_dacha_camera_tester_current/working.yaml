@@ -59,3 +59,154 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 794705f3d1aa1612ecd1d403df872a5e2abac1567c54b009b6ce15e9b5a923cb
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: f71ad6387808eca93458b2d2b27106121dd73a2798c8acb0a0d36de7ae9138d3
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J3
+    value: UDPI
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: U1
+    value: '~'
+    footprint: Components:XIAO_NRF52840
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: POWER
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: J1
+    value: FPC
+    footprint: Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin
+    candidate: null
+  - reference: R1
+    value: 100K
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_100000_ohm
+    candidate: null
+  - reference: Q2
+    value: AO3401A
+    footprint: Package_TO_SOT_SMD:SOT-23
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: CR1
+    value: MSS1P3L-M3/89A
+    footprint: MSS1P3L_M3_89A:DIODE_MSP3V3
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 33.0
+  height: 29.0
+  thickness: 1.6
+  origin:
+  - 100.0
+  - 100.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 33.0
+      - 0.0
+    - - 33.0
+      - 29.0
+    - - 0.0
+      - 29.0
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J3
+    pin: '1'
+    name: ENABLE
+    net: ENABLE
+    description: PCB net, function unverified
+    side: front
+    x: 5.09
+    y: 9.94
+  - reference: J3
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.55
+    y: 9.94
+  - reference: J2
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 30.285
+    y: 9.9173
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 27.745
+    y: 9.9173
+  - reference: J1
+    pin: '1'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: front
+    x: 30.27
+    y: 2.76
+  - reference: J1
+    pin: '2'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 30.27
+    y: 5.3
+  - reference: J1
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 27.73
+    y: 2.76
+  - reference: J1
+    pin: '4'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: front
+    x: 27.73
+    y: 5.3
+  - reference: J1
+    pin: '5'
+    name: ENABLE
+    net: ENABLE
+    description: PCB net, function unverified
+    side: front
+    x: 25.19
+    y: 2.76
+# END generated CAD

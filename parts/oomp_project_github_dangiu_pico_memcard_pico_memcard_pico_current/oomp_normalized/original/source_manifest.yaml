@@ -1,0 +1,23 @@
+format: kicad
+upstream_repository: https://github.com/dangiu/PicoMemcard.git
+upstream_commit: 9ea646810366574740b03e3211b655de870a03dc
+upstream_ref: 9ea646810366574740b03e3211b655de870a03dc
+upstream_design: pcb/PicoMemcard-pico/PicoMemcard-pico
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/dangiu/PicoMemcard/9ea646810366574740b03e3211b655de870a03dc/pcb/PicoMemcard-pico/PicoMemcard-pico.kicad_pcb
+  sha256: 17dbbb55c47fcb7a9580e70d50760a4c2884280fd18c29ab2080237349e557be
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/dangiu/PicoMemcard/9ea646810366574740b03e3211b655de870a03dc/pcb/PicoMemcard-pico/PicoMemcard-pico.kicad_sch
+  sha256: 805f6fd5d322f57fbdb0ca0176f853bdf7c9219bf9680687b03108803bfcb485
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/dangiu/PicoMemcard/9ea646810366574740b03e3211b655de870a03dc/pcb/PicoMemcard-pico/PicoMemcard-pico.kicad_pro
+  sha256: c27b3dea4b6b3261b9ed5caf529b5bfeaa344a40dd14b4d271db9a86d8d0617f
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/dangiu/PicoMemcard/9ea646810366574740b03e3211b655de870a03dc/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/dangiu/PicoMemcard/9ea646810366574740b03e3211b655de870a03dc/README.md
+  sha256: 17f6c74b820c601f547d260daa7c32bd06fc35a08e24e690de66e593b9a682df
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

@@ -60,3 +60,131 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: e1d396e67da652b7bc032663101d2890f452920b300680fcf675ea6e130d10e6
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: f5f5c5d7440c8b3e4dbfdc045d4ce1397025624fd55bf0135bac4747924e2126
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U101
+    value: W25Q64FVSS
+    footprint: Package_SO:SOIJ-8_5.3x5.3mm_P1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C101
+    value: 100n
+    footprint: Capacitor_SMD:C_0603_1608Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: J101
+    value: Conn_02x04_Odd_Even
+    footprint: Connector_PinHeader_1.27mm:PinHeader_2x04_P1.27mm_Vertical_SMD
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U102
+    value: MAX40200AUK
+    footprint: Package_TO_SOT_SMD:SOT-23-5
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 11.2
+  height: 10.3
+  thickness: 1.6
+  origin:
+  - 94.4
+  - 93.2
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 11.2
+      - 0.0
+  - - - 0.0
+      - 10.3
+    - - 0.0
+      - 0.0
+  - - - 11.2
+      - 0.0
+    - - 11.2
+      - 10.3
+  - - - 11.2
+      - 10.3
+    - - 0.0
+      - 10.3
+  holes: []
+  pins:
+  - reference: J101
+    pin: '1'
+    name: /VCC
+    net: /VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 7.5754
+    y: 5.022
+  - reference: J101
+    pin: '2'
+    name: /~{CS}
+    net: /~{CS}
+    description: Chip select (inferred)
+    side: back
+    x: 3.6754
+    y: 5.022
+  - reference: J101
+    pin: '3'
+    name: /~{HOLD}
+    net: /~{HOLD}
+    description: PCB net, function unverified
+    side: back
+    x: 7.5754
+    y: 6.292
+  - reference: J101
+    pin: '4'
+    name: /DQ1
+    net: /DQ1
+    description: PCB net, function unverified
+    side: back
+    x: 3.6754
+    y: 6.292
+  - reference: J101
+    pin: '5'
+    name: /CLK
+    net: /CLK
+    description: PCB net, function unverified
+    side: back
+    x: 7.5754
+    y: 7.562
+  - reference: J101
+    pin: '6'
+    name: /~{WP}
+    net: /~{WP}
+    description: PCB net, function unverified
+    side: back
+    x: 3.6754
+    y: 7.562
+  - reference: J101
+    pin: '7'
+    name: /DQ0
+    net: /DQ0
+    description: PCB net, function unverified
+    side: back
+    x: 7.5754
+    y: 8.832
+  - reference: J101
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 3.6754
+    y: 8.832
+# END generated CAD

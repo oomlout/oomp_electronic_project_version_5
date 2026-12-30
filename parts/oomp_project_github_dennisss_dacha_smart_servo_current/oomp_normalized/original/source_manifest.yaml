@@ -1,0 +1,26 @@
+format: kicad
+upstream_repository: https://github.com/dennisss/dacha.git
+upstream_commit: a090dd7d2dae969fee5ea5ee473b1de8bea0770f
+upstream_ref: a090dd7d2dae969fee5ea5ee473b1de8bea0770f
+upstream_design: pkg/cnc/boards/smart_servo/board/board
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/cnc/boards/smart_servo/board/board.kicad_pcb
+  sha256: 7552c4b3e8097b9d73be532e5fca2437facb267018e56b8351e1317d63882e23
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/cnc/boards/smart_servo/board/board.kicad_sch
+  sha256: fef43a9f8ad04daad69fd5768769a30cb84af78b8a150c2db49dd9e34418788a
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/cnc/boards/smart_servo/board/board.kicad_pro
+  sha256: 709b7a387ffd26fd980bc08960c1c6e8188a65f247804643e2e870f39062720f
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/LICENSE
+  sha256: 94a2255a530799344edcd0bf45b1fea24c9ab8a2f1b77d127a024f5d37cd32f3
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/README.md
+  sha256: ffa97fe5f7c49e4cd2044d6b1c048f47f2ccb9ef192bce822066e408e71976be
+- path: upstream/3-LICENSE
+  source_url: https://raw.githubusercontent.com/dennisss/dacha/a090dd7d2dae969fee5ea5ee473b1de8bea0770f/pkg/cnc/boards/LICENSE
+  sha256: b01f00ae213578d3da2a93297048dd40a26d6732a8707c7e4a0a93b0f4dc2805
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

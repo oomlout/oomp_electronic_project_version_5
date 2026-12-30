@@ -60,3 +60,303 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 46a9cd64a9228ff1f5d4dc9e6118b9028419d29e5a09f46fd07cdc1fbf000468
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 1e4cf942e8a9589801826ef8e753c89c19edb0fcfc20379744874b927fa71809
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: K1
+    value: SRD-05VDC-SL-C
+    footprint: Relay_THT:RELAY_SRD-05VDC-SL-C
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: C
+    footprint: Capacitor_SMD:C_1210_3225Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 10k
+    footprint: Resistor_SMD:R_1210_3225Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_1210_10000_ohm
+  - reference: R4
+    value: 2k7
+    footprint: Resistor_SMD:R_1210_3225Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_1210_2700_ohm
+  - reference: J2
+    value: Input
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: R7
+    value: R
+    footprint: Resistor_SMD:R_1210_3225Metric_Pad1.30x2.65mm_HandSolder
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: Servo
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: A1
+    value: Arduino_Nano_Every
+    footprint: Module:Arduino_Nano
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: PS1
+    value: TEL_8-2411
+    footprint: TestPoint:TEL82411
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J5
+    value: FSR
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 10k
+    footprint: Resistor_SMD:R_1210_3225Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_1210_10000_ohm
+  - reference: J6
+    value: Magnet
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 2k7
+    footprint: Resistor_SMD:R_1210_3225Metric
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_1210_2700_ohm
+  - reference: D1
+    value: D
+    footprint: Resistor_SMD:R_1210_3225Metric_Pad1.30x2.65mm_HandSolder
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: OptSensor
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: J1
+    value: VCC
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: HCPL-2631
+    footprint: Package_DIP:DIP-8_W7.62mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  off_board_holes:
+  - reference: H2
+    role: mounting
+    x: -9.05
+    y: -0.5
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: plated
+  status: ready
+  width: 58.45
+  height: 45.5
+  thickness: 1.6
+  origin:
+  - 89.05
+  - 73.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 58.45
+      - 0.0
+    - - 58.45
+      - 45.5
+    - - 0.0
+      - 45.5
+    - - 0.0
+      - 0.0
+  holes:
+  - reference: H2
+    role: mounting
+    x: 33.7
+    y: 9.5
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: plated
+  pins:
+  - reference: J2
+    pin: '1'
+    name: Net-(J2-Pin_1)
+    net: Net-(J2-Pin_1)
+    description: PCB net, function unverified
+    side: front
+    x: 32.26
+    y: 2.5
+  - reference: J2
+    pin: '2'
+    name: Net-(J2-Pin_2)
+    net: Net-(J2-Pin_2)
+    description: PCB net, function unverified
+    side: front
+    x: 29.72
+    y: 2.5
+  - reference: J2
+    pin: '3'
+    name: unconnected-(J2-Pin_3-Pad3)
+    net: unconnected-(J2-Pin_3-Pad3)
+    description: No named connection in PCB
+    side: front
+    x: 27.18
+    y: 2.5
+  - reference: J2
+    pin: '4'
+    name: unconnected-(J2-Pin_4-Pad4)
+    net: unconnected-(J2-Pin_4-Pad4)
+    description: No named connection in PCB
+    side: front
+    x: 24.64
+    y: 2.5
+  - reference: J3
+    pin: '1'
+    name: /PWM
+    net: /PWM
+    description: PCB net, function unverified
+    side: front
+    x: 39.475
+    y: 24.65
+  - reference: J3
+    pin: '2'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 36.935
+    y: 24.65
+  - reference: J3
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 34.395
+    y: 24.65
+  - reference: J5
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 51.45
+    y: 42.75
+  - reference: J5
+    pin: '2'
+    name: Net-(A1-A2)
+    net: Net-(A1-A2)
+    description: PCB net, function unverified
+    side: front
+    x: 48.91
+    y: 42.75
+  - reference: J6
+    pin: '1'
+    name: Net-(J6-Pin_1)
+    net: Net-(J6-Pin_1)
+    description: PCB net, function unverified
+    side: front
+    x: 36.45
+    y: 2.475
+  - reference: J6
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 38.99
+    y: 2.475
+  - reference: J4
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 56.2
+    y: 31.67
+  - reference: J4
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 56.2
+    y: 34.21
+  - reference: J4
+    pin: '3'
+    name: /D5
+    net: /D5
+    description: PCB net, function unverified
+    side: front
+    x: 56.2
+    y: 36.75
+  - reference: J4
+    pin: '4'
+    name: Net-(A1-A1)
+    net: Net-(A1-A1)
+    description: PCB net, function unverified
+    side: front
+    x: 56.2
+    y: 39.29
+  - reference: J1
+    pin: '1'
+    name: +24V
+    net: +24V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 20.7
+    y: 2.525
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 18.16
+    y: 2.525
+# END generated CAD

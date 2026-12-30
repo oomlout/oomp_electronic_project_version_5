@@ -59,3 +59,213 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 9a85a4a18b6655e1c6682b8bb5048ae159df19141e139796f02256ad0e4c3813
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 455313ebb033cb029f441e038e0aafae2cd0514cc3dc99db4de54878b58a4832
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: POWER
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: J4
+    value: LED
+    footprint: Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: '~'
+    footprint: Components:XIAO_NRF52840
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: POWER
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: R1
+    value: '100'
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_100_ohm
+    candidate: null
+  - reference: R6
+    value: 100m 1% 1/2W
+    footprint: Resistor_SMD:R_1206_3216Metric
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_1206_100000000_ohm
+  - reference: C7
+    value: 0.1uF 10V
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: R4
+    value: 100m 1% 1/2W
+    footprint: Resistor_SMD:R_1206_3216Metric
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_resistor_1206_100000000_ohm
+  - reference: R3
+    value: '100'
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_100_ohm
+    candidate: null
+  - reference: R2
+    value: '100'
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_100_ohm
+    candidate: null
+  - reference: R5
+    value: '100'
+    footprint: Resistor_SMD:R_0805_2012Metric
+    side: back
+    status: matched
+    oomp_id: electronic_resistor_0805_100_ohm
+    candidate: null
+  - reference: U3
+    value: 74AHCT1G125
+    footprint: Package_TO_SOT_SMD:SOT-23-5
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 32.0
+  height: 28.0
+  thickness: 1.6
+  origin:
+  - 99.0
+  - 99.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 32.0
+      - 0.0
+    - - 32.0
+      - 28.0
+    - - 0.0
+      - 28.0
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 27.2318
+    y: 8.2592
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 27.2318
+    y: 10.7992
+  - reference: J4
+    pin: '1'
+    name: Net-(J4-Pin_1)
+    net: Net-(J4-Pin_1)
+    description: PCB net, function unverified
+    side: front
+    x: 3.0
+    y: 3.0
+  - reference: J4
+    pin: '2'
+    name: Net-(J4-Pin_2)
+    net: Net-(J4-Pin_2)
+    description: PCB net, function unverified
+    side: front
+    x: 3.0
+    y: 5.54
+  - reference: J4
+    pin: '3'
+    name: Net-(J4-Pin_3)
+    net: Net-(J4-Pin_3)
+    description: PCB net, function unverified
+    side: front
+    x: 3.0
+    y: 8.08
+  - reference: J4
+    pin: '4'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 3.0
+    y: 10.62
+  - reference: J4
+    pin: '5'
+    name: V_POE
+    net: V_POE
+    description: PCB net, function unverified
+    side: front
+    x: 3.0
+    y: 13.16
+  - reference: J4
+    pin: '6'
+    name: Net-(J4-Pin_6)
+    net: Net-(J4-Pin_6)
+    description: PCB net, function unverified
+    side: front
+    x: 3.0
+    y: 15.7
+  - reference: J4
+    pin: '7'
+    name: CURRENT_SENSE
+    net: CURRENT_SENSE
+    description: PCB net, function unverified
+    side: front
+    x: 3.0
+    y: 18.24
+  - reference: J4
+    pin: '8'
+    name: CURRENT_SENSE
+    net: CURRENT_SENSE
+    description: PCB net, function unverified
+    side: front
+    x: 3.0
+    y: 20.78
+  - reference: J2
+    pin: '1'
+    name: V_POE
+    net: V_POE
+    description: PCB net, function unverified
+    side: front
+    x: 14.3359
+    y: 21.5175
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 14.3359
+    y: 24.0575
+# END generated CAD

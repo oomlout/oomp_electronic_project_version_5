@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/FOSSEE/OpenPLC.git
+upstream_commit: bae9eb84194ad98cf73cf1982dab654bf30947cb
+upstream_ref: bae9eb84194ad98cf73cf1982dab654bf30947cb
+upstream_design: OpenPLC_modules/switches/switches
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/FOSSEE/OpenPLC/bae9eb84194ad98cf73cf1982dab654bf30947cb/OpenPLC_modules/switches/switches.kicad_pcb
+  sha256: d591d2be42269449db467e1de32b28ece1f9fbe149d2a423a6a715542fa284a5
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/FOSSEE/OpenPLC/bae9eb84194ad98cf73cf1982dab654bf30947cb/OpenPLC_modules/switches/switches.sch
+  sha256: 67df3cda9ba8f6f012237cb437816f61c3cd17be946fbc0a8b916d79ed8f22b9
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/FOSSEE/OpenPLC/bae9eb84194ad98cf73cf1982dab654bf30947cb/OpenPLC_modules/switches/switches.pro
+  sha256: b1f95e0002e7bec79e05434f858af664c48ca8007cc3c56b430fa9963c68bd93
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/FOSSEE/OpenPLC/bae9eb84194ad98cf73cf1982dab654bf30947cb/OpenPLC_modules/switches/switches-cache.lib
+  sha256: d204b83aa5cdfb218e59856e5a2c93e1093f97b424b5e80f2c8cd1adb32e9c61
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/FOSSEE/OpenPLC/bae9eb84194ad98cf73cf1982dab654bf30947cb/LICENSE
+  sha256: 567ed4c12dcbef086a1060704e7c005ca1d751134f5289c67906c85b2f9dd00f
+- path: upstream/2-LICENSE
+  source_url: https://raw.githubusercontent.com/FOSSEE/OpenPLC/bae9eb84194ad98cf73cf1982dab654bf30947cb/OpenPLC_modules/LICENSE
+  sha256: ab1c58467f32e1a4857cda244b3038ffcdc2e70057d1d02ea3b86a4935a65e73
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/FOSSEE/OpenPLC/bae9eb84194ad98cf73cf1982dab654bf30947cb/OpenPLC_modules/README.md
+  sha256: 6a79437890de85bd31373455966a3e6f9ea511746406abe3ec09432203f0f943
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

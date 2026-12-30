@@ -59,3 +59,139 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: cbc57e287ef69ead67741797a2af5adfd8e7d968ba06b86000427fcb1c7b8b67
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 29c1ae343cfb763c742fc468b4805e7dc8a646e9a576e26ce951573a3ac2a856
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: D1
+    value: LED
+    footprint: LED_SMD:LED_1206_3216Metric_Pad1.42x1.75mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_led_1206
+    candidate: null
+  - reference: J1
+    value: PROG
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: R1
+    value: '200'
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_200_ohm
+    candidate: null
+  - reference: R2
+    value: 1K
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_1000_ohm
+    candidate: null
+  - reference: U1
+    value: ATtiny412-SS
+    footprint: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: Conn_01x06
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  status: ready
+  width: 15.84
+  height: 16.35
+  thickness: 1.6
+  origin:
+  - 116.11
+  - 80.46
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 15.84
+      - 0.0
+    - - 15.84
+      - 16.35
+    - - 0.0
+      - 16.35
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: UPDI
+    net: UPDI
+    description: PCB net, function unverified
+    side: front
+    x: 12.04
+    y: 12.14
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.5
+    y: 12.14
+  - reference: J3
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.15
+    y: 14.48
+  - reference: J3
+    pin: '2'
+    name: unconnected-(J3-Pin_2-Pad2)
+    net: unconnected-(J3-Pin_2-Pad2)
+    description: No named connection in PCB
+    side: front
+    x: 4.15
+    y: 11.94
+  - reference: J3
+    pin: '3'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 4.15
+    y: 9.4
+  - reference: J3
+    pin: '4'
+    name: FTDI_TXO
+    net: FTDI_TXO
+    description: PCB net, function unverified
+    side: front
+    x: 4.15
+    y: 6.86
+  - reference: J3
+    pin: '5'
+    name: FTDI_RXI
+    net: FTDI_RXI
+    description: PCB net, function unverified
+    side: front
+    x: 4.15
+    y: 4.32
+  - reference: J3
+    pin: '6'
+    name: unconnected-(J3-Pin_6-Pad6)
+    net: unconnected-(J3-Pin_6-Pad6)
+    description: No named connection in PCB
+    side: front
+    x: 4.15
+    y: 1.78
+# END generated CAD

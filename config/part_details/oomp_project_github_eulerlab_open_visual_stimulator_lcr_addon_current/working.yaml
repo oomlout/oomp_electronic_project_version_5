@@ -62,3 +62,402 @@ hardware_intake:
   notices: 4
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 2b9b9cb0eeafd4a805fa8d890554734f814c94f1380951ecd0e175abf191b6e8
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: e2a2db37387b7ff03bc29e95f1959e223e547ef8be654416787d87f7a8bf46d6
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R1
+    value: 1k
+    footprint: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_quarter_watt_through_hole_1000_ohm
+    candidate: null
+  - reference: C1
+    value: 680uF
+    footprint: Capacitor_THT:CP_Radial_D6.3mm_P2.50mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 220uF
+    footprint: Capacitor_THT:CP_Radial_D6.3mm_P2.50mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: D_Schottky
+    footprint: Diode_THT:D_DO-201AD_P15.24mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: LCr_ conector
+    footprint: Connector_JST:JST_PUD_B14B-PUDSS_2x07_P2.00mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: blank in
+    footprint: extra_Connector:BNC_Amphenol_B6252HB-NPP3G-50_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J5
+    value: Green control output
+    footprint: extra_Connector:BNC_Amphenol_B6252HB-NPP3G-50_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J6
+    value: Blue control output
+    footprint: extra_Connector:BNC_Amphenol_B6252HB-NPP3G-50_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J7
+    value: Red control output
+    footprint: extra_Connector:BNC_Amphenol_B6252HB-NPP3G-50_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: L1
+    value: 33uH
+    footprint: Inductor_THT:L_Radial_D10.0mm_P5.00mm_Neosid_SD12_style3
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U4
+    value: LM2596T-5
+    footprint: Package_TO_SOT_THT:TO-220-5_P3.4x3.7mm_StaggerOdd_Lead3.8mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J8
+    value: blank_jumper
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: U1
+    value: SN74LS08N
+    footprint: Package_DIP:DIP-14_W7.62mm_Socket_LongPads
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: SN74LS08N
+    footprint: Package_DIP:DIP-14_W7.62mm_Socket_LongPads
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: SN74HC14N
+    footprint: Package_DIP:DIP-14_W7.62mm_Socket_LongPads
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 85.09
+  height: 55.118
+  thickness: 1.6
+  origin:
+  - 36.83
+  - 51.562
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 55.118
+  - - - 0.0
+      - 0.0
+    - - 85.09
+      - 0.0
+  - - - 0.0
+      - 55.118
+    - - 85.09
+      - 55.118
+  - - - 85.09
+      - 0.0
+    - - 85.09
+      - 2.032
+  - - - 85.09
+      - 55.118
+    - - 85.09
+      - 2.032
+  holes:
+  - reference: REF**
+    role: mounting
+    x: 6.858
+    y: 4.826
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: plated
+  - reference: REF**
+    role: mounting
+    x: 77.47
+    y: 4.826
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: plated
+  pins:
+  - reference: J2
+    pin: '1'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 6.35
+    y: 28.956
+  - reference: J2
+    pin: '2'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 8.35
+    y: 28.956
+  - reference: J2
+    pin: '3'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 6.35
+    y: 26.956
+  - reference: J2
+    pin: '4'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 8.35
+    y: 26.956
+  - reference: J2
+    pin: '5'
+    name: red_sig1
+    net: red_sig1
+    description: PCB net, function unverified
+    side: front
+    x: 6.35
+    y: 24.956
+  - reference: J2
+    pin: '6'
+    name: green_sig1
+    net: green_sig1
+    description: PCB net, function unverified
+    side: front
+    x: 8.35
+    y: 24.956
+  - reference: J2
+    pin: '7'
+    name: blue_sig1
+    net: blue_sig1
+    description: PCB net, function unverified
+    side: front
+    x: 6.35
+    y: 22.956
+  - reference: J2
+    pin: '8'
+    name: red_sig2
+    net: red_sig2
+    description: PCB net, function unverified
+    side: front
+    x: 8.35
+    y: 22.956
+  - reference: J2
+    pin: '9'
+    name: green_sig2
+    net: green_sig2
+    description: PCB net, function unverified
+    side: front
+    x: 6.35
+    y: 20.956
+  - reference: J2
+    pin: '10'
+    name: blue_sig2
+    net: blue_sig2
+    description: PCB net, function unverified
+    side: front
+    x: 8.35
+    y: 20.956
+  - reference: J2
+    pin: '11'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 6.35
+    y: 18.956
+  - reference: J2
+    pin: '12'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.35
+    y: 18.956
+  - reference: J2
+    pin: '13'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.35
+    y: 16.956
+  - reference: J2
+    pin: '14'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.35
+    y: 16.956
+  - reference: J4
+    pin: '1'
+    name: Net-(J4-Pad1)
+    net: Net-(J4-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 71.374
+    y: 41.91
+  - reference: J4
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 76.454
+    y: 46.99
+  - reference: J4
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 73.914
+    y: 41.91
+  - reference: J4
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 66.294
+    y: 46.99
+  - reference: J5
+    pin: '1'
+    name: Net-(J5-Pad1)
+    net: Net-(J5-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 31.75
+    y: 41.91
+  - reference: J5
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 36.83
+    y: 46.99
+  - reference: J5
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 34.29
+    y: 41.91
+  - reference: J5
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 26.67
+    y: 46.99
+  - reference: J6
+    pin: '1'
+    name: Net-(J6-Pad1)
+    net: Net-(J6-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 50.038
+    y: 41.91
+  - reference: J6
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 55.118
+    y: 46.99
+  - reference: J6
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 52.578
+    y: 41.91
+  - reference: J6
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 44.958
+    y: 46.99
+  - reference: J7
+    pin: '1'
+    name: Net-(J7-Pad1)
+    net: Net-(J7-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 13.462
+    y: 41.91
+  - reference: J7
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 18.542
+    y: 46.99
+  - reference: J7
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 16.002
+    y: 41.91
+  - reference: J7
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.382
+    y: 46.99
+# END generated CAD

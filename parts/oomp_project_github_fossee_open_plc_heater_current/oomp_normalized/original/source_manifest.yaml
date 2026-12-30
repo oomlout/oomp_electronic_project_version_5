@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/FOSSEE/OpenPLC.git
+upstream_commit: bae9eb84194ad98cf73cf1982dab654bf30947cb
+upstream_ref: bae9eb84194ad98cf73cf1982dab654bf30947cb
+upstream_design: OpenPLC_modules/heater/heater
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/FOSSEE/OpenPLC/bae9eb84194ad98cf73cf1982dab654bf30947cb/OpenPLC_modules/heater/heater.kicad_pcb
+  sha256: 485905424cd65a8e64a3d8abd0ee04bd9195ef5e2e8fc7a5675a98d9532347a7
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/FOSSEE/OpenPLC/bae9eb84194ad98cf73cf1982dab654bf30947cb/OpenPLC_modules/heater/heater.sch
+  sha256: 6dc86f62fb572a726f8341dfcec9e4c0401f83cfe653b02d912a8584816cf06f
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/FOSSEE/OpenPLC/bae9eb84194ad98cf73cf1982dab654bf30947cb/OpenPLC_modules/heater/heater.pro
+  sha256: 89fa55a72e7ff715e2cf991e020aedf8527dfcaf19fd56dddd69eb0267a16e94
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/FOSSEE/OpenPLC/bae9eb84194ad98cf73cf1982dab654bf30947cb/OpenPLC_modules/heater/heater-cache.lib
+  sha256: a3ef4224c527cf7b3e26a688b65403623c22c12b8e4625cf761cbb2073052fad
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/FOSSEE/OpenPLC/bae9eb84194ad98cf73cf1982dab654bf30947cb/LICENSE
+  sha256: 567ed4c12dcbef086a1060704e7c005ca1d751134f5289c67906c85b2f9dd00f
+- path: upstream/2-LICENSE
+  source_url: https://raw.githubusercontent.com/FOSSEE/OpenPLC/bae9eb84194ad98cf73cf1982dab654bf30947cb/OpenPLC_modules/LICENSE
+  sha256: ab1c58467f32e1a4857cda244b3038ffcdc2e70057d1d02ea3b86a4935a65e73
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/FOSSEE/OpenPLC/bae9eb84194ad98cf73cf1982dab654bf30947cb/OpenPLC_modules/README.md
+  sha256: 6a79437890de85bd31373455966a3e6f9ea511746406abe3ec09432203f0f943
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

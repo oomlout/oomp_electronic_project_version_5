@@ -59,3 +59,409 @@ hardware_intake:
   notices: 3
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 4d3178daba227d97483625b71f63a11442fd48e15672e94f575e28b4485a5484
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: ccd1e0ff46a4f1c6ad4af4748783548c4f8a16a76df4e16a1b2bf18c827f3b20
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J6
+    value: FAN6
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: J3
+    value: FAN3
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: J7
+    value: FAN7
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: J4
+    value: FAN4
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: J8
+    value: FAN8
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: U1
+    value: NRF52840_ITSY_BITSY
+    footprint: Components:NRF52840_ITSY_BITSY
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: FAN2
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: J9
+    value: POWER
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+    candidate: null
+  - reference: J1
+    value: FAN1
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: J5
+    value: FAN5
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Horizontal
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: Q1
+    value: 2N7002
+    footprint: Package_TO_SOT_SMD:SOT-23
+    side: back
+    status: matched
+    oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_2n7002
+    candidate: null
+  - reference: Q4
+    value: 2N7002
+    footprint: Package_TO_SOT_SMD:SOT-23
+    side: back
+    status: matched
+    oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_2n7002
+    candidate: null
+  - reference: Q3
+    value: 2N7002
+    footprint: Package_TO_SOT_SMD:SOT-23
+    side: back
+    status: matched
+    oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_2n7002
+    candidate: null
+  - reference: Q2
+    value: 2N7002
+    footprint: Package_TO_SOT_SMD:SOT-23
+    side: back
+    status: matched
+    oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_2n7002
+    candidate: null
+  status: ready
+  width: 61.0
+  height: 37.0
+  thickness: 1.6
+  origin:
+  - 100.0
+  - 106.5
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 61.0
+      - 0.0
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 37.0
+  - - - 61.0
+      - 0.0
+    - - 61.0
+      - 37.0
+  - - - 61.0
+      - 37.0
+    - - 0.0
+      - 37.0
+  holes: []
+  pins:
+  - reference: J6
+    pin: '1'
+    name: FAN_C_PWM_RAW
+    net: FAN_C_PWM_RAW
+    description: PCB net, function unverified
+    side: front
+    x: 37.678
+    y: 4.047
+  - reference: J6
+    pin: '2'
+    name: FAN6_TACH
+    net: FAN6_TACH
+    description: PCB net, function unverified
+    side: front
+    x: 40.218
+    y: 4.047
+  - reference: J6
+    pin: '3'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 42.758
+    y: 4.047
+  - reference: J6
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 45.298
+    y: 4.047
+  - reference: J3
+    pin: '1'
+    name: FAN_B_PWM_RAW
+    net: FAN_B_PWM_RAW
+    description: PCB net, function unverified
+    side: front
+    x: 13.802
+    y: 4.047
+  - reference: J3
+    pin: '2'
+    name: FAN3_TACH
+    net: FAN3_TACH
+    description: PCB net, function unverified
+    side: front
+    x: 16.342
+    y: 4.047
+  - reference: J3
+    pin: '3'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 18.882
+    y: 4.047
+  - reference: J3
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 21.422
+    y: 4.047
+  - reference: J7
+    pin: '1'
+    name: FAN_D_PWM_RAW
+    net: FAN_D_PWM_RAW
+    description: PCB net, function unverified
+    side: front
+    x: 49.616
+    y: 4.047
+  - reference: J7
+    pin: '2'
+    name: FAN7_TACH
+    net: FAN7_TACH
+    description: PCB net, function unverified
+    side: front
+    x: 52.156
+    y: 4.047
+  - reference: J7
+    pin: '3'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 54.696
+    y: 4.047
+  - reference: J7
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 57.236
+    y: 4.047
+  - reference: J4
+    pin: '1'
+    name: FAN_B_PWM_RAW
+    net: FAN_B_PWM_RAW
+    description: PCB net, function unverified
+    side: front
+    x: 21.412
+    y: 32.946
+  - reference: J4
+    pin: '2'
+    name: FAN4_TACH
+    net: FAN4_TACH
+    description: PCB net, function unverified
+    side: front
+    x: 18.872
+    y: 32.946
+  - reference: J4
+    pin: '3'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 16.332
+    y: 32.946
+  - reference: J4
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.792
+    y: 32.946
+  - reference: J8
+    pin: '1'
+    name: FAN_D_PWM_RAW
+    net: FAN_D_PWM_RAW
+    description: PCB net, function unverified
+    side: front
+    x: 33.35
+    y: 32.946
+  - reference: J8
+    pin: '2'
+    name: FAN8_TACH
+    net: FAN8_TACH
+    description: PCB net, function unverified
+    side: front
+    x: 30.81
+    y: 32.946
+  - reference: J8
+    pin: '3'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 28.27
+    y: 32.946
+  - reference: J8
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 25.73
+    y: 32.946
+  - reference: J2
+    pin: '1'
+    name: FAN_A_PWM_RAW
+    net: FAN_A_PWM_RAW
+    description: PCB net, function unverified
+    side: front
+    x: 9.474
+    y: 32.946
+  - reference: J2
+    pin: '2'
+    name: FAN2_TACH
+    net: FAN2_TACH
+    description: PCB net, function unverified
+    side: front
+    x: 6.934
+    y: 32.946
+  - reference: J2
+    pin: '3'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 4.394
+    y: 32.946
+  - reference: J2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.854
+    y: 32.946
+  - reference: J9
+    pin: '1'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 50.311
+    y: 18.971
+  - reference: J9
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 50.311
+    y: 21.511
+  - reference: J1
+    pin: '1'
+    name: FAN_A_PWM_RAW
+    net: FAN_A_PWM_RAW
+    description: PCB net, function unverified
+    side: front
+    x: 1.864
+    y: 4.047
+  - reference: J1
+    pin: '2'
+    name: FAN1_TACH
+    net: FAN1_TACH
+    description: PCB net, function unverified
+    side: front
+    x: 4.404
+    y: 4.047
+  - reference: J1
+    pin: '3'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 6.944
+    y: 4.047
+  - reference: J1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 9.484
+    y: 4.047
+  - reference: J5
+    pin: '1'
+    name: FAN_C_PWM_RAW
+    net: FAN_C_PWM_RAW
+    description: PCB net, function unverified
+    side: front
+    x: 25.74
+    y: 4.047
+  - reference: J5
+    pin: '2'
+    name: FAN5_TACH
+    net: FAN5_TACH
+    description: PCB net, function unverified
+    side: front
+    x: 28.28
+    y: 4.047
+  - reference: J5
+    pin: '3'
+    name: +12V
+    net: +12V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 30.82
+    y: 4.047
+  - reference: J5
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 33.36
+    y: 4.047
+# END generated CAD
