@@ -61,3 +61,363 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 16086b01c9f665e3d18ae6ea11f26d77b0dd931b5a2cd5f469bbb4321240478f
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 66e6651d9e16525513ad2b9bd1d0f2cb11e1d84462757fc467c11722058f192f
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: D1
+    value: WS2812B
+    footprint: LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J5
+    value: POGO_MAGNET
+    footprint: custom-footprints:pogo-magnet-2p
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J6
+    value: POGO_MAGNET
+    footprint: custom-footprints:pogo-magnet-2p
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 10u
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_10_micro_farad
+    candidate: null
+  - reference: C2
+    value: (OPTIONAL)22-100n
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: NEOPIXEL
+    footprint: custom-footprints:solder-pad
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: GND
+    footprint: custom-footprints:solder-pad
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: PROBE
+    footprint: custom-footprints:solder-pad
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: 5V
+    footprint: custom-footprints:solder-pad
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 18.0
+  height: 31.0
+  thickness: 1.6
+  origin:
+  - 172.5
+  - 97.5
+  outline:
+  - - - 0.0
+      - 4.0
+    - - 0.0137
+      - 3.6697
+    - - 0.0546
+      - 3.3416
+    - - 0.1224
+      - 3.0181
+    - - 0.2167
+      - 2.7012
+    - - 0.3369
+      - 2.3932
+    - - 0.4821
+      - 2.0962
+    - - 0.6513
+      - 1.8122
+    - - 0.8434
+      - 1.5431
+    - - 1.0571
+      - 1.2909
+    - - 1.2909
+      - 1.0571
+    - - 1.5431
+      - 0.8434
+    - - 1.8122
+      - 0.6513
+    - - 2.0962
+      - 0.4821
+    - - 2.3932
+      - 0.3369
+    - - 2.7012
+      - 0.2167
+    - - 3.0181
+      - 0.1224
+    - - 3.3416
+      - 0.0546
+    - - 3.6697
+      - 0.0137
+    - - 4.0
+      - 0.0
+  - - - 0.0
+      - 22.3333
+    - - 0.0
+      - 4.0
+  - - - 0.4
+      - 23.5333
+    - - 0.3088
+      - 23.4009
+    - - 0.2284
+      - 23.2615
+    - - 0.1596
+      - 23.1162
+    - - 0.1026
+      - 22.9658
+    - - 0.058
+      - 22.8113
+    - - 0.0258
+      - 22.6537
+    - - 0.0065
+      - 22.494
+    - - 0.0
+      - 22.3333
+  - - - 4.0
+      - 0.0
+    - - 14.0
+      - 0.0
+  - - - 5.4
+      - 30.2
+    - - 0.4
+      - 23.5333
+  - - - 7.0
+      - 31.0
+    - - 6.8456
+      - 30.994
+    - - 6.6921
+      - 30.9762
+    - - 6.5405
+      - 30.9465
+    - - 6.3916
+      - 30.9052
+    - - 6.2463
+      - 30.8526
+    - - 6.1056
+      - 30.7889
+    - - 5.9701
+      - 30.7145
+    - - 5.8409
+      - 30.6298
+    - - 5.7185
+      - 30.5355
+    - - 5.6038
+      - 30.432
+    - - 5.4974
+      - 30.3199
+    - - 5.4
+      - 30.2
+  - - - 11.0
+      - 31.0
+    - - 7.0
+      - 31.0
+  - - - 12.6
+      - 30.2
+    - - 12.5026
+      - 30.3199
+    - - 12.3962
+      - 30.432
+    - - 12.2815
+      - 30.5355
+    - - 12.1591
+      - 30.6298
+    - - 12.0299
+      - 30.7145
+    - - 11.8944
+      - 30.7889
+    - - 11.7537
+      - 30.8526
+    - - 11.6084
+      - 30.9052
+    - - 11.4595
+      - 30.9465
+    - - 11.3079
+      - 30.9762
+    - - 11.1544
+      - 30.994
+    - - 11.0
+      - 31.0
+  - - - 12.6
+      - 30.2
+    - - 17.6
+      - 23.5333
+  - - - 14.0
+      - 0.0
+    - - 14.3303
+      - 0.0137
+    - - 14.6584
+      - 0.0546
+    - - 14.9819
+      - 0.1224
+    - - 15.2988
+      - 0.2167
+    - - 15.6068
+      - 0.3369
+    - - 15.9038
+      - 0.4821
+    - - 16.1878
+      - 0.6513
+    - - 16.4569
+      - 0.8434
+    - - 16.7091
+      - 1.0571
+    - - 16.9429
+      - 1.2909
+    - - 17.1566
+      - 1.5431
+    - - 17.3487
+      - 1.8122
+    - - 17.5179
+      - 2.0962
+    - - 17.6631
+      - 2.3932
+    - - 17.7833
+      - 2.7012
+    - - 17.8776
+      - 3.0181
+    - - 17.9454
+      - 3.3416
+    - - 17.9863
+      - 3.6697
+    - - 18.0
+      - 4.0
+  - - - 18.0
+      - 4.0
+    - - 18.0
+      - 22.3333
+  - - - 18.0
+      - 22.3333
+    - - 17.9935
+      - 22.494
+    - - 17.9742
+      - 22.6537
+    - - 17.942
+      - 22.8113
+    - - 17.8974
+      - 22.9658
+    - - 17.8404
+      - 23.1162
+    - - 17.7716
+      - 23.2615
+    - - 17.6912
+      - 23.4009
+    - - 17.6
+      - 23.5333
+  holes:
+  - reference: REF**
+    role: mounting
+    x: 4.0
+    y: 4.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: plated
+  - reference: REF**
+    role: mounting
+    x: 14.0
+    y: 4.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: plated
+  - reference: REF**
+    role: mounting
+    x: 9.0
+    y: 27.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: plated
+  pins:
+  - reference: J5
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.0
+    y: 14.25
+  - reference: J5
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.0
+    y: 16.75
+  - reference: J6
+    pin: '1'
+    name: PROBE
+    net: PROBE
+    description: PCB net, function unverified
+    side: front
+    x: 14.0
+    y: 14.25
+  - reference: J6
+    pin: '2'
+    name: PROBE
+    net: PROBE
+    description: PCB net, function unverified
+    side: front
+    x: 14.0
+    y: 16.75
+  - reference: J1
+    pin: '1'
+    name: NEOPIXEL
+    net: NEOPIXEL
+    description: PCB net, function unverified
+    side: back
+    x: 16.25
+    y: 21.0
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 1.75
+    y: 21.0
+  - reference: J3
+    pin: '1'
+    name: PROBE
+    net: PROBE
+    description: PCB net, function unverified
+    side: back
+    x: 13.25
+    y: 21.0
+  - reference: J4
+    pin: '1'
+    name: 5V
+    net: 5V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 4.75
+    y: 21.0
+# END generated CAD

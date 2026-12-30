@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/rusefi/rusefi-hardware.git
+upstream_commit: b007a07fd10e44fb105a4279ecd6ba363a83bfb8
+upstream_ref: b007a07fd10e44fb105a4279ecd6ba363a83bfb8
+upstream_design: VR-Hall/VR-Hall
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/VR-Hall/VR-Hall.kicad_pcb
+  sha256: 310279e1b0d0e9399d65bb55f299df2ac53c5bfd2c60e2b2229cb84ed7751941
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/VR-Hall/VR-Hall.kicad_sch
+  sha256: e573f154fb70d3eb03a3fa0d59343276846d257808b62a8f351d9efe76380b77
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/VR-Hall/VR-Hall.kicad_pro
+  sha256: 093e4eef3cc7f81cb6f4d98bf9309a8e82569737a60afdd8ecd24b38b204621a
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/VR-Hall/fp-lib-table
+  sha256: d1d145c13db4bfa178e6a5bcd9d93adf0cfb2355fa9caec38ee5fc1fc85c95d9
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/VR-Hall/sym-lib-table
+  sha256: 5e1d5cbdd4b39e0f80c693aa63f2cf906a69a212113727bee4d077df3e54e751
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/README.md
+  sha256: d54b623c7ba7824ee805a2417f110812f828bdb5f98ae9197b9c5381b8ddcfb2
+- path: upstream/2-readme.md
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/VR-Hall/readme.md
+  sha256: 1fd2b0a01e17baaafb40f70345b79a31d7f33f00646ec9ec7b266c9b68c73a72
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - VR-Hall/fp-lib-table
+  - VR-Hall/sym-lib-table
+  footprints: 57
+  symbols: 112
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

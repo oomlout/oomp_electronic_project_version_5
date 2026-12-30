@@ -1,0 +1,33 @@
+format: kicad
+upstream_repository: https://github.com/solderparty/flexypin_adapters_hw.git
+upstream_commit: 26e1c15af284cbf2a308c0afe12047f72138a0f3
+upstream_ref: 26e1c15af284cbf2a308c0afe12047f72138a0f3
+upstream_design: rpi_rm2_flexypin/rpi_rm2_flexypin
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/solderparty/flexypin_adapters_hw/26e1c15af284cbf2a308c0afe12047f72138a0f3/rpi_rm2_flexypin/rpi_rm2_flexypin.kicad_pcb
+  sha256: fc0c2684de45564ad804f5c07b0232675eb3b826c73b17ffe516bf721d483351
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/solderparty/flexypin_adapters_hw/26e1c15af284cbf2a308c0afe12047f72138a0f3/rpi_rm2_flexypin/rpi_rm2_flexypin.kicad_sch
+  sha256: 37fee2e6d978ee492fb6bcb7590998c227d8fc433e6507a44db397b5cf57c6f4
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/solderparty/flexypin_adapters_hw/26e1c15af284cbf2a308c0afe12047f72138a0f3/rpi_rm2_flexypin/rpi_rm2_flexypin.kicad_pro
+  sha256: efb21a6a0e360bb4bf8b9bd7ae9440dcbd55e1334307ac644b605bd126d0c05b
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/solderparty/flexypin_adapters_hw/26e1c15af284cbf2a308c0afe12047f72138a0f3/rpi_rm2_flexypin/fp-lib-table
+  sha256: 9f1156d9db47162a8d5ed17c60d27348a42140f68444e0e167281981911f11c5
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/solderparty/flexypin_adapters_hw/26e1c15af284cbf2a308c0afe12047f72138a0f3/LICENSE.md
+  sha256: 80b532e977fd4609b67f3fb86f1a234308d7ab3263441e66f02b421ff81ca213
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/solderparty/flexypin_adapters_hw/26e1c15af284cbf2a308c0afe12047f72138a0f3/README.md
+  sha256: bfd6edbc1f6377682013730548c64f1ba5e537839c466db74e668015cfaba557
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - rpi_rm2_flexypin/fp-lib-table
+  footprints: 11
+  symbols: 5
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

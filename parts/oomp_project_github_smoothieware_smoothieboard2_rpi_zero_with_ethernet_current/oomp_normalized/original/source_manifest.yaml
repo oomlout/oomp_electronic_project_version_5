@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/Smoothieware/Smoothieboard2.git
+upstream_commit: 7dc4f9a972ad3e3587952171e63b278ee9997f10
+upstream_ref: 7dc4f9a972ad3e3587952171e63b278ee9997f10
+upstream_design: extension-boards/raspberry-pi-zero-ethernet/RPi zero with ethernet
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Smoothieware/Smoothieboard2/7dc4f9a972ad3e3587952171e63b278ee9997f10/extension-boards/raspberry-pi-zero-ethernet/RPi%20zero%20with%20ethernet.kicad_pcb
+  sha256: 77279a543e1e9c7acea3b5fb977fbe2ec478d001d817a10d419ebfc4e4480639
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Smoothieware/Smoothieboard2/7dc4f9a972ad3e3587952171e63b278ee9997f10/extension-boards/raspberry-pi-zero-ethernet/RPi%20zero%20with%20ethernet.sch
+  sha256: 2d73b30cba54d9232aa404cc2e895153447d2c5a3a2e8f90021548911dc79744
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Smoothieware/Smoothieboard2/7dc4f9a972ad3e3587952171e63b278ee9997f10/extension-boards/raspberry-pi-zero-ethernet/RPi%20zero%20with%20ethernet.pro
+  sha256: a5f11452df282347fec8961b888d81c37341b6717602ab5d2ccfe740a302bb14
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/Smoothieware/Smoothieboard2/7dc4f9a972ad3e3587952171e63b278ee9997f10/extension-boards/raspberry-pi-zero-ethernet/RPi%20zero%20with%20ethernet-cache.lib
+  sha256: cac1b02185cb20e82053dfd36d2faca656924ee558ea2e15373e500aa8979adb
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/Smoothieware/Smoothieboard2/7dc4f9a972ad3e3587952171e63b278ee9997f10/README.md
+  sha256: 59aa49d088c0ba8d3fcf622f72cbc59eaadd5db723be524f821f119c4ccbeba6
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/Smoothieware/Smoothieboard2/7dc4f9a972ad3e3587952171e63b278ee9997f10/extension-boards/README.md
+  sha256: 9d73046b355371785dc3aa8a8078e1ea600f8725fbf3cbb3b2597e0496b6b279
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/Smoothieware/Smoothieboard2/7dc4f9a972ad3e3587952171e63b278ee9997f10/extension-boards/raspberry-pi-zero-ethernet/README.md
+  sha256: f6c545089b42fce00a1a40c1f2f25b97430371e154d39d6220c6fee7a93c2726
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

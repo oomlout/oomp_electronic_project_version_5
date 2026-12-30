@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/Smoothieware/Smoothieboard2.git
+upstream_commit: 7dc4f9a972ad3e3587952171e63b278ee9997f10
+upstream_ref: 7dc4f9a972ad3e3587952171e63b278ee9997f10
+upstream_design: extension-boards/thermocouple-interface/Thermocouple
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Smoothieware/Smoothieboard2/7dc4f9a972ad3e3587952171e63b278ee9997f10/extension-boards/thermocouple-interface/Thermocouple.kicad_pcb
+  sha256: 877a17d97cc231dfa63ef4bcdf0d5d0ce61a8e7d92304f836bc7340c3a78b155
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Smoothieware/Smoothieboard2/7dc4f9a972ad3e3587952171e63b278ee9997f10/extension-boards/thermocouple-interface/Thermocouple.sch
+  sha256: 12096c167b4b30e2fe32c42134f5d2df2ea223fc715cef896b3bd48db2d2030d
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Smoothieware/Smoothieboard2/7dc4f9a972ad3e3587952171e63b278ee9997f10/extension-boards/thermocouple-interface/Thermocouple.pro
+  sha256: 982e373fcb903db3a2859ec7a54ff2c4cdeadea60d92d605d908459c03b08fd9
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/Smoothieware/Smoothieboard2/7dc4f9a972ad3e3587952171e63b278ee9997f10/extension-boards/thermocouple-interface/Thermocouple-cache.lib
+  sha256: 0a2108ef136aad8fc61baf026c167f55ead74289b619951dbcc3695ecdb23e9a
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/Smoothieware/Smoothieboard2/7dc4f9a972ad3e3587952171e63b278ee9997f10/README.md
+  sha256: 59aa49d088c0ba8d3fcf622f72cbc59eaadd5db723be524f821f119c4ccbeba6
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/Smoothieware/Smoothieboard2/7dc4f9a972ad3e3587952171e63b278ee9997f10/extension-boards/README.md
+  sha256: 9d73046b355371785dc3aa8a8078e1ea600f8725fbf3cbb3b2597e0496b6b279
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

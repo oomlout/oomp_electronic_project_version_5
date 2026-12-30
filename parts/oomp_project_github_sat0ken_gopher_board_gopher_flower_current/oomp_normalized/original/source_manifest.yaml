@@ -1,0 +1,40 @@
+format: kicad
+upstream_repository: https://github.com/sat0ken/gopher-board.git
+upstream_commit: cba3f7fda502e277524a2dcb0417b19899a19116
+upstream_ref: cba3f7fda502e277524a2dcb0417b19899a19116
+upstream_design: rp2040/v1/gopher_flower
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/sat0ken/gopher-board/cba3f7fda502e277524a2dcb0417b19899a19116/rp2040/v1/gopher_flower.kicad_pcb
+  sha256: 1a8a95f01ccabffadf01274e40dba44080262223963429f81763d49448f9e013
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/sat0ken/gopher-board/cba3f7fda502e277524a2dcb0417b19899a19116/rp2040/v1/gopher_flower.kicad_sch
+  sha256: 6490c112ce23ba4995a35d8fa2644a4721f13ebce493a28c3d133c8119d99714
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/sat0ken/gopher-board/cba3f7fda502e277524a2dcb0417b19899a19116/rp2040/v1/gopher_flower.kicad_pro
+  sha256: 1757e80415f22a45ccc606f9656c5de61b3bc4723e91de48a3a7046da983ec59
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/sat0ken/gopher-board/cba3f7fda502e277524a2dcb0417b19899a19116/rp2040/v1/fp-lib-table
+  sha256: 700804d87199798390f09e0942f99a30a5a35cce0d86c8c5b52756d9f5d31875
+- path: gopher_flower-rescue.kicad_sym
+  source_url: https://raw.githubusercontent.com/sat0ken/gopher-board/cba3f7fda502e277524a2dcb0417b19899a19116/rp2040/v1/gopher_flower-rescue.kicad_sym
+  sha256: 14c164276f044fd01aca5411ec1b4a1e2dee662cb608f624f6681e9552264dab
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/sat0ken/gopher-board/cba3f7fda502e277524a2dcb0417b19899a19116/rp2040/v1/sym-lib-table
+  sha256: 055135b6aeb63470a10ea7ab9c6bfd824fef0886c647ed2fd3aec8784e75c38e
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/sat0ken/gopher-board/cba3f7fda502e277524a2dcb0417b19899a19116/LICENSE
+  sha256: 234adaf6d5d452ef5b8107d93bbcebc39d7bedf36a93c86634fe2f3cc3c4a301
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/sat0ken/gopher-board/cba3f7fda502e277524a2dcb0417b19899a19116/README.md
+  sha256: 806c6607e20624b02274890e5315a0717a990bf6c056b817dd768dbe828803c1
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - rp2040/v1/fp-lib-table
+  - rp2040/v1/sym-lib-table
+  footprints: 15
+  symbols: 27
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

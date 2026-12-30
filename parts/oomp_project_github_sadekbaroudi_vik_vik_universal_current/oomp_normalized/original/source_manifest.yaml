@@ -1,0 +1,52 @@
+format: kicad
+upstream_repository: https://github.com/sadekbaroudi/vik.git
+upstream_commit: cd5d16e4cd9137a229fc673412a89d75f4e64553
+upstream_ref: cd5d16e4cd9137a229fc673412a89d75f4e64553
+upstream_design: pcb/vik-universal/handwire/vik-universal
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/vik-universal/handwire/vik-universal.kicad_pcb
+  sha256: 08879db41902a19d26b7ba6e2f2c1bf48ce69e924efa96d65d9c5d6ca6f6a8b5
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/vik-universal/handwire/vik-universal.kicad_sch
+  sha256: 5074a4bb74257f5d00e7c591986c3b70d14a367ba7d37881d99649c7c91a343d
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/vik-universal/handwire/vik-universal.kicad_pro
+  sha256: 923af0fff8533b330a7db2bd4ad42d2647cc16a751169357bf2239a39c7eac58
+- path: fingerpunch.pretty/D3_TH_SMD.kicad_mod
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/vik-universal/handwire/fingerpunch.pretty/D3_TH_SMD.kicad_mod
+  sha256: 13f5a76bd1aba0601feea619a44f817600ddaed7456660bc149b903c2d9f9866
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/vik-universal/handwire/fp-lib-table
+  sha256: d66c2f54515236ee09888338a1b18e9fabcf47197bc179cb512c0358ca9db5cb
+- path: local.pretty/D3_TH_SMD.kicad_mod
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/vik-universal/handwire/local.pretty/D3_TH_SMD.kicad_mod
+  sha256: 13f5a76bd1aba0601feea619a44f817600ddaed7456660bc149b903c2d9f9866
+- path: local.pretty/fingerpunch-logo-small.kicad_mod
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/vik-universal/handwire/local.pretty/fingerpunch-logo-small.kicad_mod
+  sha256: 72b66fb1f6c3334433344c6f46e4aa37be980d166ff1499a4c44f7250e41d784
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/vik-universal/handwire/sym-lib-table
+  sha256: 73d32631bea7fc1b56a54dfbe7bbe64298b9ed85e44b416707d5df9549df3fb7
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/LICENSE.md
+  sha256: b01f00ae213578d3da2a93297048dd40a26d6732a8707c7e4a0a93b0f4dc2805
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/README.md
+  sha256: 3dd46b81daa1738002702b5a099533743ddf9aacca6dd782819dec5c9f327922
+- path: upstream/3-LICENSE.md
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/LICENSE.md
+  sha256: 2275adb27f73891afd7130aabf455786923816dd75736d36f22cddb4b38f4796
+- path: upstream/4-README.md
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/vik-universal/handwire/README.md
+  sha256: 129a133c5a27a1fc6aefffc3327328fd313a664168a1987857000b2fbe9340e7
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - pcb/vik-universal/handwire/fp-lib-table
+  - pcb/vik-universal/handwire/sym-lib-table
+  footprints: 9
+  symbols: 13
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

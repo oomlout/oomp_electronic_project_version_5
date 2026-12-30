@@ -1,0 +1,58 @@
+format: kicad
+upstream_repository: https://github.com/sadekbaroudi/vik.git
+upstream_commit: cd5d16e4cd9137a229fc673412a89d75f4e64553
+upstream_ref: cd5d16e4cd9137a229fc673412a89d75f4e64553
+upstream_design: pcb/pmw3610-xs/pmw3610
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/pmw3610-xs/pmw3610.kicad_pcb
+  sha256: 77a6fbf53db692edd94dfe39c1dd198bca7aa5817a54fb4151d7c9f1b59c0041
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/pmw3610-xs/pmw3610.kicad_sch
+  sha256: 9a97245dd2d5cad75fcc474012c36937eb8f333d7aa1dd88a0eb3d11ef2c1915
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/pmw3610-xs/pmw3610.kicad_pro
+  sha256: 288533c6fdd1ea9f49673d7bb1376ed2ed9403efb9fda0f28c4e0b7fdd02b363
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/pmw3610-xs/fp-lib-table
+  sha256: 49d7238dedbc56cfa869eeca0d09a3aeb17130270362126890aa862406f3b843
+- path: local.pretty/C_0603_1608Metric.kicad_mod
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/pmw3610-xs/local.pretty/C_0603_1608Metric.kicad_mod
+  sha256: 679aef766f57a5ce023022a15b4ad650dda862810c36718ec19d1d98348d43a6
+- path: local.pretty/PMW3610.kicad_mod
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/pmw3610-xs/local.pretty/PMW3610.kicad_mod
+  sha256: c2e04746ab850fa75be699ce369ef7d12fd7ed7e7a2912aab9461dae2a38520f
+- path: local.pretty/PinHeader_1x01_P1.00mm_NoSilk.kicad_mod
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/pmw3610-xs/local.pretty/PinHeader_1x01_P1.00mm_NoSilk.kicad_mod
+  sha256: b4678a6dc88cad789782e513c7d8625a6082506bcd767a81903420d95f086056
+- path: local.pretty/R_0603_1608Metric.kicad_mod
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/pmw3610-xs/local.pretty/R_0603_1608Metric.kicad_mod
+  sha256: 241ec34423d83aa79f6480945f259993721eeba5b351507681e6ec688994100c
+- path: local.pretty/fingerpunch-logo-small.kicad_mod
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/pmw3610-xs/local.pretty/fingerpunch-logo-small.kicad_mod
+  sha256: 72b66fb1f6c3334433344c6f46e4aa37be980d166ff1499a4c44f7250e41d784
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/pmw3610-xs/sym-lib-table
+  sha256: d27fa49a8bd1e4dd6c2b79ba4211ebbeadb56cfa9d03f6e208e05b2e7a8d89a2
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/LICENSE.md
+  sha256: b01f00ae213578d3da2a93297048dd40a26d6732a8707c7e4a0a93b0f4dc2805
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/README.md
+  sha256: 3dd46b81daa1738002702b5a099533743ddf9aacca6dd782819dec5c9f327922
+- path: upstream/3-LICENSE.md
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/LICENSE.md
+  sha256: 2275adb27f73891afd7130aabf455786923816dd75736d36f22cddb4b38f4796
+- path: upstream/4-README.md
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/pmw3610-xs/README.md
+  sha256: a378574830a9291c6e9f15a95f3a0658fcc6064846201bf0f1053549b2185319
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - pcb/pmw3610-xs/fp-lib-table
+  - pcb/pmw3610-xs/sym-lib-table
+  footprints: 24
+  symbols: 33
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/SnakeOilXY/SnakeOilXY-LFR.git
+upstream_commit: c62f3b08db16149908f869c3e0944fa198097d9a
+upstream_ref: c62f3b08db16149908f869c3e0944fa198097d9a
+upstream_design: pcb/probe-mount/probe-mount
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/SnakeOilXY/SnakeOilXY-LFR/c62f3b08db16149908f869c3e0944fa198097d9a/pcb/probe-mount/probe-mount.kicad_pcb
+  sha256: 61c5f1a63378d92658915882e30ea885f38bbd7810d58d92049d4dbd87470401
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/SnakeOilXY/SnakeOilXY-LFR/c62f3b08db16149908f869c3e0944fa198097d9a/pcb/probe-mount/probe-mount.sch
+  sha256: d2f4dcdab8c0bc39d608c3c6e4ee86cd9da9de57f7d4f6e43f05f2586d4e6dbd
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/SnakeOilXY/SnakeOilXY-LFR/c62f3b08db16149908f869c3e0944fa198097d9a/pcb/probe-mount/probe-mount.pro
+  sha256: 037cbbdcd6f5b10ac5360700087a2a81b0e30c6841b380179537c8b92f94fae1
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/SnakeOilXY/SnakeOilXY-LFR/c62f3b08db16149908f869c3e0944fa198097d9a/pcb/probe-mount/probe-mount-cache.lib
+  sha256: c2e2eaaa9d1705ff338ec7008787ada4cc48270f99221b7318613601ad237bea
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/SnakeOilXY/SnakeOilXY-LFR/c62f3b08db16149908f869c3e0944fa198097d9a/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/SnakeOilXY/SnakeOilXY-LFR/c62f3b08db16149908f869c3e0944fa198097d9a/README.md
+  sha256: 5a8624368184a5345816ca5c643ef3ad155ab20663caad06389cfbe5de191f48
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

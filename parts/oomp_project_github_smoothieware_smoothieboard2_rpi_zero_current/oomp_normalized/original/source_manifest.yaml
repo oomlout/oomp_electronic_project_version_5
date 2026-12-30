@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/Smoothieware/Smoothieboard2.git
+upstream_commit: 7dc4f9a972ad3e3587952171e63b278ee9997f10
+upstream_ref: 7dc4f9a972ad3e3587952171e63b278ee9997f10
+upstream_design: extension-boards/raspberry-pi-zero-interface/Rpi-zero
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Smoothieware/Smoothieboard2/7dc4f9a972ad3e3587952171e63b278ee9997f10/extension-boards/raspberry-pi-zero-interface/Rpi-zero.kicad_pcb
+  sha256: ff8e0e9b80527daf73af8d18fda5f164bfed2ad70f7da2bafddde3c40494aac0
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Smoothieware/Smoothieboard2/7dc4f9a972ad3e3587952171e63b278ee9997f10/extension-boards/raspberry-pi-zero-interface/Rpi-zero.sch
+  sha256: f22501dc6db558fd46c8394fc365569efddba1e6d3ae1ad74acb199db9ad6882
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Smoothieware/Smoothieboard2/7dc4f9a972ad3e3587952171e63b278ee9997f10/extension-boards/raspberry-pi-zero-interface/Rpi-zero.pro
+  sha256: 802d8a4194b4b0c935a585abd2d8746af46056061aea64fa9424ca53a464fe87
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/Smoothieware/Smoothieboard2/7dc4f9a972ad3e3587952171e63b278ee9997f10/extension-boards/raspberry-pi-zero-interface/Rpi-zero-cache.lib
+  sha256: 1b3f3b9cc438d84df6ca395ca280767f8bb27b08d0d98c2ff9178d75c570d51e
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/Smoothieware/Smoothieboard2/7dc4f9a972ad3e3587952171e63b278ee9997f10/README.md
+  sha256: 59aa49d088c0ba8d3fcf622f72cbc59eaadd5db723be524f821f119c4ccbeba6
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/Smoothieware/Smoothieboard2/7dc4f9a972ad3e3587952171e63b278ee9997f10/extension-boards/README.md
+  sha256: 9d73046b355371785dc3aa8a8078e1ea600f8725fbf3cbb3b2597e0496b6b279
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

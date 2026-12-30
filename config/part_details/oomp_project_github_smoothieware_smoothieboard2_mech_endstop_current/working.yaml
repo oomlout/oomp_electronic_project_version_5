@@ -60,3 +60,133 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 827fb56c826c4e6b816854fc39f6c41eaea9808fbb5df33835bf691470331f5a
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: de21eec03606909786e0e0c9b3965b7b50f065a2f698d0fd3e8043fd67b6de83
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 100n
+    footprint: Capacitors_SMD:C_0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: D1
+    value: LED
+    footprint: LEDs:LED-0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: R1
+    value: 1k
+    footprint: Resistors_SMD:R_0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1000_ohm
+    candidate: null
+  - reference: R2
+    value: 10k
+    footprint: Resistors_SMD:R_0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10000_ohm
+    candidate: null
+  - reference: SW1
+    value: Microswitch
+    footprint: SBV2_Footprints:Omron-D2F-A
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P1
+    value: CONN_01X03
+    footprint: SBV2_Footprints:CONN_KK_2.54_3W_RA
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 40.0
+  height: 16.0
+  thickness: 1.6
+  origin:
+  - 121.5
+  - 97.5
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 16.0
+  - - - 0.0
+      - 16.0
+    - - 40.0
+      - 16.0
+  - - - 40.0
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 40.0
+      - 16.0
+    - - 40.0
+      - 0.0
+  holes:
+  - reference: M1
+    role: locating
+    x: 17.0
+    y: 3.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: M2
+    role: locating
+    x: 36.0
+    y: 3.0
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 23.25
+    y: 5.0
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 29.75
+    y: 5.0
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  pins:
+  - reference: P1
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 13.0
+    y: 10.54
+  - reference: P1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.0
+    y: 8.0
+  - reference: P1
+    pin: '3'
+    name: /~{SIG}
+    net: /~{SIG}
+    description: PCB net, function unverified
+    side: front
+    x: 13.0
+    y: 5.46
+# END generated CAD

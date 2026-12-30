@@ -58,3 +58,206 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: a6b6e09b1355c1352b22d7ad1a3a2543cf6713a201c5be33f061e48fd85af9da
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 963f6684823c6825cb9fdb0a50b910ebcb82f2ca04f7a44896671aecd3ea190e
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: Supply
+    footprint: TerminalBlock_Phoenix:TerminalBlock_Phoenix_PT-1,5-2-5.0-H_1x02_P5.00mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R6
+    value: 39k
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_39000_ohm
+    candidate: null
+  - reference: Q2
+    value: TIP122
+    footprint: Package_TO_SOT_THT:TO-220-3_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R3
+    value: 0.2R
+    footprint: Resistor_SMD:R_2512_6332Metric_Pad1.40x3.35mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_2512_0_2_ohm
+    candidate: null
+  - reference: R4
+    value: 1k
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_1000_ohm
+    candidate: null
+  - reference: C4
+    value: 220nF
+    footprint: Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A_Pad1.58x1.35mm_HandSolder
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_3216_avx_a_tantalum_220_nano_farad_16_volt
+  - reference: J3
+    value: INJ_Out
+    footprint: TerminalBlock_Phoenix:TerminalBlock_Phoenix_PT-1,5-2-5.0-H_1x02_P5.00mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 1k
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_1000_ohm
+    candidate: null
+  - reference: C1
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: Q1
+    value: BC817
+    footprint: Package_TO_SOT_SMD:SOT-23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q3
+    value: FJB102TM
+    footprint: Package_TO_SOT_SMD:TO-263-2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Input
+    footprint: TerminalBlock_Phoenix:TerminalBlock_Phoenix_PT-1,5-2-5.0-H_1x02_P5.00mm_Horizontal
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: LM1949N_NOPB
+    footprint: Package_DIP:DIP-8_W7.62mm_LongPads
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C3
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: R5
+    value: 0.2R
+    footprint: Resistor_SMD:R_2512_6332Metric_Pad1.40x3.35mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_2512_0_2_ohm
+    candidate: null
+  - reference: R1
+    value: 10k
+    footprint: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  status: ready
+  width: 37.465
+  height: 37.846
+  thickness: 1.6
+  origin:
+  - 124.46
+  - 49.53
+  outline:
+  - - - 37.465
+      - 37.846
+    - - 0.0
+      - 37.846
+  - - - 0.0
+      - 0.0
+    - - 37.465
+      - 0.0
+  - - - 37.465
+      - 0.0
+    - - 37.465
+      - 37.846
+  - - - 0.0
+      - 37.846
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 2.54
+    y: 6.644
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.54
+    y: 11.644
+  - reference: J3
+    pin: '1'
+    name: /INJ
+    net: /INJ
+    description: PCB net, function unverified
+    side: front
+    x: 34.925
+    y: 17.105
+  - reference: J3
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 34.925
+    y: 12.105
+  - reference: J2
+    pin: '1'
+    name: Net-(J2-Pad1)
+    net: Net-(J2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 2.54
+    y: 21.51
+  - reference: J2
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.54
+    y: 16.51
+# END generated CAD

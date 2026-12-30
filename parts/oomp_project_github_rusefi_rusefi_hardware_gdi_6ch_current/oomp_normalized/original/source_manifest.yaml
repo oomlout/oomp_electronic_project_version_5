@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/rusefi/rusefi-hardware.git
+upstream_commit: b007a07fd10e44fb105a4279ecd6ba363a83bfb8
+upstream_ref: b007a07fd10e44fb105a4279ecd6ba363a83bfb8
+upstream_design: GDI-6ch/GDI-6ch
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/GDI-6ch/GDI-6ch.kicad_pcb
+  sha256: 0783f8d330a795390bfb44168316dfe574ae60384771e6c30ca386f8eb1cea48
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/GDI-6ch/GDI-6ch.kicad_sch
+  sha256: 1dc92833cb5a2a7211e08a3507c28011451707605590dbf751e48870cc8a9ebe
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/GDI-6ch/GDI-6ch.kicad_pro
+  sha256: df4f508d686d7873b958b3ecf140baf56f8ac9d0e34bc732bec8ca575f681ab1
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/GDI-6ch/fp-lib-table
+  sha256: d1d145c13db4bfa178e6a5bcd9d93adf0cfb2355fa9caec38ee5fc1fc85c95d9
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/GDI-6ch/sym-lib-table
+  sha256: 4a5397f165371e5b1d51ddcd4e518ef4d3b1514be77216e272117d93a2a6ca4a
+- path: upstream/1-readme.md
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/GDI-6ch/readme.md
+  sha256: 6526b084847d2bf67c81d3400fa9196a2063864a65a4c87d620eb5b70c8617cd
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/README.md
+  sha256: d54b623c7ba7824ee805a2417f110812f828bdb5f98ae9197b9c5381b8ddcfb2
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - GDI-6ch/fp-lib-table
+  - GDI-6ch/sym-lib-table
+  footprints: 250
+  symbols: 403
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

@@ -1,0 +1,20 @@
+format: eagle
+upstream_repository: https://github.com/Smoothieware/Smoothieboard2.git
+upstream_commit: 7dc4f9a972ad3e3587952171e63b278ee9997f10
+upstream_ref: 7dc4f9a972ad3e3587952171e63b278ee9997f10
+upstream_design: extension-boards/large-mosfet-eagle/Large Mosfet
+files:
+- path: working.brd
+  source_url: https://raw.githubusercontent.com/Smoothieware/Smoothieboard2/7dc4f9a972ad3e3587952171e63b278ee9997f10/extension-boards/large-mosfet-eagle/Large%20Mosfet.brd
+  sha256: 7f41314dd288fde25e4d2358537147bf44ef0f4607b69ec79a8ee988e913fe3c
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Smoothieware/Smoothieboard2/7dc4f9a972ad3e3587952171e63b278ee9997f10/extension-boards/large-mosfet-eagle/Large%20Mosfet.sch
+  sha256: d213ee7bb7bb4d2ab35c7a87f226e2d04accfda8e609f1999ebf1393cdc4a1f8
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/Smoothieware/Smoothieboard2/7dc4f9a972ad3e3587952171e63b278ee9997f10/README.md
+  sha256: 59aa49d088c0ba8d3fcf622f72cbc59eaadd5db723be524f821f119c4ccbeba6
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/Smoothieware/Smoothieboard2/7dc4f9a972ad3e3587952171e63b278ee9997f10/extension-boards/README.md
+  sha256: 9d73046b355371785dc3aa8a8078e1ea600f8725fbf3cbb3b2597e0496b6b279
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

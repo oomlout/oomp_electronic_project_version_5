@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/Smoothieware/Smoothieboard2.git
+upstream_commit: 7dc4f9a972ad3e3587952171e63b278ee9997f10
+upstream_ref: 7dc4f9a972ad3e3587952171e63b278ee9997f10
+upstream_design: extension-boards/chip-dip-computer-carrier/C.H.I.P-DIP
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Smoothieware/Smoothieboard2/7dc4f9a972ad3e3587952171e63b278ee9997f10/extension-boards/chip-dip-computer-carrier/C.H.I.P-DIP.kicad_pcb
+  sha256: 63a8c25eccc76a6331412eeeb14b5dc427b8be15c5bbb13a4c4f74f392c9ef97
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Smoothieware/Smoothieboard2/7dc4f9a972ad3e3587952171e63b278ee9997f10/extension-boards/chip-dip-computer-carrier/C.H.I.P-DIP.sch
+  sha256: e2ae533d5ec07c54c14a9e58dd4da955ae3899be2dcfe772d0a8a3d3606dcefc
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Smoothieware/Smoothieboard2/7dc4f9a972ad3e3587952171e63b278ee9997f10/extension-boards/chip-dip-computer-carrier/C.H.I.P-DIP.pro
+  sha256: 7cc3d090127d822c9f0bdfeee960b7d61abe2cb9300c9fe9f17d90419a3aee94
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/Smoothieware/Smoothieboard2/7dc4f9a972ad3e3587952171e63b278ee9997f10/extension-boards/chip-dip-computer-carrier/C.H.I.P-DIP-cache.lib
+  sha256: 7681c826c4f1890df7b381708bfe0ebbf063efc04e686f2476783f6ac344e919
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/Smoothieware/Smoothieboard2/7dc4f9a972ad3e3587952171e63b278ee9997f10/README.md
+  sha256: 59aa49d088c0ba8d3fcf622f72cbc59eaadd5db723be524f821f119c4ccbeba6
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/Smoothieware/Smoothieboard2/7dc4f9a972ad3e3587952171e63b278ee9997f10/extension-boards/README.md
+  sha256: 9d73046b355371785dc3aa8a8078e1ea600f8725fbf3cbb3b2597e0496b6b279
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

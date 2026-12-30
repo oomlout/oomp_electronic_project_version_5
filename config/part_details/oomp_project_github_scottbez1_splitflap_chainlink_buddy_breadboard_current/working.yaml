@@ -60,3 +60,157 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 475cb031f780245b9a6a5b77ad03683ca2f22bec3dae8cd8fce3d00dabb12b53
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 885db843fc72a63bc9ee8c50dd2fa2670aa27f69fc9c4281b0de4e06efc2aa17
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: Output
+    footprint: ModifiedSymbols:IDC-Header_2x04_P2.54mm_Vertical
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x05_Male
+    footprint: ModifiedSymbols:PinHeader_1x05_P2.54mm_Vertical_NoSilk
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+    candidate: null
+  status: ready
+  width: 33.02
+  height: 19.05
+  thickness: 1.6
+  origin:
+  - 63.5
+  - 63.5
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 33.02
+      - 0.0
+  - - - 0.0
+      - 19.05
+    - - 0.0
+      - 0.0
+  - - - 33.02
+      - 0.0
+    - - 33.02
+      - 19.05
+  - - - 33.02
+      - 19.05
+    - - 0.0
+      - 19.05
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: /CLOCK
+    net: /CLOCK
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 5.715
+  - reference: J1
+    pin: '2'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.35
+    y: 5.715
+  - reference: J1
+    pin: '3'
+    name: /MOTOR_DATA
+    net: /MOTOR_DATA
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 8.255
+  - reference: J1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.35
+    y: 8.255
+  - reference: J1
+    pin: '5'
+    name: /SENSOR_DATA
+    net: /SENSOR_DATA
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 10.795
+  - reference: J1
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.35
+    y: 10.795
+  - reference: J1
+    pin: '7'
+    name: /LATCH
+    net: /LATCH
+    description: PCB net, function unverified
+    side: front
+    x: 3.81
+    y: 13.335
+  - reference: J1
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.35
+    y: 13.335
+  - reference: J2
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 31.75
+    y: 14.605
+  - reference: J2
+    pin: '2'
+    name: /LATCH
+    net: /LATCH
+    description: PCB net, function unverified
+    side: back
+    x: 31.75
+    y: 12.065
+  - reference: J2
+    pin: '3'
+    name: /SENSOR_DATA
+    net: /SENSOR_DATA
+    description: PCB net, function unverified
+    side: back
+    x: 31.75
+    y: 9.525
+  - reference: J2
+    pin: '4'
+    name: /MOTOR_DATA
+    net: /MOTOR_DATA
+    description: PCB net, function unverified
+    side: back
+    x: 31.75
+    y: 6.985
+  - reference: J2
+    pin: '5'
+    name: /CLOCK
+    net: /CLOCK
+    description: PCB net, function unverified
+    side: back
+    x: 31.75
+    y: 4.445
+# END generated CAD

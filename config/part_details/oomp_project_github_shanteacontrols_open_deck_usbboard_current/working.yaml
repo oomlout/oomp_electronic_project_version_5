@@ -56,3 +56,140 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: f8c8e2aab2299a2a0c1f159cdbb23b4911ee386361f6e4e633e364999a258f21
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 682f5d02e28a159d24f51eabb4a3ac2b4787dc5da4b934bace5312851585df12
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: CONN1
+    value: USB-B-V
+    footprint: working-import-fps:USB-B-PTH-V
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: L1
+    value: FERRITE_BEAD-BLM21PG221SN1D
+    footprint: working-import-fps:L0805
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: CONN2
+    value: PINHD-1X04-JST-XH-H
+    footprint: working-import-fps:JST-XH-04P-H
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 39.751
+  height: 12.954
+  thickness: 1.6
+  origin:
+  - 190.119
+  - 142.0241
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 39.751
+      - 0.0
+  - - - 0.0
+      - 12.954
+    - - 0.0
+      - 0.0
+  - - - 39.751
+      - 0.0
+    - - 39.751
+      - 12.954
+  - - - 39.751
+      - 12.954
+    - - 0.0
+      - 12.954
+  holes: []
+  pins:
+  - reference: CONN1
+    pin: D+
+    name: D+
+    net: D+
+    description: PCB net, function unverified
+    side: front
+    x: 14.117
+    y: 7.569
+  - reference: CONN1
+    pin: D-
+    name: D-
+    net: D-
+    description: PCB net, function unverified
+    side: front
+    x: 14.117
+    y: 4.369
+  - reference: CONN1
+    pin: GND
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 16.617
+    y: 7.569
+  - reference: CONN1
+    pin: S1
+    name: N$1
+    net: N$1
+    description: PCB net, function unverified
+    side: front
+    x: 9.347
+    y: 7.069
+  - reference: CONN1
+    pin: S2
+    name: N$1
+    net: N$1
+    description: PCB net, function unverified
+    side: front
+    x: 21.387
+    y: 7.069
+  - reference: CONN1
+    pin: VBUS
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 16.617
+    y: 4.369
+  - reference: CONN2
+    pin: '1'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 25.781
+    y: 10.207
+  - reference: CONN2
+    pin: '2'
+    name: D+
+    net: D+
+    description: PCB net, function unverified
+    side: back
+    x: 25.781
+    y: 7.707
+  - reference: CONN2
+    pin: '3'
+    name: D-
+    net: D-
+    description: PCB net, function unverified
+    side: back
+    x: 25.781
+    y: 5.207
+  - reference: CONN2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 25.781
+    y: 2.707
+# END generated CAD

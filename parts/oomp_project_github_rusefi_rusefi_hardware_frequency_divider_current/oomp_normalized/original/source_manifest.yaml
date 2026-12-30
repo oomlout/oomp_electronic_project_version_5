@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/rusefi/rusefi-hardware.git
+upstream_commit: b007a07fd10e44fb105a4279ecd6ba363a83bfb8
+upstream_ref: b007a07fd10e44fb105a4279ecd6ba363a83bfb8
+upstream_design: frequency-divider/frequency-divider
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/frequency-divider/frequency-divider.kicad_pcb
+  sha256: fb9245785d15e825f7555e1a683abc45b204dec8154a42bf31e2f8efdb937344
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/frequency-divider/frequency-divider.kicad_sch
+  sha256: 7d6f955dbe6766f89aa9405328ec5e389a44c1f157a53298d719520bf640ace5
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/frequency-divider/frequency-divider.kicad_pro
+  sha256: 6fcdbcb8cdefe3de53fada8edb84c08e0d2c851ad1222314ab4e02ab91cda27b
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/frequency-divider/fp-lib-table
+  sha256: a453d4a5097ac23b715d9e43a3ec5d1c85a21c6871a10a2c111963ebee842026
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/frequency-divider/sym-lib-table
+  sha256: 29237c2a34d92925cdb4908180abb9dae16cbd66dc283ac2ecce98cb10fb1598
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/README.md
+  sha256: d54b623c7ba7824ee805a2417f110812f828bdb5f98ae9197b9c5381b8ddcfb2
+- path: upstream/2-readme.md
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/frequency-divider/readme.md
+  sha256: a5544c46f14a8bb4a7f929d8f319c28c0cc0cba553b00b38661557b989b58359
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - frequency-divider/fp-lib-table
+  - frequency-divider/sym-lib-table
+  footprints: 16
+  symbols: 34
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

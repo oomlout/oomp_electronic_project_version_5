@@ -60,3 +60,325 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 86ed79ed8719f6ad491d36b7339507ba60d71b2fe5ee07d221fee7dfbe898c36
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 5a4959d8f27eca7de7651f685f2e00fd8535b2e88e59ed00c845c74162550420
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 3.3uF/100V
+    footprint: Capacitors_SMD:C_1206
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_1206_3_3_micro_farad
+  - reference: C2
+    value: 10uF
+    footprint: Capacitors_SMD:C_0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_10_micro_farad
+    candidate: null
+  - reference: C5
+    value: 1uF
+    footprint: Capacitors_SMD:C_0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_1_micro_farad
+    candidate: null
+  - reference: C6
+    value: 0.1uF
+    footprint: Capacitors_SMD:C_0603
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_100_nano_farad
+    candidate: null
+  - reference: D3
+    value: HTX
+    footprint: Diodes_SMD:D_0805
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: D4
+    value: HRX
+    footprint: Diodes_SMD:D_0805
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: P1
+    value: CONN_01X02
+    footprint: Smoothie-Connectors:FCI_20020110-C021A01LF
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P2
+    value: CONN_01X01
+    footprint: Pin_Headers:Pin_Header_Straight_1x01_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P3
+    value: CONN_01X01
+    footprint: Pin_Headers:Pin_Header_Straight_1x01_Pitch2.54mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P4
+    value: CONN_02X05
+    footprint: Smoothie-Connectors:SHF-105-01-L-D-SM-LC
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: BSS214N
+    footprint: TO_SOT_Packages_SMD:SOT-23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q2
+    value: BSS214N
+    footprint: TO_SOT_Packages_SMD:SOT-23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R8
+    value: 220R
+    footprint: Resistors_SMD:R_0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_220_ohm
+    candidate: null
+  - reference: R9
+    value: 220R
+    footprint: Resistors_SMD:R_0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_220_ohm
+    candidate: null
+  - reference: SW1
+    value: SW_PUSH
+    footprint: Buttons_Switches_SMD:SW_SPST_EVPBF
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: SW2
+    value: SW_PUSH
+    footprint: Buttons_Switches_SMD:SW_SPST_EVPBF
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U1
+    value: R-78HB5.0-0.5L
+    footprint: Smoothie-Regulators:R-78HBx.x-x.xL
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: DS2431
+    footprint: Smoothie-TSOC:TSOC-6
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: MBRA210LT3G
+    footprint: Diodes_SMD:D_SMA_Standard
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: MBRA210LT3G
+    footprint: Diodes_SMD:D_SMA_Standard
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U3
+    value: C.H.I.P
+    footprint: C.H.I.P:C.H.I.P
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 40.894
+  height: 60.198
+  thickness: 1.6
+  origin:
+  - 73.66
+  - 67.31
+  outline:
+  - - - 0.0
+      - 3.81
+    - - 3.81
+      - 0.0
+  - - - 0.0
+      - 60.198
+    - - 0.0
+      - 3.81
+  - - - 3.81
+      - 0.0
+    - - 40.894
+      - 0.0
+  - - - 40.894
+      - 0.0
+    - - 40.894
+      - 60.198
+  - - - 40.894
+      - 60.198
+    - - 0.0
+      - 60.198
+  holes:
+  - reference: U3
+    role: locating
+    x: 3.947
+    y: 3.825
+    drill_x: 3.08
+    drill_y: 3.08
+    plating: unplated
+  pins:
+  - reference: P1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 28.8824
+    y: 6.0162
+  - reference: P1
+    pin: '2'
+    name: Net-(C1-Pad1)
+    net: Net-(C1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 32.3824
+    y: 6.0162
+  - reference: P2
+    pin: '1'
+    name: Net-(P2-Pad1)
+    net: Net-(P2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 17.6149
+    y: 16.1417
+  - reference: P3
+    pin: '1'
+    name: Net-(P3-Pad1)
+    net: Net-(P3-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 18.9103
+    y: 5.0419
+  - reference: P4
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 16.3528
+    y: 12.6246
+  - reference: P4
+    pin: '2'
+    name: Net-(D2-Pad2)
+    net: Net-(D2-Pad2)
+    description: PCB net, function unverified
+    side: front
+    x: 16.3528
+    y: 8.5596
+  - reference: P4
+    pin: '3'
+    name: Net-(P2-Pad1)
+    net: Net-(P2-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 17.6228
+    y: 12.6246
+  - reference: P4
+    pin: '4'
+    name: /HTXSRX
+    net: /HTXSRX
+    description: PCB net, function unverified
+    side: front
+    x: 17.6228
+    y: 8.5596
+  - reference: P4
+    pin: '5'
+    name: /HRXSTX
+    net: /HRXSTX
+    description: PCB net, function unverified
+    side: front
+    x: 18.8928
+    y: 12.6246
+  - reference: P4
+    pin: '6'
+    name: Net-(P3-Pad1)
+    net: Net-(P3-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 18.8928
+    y: 8.5596
+  - reference: P4
+    pin: '7'
+    name: Net-(P4-Pad7)
+    net: Net-(P4-Pad7)
+    description: PCB net, function unverified
+    side: front
+    x: 20.1628
+    y: 12.6246
+  - reference: P4
+    pin: '8'
+    name: Net-(P4-Pad8)
+    net: Net-(P4-Pad8)
+    description: PCB net, function unverified
+    side: front
+    x: 20.1628
+    y: 8.5596
+  - reference: P4
+    pin: '9'
+    name: Net-(P4-Pad9)
+    net: Net-(P4-Pad9)
+    description: PCB net, function unverified
+    side: front
+    x: 21.4328
+    y: 12.6246
+  - reference: P4
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 21.4328
+    y: 8.5596
+  - reference: P4
+    pin: '11'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 13.0253
+    y: 10.5921
+  - reference: P4
+    pin: '11'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 24.7603
+    y: 10.5921
+# END generated CAD

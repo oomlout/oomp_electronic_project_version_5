@@ -60,3 +60,558 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: bb4958d8674148b19b6fcb22240ba02554af4729bdc97ac43dd7b5b5d54af9f9
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: e62ca0e0f36e52091c552bd2212b31c2a59413d227b370608d0c2e501fac26c2
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: D1
+    value: LED
+    footprint: LEDs:LED_0805
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: D2
+    value: LED
+    footprint: LEDs:LED_0805
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: D3
+    value: LED
+    footprint: LEDs:LED_0805
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: D4
+    value: LED
+    footprint: LEDs:LED_0805
+    side: front
+    status: matched
+    oomp_id: electronic_led_0805
+    candidate: null
+  - reference: P1
+    value: Smoothie-teer-S
+    footprint: Gadgeteer:Gadgeteer_Socket
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P2
+    value: Smoothie-teer-S
+    footprint: Gadgeteer:Gadgeteer_Socket
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P3
+    value: Smoothie-teer-S
+    footprint: Gadgeteer:Gadgeteer_Socket
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P4
+    value: Smoothie-teer-S
+    footprint: Gadgeteer:Gadgeteer_Socket
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P5
+    value: Smoothie-teer-S
+    footprint: Gadgeteer:Gadgeteer_Socket
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 200R
+    footprint: Resistors_SMD:R_0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_200_ohm
+    candidate: null
+  - reference: R2
+    value: 200R
+    footprint: Resistors_SMD:R_0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_200_ohm
+    candidate: null
+  - reference: R3
+    value: 200R
+    footprint: Resistors_SMD:R_0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_200_ohm
+    candidate: null
+  - reference: R4
+    value: 200R
+    footprint: Resistors_SMD:R_0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_200_ohm
+    candidate: null
+  status: ready
+  width: 49.0
+  height: 29.0
+  thickness: 1.6
+  origin:
+  - 123.5
+  - 85.5
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 49.0
+      - 0.0
+  - - - 0.0
+      - 29.0
+    - - 0.0
+      - 0.0
+  - - - 0.0
+      - 29.0
+    - - 49.0
+      - 29.0
+  - - - 49.0
+      - 29.0
+    - - 49.0
+      - 0.0
+  holes:
+  - reference: M1
+    role: mounting
+    x: 4.5
+    y: 24.5
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: M2
+    role: mounting
+    x: 44.5
+    y: 24.5
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: M3
+    role: mounting
+    x: 4.5
+    y: 4.5
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  - reference: M4
+    role: mounting
+    x: 44.5
+    y: 4.5
+    drill_x: 3.2
+    drill_y: 3.2
+    plating: unplated
+  pins:
+  - reference: P1
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 10.89
+    y: 12.5518
+  - reference: P1
+    pin: '2'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 10.89
+    y: 16.4518
+  - reference: P1
+    pin: '3'
+    name: /CS5
+    net: /CS5
+    description: PCB net, function unverified
+    side: front
+    x: 9.62
+    y: 12.5518
+  - reference: P1
+    pin: '4'
+    name: /CS3
+    net: /CS3
+    description: PCB net, function unverified
+    side: front
+    x: 9.62
+    y: 16.4518
+  - reference: P1
+    pin: '5'
+    name: /CS4
+    net: /CS4
+    description: PCB net, function unverified
+    side: front
+    x: 8.35
+    y: 12.5518
+  - reference: P1
+    pin: '6'
+    name: /CS2
+    net: /CS2
+    description: PCB net, function unverified
+    side: front
+    x: 8.35
+    y: 16.4518
+  - reference: P1
+    pin: '7'
+    name: /MOSI
+    net: /MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 7.08
+    y: 12.5518
+  - reference: P1
+    pin: '8'
+    name: /MISO
+    net: /MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 7.08
+    y: 16.4518
+  - reference: P1
+    pin: '9'
+    name: /SCK
+    net: /SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 5.81
+    y: 12.5518
+  - reference: P1
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 5.81
+    y: 16.4518
+  - reference: P2
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 19.0389
+    y: 3.5518
+  - reference: P2
+    pin: '2'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 19.0389
+    y: 7.4518
+  - reference: P2
+    pin: '3'
+    name: Net-(P2-Pad3)
+    net: Net-(P2-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 17.7689
+    y: 3.5518
+  - reference: P2
+    pin: '4'
+    name: Net-(P2-Pad4)
+    net: Net-(P2-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 17.7689
+    y: 7.4518
+  - reference: P2
+    pin: '5'
+    name: Net-(P2-Pad5)
+    net: Net-(P2-Pad5)
+    description: PCB net, function unverified
+    side: front
+    x: 16.4989
+    y: 3.5518
+  - reference: P2
+    pin: '6'
+    name: /CS2
+    net: /CS2
+    description: PCB net, function unverified
+    side: front
+    x: 16.4989
+    y: 7.4518
+  - reference: P2
+    pin: '7'
+    name: /MOSI
+    net: /MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 15.2289
+    y: 3.5518
+  - reference: P2
+    pin: '8'
+    name: /MISO
+    net: /MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 15.2289
+    y: 7.4518
+  - reference: P2
+    pin: '9'
+    name: /SCK
+    net: /SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 13.9589
+    y: 3.5518
+  - reference: P2
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.9589
+    y: 7.4518
+  - reference: P3
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 35.0389
+    y: 3.5518
+  - reference: P3
+    pin: '2'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 35.0389
+    y: 7.4518
+  - reference: P3
+    pin: '3'
+    name: Net-(P3-Pad3)
+    net: Net-(P3-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 33.7689
+    y: 3.5518
+  - reference: P3
+    pin: '4'
+    name: Net-(P3-Pad4)
+    net: Net-(P3-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 33.7689
+    y: 7.4518
+  - reference: P3
+    pin: '5'
+    name: Net-(P3-Pad5)
+    net: Net-(P3-Pad5)
+    description: PCB net, function unverified
+    side: front
+    x: 32.4989
+    y: 3.5518
+  - reference: P3
+    pin: '6'
+    name: /CS3
+    net: /CS3
+    description: PCB net, function unverified
+    side: front
+    x: 32.4989
+    y: 7.4518
+  - reference: P3
+    pin: '7'
+    name: /MOSI
+    net: /MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 31.2289
+    y: 3.5518
+  - reference: P3
+    pin: '8'
+    name: /MISO
+    net: /MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 31.2289
+    y: 7.4518
+  - reference: P3
+    pin: '9'
+    name: /SCK
+    net: /SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 29.9589
+    y: 3.5518
+  - reference: P3
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 29.9589
+    y: 7.4518
+  - reference: P4
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 19.0389
+    y: 21.5518
+  - reference: P4
+    pin: '2'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 19.0389
+    y: 25.4518
+  - reference: P4
+    pin: '3'
+    name: Net-(P4-Pad3)
+    net: Net-(P4-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 17.7689
+    y: 21.5518
+  - reference: P4
+    pin: '4'
+    name: Net-(P4-Pad4)
+    net: Net-(P4-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 17.7689
+    y: 25.4518
+  - reference: P4
+    pin: '5'
+    name: Net-(P4-Pad5)
+    net: Net-(P4-Pad5)
+    description: PCB net, function unverified
+    side: front
+    x: 16.4989
+    y: 21.5518
+  - reference: P4
+    pin: '6'
+    name: /CS4
+    net: /CS4
+    description: PCB net, function unverified
+    side: front
+    x: 16.4989
+    y: 25.4518
+  - reference: P4
+    pin: '7'
+    name: /MOSI
+    net: /MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 15.2289
+    y: 21.5518
+  - reference: P4
+    pin: '8'
+    name: /MISO
+    net: /MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 15.2289
+    y: 25.4518
+  - reference: P4
+    pin: '9'
+    name: /SCK
+    net: /SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 13.9589
+    y: 21.5518
+  - reference: P4
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 13.9589
+    y: 25.4518
+  - reference: P5
+    pin: '1'
+    name: +3V3
+    net: +3V3
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 35.0389
+    y: 21.5518
+  - reference: P5
+    pin: '2'
+    name: +5V
+    net: +5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 35.0389
+    y: 25.4518
+  - reference: P5
+    pin: '3'
+    name: Net-(P5-Pad3)
+    net: Net-(P5-Pad3)
+    description: PCB net, function unverified
+    side: front
+    x: 33.7689
+    y: 21.5518
+  - reference: P5
+    pin: '4'
+    name: Net-(P5-Pad4)
+    net: Net-(P5-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 33.7689
+    y: 25.4518
+  - reference: P5
+    pin: '5'
+    name: Net-(P5-Pad5)
+    net: Net-(P5-Pad5)
+    description: PCB net, function unverified
+    side: front
+    x: 32.4989
+    y: 21.5518
+  - reference: P5
+    pin: '6'
+    name: /CS5
+    net: /CS5
+    description: PCB net, function unverified
+    side: front
+    x: 32.4989
+    y: 25.4518
+  - reference: P5
+    pin: '7'
+    name: /MOSI
+    net: /MOSI
+    description: SPI controller data out (inferred)
+    side: front
+    x: 31.2289
+    y: 21.5518
+  - reference: P5
+    pin: '8'
+    name: /MISO
+    net: /MISO
+    description: SPI controller data in (inferred)
+    side: front
+    x: 31.2289
+    y: 25.4518
+  - reference: P5
+    pin: '9'
+    name: /SCK
+    net: /SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 29.9589
+    y: 21.5518
+  - reference: P5
+    pin: '10'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 29.9589
+    y: 25.4518
+# END generated CAD

@@ -1,0 +1,46 @@
+format: kicad
+upstream_repository: https://github.com/sadekbaroudi/vik.git
+upstream_commit: cd5d16e4cd9137a229fc673412a89d75f4e64553
+upstream_ref: cd5d16e4cd9137a229fc673412a89d75f4e64553
+upstream_design: pcb/vik-splitter/vik-splitter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/vik-splitter/vik-splitter.kicad_pcb
+  sha256: 5f0ae2b03b296d7edae170a11d44920095c89d02eaff6819ad0470d2627b9a26
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/vik-splitter/vik-splitter.kicad_sch
+  sha256: 77f1cee3776cdb5a9cb89f66d7d06baacd069a4e6a011410a722aac0bf64ce40
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/vik-splitter/vik-splitter.kicad_pro
+  sha256: 9a35b40b0e55115975e642917ebc2367243f3edddf35d59bed2f93c3a520c5e7
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/vik-splitter/fp-lib-table
+  sha256: cdff2528a68661a8bc503ad46f50a43ef7dbc0b0697c66d9a1dae210b8f932d6
+- path: local.pretty/fingerpunch-logo-small.kicad_mod
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/vik-splitter/local.pretty/fingerpunch-logo-small.kicad_mod
+  sha256: 72b66fb1f6c3334433344c6f46e4aa37be980d166ff1499a4c44f7250e41d784
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/vik-splitter/sym-lib-table
+  sha256: d27fa49a8bd1e4dd6c2b79ba4211ebbeadb56cfa9d03f6e208e05b2e7a8d89a2
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/LICENSE.md
+  sha256: b01f00ae213578d3da2a93297048dd40a26d6732a8707c7e4a0a93b0f4dc2805
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/README.md
+  sha256: 3dd46b81daa1738002702b5a099533743ddf9aacca6dd782819dec5c9f327922
+- path: upstream/3-LICENSE.md
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/LICENSE.md
+  sha256: 2275adb27f73891afd7130aabf455786923816dd75736d36f22cddb4b38f4796
+- path: upstream/4-README.md
+  source_url: https://raw.githubusercontent.com/sadekbaroudi/vik/cd5d16e4cd9137a229fc673412a89d75f4e64553/pcb/vik-splitter/README.md
+  sha256: 9ea6e1891f2e5e7438e0aa9624e5993562b4470a8016d752246e4b7d52f0aa5f
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - pcb/vik-splitter/fp-lib-table
+  - pcb/vik-splitter/sym-lib-table
+  footprints: 7
+  symbols: 8
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

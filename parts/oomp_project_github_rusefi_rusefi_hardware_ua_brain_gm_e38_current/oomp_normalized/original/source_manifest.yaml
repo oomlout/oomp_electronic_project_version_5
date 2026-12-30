@@ -1,0 +1,49 @@
+format: kicad
+upstream_repository: https://github.com/rusefi/rusefi-hardware.git
+upstream_commit: b007a07fd10e44fb105a4279ecd6ba363a83bfb8
+upstream_ref: b007a07fd10e44fb105a4279ecd6ba363a83bfb8
+upstream_design: uaBrain-gm-e38/uaBrain-gm-e38
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/uaBrain-gm-e38/uaBrain-gm-e38.kicad_pcb
+  sha256: 4e7da0ce1b5782628d547359bc4ef1b7253993649d5e6ad1b046fed6669d6508
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/uaBrain-gm-e38/uaBrain-gm-e38.kicad_sch
+  sha256: 8f10bb79ac2313bba4b88c05d5733d8b9b5b37666178f7fe6329ae5930180148
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/uaBrain-gm-e38/uaBrain-gm-e38.kicad_pro
+  sha256: 8e32eb5a3f5bcde83243a326f3d5d3222b95473ad0221d4a13bae01bdecd287d
+- path: i2c-adc.kicad_sch
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/uaBrain-gm-e38/i2c-adc.kicad_sch
+  sha256: 69c122430a4354e7bc6c3f58155638d04ff557208b75113b1b3ad1f094524ba5
+- path: ls6.kicad_sch
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/uaBrain-gm-e38/ls6.kicad_sch
+  sha256: 59176b511e0042aa831d1632cc9a267cc33ab92d706ba6643a7388dd21ae8b0e
+- path: HS5.kicad_sch
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/uaBrain-gm-e38/HS5.kicad_sch
+  sha256: 230f8912fcf3823d0c77b09bd4f382cedad2217f3e3801362b56bb2165043dda
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/uaBrain-gm-e38/fp-lib-table
+  sha256: 08d6034d6c04798c036a33652f565c9ab4ac12e5e9e16386300d8a8459ce43a5
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/uaBrain-gm-e38/sym-lib-table
+  sha256: f862d7b3af50dd5765958d283a9a061495b817a8fe08e22325d0cbca6fb1aa79
+- path: uaBrain-gm-e38.kicad_dru
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/uaBrain-gm-e38/uaBrain-gm-e38.kicad_dru
+  sha256: 47e118035440b6d4b48917d834012f494db7c80fb198003f380eeb2623a6096a
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/README.md
+  sha256: d54b623c7ba7824ee805a2417f110812f828bdb5f98ae9197b9c5381b8ddcfb2
+- path: upstream/2-readme.md
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/uaBrain-gm-e38/readme.md
+  sha256: 37a019aab3dcd9292a9ffb82535cd4deac1ca68832e5848a1b772c968633833a
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - uaBrain-gm-e38/fp-lib-table
+  - uaBrain-gm-e38/sym-lib-table
+  footprints: 128
+  symbols: 319
+  sheets: 4
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

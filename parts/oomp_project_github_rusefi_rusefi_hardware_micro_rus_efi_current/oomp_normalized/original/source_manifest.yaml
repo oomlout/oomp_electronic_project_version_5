@@ -1,0 +1,50 @@
+format: kicad
+upstream_repository: https://github.com/rusefi/rusefi-hardware.git
+upstream_commit: b007a07fd10e44fb105a4279ecd6ba363a83bfb8
+upstream_ref: b007a07fd10e44fb105a4279ecd6ba363a83bfb8
+upstream_design: L9779WD-breakout/micro_rusEFI
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/L9779WD-breakout/micro_rusEFI.kicad_pcb
+  sha256: fa6caaf4b256f96741bc1eab0a6cd93a1c6a6c0b90d3edad36d9a9874b353ea7
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/L9779WD-breakout/micro_rusEFI.kicad_sch
+  sha256: 24056d6c6272e4f56a520513d63ebd3a345becc8e08fc0727624664e6f214e75
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/L9779WD-breakout/micro_rusEFI.kicad_pro
+  sha256: 5a57b74316593f095db46d5f6135685d1de416be89a00368964af619057142c4
+- path: TLE8888-1QK.kicad_sch
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/L9779WD-breakout/TLE8888-1QK.kicad_sch
+  sha256: a0452b16de9c04bc02d05be4af37fe2ee07bdcceb0840744d83664444394f2db
+- path: hi-lo.kicad_sch
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/L9779WD-breakout/hi-lo.kicad_sch
+  sha256: dbbb7419b61ee6f3a1e9ab979c5fedf7b9293d026b42657077f61cfba00192d1
+- path: adc.kicad_sch
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/L9779WD-breakout/adc.kicad_sch
+  sha256: a8ee096274e19c8c3022c423509a513e931a9842afa74aa0dbae15cf42e74d6a
+- path: stm32.kicad_sch
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/L9779WD-breakout/stm32.kicad_sch
+  sha256: d5bbe2265ec837578ba9fcca0ab4533e8f814b7d22e393bc7ae1ff1d3b0e11b6
+- path: FlashMemory.kicad_sch
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/L9779WD-breakout/FlashMemory.kicad_sch
+  sha256: f097a0584d885825ef1e335beef89978c2ff80c6b9f2d7d8f377bd119dc948c2
+- path: TLE9201SG.kicad_sch
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/L9779WD-breakout/TLE9201SG.kicad_sch
+  sha256: db727f9f16ed273b57247289446fe7b9d5f2b23df57819cc585fc40c11e9c96a
+- path: pair.kicad_sch
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/L9779WD-breakout/pair.kicad_sch
+  sha256: 88a3658f97cc44a8cebde07a602a05ab0bf8aad2b5bbe4756f1a10c606f74526
+- path: Library.kicad_sym
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/L9779WD-breakout/Library.kicad_sym
+  sha256: 6c5c2f13b0fba8f67a6e49ddfb71cc588a3e0c1260ae0b24c56dc5bcb35f6f80
+- path: fp-lib-table
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/L9779WD-breakout/fp-lib-table
+  sha256: 51917c0441192aff64876227a2a2a2d1728b85db933f1f366b82a7254dd592a9
+- path: sym-lib-table
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/L9779WD-breakout/sym-lib-table
+  sha256: f2447f9b5d6ce910e102737e4809196cbd23c65470fc08fe44477bb5bbbcb165
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/README.md
+  sha256: d54b623c7ba7824ee805a2417f110812f828bdb5f98ae9197b9c5381b8ddcfb2
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

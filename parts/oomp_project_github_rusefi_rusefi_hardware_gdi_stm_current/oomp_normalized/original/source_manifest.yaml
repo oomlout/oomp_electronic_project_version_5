@@ -1,0 +1,43 @@
+format: kicad
+upstream_repository: https://github.com/rusefi/rusefi-hardware.git
+upstream_commit: b007a07fd10e44fb105a4279ecd6ba363a83bfb8
+upstream_ref: b007a07fd10e44fb105a4279ecd6ba363a83bfb8
+upstream_design: GDI-STM/GDI-STM
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/GDI-STM/GDI-STM.kicad_pcb
+  sha256: c621056822aecd1494d2fb3ed5d7a3fd8a43dfc6a0df74537cae5bb1659c74cd
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/GDI-STM/GDI-STM.kicad_sch
+  sha256: 1fc2873224d041cba483bdafacbb716f1cd42204d743a390be4b0cee43238870
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/GDI-STM/GDI-STM.kicad_pro
+  sha256: d27d180ba13728aa0afbf40417b5431ca84227c72fb7684a6a92d5a03e42c38f
+- path: bank.kicad_sch
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/GDI-STM/bank.kicad_sch
+  sha256: 60ccb600631fab99b8ed4066e75ea7cf88dd26996dd1490ef92cb93cffc7d0cc
+- path: boost.kicad_sch
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/GDI-STM/boost.kicad_sch
+  sha256: c333db992d3e88ac324f855be3dc6cd76969ec0a5fae4645932345830dad5582
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/GDI-STM/fp-lib-table
+  sha256: d1d145c13db4bfa178e6a5bcd9d93adf0cfb2355fa9caec38ee5fc1fc85c95d9
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/GDI-STM/sym-lib-table
+  sha256: 4a5397f165371e5b1d51ddcd4e518ef4d3b1514be77216e272117d93a2a6ca4a
+- path: upstream/1-readme.md
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/GDI-STM/readme.md
+  sha256: 6b52b1351b0234903f6b583829f48e018933f1485673649fc5bb309096731bd6
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/README.md
+  sha256: d54b623c7ba7824ee805a2417f110812f828bdb5f98ae9197b9c5381b8ddcfb2
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - GDI-STM/fp-lib-table
+  - GDI-STM/sym-lib-table
+  footprints: 311
+  symbols: 298
+  sheets: 3
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

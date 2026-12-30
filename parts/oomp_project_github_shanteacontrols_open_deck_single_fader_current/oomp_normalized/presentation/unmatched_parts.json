@@ -1,0 +1,169 @@
+{
+  "count": 3,
+  "components": [
+    {
+      "reference": "C1",
+      "fields": {
+        "reference": "C1",
+        "value": "10u",
+        "footprint": "153CLV-0405",
+        "library_id": "working-eagle-import:ELECTROLYTIC_CAPACITOR-CLV-040516V",
+        "mpn": "MCVVT016M100CA1L",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "capacitor",
+          "package_size": null,
+          "value": "10u",
+          "mpn": "MCVVT016M100CA1L"
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_16_volt_avx_taja106k016rnj",
+            "score": 0.7024,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_4_mm_diameter_5_4_mm_tall_electrolytic_10_micro_farad_16_volt",
+            "score": 0.7024,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_4_mm_diameter_5_4_mm_tall_electrolytic_10_micro_farad_25_volt",
+            "score": 0.7024,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_2012_avx_r_tantalum_10_micro_farad_6_3_volt_avx_tajr106m006rnej",
+            "score": 0.7023,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          },
+          {
+            "oomp_id": "electronic_capacitor_3216_avx_a_tantalum_10_micro_farad_10_volt_avx_taja106k010rnej",
+            "score": 0.7023,
+            "reasons": [
+              "same component family",
+              "same normalized value"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/C1.yaml"
+    },
+    {
+      "reference": "CONN1",
+      "fields": {
+        "reference": "CONN1",
+        "value": "PINHD-1X05-FFC-1MM-Z",
+        "footprint": "MOLEX-52271-0579",
+        "library_id": "working-eagle-import:PINHD-1X05-FFC-1MM-Z",
+        "mpn": "52271-0579",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "PINHD-1X05-FFC-1MM-Z",
+          "mpn": "52271-0579"
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_terminal_block_5_mm_pitch_through_hole_5_pin_screw_terminal_1x05_p5_mm",
+            "score": 0.1322,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_terminal_block_3_5_mm_pitch_through_hole_5_pin_screw_terminal_1x05_p3_5_mm",
+            "score": 0.1272,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_terminal_block_3_5_mm_pitch_through_hole_5_pin_blue_screw_terminal_1x05_p3_5_mm_blue",
+            "score": 0.1248,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_terminal_block_3_5_mm_pitch_through_hole_5_pin_green_screw_terminal_1x05_p3_5_mm_green",
+            "score": 0.1237,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_micro_sd_friction_fit_micro_sd_friction_fit",
+            "score": 0.1132,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/CONN1.yaml"
+    },
+    {
+      "reference": "R1",
+      "fields": {
+        "reference": "R1",
+        "value": "RS6011P",
+        "footprint": "RS6011_P",
+        "library_id": "working-eagle-import:RS6011P",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "resistor",
+          "package_size": null,
+          "value": "RS6011P",
+          "mpn": null
+        },
+        "reasons": [
+          "PCB pad count or mounting type conflicts with the inferred part."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/R1.yaml"
+    }
+  ]
+}

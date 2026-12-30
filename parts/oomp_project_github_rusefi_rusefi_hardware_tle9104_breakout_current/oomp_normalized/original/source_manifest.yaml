@@ -1,0 +1,37 @@
+format: kicad
+upstream_repository: https://github.com/rusefi/rusefi-hardware.git
+upstream_commit: b007a07fd10e44fb105a4279ecd6ba363a83bfb8
+upstream_ref: b007a07fd10e44fb105a4279ecd6ba363a83bfb8
+upstream_design: tle9104-breakout/tle9104-breakout
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/tle9104-breakout/tle9104-breakout.kicad_pcb
+  sha256: 999657cbbd300d3df5bba1797e438fcd103aecbdd97e57992e6a292e5f0d27ef
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/tle9104-breakout/tle9104-breakout.kicad_sch
+  sha256: dfc12e40e4885b3b27fa2c2265bc00a253baca53836562aa032b65d79ffaa46a
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/tle9104-breakout/tle9104-breakout.kicad_pro
+  sha256: b4a502f4cbea97fc7edfb9ba8e75bdb9856ebe317e84b8d4b183029f0ff5b099
+- path: dependency_evidence/fp-lib-table.txt
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/tle9104-breakout/fp-lib-table
+  sha256: ae4bfad235c458d843d594712cf5fa7992209a6e5aee56256ed4e283b719af7d
+- path: dependency_evidence/sym-lib-table.txt
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/tle9104-breakout/sym-lib-table
+  sha256: 4f8d2430924abe67579ad471a02398f2c7a23f51e66cc128629636e22b187513
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/README.md
+  sha256: d54b623c7ba7824ee805a2417f110812f828bdb5f98ae9197b9c5381b8ddcfb2
+- path: upstream/2-readme.md
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/tle9104-breakout/readme.md
+  sha256: 1003bf06f660dc4ee2d6dba34f53ec867d506e1a63ff711e339324443796f7d0
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+embedded:
+  tables:
+  - tle9104-breakout/fp-lib-table
+  - tle9104-breakout/sym-lib-table
+  footprints: 20
+  symbols: 51
+  sheets: 1
+  basis: Embedded KiCad definitions. Upstream library tables archived as text for reference only.

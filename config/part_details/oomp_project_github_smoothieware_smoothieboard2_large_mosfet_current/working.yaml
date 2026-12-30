@@ -56,3 +56,126 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 7091c7af822160be3f5f1799926acb7569eef67dd013f845638e143b9c649ddc
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 4cb59c566ec0b17de0422246cb8b053023408d32360324a91b8fff91bac18762
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U$1
+    value: MOSFET
+    footprint: working-import-fps:D2PACK
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U$2
+    value: 5MMCONN
+    footprint: working-import-fps:1715250000
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: JP1
+    value: ''
+    footprint: working-import-fps:1X03_LOCK
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  - reference: LED7
+    value: LED
+    footprint: working-import-fps:SML0603
+    side: front
+    status: matched
+    oomp_id: electronic_led_0603
+    candidate: null
+  - reference: U$6
+    value: 5MMCONN
+    footprint: working-import-fps:1715250000
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D11
+    value: 1N4148
+    footprint: working-import-fps:SOD-323
+    side: front
+    status: matched
+    oomp_id: electronic_diode_switching_sod_323_onsemi_1n4148ws
+    candidate: null
+  - reference: R35
+    value: 10r
+    footprint: working-import-fps:R0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_10_ohm
+    candidate: null
+  - reference: R37
+    value: 1.5k
+    footprint: working-import-fps:R0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_1500_ohm
+    candidate: null
+  - reference: R36
+    value: 100k
+    footprint: working-import-fps:R0603
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_100000_ohm
+    candidate: null
+  status: ready
+  width: 36.0
+  height: 31.0
+  thickness: 1.6
+  origin:
+  - 191.9945
+  - 133.0011
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 31.0
+  - - - 0.0
+      - 31.0
+    - - 36.0
+      - 31.0
+  - - - 36.0
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 36.0
+      - 31.0
+    - - 36.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: JP1
+    pin: '1'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 7.92
+    y: 2.073
+  - reference: JP1
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 10.46
+    y: 2.327
+  - reference: JP1
+    pin: '3'
+    name: FET-LOGIC-IN
+    net: FET-LOGIC-IN
+    description: PCB net, function unverified
+    side: front
+    x: 13.0
+    y: 2.073
+# END generated CAD

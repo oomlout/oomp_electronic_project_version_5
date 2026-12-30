@@ -1,0 +1,23 @@
+format: kicad
+upstream_repository: https://github.com/rusefi/rusefi-hardware.git
+upstream_commit: b007a07fd10e44fb105a4279ecd6ba363a83bfb8
+upstream_ref: b007a07fd10e44fb105a4279ecd6ba363a83bfb8
+upstream_design: superseal-igbt/superseal-igbt
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/superseal-igbt/superseal-igbt.kicad_pcb
+  sha256: 69967a0b73219267ce7c4af7a16e7cbc26c51dde1ae4b82ad21ade63dff7d57a
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/superseal-igbt/superseal-igbt.kicad_sch
+  sha256: 08e8e338c4c0792c96b807b278125b811a05fea5adf64f5126afeed2321bf142
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/superseal-igbt/superseal-igbt.kicad_pro
+  sha256: 10fb35d53e8a7193214f0808b93803452dc977f3b3423ccd86f5e4cf6c285a33
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/README.md
+  sha256: d54b623c7ba7824ee805a2417f110812f828bdb5f98ae9197b9c5381b8ddcfb2
+- path: upstream/2-readme.md
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi-hardware/b007a07fd10e44fb105a4279ecd6ba363a83bfb8/superseal-igbt/readme.md
+  sha256: c2b24ca3d91ff7d5a0d7ab9508ec35c862a8a92e6f4994fea5cc34addf1a1425
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

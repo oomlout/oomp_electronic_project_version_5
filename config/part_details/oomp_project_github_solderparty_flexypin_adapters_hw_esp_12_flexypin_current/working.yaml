@@ -59,3 +59,426 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 9f70dd4c52e8f3516984d6f7c29408e5f74aed8dceccd3dd23ee7f0d98bd6bd3
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: c2436259e00e792ba11e7c75b505b39566829db03734542785987bd8d9853365
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: J1
+    value: Conn_01x11
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x11_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_11_pin
+    candidate: null
+  - reference: J5
+    value: Conn_01x11
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x11_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_11_pin
+    candidate: null
+  - reference: J4
+    value: Conn_01x08
+    footprint: FlexyPin:FlexyPin_1x08_P2.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: Conn_01x06
+    footprint: FlexyPin:FlexyPin_1x06_P2.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: Conn_01x08
+    footprint: FlexyPin:FlexyPin_1x08_P2.00mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 30.988
+  height: 33.3
+  thickness: 1.6
+  origin:
+  - 132.588
+  - 80.2
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 30.988
+      - 0.0
+  - - - 30.988
+      - 33.3
+    - - 0.0
+      - 33.3
+  - - - 30.988
+      - 0.0
+    - - 30.988
+      - 33.3
+  - - - 0.0
+      - 33.3
+    - - 0.0
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: /~{RST}
+    net: /~{RST}
+    description: Reset (inferred)
+    side: front
+    x: 1.524
+    y: 1.588
+  - reference: J1
+    pin: '2'
+    name: /ADC
+    net: /ADC
+    description: PCB net, function unverified
+    side: front
+    x: 1.524
+    y: 4.128
+  - reference: J1
+    pin: '3'
+    name: /EN
+    net: /EN
+    description: Enable (inferred)
+    side: front
+    x: 1.524
+    y: 6.668
+  - reference: J1
+    pin: '4'
+    name: /IO16
+    net: /IO16
+    description: PCB net, function unverified
+    side: front
+    x: 1.524
+    y: 9.208
+  - reference: J1
+    pin: '5'
+    name: /IO14
+    net: /IO14
+    description: PCB net, function unverified
+    side: front
+    x: 1.524
+    y: 11.748
+  - reference: J1
+    pin: '6'
+    name: /IO12
+    net: /IO12
+    description: PCB net, function unverified
+    side: front
+    x: 1.524
+    y: 14.288
+  - reference: J1
+    pin: '7'
+    name: /IO13
+    net: /IO13
+    description: PCB net, function unverified
+    side: front
+    x: 1.524
+    y: 16.828
+  - reference: J1
+    pin: '8'
+    name: /VCC
+    net: /VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.524
+    y: 19.368
+  - reference: J1
+    pin: '9'
+    name: /CS0
+    net: /CS0
+    description: PCB net, function unverified
+    side: front
+    x: 1.524
+    y: 21.908
+  - reference: J1
+    pin: '10'
+    name: /CIPO
+    net: /CIPO
+    description: PCB net, function unverified
+    side: front
+    x: 1.524
+    y: 24.448
+  - reference: J1
+    pin: '11'
+    name: /IO9
+    net: /IO9
+    description: PCB net, function unverified
+    side: front
+    x: 1.524
+    y: 26.988
+  - reference: J5
+    pin: '1'
+    name: /TXD
+    net: /TXD
+    description: PCB net, function unverified
+    side: front
+    x: 29.464
+    y: 1.588
+  - reference: J5
+    pin: '2'
+    name: /RXD
+    net: /RXD
+    description: PCB net, function unverified
+    side: front
+    x: 29.464
+    y: 4.128
+  - reference: J5
+    pin: '3'
+    name: /IO5
+    net: /IO5
+    description: PCB net, function unverified
+    side: front
+    x: 29.464
+    y: 6.668
+  - reference: J5
+    pin: '4'
+    name: /IO4
+    net: /IO4
+    description: PCB net, function unverified
+    side: front
+    x: 29.464
+    y: 9.208
+  - reference: J5
+    pin: '5'
+    name: /IO0
+    net: /IO0
+    description: PCB net, function unverified
+    side: front
+    x: 29.464
+    y: 11.748
+  - reference: J5
+    pin: '6'
+    name: /IO2
+    net: /IO2
+    description: PCB net, function unverified
+    side: front
+    x: 29.464
+    y: 14.288
+  - reference: J5
+    pin: '7'
+    name: /IO15
+    net: /IO15
+    description: PCB net, function unverified
+    side: front
+    x: 29.464
+    y: 16.828
+  - reference: J5
+    pin: '8'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 29.464
+    y: 19.368
+  - reference: J5
+    pin: '9'
+    name: /SCK
+    net: /SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 29.464
+    y: 21.908
+  - reference: J5
+    pin: '10'
+    name: /COPI
+    net: /COPI
+    description: PCB net, function unverified
+    side: front
+    x: 29.464
+    y: 24.448
+  - reference: J5
+    pin: '11'
+    name: /IO10
+    net: /IO10
+    description: PCB net, function unverified
+    side: front
+    x: 29.464
+    y: 26.988
+  - reference: J4
+    pin: '1'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 25.112
+    y: 15.25
+  - reference: J4
+    pin: '2'
+    name: /IO15
+    net: /IO15
+    description: PCB net, function unverified
+    side: front
+    x: 25.112
+    y: 13.25
+  - reference: J4
+    pin: '3'
+    name: /IO2
+    net: /IO2
+    description: PCB net, function unverified
+    side: front
+    x: 25.112
+    y: 11.25
+  - reference: J4
+    pin: '4'
+    name: /IO0
+    net: /IO0
+    description: PCB net, function unverified
+    side: front
+    x: 25.112
+    y: 9.25
+  - reference: J4
+    pin: '5'
+    name: /IO4
+    net: /IO4
+    description: PCB net, function unverified
+    side: front
+    x: 25.112
+    y: 7.25
+  - reference: J4
+    pin: '6'
+    name: /IO5
+    net: /IO5
+    description: PCB net, function unverified
+    side: front
+    x: 25.112
+    y: 5.25
+  - reference: J4
+    pin: '7'
+    name: /RXD
+    net: /RXD
+    description: PCB net, function unverified
+    side: front
+    x: 25.112
+    y: 3.25
+  - reference: J4
+    pin: '8'
+    name: /TXD
+    net: /TXD
+    description: PCB net, function unverified
+    side: front
+    x: 25.112
+    y: 1.25
+  - reference: J3
+    pin: '1'
+    name: /CS0
+    net: /CS0
+    description: PCB net, function unverified
+    side: front
+    x: 10.462
+    y: 18.4
+  - reference: J3
+    pin: '2'
+    name: /CIPO
+    net: /CIPO
+    description: PCB net, function unverified
+    side: front
+    x: 12.462
+    y: 18.4
+  - reference: J3
+    pin: '3'
+    name: /IO9
+    net: /IO9
+    description: PCB net, function unverified
+    side: front
+    x: 14.462
+    y: 18.4
+  - reference: J3
+    pin: '4'
+    name: /IO10
+    net: /IO10
+    description: PCB net, function unverified
+    side: front
+    x: 16.462
+    y: 18.4
+  - reference: J3
+    pin: '5'
+    name: /COPI
+    net: /COPI
+    description: PCB net, function unverified
+    side: front
+    x: 18.462
+    y: 18.4
+  - reference: J3
+    pin: '6'
+    name: /SCK
+    net: /SCK
+    description: Serial clock (inferred)
+    side: front
+    x: 20.462
+    y: 18.4
+  - reference: J2
+    pin: '1'
+    name: /~{RST}
+    net: /~{RST}
+    description: Reset (inferred)
+    side: front
+    x: 5.812
+    y: 1.25
+  - reference: J2
+    pin: '2'
+    name: /ADC
+    net: /ADC
+    description: PCB net, function unverified
+    side: front
+    x: 5.812
+    y: 3.25
+  - reference: J2
+    pin: '3'
+    name: /EN
+    net: /EN
+    description: Enable (inferred)
+    side: front
+    x: 5.812
+    y: 5.25
+  - reference: J2
+    pin: '4'
+    name: /IO16
+    net: /IO16
+    description: PCB net, function unverified
+    side: front
+    x: 5.812
+    y: 7.25
+  - reference: J2
+    pin: '5'
+    name: /IO14
+    net: /IO14
+    description: PCB net, function unverified
+    side: front
+    x: 5.812
+    y: 9.25
+  - reference: J2
+    pin: '6'
+    name: /IO12
+    net: /IO12
+    description: PCB net, function unverified
+    side: front
+    x: 5.812
+    y: 11.25
+  - reference: J2
+    pin: '7'
+    name: /IO13
+    net: /IO13
+    description: PCB net, function unverified
+    side: front
+    x: 5.812
+    y: 13.25
+  - reference: J2
+    pin: '8'
+    name: /VCC
+    net: /VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 5.812
+    y: 15.25
+# END generated CAD
