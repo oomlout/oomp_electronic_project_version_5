@@ -1,0 +1,121 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 8f5031173e3a9cc39911fbe75e6af28babbc680e7fd4f661c41f41dae69b49cb
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-6qj1g39h\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 1216550e08ed08090313ad017ec8d47f9c59ef8ec9ca7825444ada32bb6d0d49
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-6qj1g39h\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: fe097e655bea3131901124b5578eba2d9ae847fbe65d1882373e2fb8ed264152
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-6qj1g39h\oomp_project_input\data\kicad_file.kicad_pro
+  conn.kicad_sch:
+    sha256: af80a784777cd024def1735a5397b72403ddf988ff74e91f1763cf92f17b6ade
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-6qj1g39h\oomp_project_input\data\kicad_file_sheets\conn.kicad_sch
+output_sha256:
+  working.kicad_pcb: f6466b8c56bfbfeaae60ae51198b299f996689a4c2f17779920c6c1586f40424
+  working.kicad_sch: a7218a5bfbc0d57e5164dbdf3e1c3200641e1a94f919b567b2b565d40e4179fd
+  working.kicad_pro: fe097e655bea3131901124b5578eba2d9ae847fbe65d1882373e2fb8ed264152
+  conn.kicad_sch: 5f5d87044f38fcc94486972b3918653485b10aeeb312429b40d616877d07560e
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 5
+  symbols_converted: 0
+  symbols_skipped: 11
+footprints:
+- reference: D1
+  source: Alexander Footprint Library:LED_5050-6
+  status: skipped
+  reason: No approved OOMP match.
+- reference: SW1
+  source: Alexander Footprint Library:SW_SPST_6x3
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U1
+  source: Alexander Footprint Library:ESP32-WROOM-Adapter-Legacy-v3
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R2
+  source: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - '#PWR05'
+  source: power:+3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: power:+3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: RF_Module:ESP32-WROOM-32D
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - D1
+  source: Alexander_Library_Symbols:LED_SMD_5050
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: Device:R
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR04'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR06'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR03'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - SW1
+  source: Switch:SW_Push
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R2
+  source: Device:R
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: conn.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 5
+  netlist_nets: 37
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

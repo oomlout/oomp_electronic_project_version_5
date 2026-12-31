@@ -1,0 +1,211 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: a02a1f7d0f487382c574eb86d459582f9812ad2ad6092bedbbad5bda9d74b849
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-irhnh58r\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: a3ed7fe34f3fb7145c73768c3c79cb377bcf41941370053668bf16312fa7a125
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-irhnh58r\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 3acb71abb7d56349fb3e7a076a72f33f72bc125cd65ee7d09730cc1a7d98e24e
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-irhnh58r\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 540bcd8946dcc89a16c67fbdcda1d4efc13c4b4497b78e26adb54f3fd35396de
+  working.kicad_sch: 7c3274ea746bf1fa821045a8f1ec446347cbf7158b4edacd3091158c47ffd83a
+  working.kicad_pro: 3acb71abb7d56349fb3e7a076a72f33f72bc125cd65ee7d09730cc1a7d98e24e
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 10
+  symbols_converted: 0
+  symbols_skipped: 20
+footprints:
+- reference: U1
+  source: Alexander Footprint Library:ESP32-C3-WROOM-02-H4
+  status: skipped
+  reason: No approved OOMP match.
+- reference: LED1
+  source: Alexander Footprint Library:B1552_HVK-M
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: Alexander Footprint Library:USB-C GCT CONN16_USB4085-GF-A
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: Alexander Footprint Library:Conn_ESP32-C3-WROOM-02
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U2
+  source: Package_TO_SOT_SMD:SOT-223-3_TabPin2
+  status: skipped
+  reason: No approved OOMP match.
+- reference: SW1
+  source: Alexander Footprint Library:SW_SPST_6x3
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+  status: skipped
+  oomp_id: electronic_resistor_1206_10000_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 5cb24a99-7b4b-4043-9751-468a33a51ba6
+- reference: R2
+  source: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+  status: skipped
+  oomp_id: electronic_resistor_1206_5100_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 6fd83a32-93bc-49cd-aaa4-5f8bbfbca5c4
+- reference: R3
+  source: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+  status: skipped
+  oomp_id: electronic_resistor_1206_5100_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: b5db95f2-7f3c-48fa-aa0f-fa96e3fa2ed7
+- reference: R4
+  source: Resistor_SMD:R_1206_3216Metric_Pad1.30x1.75mm_HandSolder
+  status: skipped
+  oomp_id: electronic_resistor_1206_5100_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: bfd81b50-ce97-45a2-9c58-9bd7a21f65fb
+symbols:
+- references:
+  - J2
+  source: Alexander_Library_Symbols:Conn_ESP32-C3-02x09
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: Device:R
+  status: skipped
+  oomp_id: electronic_resistor_1206_10000_ohm
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: 1d724d64-8282-4b8a-9f9f-dd53f557f60a
+  file: kicad_file.kicad_sch
+- references:
+  - R2
+  source: Device:R
+  status: skipped
+  oomp_id: electronic_resistor_1206_5100_ohm
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: 360a005f-05e3-48f7-832d-22aed3113edd
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR08'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: Alexander Symbol Library:ESP32-C3-WROOM-02-N4
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR07'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R4
+  source: Device:R
+  status: skipped
+  oomp_id: electronic_resistor_1206_5100_ohm
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: 6aeddb11-2059-4f0c-ab29-02367aea4b85
+  file: kicad_file.kicad_sch
+- references:
+  - U2
+  source: Regulator_Linear:LM78M05_TO220
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR04'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - SW1
+  source: Switch:SW_Push
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR06'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR05'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - LED1
+  source: Alexander_Library_Symbols:LED-RED-GREEN-B1552USUG20D
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Alexander Symbol Library:USB-C_Receptacle_Data_16P_GCT-USB4085
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR03'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R3
+  source: Device:R
+  status: skipped
+  oomp_id: electronic_resistor_1206_5100_ohm
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: c83432e0-bccb-4b12-b767-05c4bdb3dce5
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: Device:C
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H1
+  source: Mechanical:MountingHole
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 12
+  netlist_nets: 25
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

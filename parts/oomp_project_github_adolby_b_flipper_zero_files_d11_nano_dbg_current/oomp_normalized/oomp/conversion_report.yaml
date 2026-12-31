@@ -1,0 +1,287 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 7fa1709b3aee3779617331752f1bf007beb8da33ee4a73e95780f6377c18ebaa
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-6tqzakkz\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 610460e4d602d2b54faccb93170c4a49758291cb4cf6aaf716eb8ea781bfaf6a
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-6tqzakkz\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 64359852f8f12a6b4035d305c7994a0b3ec47b50a88bfded81b9fc07aac676ad
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-6tqzakkz\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 1d7ab8b025b37df22df9e32cad1e08813924a99d8818bb7069b740585adfa48d
+  working.kicad_sch: d00784d3b0ccd0535775b3a688a9a5b750f6d947b304b2a38e353d786325feb4
+  working.kicad_pro: 64359852f8f12a6b4035d305c7994a0b3ec47b50a88bfded81b9fc07aac676ad
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 13
+  symbols_converted: 0
+  symbols_skipped: 30
+footprints:
+- reference: R3
+  source: ataradov_smd:0603
+  status: skipped
+  oomp_id: electronic_resistor_0603_20000_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 32e1aed6-e06d-402f-b13b-cddeae58cd61
+- reference: J2
+  source: ataradov_conn:Header-5x2-1.27mm-SMD
+  status: skipped
+  reason: No approved OOMP match.
+- reference: LED1
+  source: ataradov_smd:0603
+  status: skipped
+  oomp_id: electronic_led_0603
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: c1f62b01-cc0f-415e-a367-df007384a88c
+- reference: J1
+  source: ataradov_conn:USB-C
+  status: skipped
+  reason: No approved OOMP match.
+- reference: TP1
+  source: ataradov_misc:TestPoint-1.27mm-SMD
+  status: skipped
+  reason: No approved OOMP match.
+- reference: IC1
+  source: ataradov_ic:SOT-23
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C1
+  source: ataradov_smd:0603
+  status: skipped
+  oomp_id: electronic_capacitor_0603_1_micro_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 3afdb8be-29c7-445a-af42-1a3dd57fe4d6
+- reference: R1
+  source: ataradov_smd:0603
+  status: skipped
+  oomp_id: electronic_resistor_0603_5100_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 6b52c9e8-9a62-4da1-9af3-2229dd721180
+- reference: R2
+  source: ataradov_smd:0603
+  status: skipped
+  oomp_id: electronic_resistor_0603_5100_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 6f0cedfe-c86d-4e25-b64a-6c2635e4efb5
+- reference: TP3
+  source: ataradov_misc:TestPoint-1.27mm-SMD
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C2
+  source: ataradov_smd:0603
+  status: skipped
+  oomp_id: electronic_capacitor_0603_1_micro_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 97485eee-4c91-4308-83e7-1477047e7584
+- reference: TP2
+  source: ataradov_misc:TestPoint-1.27mm-SMD
+  status: skipped
+  reason: No approved OOMP match.
+- reference: IC2
+  source: ataradov_ic:SOIC-14
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - C2
+  source: ataradov_rlc:C
+  status: skipped
+  oomp_id: electronic_capacitor_0603_1_micro_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 03c058db-b9f4-404f-9c24-1f1dab858e28
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR010'
+  source: ataradov_pwr:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR013'
+  source: ataradov_pwr:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR08'
+  source: ataradov_pwr:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: ataradov_rlc:R
+  status: skipped
+  oomp_id: electronic_resistor_0603_5100_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 35477d2d-d398-4f18-becb-e7baa5331236
+  file: kicad_file.kicad_sch
+- references:
+  - TP2
+  source: ataradov_misc:TestPoint
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#FLG01'
+  source: power:PWR_FLAG
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR03'
+  source: ataradov_pwr:+3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - LED1
+  source: ataradov_led:LED
+  status: skipped
+  oomp_id: electronic_led_0603
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 6bc6f722-72ae-42d6-be95-2b8bf65cd61e
+  file: kicad_file.kicad_sch
+- references:
+  - R2
+  source: ataradov_rlc:R
+  status: skipped
+  oomp_id: electronic_resistor_0603_5100_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 6e18622d-ab16-46d3-8547-8e9d6c8c3481
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR015'
+  source: ataradov_pwr:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR06'
+  source: ataradov_pwr:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR04'
+  source: ataradov_pwr:VBUS
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR012'
+  source: ataradov_pwr:+3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - TP3
+  source: ataradov_misc:TestPoint
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: ataradov_conn:Conn-5x2
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: ataradov_conn:USB-C
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR05'
+  source: ataradov_pwr:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - TP1
+  source: ataradov_misc:TestPoint
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R3
+  source: ataradov_rlc:R
+  status: skipped
+  oomp_id: electronic_resistor_0603_20000_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: c594dcf2-f562-4ebf-9380-711463f31929
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR07'
+  source: ataradov_pwr:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR09'
+  source: ataradov_pwr:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR011'
+  source: ataradov_pwr:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: ataradov_rlc:C
+  status: skipped
+  oomp_id: electronic_capacitor_0603_1_micro_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: e06501c8-2845-4054-9787-05ce88080176
+  file: kicad_file.kicad_sch
+- references:
+  - IC1
+  source: ataradov_vreg:SC662K
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: ataradov_pwr:VBUS
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - IC2
+  source: ataradov_mcu:ATSAMD11C
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR016'
+  source: ataradov_pwr:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#FLG02'
+  source: power:PWR_FLAG
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: ataradov_pwr:VBUS
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 13
+  netlist_nets: 22
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

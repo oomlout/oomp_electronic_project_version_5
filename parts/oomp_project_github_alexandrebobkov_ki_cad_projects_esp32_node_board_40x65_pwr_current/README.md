@@ -1,0 +1,73 @@
+# ESP32-node-box-40x65_PWR/esp32-node-board-40x65_PWR
+
+[Board explorer on GitHub](https://github.com/oomlout/oomp_electronic_project_version_5/blob/main/parts/oomp_project_github_alexandrebobkov_ki_cad_projects_esp32_node_board_40x65_pwr_current/oomp_normalized/presentation/board_explorer.html) · [Interactive BOM on GitHub](https://github.com/oomlout/oomp_electronic_project_version_5/blob/main/parts/oomp_project_github_alexandrebobkov_ki_cad_projects_esp32_node_board_40x65_pwr_current/oomp_normalized/presentation/ibom.html) · [Schematic](oomp_normalized/presentation/data/generated_data/src/schematic.svg) · [OOBB holder catalogue](https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5)
+
+<!-- oomp:reference:start -->
+## Board reference
+
+[Printable A4](oomp_normalized/presentation/board_reference.pdf) · [All sheets](oomp_normalized/presentation/contact_sheet.pdf) · [Dimensions](oomp_normalized/presentation/images/dimensions_a4.pdf) · [Connector guide](oomp_normalized/presentation/images/pinout.pdf) · [Pin table](oomp_normalized/presentation/pinout.csv) · [Parts list](oomp_normalized/presentation/bom.csv) · [Survey](oomp_normalized/presentation/survey.png) · [AI notes](README_AI.md)
+
+AI-assisted CAD reference. Check connector functions and orientation against the hardware.
+
+| Board | Drawing | Connectors |
+| :---: | :---: | :---: |
+| [![Overview](oomp_normalized/presentation/previews/contact_sheet.webp)](oomp_normalized/presentation/contact_sheet.png) | [![Dimensions](oomp_normalized/presentation/previews/dimensions_a4.webp)](oomp_normalized/presentation/images/dimensions_a4.png) | [![Pinout](oomp_normalized/presentation/previews/pinout.webp)](oomp_normalized/presentation/images/pinout.png) |
+<!-- oomp:reference:end -->
+
+
+## OOMP component placement
+
+[![OOMP component placement](oomp_normalized/presentation/previews/board.webp)](oomp_normalized/presentation/data/generated_data/src/board.png)
+
+## Other board views
+
+| Back placement | Mechanical drawing |
+| :---: | :---: |
+| [![Back placement](oomp_normalized/presentation/previews/board_bottom.webp)](oomp_normalized/presentation/data/generated_data/src/board_bottom.png) | [![Mechanical drawing](oomp_normalized/presentation/previews/board_mechanical.webp)](oomp_normalized/presentation/data/generated_data/src/board_mechanical.png) |
+
+## Component matching
+
+OOMP matched **3 of 25 eligible references (12.0%)**. Those matches cover 1 distinct catalogue entries. The matcher excluded 20 other references. The PCB contains 25 footprints. Assembly placement coverage is unavailable. The match total includes 3 mounting holes. The component BOM excludes them.
+
+### Matched parts
+
+| Board references | Qty | OOMP catalogue ID | Match evidence | 3D placement |
+| --- | ---: | --- | --- | --- |
+| H1, H2, H4 | 3 | [`mechanical_mounting_hole_3_mm_round_unplated`](https://oom.lt/mechanical_mounting_hole_3_mm_round_unplated) | Exact OOMP ID resolved from the recorded component identity and package evidence. | awaiting render |
+
+### Unmatched parts
+
+| Reference | Source value | Footprint | Why the match failed |
+| --- | --- | --- | --- |
+| C1 | 1uF | Capacitor_THT:CP_Radial_D4.0mm_P2.00mm | Component family was inferred, but package size was not. |
+| C2 | 1uF | Capacitor_THT:CP_Radial_D4.0mm_P2.00mm | Component family was inferred, but package size was not. |
+| C3 | 1uF | Capacitor_THT:CP_Radial_D4.0mm_P2.00mm | Component family was inferred, but package size was not. |
+| J1 | ~ | Alexander Footprints Library:ESP32-WROOM-Adapter-Socket-2 | No supported OOMP component family could be inferred. |
+| J2 | PWD | Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical | Component family was inferred, but package size was not. |
+| J3 | UART | Alexander Footprints Library:Conn_UART | Component family was inferred, but package size was not. |
+| J4 | I2C | Alexander Footprints Library:Conn_I2C | Component family was inferred, but package size was not. |
+| J5 | DAC_Socket | Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical | Component family was inferred, but package size was not. |
+| J6 | SOURCE | Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical | Component family was inferred, but package size was not. |
+| J7 | GPIO | Connector_PinSocket_2.54mm:PinSocket_1x05_P2.54mm_Vertical | Component family was inferred, but package size was not. |
+| J8 | Conn_01x02_Socket | Alexander Footprints Library:Conn_Terminal_5mm | Component family was inferred, but package size was not. |
+| J9 | Conn_01x02_Socket | Alexander Footprints Library:Conn_Terminal_5mm | Component family was inferred, but package size was not. |
+| J10 | ADC | Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical | Component family was inferred, but package size was not. |
+| J12 | Conn_01x02_Socket | Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical | Component family was inferred, but package size was not. |
+| J13 | Conn_01x06_Socket | Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical | Component family was inferred, but package size was not. |
+| R1 | 10K | Resistor_SMD:R_1210_3225Metric_Pad1.30x2.65mm_HandSolder | The exact normalized component is not present in the OOMP parts directory. |
+| R2 | 1K | Resistor_SMD:R_1210_3225Metric_Pad1.30x2.65mm_HandSolder | The exact normalized component is not present in the OOMP parts directory. |
+| U1 | MAX1726EUK33 | Package_TO_SOT_SMD:SOT-223-3_TabPin2 | No supported OOMP component family could be inferred. |
+| U2 | 4N35 | Package_DIP:DIP-6_W7.62mm | No supported OOMP component family could be inferred. |
+| U3 | ULN2003 | Package_DIP:DIP-16_W7.62mm | Resistor pack requires a known package, four isolated resistor pairs, matching eight-pad layout and resistance. |
+| U4 | L7805 | Alexander Footprints Library:LD1117 | No supported OOMP component family could be inferred. |
+| U5 | LM2596S-ADJ | Package_TO_SOT_SMD:TO-263-5_TabPin3 | No supported OOMP component family could be inferred. |
+
+[Per-reference match evidence](oomp_normalized/oomp/matches.json) · [Part counts](oomp_normalized/presentation/part_counts.json) · [Unmatched records](oomp_normalized/presentation/unmatched_parts.json)
+
+## Conversion and fabrication
+
+Conversion validation **passed**. The netlist check reports that component values/UUIDs and named-net pin memberships match exactly. [Conversion validation](oomp_normalized/oomp/validation.json)
+
+Fabrication outputs have not been generated.
+
+[Original KICAD files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/alexandrebobkov/KiCAD-Projects)
