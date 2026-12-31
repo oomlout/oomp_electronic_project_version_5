@@ -1,0 +1,195 @@
+{
+  "meta": {
+    "filename": "working.kicad_pro",
+    "version": 1
+  },
+  "board": {
+    "design_settings": {
+      "rules": {}
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.2,
+        "track_width": 0.25,
+        "via_diameter": 0.6,
+        "via_drill": 0.4,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1
+      },
+      {
+        "name": "+3.3V",
+        "clearance": 0.2,
+        "track_width": 0.25,
+        "via_diameter": 0.6,
+        "via_drill": 0.4,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1
+      },
+      {
+        "name": "+Batt",
+        "clearance": 0.2,
+        "track_width": 1.5,
+        "via_diameter": 0.6,
+        "via_drill": 0.4,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1
+      },
+      {
+        "name": "GND",
+        "clearance": 0.2,
+        "track_width": 0.25,
+        "via_diameter": 0.6,
+        "via_drill": 0.4,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1
+      },
+      {
+        "name": "Motors",
+        "clearance": 0.2,
+        "track_width": 0.75,
+        "via_diameter": 0.6,
+        "via_drill": 0.4,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1
+      },
+      {
+        "name": "Signal",
+        "clearance": 0.2,
+        "track_width": 0.25,
+        "via_diameter": 0.6,
+        "via_drill": 0.4,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "+3.3V",
+        "pattern": "+3V3"
+      },
+      {
+        "netclass": "+Batt",
+        "pattern": "+BATT"
+      },
+      {
+        "netclass": "GND",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "Motors",
+        "pattern": "Net-(A1-Pad1)"
+      },
+      {
+        "netclass": "Motors",
+        "pattern": "Net-(A1-Pad2)"
+      },
+      {
+        "netclass": "Motors",
+        "pattern": "Net-(B1-Pad1)"
+      },
+      {
+        "netclass": "Motors",
+        "pattern": "Net-(B1-Pad2)"
+      },
+      {
+        "netclass": "Motors",
+        "pattern": "Net-(C1-Pad1)"
+      },
+      {
+        "netclass": "Motors",
+        "pattern": "Net-(C1-Pad2)"
+      },
+      {
+        "netclass": "Motors",
+        "pattern": "Net-(D1-Pad1)"
+      },
+      {
+        "netclass": "Motors",
+        "pattern": "Net-(D1-Pad2)"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "Net-(GPIO1-Pad10)"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "Net-(GPIO1-Pad2)"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "Net-(GPIO1-Pad3)"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "Net-(GPIO1-Pad4)"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "Net-(GPIO1-Pad5)"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "Net-(GPIO1-Pad6)"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "Net-(GPIO1-Pad7)"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "Net-(GPIO1-Pad8)"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "Net-(GPIO1-Pad9)"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "Net-(MaL2-Pad7)"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "Net-(MaR1-Pad3)"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "Net-(MaR1-Pad5)"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "Net-(MbL2-Pad7)"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "Net-(MbR1-Pad3)"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "Net-(MbR1-Pad5)"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "Net-(PWM1-Pad2)"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "Net-(PWM1-Pad3)"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "Net-(PWM1-Pad4)"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "Net-(PWM1-Pad5)"
+      },
+      {
+        "netclass": "Signal",
+        "pattern": "Net-(PWM1-Pad6)"
+      }
+    ]
+  }
+}

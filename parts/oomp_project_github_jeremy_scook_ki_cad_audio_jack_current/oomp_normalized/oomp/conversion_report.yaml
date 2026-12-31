@@ -1,0 +1,129 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: c5f664e19dce444fd453b69fb4e752c123815da9020340f7e31150df65fcce6e
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-1li2oaxk\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 5c5938410f055d725266aa023b14bc8f35efbbdd504eb78ac0729202ea01628d
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-1li2oaxk\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: d381799aa7bcda3d71d5e6cf64f08d3aaaec4b5a1828c36690f8b4b4f81b9331
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-1li2oaxk\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: ccfb4ab1068590f69b8183e57e4bf42b24ef20bee4e605e1bc22df9af7a30762
+  working.kicad_sch: a55e4b1f4637f9b21eba2e0760efff3daa6fd77c8a97ace311aa57d71ca1edca
+  working.kicad_pro: d381799aa7bcda3d71d5e6cf64f08d3aaaec4b5a1828c36690f8b4b4f81b9331
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 9
+  symbols_converted: 0
+  symbols_skipped: 8
+footprints:
+- reference: JP3
+  source: Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J5
+  source: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 59e97943-06c8-4f96-8365-52b423c29dbb
+- reference: JP1
+  source: Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J4
+  source: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 79854722-b2fc-4c18-9c7f-8f52e590db18
+- reference: J1
+  source: Connector_Audio:Jack_6.35mm_Neutrik_NMJ6HCD3_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+- reference: JP2
+  source: Jumper:SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Horizontal
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: d5b800ca-1ab6-4b66-b5f7-2dda5658b504
+- reference: J3
+  source: Connector_Audio:Jack_6.35mm_Neutrik_NMJ6HCD3_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+- reference: G***
+  source: LOGO
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - JP3
+  source: Jumper:SolderJumper_2_Open
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - JP1
+  source: Jumper:SolderJumper_2_Open
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J5
+  source: Connector:Conn_01x03_Female
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 5d88eddc-e77c-422d-b45d-539e02cfc566
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: Connector:Conn_01x07_Female
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 87a1984f-543d-4f2e-ad8a-7a3a24ee6047
+  file: kicad_file.kicad_sch
+- references:
+  - JP2
+  source: Jumper:SolderJumper_3_Bridged12
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector:AudioJack3_Dual_Ground_Switch
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J4
+  source: Connector:Conn_01x03_Female
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: c5e81f1a-9a28-448c-ba8c-34036ed06786
+  file: kicad_file.kicad_sch
+- references:
+  - J3
+  source: Connector:AudioJack3_Dual_Ground_Switch
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 8
+  netlist_nets: 18
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

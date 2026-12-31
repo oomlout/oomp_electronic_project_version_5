@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="283.1992 202.1031 26.7208 24.6573">
+<style>.sch-page { fill: var(--sch-page, #ffffff); }.sch-wire { fill: none; stroke: var(--net-color, var(--sch-ink, #171717)); stroke-linecap: round; }.sch-wire-hit { stroke: #000000; stroke-opacity: 0; stroke-width: 1.0; pointer-events: stroke; cursor: pointer; }.sch-pin-hit { fill: none; stroke: #000000; stroke-opacity: 0; stroke-width: 0.9; pointer-events: stroke; cursor: pointer; }.sch-junction { fill: var(--sch-ink, #171717); stroke: none; }.sch-no-connect { stroke: var(--sch-note, #b0543f); fill: none; stroke-width: 0.25; stroke-linecap: round; }.sch-pin { fill: none; stroke: var(--sch-ink, #171717); stroke-width: 0.3048; stroke-linecap: round; }.sch-pin-number { fill: var(--sch-ink, #171717); }.sch-pin-name { fill: var(--sch-ink, #171717); font-weight: 700; }.sch-ref { fill: var(--sch-ink, #171717); font-weight: 800; }.sch-value { fill: var(--sch-ink, #171717); }.sch-label { fill: var(--net-color, var(--sch-ink, #171717)); }.sch-label-pill { fill: var(--accent-soft, #ffe4db); fill-opacity: .55; stroke: var(--accent, #ff5c35); stroke-width: 0.2; }.sch-label-pill-text { fill: var(--accent, #ff5c35); font-weight: 600; }.sch-note { fill: none; stroke: var(--sch-note, #8a7f6a); }.sch-note-text { fill: var(--sch-note, #8a7f6a); }.sch-sheet-box { fill: var(--sch-page, #ffffff); stroke: var(--sch-ink, #171717); stroke-width: 0.254; }.sch-sheet-text { fill: var(--sch-ink, #171717); }.sch-missing { fill: none; stroke: var(--sch-note, #b0543f); stroke-width: 0.2; stroke-dasharray: 0.8 0.5; }.sch-filled-body { fill: var(--sch-body, #f0ede4); stroke: var(--sch-ink, #171717); }.sch-filled-page { fill: var(--sch-page, #ffffff); stroke: var(--sch-ink, #171717); }.sch-graphic { fill: none; stroke: var(--sch-ink, #171717); }.sch-ref, .sch-value, .sch-pin-number, .sch-pin-name, .sch-label, .sch-label-pill-text, .sch-note-text, .sch-sheet-text { font-family: 'Segoe UI', Arial, sans-serif; }</style>
+<g class="sch-symbol" data-reference="U2" data-value="TPS2378DDAR(HSOIC-8)" tabindex="0"
+ data-bounds="294.2900,213.0100,15.9400,13.4000"
+>
+<g transform="translate(302.2600 220.9800)">
+<rect class="sch-graphic sch-filled-page" stroke-width="0.3000" x="-7.6200" y="-7.6200" width="15.2400" height="12.7000" />
+<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 1.2700 L-7.6200 1.2700" />
+<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 -3.8100 L-7.6200 -3.8100" />
+<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 -7.6200 L-1.2700 5.0800" />
+<path class="sch-graphic" stroke-width="0.3000" d="M1.2700 -7.6200 L1.2700 5.0800" />
+<path class="sch-graphic" stroke-width="0.3000" d="M7.6200 1.2700 L1.2700 1.2700" />
+<path class="sch-graphic" stroke-width="0.3000" d="M7.6200 -1.2700 L1.2700 -1.2700" />
+<path class="sch-graphic" stroke-width="0.3000" d="M7.6200 -3.8100 L1.2700 -3.8100" />
+<text class="sch-value" x="304.8000" y="219.9640" font-size="0.2540" text-anchor="start" dominant-baseline="central"> Auxiliary Power Detect</text>
+<text class="sch-value" x="304.2920" y="217.4240" font-size="0.2540" text-anchor="start" dominant-baseline="central">Active low indicates type 2 </text>
+<text class="sch-value" x="304.1650" y="213.9950" font-size="0.2540" text-anchor="start" dominant-baseline="central">Active low, open-drain converter 
+disable output, referenced to RTN.</text>
+<text class="sch-value" x="295.4020" y="214.3760" font-size="0.4064" text-anchor="start" dominant-baseline="central">Connect 24.9 kΩ to 
+VDD for detection.</text>
+<text class="sch-value" x="295.0210" y="218.6940" font-size="0.2540" text-anchor="start" dominant-baseline="central">Connect resistor from CLS to VSS to 
+program classification current.
+The controller places a voltage of 
+approximately 2.5V across the 
+external resistor whenever the 
+voltage differential between VDD and 
+VSS lies from about 10.9V to 22V.</text>
+<text class="sch-value" x="305.3080" y="225.0440" font-size="0.4064" text-anchor="start" dominant-baseline="central">Drain of PoE 
+pass MOSFET.</text>
+<text class="sch-value" x="304.2920" y="221.8690" font-size="0.2540" text-anchor="start" dominant-baseline="central">If not used, connect APD to RTN.</text>
+<text class="sch-value" x="304.2920" y="219.4560" font-size="0.2540" text-anchor="start" dominant-baseline="central">PSE connected or APD active.</text>
+<text class="sch-value" x="295.4020" y="225.0440" font-size="0.3810" text-anchor="start" dominant-baseline="central">The PowerPadTM must 
+be connected to VSS.</text>
+<line class="sch-pin" x1="0.0000" y1="-10.1600" x2="-0.0000" y2="-7.6200" />
+<line class="sch-pin" x1="-10.1600" y1="-5.0800" x2="-7.6200" y2="-5.0800" />
+<line class="sch-pin" x1="-10.1600" y1="-0.0000" x2="-7.6200" y2="-0.0000" />
+<line class="sch-pin" x1="0.0000" y1="7.6200" x2="0.0000" y2="5.0800" />
+<line class="sch-pin" x1="10.1600" y1="2.5400" x2="7.6200" y2="2.5400" />
+<line class="sch-pin" x1="10.1600" y1="-5.0800" x2="7.6200" y2="-5.0800" />
+<line class="sch-pin" x1="10.1600" y1="-2.5400" x2="7.6200" y2="-2.5400" />
+<line class="sch-pin" x1="10.1600" y1="-0.0000" x2="7.6200" y2="-0.0000" />
+<line class="sch-pin" x1="-10.1600" y1="2.5400" x2="-7.6200" y2="2.5400" />
+</g>
+<line class="sch-pin-hit" data-reference="U2" data-pin="1" data-net="Spare1" data-run="kicad_file.kicad_sch:264.1600,208.2800" x1="302.2600" y1="210.8200" x2="302.2600" y2="213.3600" />
+<text class="sch-pin-number" x="301.4100" y="211.5820" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
+<text class="sch-pin-name" x="302.2600" y="214.5600" font-size="1.5000" text-anchor="middle" dominant-baseline="central">VDD</text>
+<line class="sch-pin-hit" data-reference="U2" data-pin="2" data-run="kicad_file.kicad_sch:289.5600,215.9000" x1="292.1000" y1="215.9000" x2="294.6400" y2="215.9000" />
+<text class="sch-pin-number" x="292.8620" y="216.7500" font-size="1.4000" text-anchor="middle" dominant-baseline="central">2</text>
+<text class="sch-pin-name" x="295.3150" y="215.9000" font-size="1.5000" text-anchor="start" dominant-baseline="central">DEN</text>
+<line class="sch-pin-hit" data-reference="U2" data-pin="3" data-run="kicad_file.kicad_sch:289.5600,220.9800" x1="292.1000" y1="220.9800" x2="294.6400" y2="220.9800" />
+<text class="sch-pin-number" x="292.8620" y="221.8300" font-size="1.4000" text-anchor="middle" dominant-baseline="central">3</text>
+<text class="sch-pin-name" x="295.3150" y="220.9800" font-size="1.5000" text-anchor="start" dominant-baseline="central">CLS</text>
+<line class="sch-pin-hit" data-reference="U2" data-pin="4" data-net="Spare2" data-run="kicad_file.kicad_sch:264.1600,231.1400" x1="302.2600" y1="228.6000" x2="302.2600" y2="226.0600" />
+<text class="sch-pin-number" x="303.1100" y="227.8380" font-size="1.4000" text-anchor="middle" dominant-baseline="central">4</text>
+<text class="sch-pin-name" x="302.2600" y="225.6850" font-size="1.5000" text-anchor="middle" dominant-baseline="central">VSS</text>
+<line class="sch-pin-hit" data-reference="U2" data-pin="5" data-net="Earth" data-run="kicad_file.kicad_sch:312.4200,220.9800" x1="312.4200" y1="223.5200" x2="309.8800" y2="223.5200" />
+<text class="sch-pin-number" x="311.6580" y="222.6700" font-size="1.4000" text-anchor="middle" dominant-baseline="central">5</text>
+<text class="sch-pin-name" x="309.2050" y="223.5200" font-size="1.5000" text-anchor="end" dominant-baseline="central">RTN</text>
+<line class="sch-pin-hit" data-reference="U2" data-pin="6" data-run="kicad_file.kicad_sch:312.4200,215.9000" x1="312.4200" y1="215.9000" x2="309.8800" y2="215.9000" />
+<text class="sch-pin-number" x="311.6580" y="215.0500" font-size="1.4000" text-anchor="middle" dominant-baseline="central">6</text>
+<text class="sch-pin-name" x="309.2050" y="215.9000" font-size="1.5000" text-anchor="end" dominant-baseline="central">CDB</text>
+<line class="sch-pin-hit" data-reference="U2" data-pin="7" data-run="kicad_file.kicad_sch:312.4200,218.4400" x1="312.4200" y1="218.4400" x2="309.8800" y2="218.4400" />
+<text class="sch-pin-number" x="311.6580" y="217.5900" font-size="1.4000" text-anchor="middle" dominant-baseline="central">7</text>
+<text class="sch-pin-name" x="309.2050" y="218.4400" font-size="1.5000" text-anchor="end" dominant-baseline="central">T2P</text>
+<line class="sch-pin-hit" data-reference="U2" data-pin="8" data-net="Earth" data-run="kicad_file.kicad_sch:312.4200,220.9800" x1="312.4200" y1="220.9800" x2="309.8800" y2="220.9800" />
+<text class="sch-pin-number" x="311.6580" y="220.1300" font-size="1.4000" text-anchor="middle" dominant-baseline="central">8</text>
+<text class="sch-pin-name" x="309.2050" y="220.9800" font-size="1.5000" text-anchor="end" dominant-baseline="central">APD</text>
+<line class="sch-pin-hit" data-reference="U2" data-pin="9" data-net="Spare2" data-run="kicad_file.kicad_sch:264.1600,231.1400" x1="292.1000" y1="223.5200" x2="294.6400" y2="223.5200" />
+<text class="sch-pin-number" x="292.8620" y="224.3700" font-size="1.4000" text-anchor="middle" dominant-baseline="central">9</text>
+<text class="sch-pin-name" x="295.3150" y="223.5200" font-size="1.5000" text-anchor="start" dominant-baseline="central">EPAD</text>
+<text class="sch-ref" x="302.2600" y="211.2600" font-size="3.6000" text-anchor="middle" dominant-baseline="central">U2</text>
+<text class="sch-value" x="302.2600" y="208.2976" font-size="1.0886" text-anchor="middle" dominant-baseline="central">8)</text>
+<text class="sch-value" x="302.2600" y="206.5831" font-size="1.0886" text-anchor="middle" dominant-baseline="central">TPS2378DDAR(HSOIC-</text>
+</g>
+</svg>
