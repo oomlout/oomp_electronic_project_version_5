@@ -1,0 +1,111 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 4521cd2b5609df43a9901e6ae3e0fe55625d3479a2cb00ce9abea98d3fb82850
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-fgwnzije\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 5a586729fca30a5d15b54e11b39437da040afd043009664922d9761b097217a6
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-fgwnzije\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: a1e56c65b885edcc1887f4dbf2d94569fec4753a9bf9106c2445ed1cdccab4c5
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-fgwnzije\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.brd:
+    sha256: a403dc66dc798aa905ca854b0204294ff40a95e5f890d8462ea89d8b7dc26f64
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-fgwnzije\oomp_project_input\data\source_eagle.brd
+  source_eagle.sch:
+    sha256: 0d3ddf385ca91c7ab5301fc6aaa9bb5999e8d90d6dedf9a988dceb94972dd067
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-fgwnzije\oomp_project_input\data\source_eagle.sch
+  sym-lib-table:
+    sha256: 64fb876909fead6ca84e7668f6503dc8d722719f85eb874c353f51d76298a707
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-fgwnzije\oomp_project_input\data\sym-lib-table
+  fp-lib-table:
+    sha256: 75ed56e69cc038af44b0007ff7b853adefba9fdbb00aab67d2637f470cf78561
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-fgwnzije\oomp_project_input\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: 2ed960f43698c882048c33ec9e0fe737ca19723843f2d343f606a8eef6124d39
+  working.kicad_sch: b970b28fdb22b4f4435efd5fe76b800e228a6b00d1da2d05b71404d4fa77ace1
+  working.kicad_pro: a1e56c65b885edcc1887f4dbf2d94569fec4753a9bf9106c2445ed1cdccab4c5
+  sym-lib-table: ec94af13c8525fdaaf240960dc16ea715a0c9f03682afa2a9faee17843759b08
+  fp-lib-table: f96b0f674c7ebaf430c0ad16505048a8308ab9fd5728ef0f4e7f92e27bfaa502
+summary:
+  footprints_converted: 0
+  footprints_skipped: 4
+  symbols_converted: 0
+  symbols_skipped: 6
+footprints:
+- reference: C1
+  source: working-import-fps:0603
+  status: skipped
+  oomp_id: electronic_capacitor_0603_100_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 1f155a68-3aaf-494f-9463-3d2b2a53edf3
+- reference: LED1
+  source: working-import-fps:WS2812B
+  status: skipped
+  oomp_id: electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 3195f11d-52c3-45f2-8f08-e6f4ecdb9c56
+- reference: J2
+  source: working-import-fps:1X03
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: c146f4eb-49ac-4fc3-8483-7d7ad03bd0b2
+- reference: J1
+  source: working-import-fps:1X03
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: da79c75c-b81a-404e-9258-34fcf3a0f23f
+symbols:
+- references:
+  - J1
+  source: working-eagle-import:M03PTH
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 0553aada-124f-4bc8-b101-88a0c332390d
+  file: kicad_file.kicad_sch
+- references:
+  - '#U$5'
+  source: working-eagle-import:5V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - LED1
+  source: working-eagle-import:WS2812B5050
+  status: skipped
+  oomp_id: electronic_led_5050_rgb_ws2812b_worldsemi_ws2812b_b_w
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 2126cd41-1e3e-4ddf-8291-33ecce599643
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: working-eagle-import:M03PTH
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 34c8f52e-ba85-4622-99b2-1e794119f6cb
+  file: kicad_file.kicad_sch
+- references:
+  - '#GND5'
+  source: working-eagle-import:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: working-eagle-import:CAP0603
+  status: skipped
+  oomp_id: electronic_capacitor_0603_100_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 7b0efa87-dda8-4a94-bae8-a71924359712
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 4
+  netlist_nets: 4
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

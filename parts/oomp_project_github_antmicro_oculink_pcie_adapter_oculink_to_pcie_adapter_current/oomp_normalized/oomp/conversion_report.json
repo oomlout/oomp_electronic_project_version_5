@@ -1,0 +1,3502 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "545e0c2aeb3c701c5146cb7901a6ab53a2cd3c5360562a99f5a465b8707e8967",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-osbtdguy\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "284c7bbaabb5dd6fa10a1abb57925d3c6c83a5e40d334f2c17b83f03733eb6af",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-osbtdguy\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "e50aaa21d80359e5cb69d495de95580f34f1f5efc99e0afdaeb78d9c9ab70355",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-osbtdguy\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    },
+    "ideal-diode.kicad_sch": {
+      "sha256": "8863034df71495ceedd4efde4466ecb7306a99e42a3b8659eafaab5c1f57ba1e",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-osbtdguy\\oomp_project_input\\data\\kicad_file_sheets\\ideal-diode.kicad_sch"
+    },
+    "oculink.kicad_sch": {
+      "sha256": "753c18fac8d888e6c86fecceb930c6ec11f59cb9a7d5f0d7ce280ea56fa70e47",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-osbtdguy\\oomp_project_input\\data\\kicad_file_sheets\\oculink.kicad_sch"
+    },
+    "pcie-clock-generator.kicad_sch": {
+      "sha256": "fdee23f5300d008617f68e0f2814e76f58ba86e2620441f97310c8b35813c344",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-osbtdguy\\oomp_project_input\\data\\kicad_file_sheets\\pcie-clock-generator.kicad_sch"
+    },
+    "pcie-connector.kicad_sch": {
+      "sha256": "f5109a66bbb02e46c45cd67f5db5381167fca159006e18c0f53118f012dcfd8b",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-osbtdguy\\oomp_project_input\\data\\kicad_file_sheets\\pcie-connector.kicad_sch"
+    },
+    "power.kicad_sch": {
+      "sha256": "1fac7376e6a26d67ecdcb77b2f3a94e52d986e36bced2fe41fa1de5d41377e1c",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-osbtdguy\\oomp_project_input\\data\\kicad_file_sheets\\power.kicad_sch"
+    },
+    "usb-pd.kicad_sch": {
+      "sha256": "f42447c6e24a8541e5ac14baec2ac7800788ab2dfe4bfa78fb5e8cf7a4aaee49",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-osbtdguy\\oomp_project_input\\data\\kicad_file_sheets\\usb-pd.kicad_sch"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "d1ccc1f9b517cd4c6e9f6cb95c8ad52b156cdaaefcb6899f6e42e2fbd1f17962",
+    "working.kicad_sch": "3e0e93d5debea972f6c4aef51addac19e7cb852b30f41988eac8f28145976f04",
+    "working.kicad_pro": "e50aaa21d80359e5cb69d495de95580f34f1f5efc99e0afdaeb78d9c9ab70355",
+    "ideal-diode.kicad_sch": "457a0563a84665036b2741d084d35b20af8b3a07813c3472b62d3abb22ed000d",
+    "oculink.kicad_sch": "2cdc9eca520d90399a8836fafa2d9e76a8bf468c34091f9d747463e9402c227c",
+    "pcie-clock-generator.kicad_sch": "96366de30bf119d9082df3e51634f0670474e4b69fda0a9fa365e48a727e9b79",
+    "pcie-connector.kicad_sch": "fb27900de18ed1444e693d9623fb952e0216fb8570e9b8a192ee302bec4f6925",
+    "power.kicad_sch": "722750b577b60935b190d7cf6789f0aeb22b273040889d749ace18e33c12a09e",
+    "usb-pd.kicad_sch": "5e5c4ad6bb74d3954e5179c518d4f6cf218c75f2b4f648de23e8ee9d509f7b8f",
+    "sym-lib-table": "21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786",
+    "fp-lib-table": "01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 165,
+    "symbols_converted": 0,
+    "symbols_skipped": 264
+  },
+  "footprints": [
+    {
+      "reference": "J5",
+      "source": "antmicro-footprints:MOLEX_39288080",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R12",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0402_10000_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "09be6b0c-717a-4ea2-8203-7975bf878c0d"
+    },
+    {
+      "reference": "C37",
+      "source": "antmicro-footprints:C_0805_2012Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R52",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C12",
+      "source": "antmicro-footprints:C_0402_1005Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0402_100_nano_farad",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "1023ac5f-f32d-40fd-a8dd-002b5741247d"
+    },
+    {
+      "reference": "TP4",
+      "source": "antmicro-footprints:TP_Pad0.75mm_Drill0.2mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "TP1",
+      "source": "antmicro-footprints:TP_Pad0.75mm_Drill0.2mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "TP8",
+      "source": "antmicro-footprints:TP_Pad0.75mm_Drill0.2mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "Q1",
+      "source": "antmicro-footprints:Vishay_PowerPAK_1212-8_Single",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R37",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C25",
+      "source": "antmicro-footprints:C_0805_2012Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "REF**",
+      "source": "antmicro-footprints:Fiducial_1mm_Mask2mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C41",
+      "source": "antmicro-footprints:C_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R34",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "U3",
+      "source": "antmicro-footprints:SOT-23-6",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "TP14",
+      "source": "antmicro-footprints:TP_Pad0.75mm_Drill0.2mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "U5",
+      "source": "antmicro-footprints:QFN-24-1EP_4x4mm_P0.5mm_EP2.6x2.6mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R27",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0402_10000_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "26d16949-021a-4b76-b6ae-0f4bc9ee5fe3"
+    },
+    {
+      "reference": "J4",
+      "source": "antmicro-footprints:Conn_Molex_Nano-Fit_1x2_SMD_1054301202",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "D5",
+      "source": "antmicro-footprints:USON-10_2.5x1mm_P0.5mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C39",
+      "source": "antmicro-footprints:C_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R41",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R50",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "F2",
+      "source": "antmicro-footprints:F_1206_3216Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_fuse_1206_resettable",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "335f2953-652c-481e-8a07-03d70d31ae94"
+    },
+    {
+      "reference": "R24",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R9",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "U1",
+      "source": "antmicro-footprints:QFN-20-1EP_3x3mm_P0.45mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "L1",
+      "source": "antmicro-footprints:L_WE-MAPI-4020",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "Q8",
+      "source": "antmicro-footprints:SOT-23-3",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "Q5",
+      "source": "antmicro-footprints:Vishay_PowerPAK_1212-8_Single",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C36",
+      "source": "antmicro-footprints:C_0805_2012Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C34",
+      "source": "antmicro-footprints:C_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C24",
+      "source": "antmicro-footprints:C_0805_2012Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "D15",
+      "source": "antmicro-footprints:USON-10_2.5x1mm_P0.5mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "D9",
+      "source": "antmicro-footprints:SOD-123FL",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "Q6",
+      "source": "antmicro-footprints:Vishay_PowerPAK_1212-8_Single",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C10",
+      "source": "antmicro-footprints:C_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R42",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0402_1000_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "455f639e-b79a-47f3-8a8a-b0b3f65e0e2f"
+    },
+    {
+      "reference": "C19",
+      "source": "antmicro-footprints:C_0805_2012Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R54",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R18",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "J3",
+      "source": "antmicro-footprints:USB-C_Receptacle_GCT_USB4105-GF-A",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R4",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "D13",
+      "source": "antmicro-footprints:USON-10_2.5x1mm_P0.5mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C17",
+      "source": "antmicro-footprints:C_0805_2012Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R51",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R2",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R31",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C5",
+      "source": "antmicro-footprints:C_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "Q2",
+      "source": "antmicro-footprints:SOT-23-3",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "J1",
+      "source": "antmicro-footprints:Amphenol_G14A421211112HR",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R23",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "REF**",
+      "source": "antmicro-footprints:Fiducial_1mm_Mask2mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C2",
+      "source": "antmicro-footprints:C_0805_2012Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R15",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R14",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0402_1000_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "62a1386a-ccd6-4e70-bcd9-2f0cd6ec853f"
+    },
+    {
+      "reference": "C30",
+      "source": "antmicro-footprints:C_Pol_Vishay-T59-EE",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C18",
+      "source": "antmicro-footprints:C_0805_2012Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R43",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C6",
+      "source": "antmicro-footprints:C_0805_2012Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R7",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "MP2",
+      "source": "antmicro-footprints:MP_Pad6mm_Drill3.2mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "TP2",
+      "source": "antmicro-footprints:TP_Pad0.75mm_Drill0.2mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R25",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R3",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R10",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "D21",
+      "source": "antmicro-footprints:QFN-2L_1.6x1x0.55mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C22",
+      "source": "antmicro-footprints:C_0805_2012Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R38",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R26",
+      "source": "antmicro-footprints:R_0603_1608Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C31",
+      "source": "antmicro-footprints:C_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "D4",
+      "source": "antmicro-footprints:PLCC4_3.2x2.8mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R47",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "TP6",
+      "source": "antmicro-footprints:TP_Pad0.75mm_Drill0.2mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "REF**",
+      "source": "antmicro-footprints:antmicro-logo_scaled_20mm_mask",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C15",
+      "source": "antmicro-footprints:C_0805_2012Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R29",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C43",
+      "source": "antmicro-footprints:C_Pol_Vishay-T59-EE",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R20",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R21",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R59",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "U6",
+      "source": "antmicro-footprints:VSSOP-8_2.3x2mm_P0.5mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R16",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C32",
+      "source": "antmicro-footprints:C_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C3",
+      "source": "antmicro-footprints:C_Pol_EIA-B",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C8",
+      "source": "antmicro-footprints:C_0805_2012Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "F1",
+      "source": "antmicro-footprints:F_1206_3216Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_fuse_1206_resettable",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "9bb9786a-f11f-4bad-a41b-0604d4091924"
+    },
+    {
+      "reference": "C4",
+      "source": "antmicro-footprints:C_0805_2012Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R13",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R57",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R8",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C42",
+      "source": "antmicro-footprints:C_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C11",
+      "source": "antmicro-footprints:C_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R35",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0402_68000_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "a1d82d9d-c94a-4b81-93e3-9d065cb76c3f"
+    },
+    {
+      "reference": "R17",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R19",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "MP5",
+      "source": "antmicro-footprints:MP_Pad6mm_Drill3.2mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "U7",
+      "source": "antmicro-footprints:VQFN-14-1EP_3.2x2.5mm_P0.5mm_Layout4x3",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "D6",
+      "source": "antmicro-footprints:SC70-3",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R49",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "TP13",
+      "source": "antmicro-footprints:TP_Pad0.75mm_Drill0.2mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "REF**",
+      "source": "antmicro-footprints:OSHW-Logo2_7.3x6mm_SilkScreen",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "TP3",
+      "source": "antmicro-footprints:TP_Pad0.75mm_Drill0.2mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "REF**",
+      "source": "antmicro-footprints:Fiducial_1mm_Mask2mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C21",
+      "source": "antmicro-footprints:C_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "MP4",
+      "source": "antmicro-footprints:MP_Pad6mm_Drill3.2mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R53",
+      "source": "antmicro-footprints:R_0603_1608Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "Q9",
+      "source": "antmicro-footprints:SOT-23-3",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "U4",
+      "source": "antmicro-footprints:SOT-23-6",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C44",
+      "source": "antmicro-footprints:C_Pol_Vishay-T59-EE",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C23",
+      "source": "antmicro-footprints:C_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "Q7",
+      "source": "antmicro-footprints:Vishay_PowerPAK_1212-8_Single",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R22",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "TP7",
+      "source": "antmicro-footprints:TP_Pad0.75mm_Drill0.2mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "TP5",
+      "source": "antmicro-footprints:TP_Pad0.75mm_Drill0.2mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "D8",
+      "source": "antmicro-footprints:SOD-123FL",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R55",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R6",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "U2",
+      "source": "antmicro-footprints:SOT-23-6",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "Q4",
+      "source": "antmicro-footprints:SOT-23-3",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R28",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C20",
+      "source": "antmicro-footprints:C_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C16",
+      "source": "antmicro-footprints:C_0805_2012Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R5",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C38",
+      "source": "antmicro-footprints:C_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C29",
+      "source": "antmicro-footprints:C_Pol_Vishay-T59-EE",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C27",
+      "source": "antmicro-footprints:C_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C26",
+      "source": "antmicro-footprints:C_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "D3",
+      "source": "antmicro-footprints:LED_0603_1608Metric_G",
+      "status": "skipped",
+      "oomp_id": "electronic_led_0603",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "c6d495fd-09e1-44bd-95b3-05944f9977e6"
+    },
+    {
+      "reference": "MP3",
+      "source": "antmicro-footprints:MP_Pad6mm_Drill3.2mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "L2",
+      "source": "antmicro-footprints:L_Abracon_ASPIAIG-Q8080",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C28",
+      "source": "antmicro-footprints:C_0805_2012Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R36",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0402_10000_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "cf33c4d1-77c1-41b0-83a9-f9464a550c07"
+    },
+    {
+      "reference": "D7",
+      "source": "antmicro-footprints:SOD-123FL",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "D2",
+      "source": "antmicro-footprints:LED_0603_1608Metric_G",
+      "status": "skipped",
+      "oomp_id": "electronic_led_0603",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "d01edad8-b3ec-4618-b539-25d9e49cb9c0"
+    },
+    {
+      "reference": "C35",
+      "source": "antmicro-footprints:C_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R46",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "D12",
+      "source": "antmicro-footprints:USON-10_2.5x1mm_P0.5mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "D11",
+      "source": "antmicro-footprints:USON-10_2.5x1mm_P0.5mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R44",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R56",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "Q3",
+      "source": "antmicro-footprints:SOT-23-3",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C7",
+      "source": "antmicro-footprints:C_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C13",
+      "source": "antmicro-footprints:C_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "MP1",
+      "source": "antmicro-footprints:MP_Pad6mm_Drill3.2mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C33",
+      "source": "antmicro-footprints:C_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R45",
+      "source": "antmicro-footprints:R_0603_1608Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "H1",
+      "source": "antmicro-footprints:Mech_Lightpipe_Mentor_1296.2013",
+      "status": "skipped",
+      "oomp_id": "mechanical_mounting_hole_1_2_mm_round_unplated",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "e8238459-9dde-4f30-b9d9-c0d34cf8099f"
+    },
+    {
+      "reference": "R32",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R30",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C14",
+      "source": "antmicro-footprints:C_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "D14",
+      "source": "antmicro-footprints:USON-10_2.5x1mm_P0.5mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C1",
+      "source": "antmicro-footprints:C_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C40",
+      "source": "antmicro-footprints:C_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R58",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R40",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "REF**",
+      "source": "antmicro-footprints:Fiducial_1mm_Mask2mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "D1",
+      "source": "antmicro-footprints:LED_0603_1608Metric_G",
+      "status": "skipped",
+      "oomp_id": "electronic_led_0603",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "f6d319d9-a12c-4853-ad92-abf093345129"
+    },
+    {
+      "reference": "C9",
+      "source": "antmicro-footprints:C_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R39",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "U9",
+      "source": "antmicro-footprints:SIC47XED-T1-GE3",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "J2",
+      "source": "antmicro-footprints:AMPHENOL_10146070-113Y0LF",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R48",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R1",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R33",
+      "source": "antmicro-footprints:R_0402_1005Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "J4"
+      ],
+      "source": "antmicroWire2BoardConnectors:Molex_Nano-Fit_1x2_SMD_1054301202",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "R45"
+      ],
+      "source": "antmicroResistors0603:R_0R_22.4A_0603",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "MP2"
+      ],
+      "source": "antmicroMechanicalParts:MP_Pad6mm_Drill3.2mm",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "MP1"
+      ],
+      "source": "antmicroMechanicalParts:MP_Pad6mm_Drill3.2mm",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR083"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "MP5"
+      ],
+      "source": "antmicroMechanicalParts:MP_Pad6mm_Drill3.2mm",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J5"
+      ],
+      "source": "antmicroWire2BoardConnectors:Molex_Mini-Fit-Jr_2x4_39-28-8080",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR057"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR01"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "MP3"
+      ],
+      "source": "antmicroMechanicalParts:MP_Pad6mm_Drill3.2mm",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "MP4"
+      ],
+      "source": "antmicroMechanicalParts:MP_Pad6mm_Drill3.2mm",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "C34",
+        "C32",
+        "C13"
+      ],
+      "source": "antmicroCapacitors0402:C_100n_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "ideal-diode.kicad_sch"
+    },
+    {
+      "references": [
+        "U4",
+        "U3",
+        "U2"
+      ],
+      "source": "antmicroPMICORControllersIdealDiodes:LTC4412IS6",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "ideal-diode.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR082",
+        "#PWR080",
+        "#PWR061"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "ideal-diode.kicad_sch"
+    },
+    {
+      "references": [
+        "C35",
+        "C33",
+        "C14"
+      ],
+      "source": "antmicroCapacitors0402:C_1u_25V_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "ideal-diode.kicad_sch"
+    },
+    {
+      "references": [
+        "Q1",
+        "Q5",
+        "Q7"
+      ],
+      "source": "antmicroTransistorsFETsMOSFETsSingle:SQS401EN-T1_BE3",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "ideal-diode.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR084",
+        "#PWR081",
+        "#PWR062"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "ideal-diode.kicad_sch"
+    },
+    {
+      "references": [
+        "R2"
+      ],
+      "source": "antmicroResistors0402:R_0R_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "oculink.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR097"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "oculink.kicad_sch"
+    },
+    {
+      "references": [
+        "D13"
+      ],
+      "source": "antmicroTVSDiodes:ESD204DQAR",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "oculink.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR096"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "oculink.kicad_sch"
+    },
+    {
+      "references": [
+        "D5"
+      ],
+      "source": "antmicroTVSDiodes:ESD204DQAR",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "oculink.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR095"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "oculink.kicad_sch"
+    },
+    {
+      "references": [
+        "D11"
+      ],
+      "source": "antmicroTVSDiodes:ESD204DQAR",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "oculink.kicad_sch"
+    },
+    {
+      "references": [
+        "R52"
+      ],
+      "source": "antmicroResistors0402:R_0R_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "oculink.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR092"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "oculink.kicad_sch"
+    },
+    {
+      "references": [
+        "J1"
+      ],
+      "source": "antmicroPciConnectors:OCuLink_x4_Amphenol_G14A421211112HR_CUSTOM_device_side",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "oculink.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR02"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "oculink.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR093"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "oculink.kicad_sch"
+    },
+    {
+      "references": [
+        "D14"
+      ],
+      "source": "antmicroTVSDiodes:ESD204DQAR",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "oculink.kicad_sch"
+    },
+    {
+      "references": [
+        "R1"
+      ],
+      "source": "antmicroResistors0402:R_0R_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "oculink.kicad_sch"
+    },
+    {
+      "references": [
+        "R46"
+      ],
+      "source": "antmicroResistors0402:R_0R_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "oculink.kicad_sch"
+    },
+    {
+      "references": [
+        "R47"
+      ],
+      "source": "antmicroResistors0402:R_0R_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "oculink.kicad_sch"
+    },
+    {
+      "references": [
+        "R51"
+      ],
+      "source": "antmicroResistors0402:R_0R_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "oculink.kicad_sch"
+    },
+    {
+      "references": [
+        "D12"
+      ],
+      "source": "antmicroTVSDiodes:ESD204DQAR",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "oculink.kicad_sch"
+    },
+    {
+      "references": [
+        "R50"
+      ],
+      "source": "antmicroResistors0402:R_0R_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "oculink.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR094"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "oculink.kicad_sch"
+    },
+    {
+      "references": [
+        "D15"
+      ],
+      "source": "antmicroTVSDiodes:ESD204DQAR",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "oculink.kicad_sch"
+    },
+    {
+      "references": [
+        "R44"
+      ],
+      "source": "antmicroResistors0402:R_0R_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "pcie-clock-generator.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0104"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "pcie-clock-generator.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0348"
+      ],
+      "source": "antmicropower:+12V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "pcie-clock-generator.kicad_sch"
+    },
+    {
+      "references": [
+        "U7"
+      ],
+      "source": "antmicroClockTimingRealTimeClocks:DSC557-0343FI1",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "pcie-clock-generator.kicad_sch"
+    },
+    {
+      "references": [
+        "R55"
+      ],
+      "source": "antmicroResistors0402:R_22R_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "pcie-clock-generator.kicad_sch"
+    },
+    {
+      "references": [
+        "C42"
+      ],
+      "source": "antmicroCapacitors0402:C_100n_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "pcie-clock-generator.kicad_sch"
+    },
+    {
+      "references": [
+        "R43"
+      ],
+      "source": "antmicroResistors0402:R_0R_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "pcie-clock-generator.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0103"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "pcie-clock-generator.kicad_sch"
+    },
+    {
+      "references": [
+        "R58"
+      ],
+      "source": "antmicroResistors0402:R_50R_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "pcie-clock-generator.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0106"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "pcie-clock-generator.kicad_sch"
+    },
+    {
+      "references": [
+        "R57"
+      ],
+      "source": "antmicroResistors0402:R_50R_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "pcie-clock-generator.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0105"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "pcie-clock-generator.kicad_sch"
+    },
+    {
+      "references": [
+        "R56"
+      ],
+      "source": "antmicroResistors0402:R_22R_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "pcie-clock-generator.kicad_sch"
+    },
+    {
+      "references": [
+        "C36"
+      ],
+      "source": "antmicroCapacitorsmisc:C_10u_0805_35V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "pcie-connector.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR07"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "pcie-connector.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR05"
+      ],
+      "source": "antmicropower:+12V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "pcie-connector.kicad_sch"
+    },
+    {
+      "references": [
+        "C37"
+      ],
+      "source": "antmicroCapacitorsmisc:C_10u_0805_35V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "pcie-connector.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR099"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "pcie-connector.kicad_sch"
+    },
+    {
+      "references": [
+        "D9"
+      ],
+      "source": "antmicroTVSDiodes:SZSMF4L14AT3G",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "pcie-connector.kicad_sch"
+    },
+    {
+      "references": [
+        "J2"
+      ],
+      "source": "antmicroPciConnectors:PCIe_x16_10146070-113Y0LF-vertical",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "pcie-connector.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR087"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "pcie-connector.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR06"
+      ],
+      "source": "antmicropower:+12V_AON",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "pcie-connector.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR010"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "pcie-connector.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR088"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "pcie-connector.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR035"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "pcie-connector.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR034"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "pcie-connector.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR03"
+      ],
+      "source": "antmicropower:+12V_AON",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "pcie-connector.kicad_sch"
+    },
+    {
+      "references": [
+        "C8"
+      ],
+      "source": "antmicroCapacitorsmisc:C_10u_0805_35V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "pcie-connector.kicad_sch"
+    },
+    {
+      "references": [
+        "R3"
+      ],
+      "source": "antmicroResistors0402:R_0R_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "pcie-connector.kicad_sch"
+    },
+    {
+      "references": [
+        "C6"
+      ],
+      "source": "antmicroCapacitorsmisc:C_10u_0805_35V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "pcie-connector.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR08"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "pcie-connector.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR04"
+      ],
+      "source": "antmicropower:+12V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "pcie-connector.kicad_sch"
+    },
+    {
+      "references": [
+        "J2"
+      ],
+      "source": "antmicroPciConnectors:PCIe_x16_10146070-113Y0LF-vertical",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "pcie-connector.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR09"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "pcie-connector.kicad_sch"
+    },
+    {
+      "references": [
+        "L1"
+      ],
+      "source": "antmicroFixedInductors:L_1u8_6.8A_WE-MAPI-4020",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR067"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR056"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "R10"
+      ],
+      "source": "antmicroResistors0402:R_15k_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#FLG01"
+      ],
+      "source": "antmicropower:PWR_FLAG",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR055"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "Q3"
+      ],
+      "source": "antmicroTransistorsFETsMOSFETsSingle:BSS138-7-F",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "R41"
+      ],
+      "source": "antmicroResistors0402:R_0R_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR085"
+      ],
+      "source": "antmicropower:+12V_AON",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "R59"
+      ],
+      "source": "antmicroResistors0402:R_1k5_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#FLG08"
+      ],
+      "source": "antmicropower:PWR_FLAG",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR019"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "R9"
+      ],
+      "source": "antmicroResistors0402:R_68k_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "TP3"
+      ],
+      "source": "antmicroTestPoints:TP_Pad0.75mm_Drill0.2mm",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "R7"
+      ],
+      "source": "antmicroResistors0402:R_100k_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "D2"
+      ],
+      "source": "antmicroLEDIndicationDiscrete:LED_G_0603_LTST-C190GKT",
+      "status": "skipped",
+      "oomp_id": "electronic_led_0603",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "2885a8a1-eb8e-4d8e-9462-c49d411e8aab",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "F2"
+      ],
+      "source": "antmicroFuses:F_7A_1206",
+      "status": "skipped",
+      "oomp_id": "electronic_fuse_1206_resettable",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "2890481b-5ec5-4dad-a052-2dd0abd6ce7e",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "H1"
+      ],
+      "source": "antmicroMechanicalParts:Lightpipe_Mentor_1296.2013",
+      "status": "skipped",
+      "oomp_id": "mechanical_mounting_hole_1_2_mm_round_unplated",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "30304e15-60ae-42c6-be37-4d1be2d82314",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR026"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "C29"
+      ],
+      "source": "antmicroCapacitorspol:C_Pol_150u_30V_Vishay-T59-EE",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "R42"
+      ],
+      "source": "antmicroResistors0402:R_1k_0402",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0402_1000_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "39643eb4-c4e8-42cc-83ea-961dfe80b025",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR023"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR022"
+      ],
+      "source": "antmicropower:+12V_AON",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR029"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR011"
+      ],
+      "source": "antmicropower:+12V_AON",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR025"
+      ],
+      "source": "antmicropower:+3V3",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR040"
+      ],
+      "source": "antmicropower:+3V3",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "R12"
+      ],
+      "source": "antmicroResistors0402:R_10k_0402",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0402_10000_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "52e932db-26a3-4ed8-a6c8-bb3ab5bd6c7a",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "TP2"
+      ],
+      "source": "antmicroTestPoints:TP_Pad0.75mm_Drill0.2mm",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "R6"
+      ],
+      "source": "antmicroResistors0402:R_10k_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "R54"
+      ],
+      "source": "antmicroResistors0402:R_10k_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR024"
+      ],
+      "source": "antmicropower:+3V3",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#FLG03"
+      ],
+      "source": "antmicropower:PWR_FLAG",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR021"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR086"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "C12"
+      ],
+      "source": "antmicroCapacitors0402:C_100n_0402",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0402_100_nano_farad",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "6853bff9-656c-4162-a86f-c54fe5138b76",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR032"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#FLG06"
+      ],
+      "source": "antmicropower:PWR_FLAG",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR018"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR017"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "U6"
+      ],
+      "source": "antmicroLogicGatesandInverters:74AUP2G132",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "R5"
+      ],
+      "source": "antmicroResistors0402:R_68k_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR015"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "C1"
+      ],
+      "source": "antmicroCapacitors0402:C_100n_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "R8"
+      ],
+      "source": "antmicroResistors0402:R_100k_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "U1"
+      ],
+      "source": "antmicroDCDCConverters:TPS56C230",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR076"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "D8"
+      ],
+      "source": "antmicroTVSDiodes:SZSMF4L14AT3G",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "D7"
+      ],
+      "source": "antmicroTVSDiodes:SZSMF4L14AT3G",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR013"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "Q2"
+      ],
+      "source": "antmicroTransistorsFETsMOSFETsSingle:BSS138-7-F",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "TP1"
+      ],
+      "source": "antmicroTestPoints:TP_Pad0.75mm_Drill0.2mm",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR031"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR028"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "C15"
+      ],
+      "source": "antmicroCapacitorsmisc:C_22u_25V_0805",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "F1"
+      ],
+      "source": "antmicroFuses:F_7A_1206",
+      "status": "skipped",
+      "oomp_id": "electronic_fuse_1206_resettable",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "a3e4b255-af76-4b80-9b58-b70cdf7bbf2a",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "TP8"
+      ],
+      "source": "antmicroTestPoints:TP_Pad0.75mm_Drill0.2mm",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR030"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "C2"
+      ],
+      "source": "antmicroCapacitorsmisc:C_22u_25V_0805",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "R53"
+      ],
+      "source": "antmicroResistors0603:R_0R_22.4A_0603",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "TP7"
+      ],
+      "source": "antmicroTestPoints:TP_Pad0.75mm_Drill0.2mm",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR020"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "R13"
+      ],
+      "source": "antmicroResistors0402:R_0R_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR016"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "C5"
+      ],
+      "source": "antmicroCapacitors0402:C_1u_25V_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR079"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#FLG02"
+      ],
+      "source": "antmicropower:PWR_FLAG",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "R14"
+      ],
+      "source": "antmicroResistors0402:R_1k_0402",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0402_1000_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "ccff2ecc-5043-4c75-a41f-9b2de14cb18d",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "D3"
+      ],
+      "source": "antmicroLEDIndicationDiscrete:LED_G_0603_LTST-C190GKT",
+      "status": "skipped",
+      "oomp_id": "electronic_led_0603",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "cd3b4c2b-13f4-45ab-a97a-afa797bc097e",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR014"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "R16"
+      ],
+      "source": "antmicroResistors0402:R_10k_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "C30"
+      ],
+      "source": "antmicroCapacitorspol:C_Pol_150u_30V_Vishay-T59-EE",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "C7"
+      ],
+      "source": "antmicroCapacitors0402:C_1u_25V_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "R15"
+      ],
+      "source": "antmicroResistors0402:R_100k_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR060"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#FLG09"
+      ],
+      "source": "antmicropower:PWR_FLAG",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR098"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "C3"
+      ],
+      "source": "antmicroCapacitorspol:C_Pol_100u_10V_KEMET-T520-B",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "C4"
+      ],
+      "source": "antmicroCapacitorsmisc:C_22u_25V_0805",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR012"
+      ],
+      "source": "antmicropower:+3V3",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "D1"
+      ],
+      "source": "antmicroLEDIndicationDiscrete:LED_G_0603_LTST-C190GKT",
+      "status": "skipped",
+      "oomp_id": "electronic_led_0603",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "ee5463cf-22c2-47b4-96bc-8c734dc509e1",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR027"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR041"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "R31"
+      ],
+      "source": "antmicroResistors0402:R_68k_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "R24"
+      ],
+      "source": "antmicroResistors0402:R_1k_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR043"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#FLG07"
+      ],
+      "source": "antmicropower:PWR_FLAG",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "C38"
+      ],
+      "source": "antmicroCapacitors0402:C_1u_25V_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "TP6"
+      ],
+      "source": "antmicroTestPoints:TP_Pad0.75mm_Drill0.2mm",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "R29"
+      ],
+      "source": "antmicroResistors0402:R_1k_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "C28"
+      ],
+      "source": "antmicroCapacitorsmisc:C_22u_25V_0805",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "TP13"
+      ],
+      "source": "antmicroTestPoints:TP_Pad0.75mm_Drill0.2mm",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "C25"
+      ],
+      "source": "antmicroCapacitorsmisc:C_10u_0805_35V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "C40"
+      ],
+      "source": "antmicroCapacitors0402:C_100n_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR066"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "R36"
+      ],
+      "source": "antmicroResistors0402:R_10k_0402",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0402_10000_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "26d76229-d25c-4d88-a00c-307ea92272b5",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "R33"
+      ],
+      "source": "antmicroResistors0402:R_158k_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "R32"
+      ],
+      "source": "antmicroResistors0402:R_100k_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR073"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "R48"
+      ],
+      "source": "antmicroResistors0402:R_1k_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR075"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "R27"
+      ],
+      "source": "antmicroResistors0402:R_10k_0402",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0402_10000_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "3b1b1865-893b-4b8c-83f0-5fc69fa4b427",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0101"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "C27"
+      ],
+      "source": "antmicroCapacitors0402:C_100n_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR050"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#FLG04"
+      ],
+      "source": "antmicropower:PWR_FLAG",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "R30"
+      ],
+      "source": "antmicroResistors0402:R_0R_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "C31"
+      ],
+      "source": "antmicroCapacitors0402:C_100n_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR039"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "Q9"
+      ],
+      "source": "antmicroTransistorsFETsMOSFETsSingle:BSS138-7-F",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR063"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "R22"
+      ],
+      "source": "antmicroResistors0402:R_1k_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR048"
+      ],
+      "source": "antmicropower:VBUS",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "D21"
+      ],
+      "source": "antmicroTVSDiodes:ESDA25P35-1U1M",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "R34"
+      ],
+      "source": "antmicroResistors0402:R_100k_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "C26"
+      ],
+      "source": "antmicroCapacitors0402:C_100n_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "C43"
+      ],
+      "source": "antmicroCapacitorspol:C_Pol_150u_30V_Vishay-T59-EE",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "R39"
+      ],
+      "source": "antmicroResistors0402:R_10k_0.1%_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "R26"
+      ],
+      "source": "antmicroResistors0603:R_0R_22.4A_0603",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR090"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "L2"
+      ],
+      "source": "antmicroFixedInductors:L_4u7_14.6A_Abracon-Q8080",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "C21"
+      ],
+      "source": "antmicroCapacitors0402:C_4u7_25V_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "R38"
+      ],
+      "source": "antmicroResistors0402:R_10k_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "R37"
+      ],
+      "source": "antmicroResistors0402:R_1k_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "D6"
+      ],
+      "source": "antmicroTVSDiodes:TPD2E2U06_SC70",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR069"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#FLG05"
+      ],
+      "source": "antmicropower:PWR_FLAG",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR042"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "R25"
+      ],
+      "source": "antmicroResistors0402:R_1k_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "R21"
+      ],
+      "source": "antmicroResistors0402:R_1k_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR047"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "R40"
+      ],
+      "source": "antmicroResistors0402:R_140k_0.1%_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "R23"
+      ],
+      "source": "antmicroResistors0402:R_2k_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR091"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR044"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "U5"
+      ],
+      "source": "antmicroInterfaceControllers:CYPD3177-24LQXQ",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR089"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR059"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "C22"
+      ],
+      "source": "antmicroCapacitorsmisc:C_10u_0805_35V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "C20"
+      ],
+      "source": "antmicroCapacitors0402:C_1u_25V_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR058"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0102"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR070"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR046"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "C41"
+      ],
+      "source": "antmicroCapacitors0402:C_100n_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR072"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR071"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR065"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "Q6"
+      ],
+      "source": "antmicroTransistorsFETsMOSFETsSingle:SQS401EN-T1_BE3",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "C9"
+      ],
+      "source": "antmicroCapacitors0402:C_4u7_25V_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "Q8"
+      ],
+      "source": "antmicroTransistorsFETsMOSFETsSingle:BSS138-7-F",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "D4"
+      ],
+      "source": "antmicroLEDIndicationDiscrete:LED_RGB_PLCC4_ASMB_MTB1_0A3A2",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "Q4"
+      ],
+      "source": "antmicroTransistorsFETsMOSFETsSingle:BSS138-7-F",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR052"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "R28"
+      ],
+      "source": "antmicroResistors0402:R_1k_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "U9"
+      ],
+      "source": "antmicroDCDCConverters:SIC477ED-T1-GE3",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "R35"
+      ],
+      "source": "antmicroResistors0402:R_68k_0402",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0402_68000_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "af602db3-f43d-46fc-9145-1f191e7b039d",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR033"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "C24"
+      ],
+      "source": "antmicroCapacitorsmisc:C_10u_0805_35V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR036"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "R20"
+      ],
+      "source": "antmicroResistors0402:R_49k9_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "C11"
+      ],
+      "source": "antmicroCapacitors0402:C_1u_25V_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "TP14"
+      ],
+      "source": "antmicroTestPoints:TP_Pad0.75mm_Drill0.2mm",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR077"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "R4"
+      ],
+      "source": "antmicroResistors0402:R_1k_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "R49"
+      ],
+      "source": "antmicroResistors0402:R_10k_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR064"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "C18"
+      ],
+      "source": "antmicroCapacitorsmisc:C_22u_25V_0805",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "TP5"
+      ],
+      "source": "antmicroTestPoints:TP_Pad0.75mm_Drill0.2mm",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "J3"
+      ],
+      "source": "antmicroUSBConnectors:USB-C_GCT_USB4105-GF-A",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "C16"
+      ],
+      "source": "antmicroCapacitorsmisc:C_22u_25V_0805",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "C23"
+      ],
+      "source": "antmicroCapacitors0402:C_33n_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR051"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR078"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "R18"
+      ],
+      "source": "antmicroResistors0402:R_2k_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "C17"
+      ],
+      "source": "antmicroCapacitorsmisc:C_22u_25V_0805",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR053"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "R17"
+      ],
+      "source": "antmicroResistors0402:R_1k_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR038"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0100"
+      ],
+      "source": "antmicropower:VBUS",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "C39"
+      ],
+      "source": "antmicroCapacitors0402:C_1u_25V_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR074"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR049"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "C19"
+      ],
+      "source": "antmicroCapacitorsmisc:C_22u_25V_0805",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "TP4"
+      ],
+      "source": "antmicroTestPoints:TP_Pad0.75mm_Drill0.2mm",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR037"
+      ],
+      "source": "antmicropower:VBUS",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "C44"
+      ],
+      "source": "antmicroCapacitorspol:C_Pol_150u_30V_Vishay-T59-EE",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR068"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "R19"
+      ],
+      "source": "antmicroResistors0402:R_2k_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "C10"
+      ],
+      "source": "antmicroCapacitors0402:C_1u_25V_0402",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR045"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR054"
+      ],
+      "source": "antmicropower:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "usb-pd.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 159,
+    "netlist_nets": 196,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}

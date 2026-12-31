@@ -1,0 +1,115 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 8458e72bfb8ca8904320f4bc3269e613af2ae10c1a7e06062b9b448a2190a2e8
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-qr70qofb\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: b7375fbed409d96f8ea337daa97609df85f1740cdb3230148f54d3d04f2e2045
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-qr70qofb\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 08b62e88d5782e175eeac208c0cbd32dd5078d26a61cbbe5d07fd6a56bbad2c9
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-qr70qofb\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: a647fa00c7a7638fdd9782f73a3f714024aa20eaef86ac224e3326107594566e
+  working.kicad_sch: c28332b0cf37f62e3d91cfb227e62fa79723c34240c44105ed92ff49e864b4d1
+  working.kicad_pro: 08b62e88d5782e175eeac208c0cbd32dd5078d26a61cbbe5d07fd6a56bbad2c9
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 6
+  symbols_converted: 0
+  symbols_skipped: 9
+footprints:
+- reference: '15'
+  source: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+- reference: '68'
+  source: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+- reference: '15'
+  source: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+- reference: SW1
+  source: Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: RP2040-Zero
+  source: Rose_lib_foodprint:RP2040-Zero
+  status: skipped
+  reason: No approved OOMP match.
+- reference: D1
+  source: LED_THT:LED_D5.0mm-4_RGB
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - '#PWR03'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - D1
+  source: Device:LED_BGKR
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: Device:R
+  status: skipped
+  oomp_id: electronic_resistor_quarter_watt_through_hole_15_ohm
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: 69daca54-1b72-4e4d-9f38-8d2bd9a06d55
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - SW1
+  source: Device:RotaryEncoder_Switch
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R2
+  source: Device:R
+  status: skipped
+  oomp_id: electronic_resistor_quarter_watt_through_hole_15_ohm
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: 8f3eeae3-b4f3-4a52-bc5a-58966a28550c
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: RP2040-Zero:RP2040-Zero
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R3
+  source: Device:R
+  status: skipped
+  oomp_id: electronic_resistor_quarter_watt_through_hole_68_ohm
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: fb448b0a-5ffb-4ceb-9dad-3a78642eabe9
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 6
+  netlist_nets: 26
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly
