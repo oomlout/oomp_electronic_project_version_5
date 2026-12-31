@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/ciaa/Ponchos.git
+upstream_commit: 92e067c23c31273b9d5906778861d23fa7c6a0ec
+upstream_ref: 92e067c23c31273b9d5906778861d23fa7c6a0ec
+upstream_design: Joystick/poncho-joystick-edu-ciaa
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ciaa/Ponchos/92e067c23c31273b9d5906778861d23fa7c6a0ec/Joystick/poncho-joystick-edu-ciaa.kicad_pcb
+  sha256: 860b7c47bef88c832f1aabbc2e6b4d7ebea3eeaa3637ba3dcdb5747fc4b674b1
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ciaa/Ponchos/92e067c23c31273b9d5906778861d23fa7c6a0ec/Joystick/poncho-joystick-edu-ciaa.sch
+  sha256: 07497e529ecffa850dfc579fed1313b3571efa39f49e276f863d7c8cdac7a311
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ciaa/Ponchos/92e067c23c31273b9d5906778861d23fa7c6a0ec/Joystick/poncho-joystick-edu-ciaa.pro
+  sha256: 5c50f166728f7ccfa87811ccf29dd2ac87d72c867044362c8931dfb021dcffa2
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ciaa/Ponchos/92e067c23c31273b9d5906778861d23fa7c6a0ec/Joystick/poncho-joystick-edu-ciaa-cache.lib
+  sha256: ed6f4208c367ab1dbc07b03dbd34442bec5e851c255e320d31d113f2cd038074
+- path: upstream/1-Readme.md
+  source_url: https://raw.githubusercontent.com/ciaa/Ponchos/92e067c23c31273b9d5906778861d23fa7c6a0ec/Readme.md
+  sha256: d72bf00099dbac6c7970b4ae86fa56ef1bd4021ed58556c5166534f2e81bbb47
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

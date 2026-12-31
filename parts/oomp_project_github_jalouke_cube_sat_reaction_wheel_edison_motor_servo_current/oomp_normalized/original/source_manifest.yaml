@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/jalouke/CubeSAT-Reaction-Wheel.git
+upstream_commit: 2a94c0c07f387603976cb1b864a8cb5739ecb947
+upstream_ref: 2a94c0c07f387603976cb1b864a8cb5739ecb947
+upstream_design: Edison_GPIO_Motor_via_servo/Edison_Motor_Servo
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/jalouke/CubeSAT-Reaction-Wheel/2a94c0c07f387603976cb1b864a8cb5739ecb947/Edison_GPIO_Motor_via_servo/Edison_Motor_Servo.kicad_pcb
+  sha256: c7db1bca98f6ece4e86a3cbbf985a2bd048305fb2c793c91d637b1585af5449e
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/jalouke/CubeSAT-Reaction-Wheel/2a94c0c07f387603976cb1b864a8cb5739ecb947/Edison_GPIO_Motor_via_servo/Edison_Motor_Servo.sch
+  sha256: b7ee33064c89fd0bb33cb105206201a6d0a05a719f7894913e00777a846a7c6f
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/jalouke/CubeSAT-Reaction-Wheel/2a94c0c07f387603976cb1b864a8cb5739ecb947/Edison_GPIO_Motor_via_servo/Edison_Motor_Servo.pro
+  sha256: 10649b6d2ef4f757465b4f0c5c0dac24f221e1e5ce4bcb488586956f64ac4f5b
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/jalouke/CubeSAT-Reaction-Wheel/2a94c0c07f387603976cb1b864a8cb5739ecb947/Edison_GPIO_Motor_via_servo/Edison_Motor_Servo-cache.lib
+  sha256: d6b49b809a8911b960bfd9923a39dec140c88eec0b7c0be0d9f001f69d14ba8a
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/jalouke/CubeSAT-Reaction-Wheel/2a94c0c07f387603976cb1b864a8cb5739ecb947/README.md
+  sha256: 36d6ee96facc8d6a69647b9e36dc6ded4fbe05d7bbe4e0de7e72ffb4c4e5587b
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

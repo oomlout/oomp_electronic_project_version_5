@@ -1,0 +1,22 @@
+format: kicad
+upstream_repository: https://github.com/land-boards/lb-boards.git
+upstream_commit: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_ref: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_design: HamRadio/ADE1-MIXER/ADE1-MIXER
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/HamRadio/ADE1-MIXER/ADE1-MIXER.kicad_pcb
+  sha256: 2597684fc83c7336b280febc77f843aaa5aa3ea5bd501488e6296b6216866ba6
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/HamRadio/ADE1-MIXER/ADE1-MIXER.sch
+  sha256: 50009bd64a4d15531186414fdccd7c7ff46a6baf299f84b01fc2f8b276fe6a7a
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/HamRadio/ADE1-MIXER/ADE1-MIXER.pro
+  sha256: f485926de269c31f9b4868d6dabfb442b63a9357d08c229d598f0897a4400a45
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/HamRadio/ADE1-MIXER/ADE1-MIXER-cache.lib
+  sha256: e3d950de21ff67494b53e561f25bf4d4fd707702b0013068df6a25ffbad92297
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

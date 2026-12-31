@@ -82,10 +82,9 @@ class WorkbookStages:
         paths = [board / path for path in outputs[name]]
         if name == 'match':
             manifest = load_json(board/GENERATED/'generated_manifest.json', {})
-            reference_files = ('component.json', 'component.yaml', 'schematic/working.yaml',
-                               'schematic/size.yaml', 'pcb/working.yaml', 'pcb/size.yaml', 'oomp/match.yaml')
-            for ref in manifest.get('component_directories', []):
-                paths.extend(board/GENERATED/'components'/ref/file for file in reference_files)
+            from boards.matching.component_records.working import _path
+            paths.extend(_path(board / GENERATED / 'components', filename)
+                         for filename in manifest.get('component_files', {}))
         if name == 'production':
             production = board/'data/production_auto_generate'
             audit = production/'data/manifest.json'
@@ -116,6 +115,7 @@ class WorkbookStages:
             paths.append(COMPONENT_INDEX)
         if name == 'match':
             paths.extend([ROOT/'boards/cad/features/working.py', ROOT/'boards/matching/structured/working.py'])
+            paths.append(ROOT/'boards/matching/component_records/working.py')
             paths += [cache/'extracted.json', ROOT/'component_taxonomy.py', ROOT/'working_oomp_populate_category.py']
         if name in ('docs', 'production', 'assembly'):
             paths.append(board/PROJECT)

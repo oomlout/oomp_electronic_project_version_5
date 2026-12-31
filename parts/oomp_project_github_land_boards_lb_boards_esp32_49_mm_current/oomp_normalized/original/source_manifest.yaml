@@ -1,0 +1,22 @@
+format: kicad
+upstream_repository: https://github.com/land-boards/lb-boards.git
+upstream_commit: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_ref: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_design: ESP32/ESP32-49MM/ESP32-49MM
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/ESP32/ESP32-49MM/ESP32-49MM.kicad_pcb
+  sha256: 27c31e8d01d6b900ce57fd6b3113099699139ae1621163b6132782d903498d3f
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/ESP32/ESP32-49MM/ESP32-49MM.sch
+  sha256: 48d30bca670624d16b224539071896d12758fe83e3adabe4a95038af534280be
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/ESP32/ESP32-49MM/ESP32-49MM.pro
+  sha256: 0b9b274f3dc842919e569f7eef86272238d9932611ae4de2dcde6578931be5a1
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/ESP32/ESP32-49MM/ESP32-49MM-cache.lib
+  sha256: de879cd44ab4c36b36de1c7414f22c60eedac728d825172933144032c197c8e5
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

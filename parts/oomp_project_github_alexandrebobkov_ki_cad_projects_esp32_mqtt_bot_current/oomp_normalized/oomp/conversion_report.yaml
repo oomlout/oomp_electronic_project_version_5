@@ -1,0 +1,105 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: dbae2ad018c49a8c2d2a3d68869f8829358519e896846de34ff2e77d4d6a5984
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-srdr5e07\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 63319690d25ccc30398fc42db2eb2629469a4def31f03df55d8e07b6d545fd4a
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-srdr5e07\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: c348e47619bc87c6f79ff4e3cac894cdbeba121e3c254854ac8115db41cf108c
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-srdr5e07\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: ffedb0bd2a3a95a1e54031389de9cc7568fa4ac313050309555a0902b9b00187
+  working.kicad_sch: 7ec1bdb9422691551a04182cd066947a2ed32a5f08412fd4e408a68512577b16
+  working.kicad_pro: c348e47619bc87c6f79ff4e3cac894cdbeba121e3c254854ac8115db41cf108c
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 5
+  symbols_converted: 0
+  symbols_skipped: 9
+footprints:
+- reference: D3
+  source: Alexander Footprint Library:LED_5050-6
+  status: skipped
+  reason: No approved OOMP match.
+- reference: D1
+  source: Alexander Footprint Library:LED_5050-6
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U1
+  source: RF_Module:ESP32-WROOM-32
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: OptoDevice:R_LDR_D6.4mm_P3.4mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: D2
+  source: Alexander Footprint Library:LED_5050-6
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - '#PWR04'
+  source: power:+3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR03'
+  source: power:+3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - D3
+  source: Alexander Symbol Library:LED_SMD_5050
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - D2
+  source: Alexander Symbol Library:LED_SMD_5050
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - D1
+  source: Alexander Symbol Library:LED_SMD_5050
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: Alexander Symbol Library:ESP32-WROOM-32
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: Sensor_Optical:A1050
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 5
+  netlist_nets: 37
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

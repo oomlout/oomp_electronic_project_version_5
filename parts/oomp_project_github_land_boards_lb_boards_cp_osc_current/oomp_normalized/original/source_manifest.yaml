@@ -1,0 +1,22 @@
+format: kicad
+upstream_repository: https://github.com/land-boards/lb-boards.git
+upstream_commit: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_ref: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_design: HamRadio/Colpitts_XTAL_Osc/CP-OSC
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/HamRadio/Colpitts_XTAL_Osc/CP-OSC.kicad_pcb
+  sha256: 299a3e48b1c16c2f8747a44ec7d9b2366d04988f05d8e9fd42c057c6f15148ba
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/HamRadio/Colpitts_XTAL_Osc/CP-OSC.sch
+  sha256: ff088bde534dc9bf2eeef32eaca759077ce428d698b114cc6fa633797a656922
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/HamRadio/Colpitts_XTAL_Osc/CP-OSC.pro
+  sha256: e4e2dd76f72c93369d25c131d4009666b016935f6dbaf629de794de0c5c5a568
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/HamRadio/Colpitts_XTAL_Osc/CP-OSC-cache.lib
+  sha256: 9e62fd23fb68c4598859d0edb664fd5714001fdfc35e776e9e390ad24484c765
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

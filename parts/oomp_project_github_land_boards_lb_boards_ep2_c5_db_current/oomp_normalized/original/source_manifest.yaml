@@ -1,0 +1,22 @@
+format: kicad
+upstream_repository: https://github.com/land-boards/lb-boards.git
+upstream_commit: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_ref: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_design: FPGA Cards/EP2C5-DB/Rev X6/EP2C5-DB
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/FPGA%20Cards/EP2C5-DB/Rev%20X6/EP2C5-DB.kicad_pcb
+  sha256: 5076320066b1ef709a81a78885d76137ebac1cb92b853bb461793933d014e4b7
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/FPGA%20Cards/EP2C5-DB/Rev%20X6/EP2C5-DB.sch
+  sha256: 3dd9416dca4ba22441a975beb655a327a1f637a1536b1f69532b21a99700c1e5
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/FPGA%20Cards/EP2C5-DB/Rev%20X6/EP2C5-DB.pro
+  sha256: b888d6ca7200832ce04185eb9c518814e5bbf481bcf68c930a49f96bdd77c317
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/FPGA%20Cards/EP2C5-DB/Rev%20X6/EP2C5-DB-cache.lib
+  sha256: eecb431df345c5c04975e8bfa7f5856f47b4ccfa19e8eec1a93670b82a672e99
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

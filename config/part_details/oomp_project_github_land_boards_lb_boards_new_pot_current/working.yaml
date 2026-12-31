@@ -58,3 +58,173 @@ hardware_intake:
   notices: 0
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 6e9f705d3eb32d5e634e6f05756ad90887113a70b0399e100140d18b4610365a
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: f6ce3813c5d82f468922e7ab392a049f4f82f85f81ee07c61ffd523d38291f2e
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 0.1uF
+    footprint: Capacitors_SMD:C_0805_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: R1
+    value: 10K
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: R2
+    value: 10K
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: R3
+    value: 10K
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_10000_ohm
+    candidate: null
+  - reference: U1
+    value: ATTINY85
+    footprint: Housings_SOIC:SOIC-8_3.9x4.9mm_Pitch1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: H2
+    value: CONN_02X04
+    footprint: Pin_Headers:Pin_Header_Straight_2x04
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: Capacitors_SMD:C_0805_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: SW1
+    value: ROTARY-ENC
+    footprint: DougsNewMods:ROT-ENC-12MM
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 19.558
+  height: 18.288
+  thickness: 1.6002
+  origin:
+  - 0.0
+  - 0.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 19.558
+      - 0.0
+  - - - 0.0
+      - 18.288
+    - - 0.0
+      - 0.0
+  - - - 19.558
+      - 0.0
+    - - 19.558
+      - 18.288
+  - - - 19.558
+      - 18.288
+    - - 0.0
+      - 18.288
+  holes:
+  - reference: SW1
+    role: locating
+    x: 2.012
+    y: 9.652
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  - reference: SW1
+    role: locating
+    x: 12.212
+    y: 9.652
+    drill_x: 2.2
+    drill_y: 2.2
+    plating: unplated
+  pins:
+  - reference: H2
+    pin: '1'
+    name: /D1
+    net: /D1
+    description: PCB net, function unverified
+    side: front
+    x: 14.986
+    y: 2.794
+  - reference: H2
+    pin: '2'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 17.526
+    y: 2.794
+  - reference: H2
+    pin: '3'
+    name: /D2
+    net: /D2
+    description: PCB net, function unverified
+    side: front
+    x: 14.986
+    y: 5.334
+  - reference: H2
+    pin: '4'
+    name: /D0
+    net: /D0
+    description: PCB net, function unverified
+    side: front
+    x: 17.526
+    y: 5.334
+  - reference: H2
+    pin: '5'
+    name: /RST*
+    net: /RST*
+    description: Reset (inferred)
+    side: front
+    x: 14.986
+    y: 7.874
+  - reference: H2
+    pin: '6'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 17.526
+    y: 7.874
+  - reference: H2
+    pin: '7'
+    name: /D3
+    net: /D3
+    description: PCB net, function unverified
+    side: front
+    x: 14.986
+    y: 10.414
+  - reference: H2
+    pin: '8'
+    name: /D4
+    net: /D4
+    description: PCB net, function unverified
+    side: front
+    x: 17.526
+    y: 10.414
+# END generated CAD

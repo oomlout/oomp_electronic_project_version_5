@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/homebrew8088/8088-PC-Compatible.git
+upstream_commit: fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2
+upstream_ref: fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2
+upstream_design: Kicad/Multi ATX ISA With DMA/Multi
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/homebrew8088/8088-PC-Compatible/fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2/Kicad/Multi%20ATX%20ISA%20With%20DMA/Multi.kicad_pcb
+  sha256: 03110f2846f23ce7a4ae6e2786e0b2b10139c33b9676535969debf48d1dbeec0
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/homebrew8088/8088-PC-Compatible/fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2/Kicad/Multi%20ATX%20ISA%20With%20DMA/Multi.sch
+  sha256: d3d0078a52b5bb78a2a32d700dc359992b3b9c795317a8c8e500e02bd97bb3f6
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/homebrew8088/8088-PC-Compatible/fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2/Kicad/Multi%20ATX%20ISA%20With%20DMA/Multi.pro
+  sha256: 9f9ea9ce1724d50f8fd3778c2e8dc6565b35ee739bb13ef4284d65cd2106ff91
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/homebrew8088/8088-PC-Compatible/fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2/Kicad/Multi%20ATX%20ISA%20With%20DMA/Multi-cache.lib
+  sha256: af99d2dfb11237a25ab08e6a1879dc28945e247c09ca13e3e31113326d918990
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/homebrew8088/8088-PC-Compatible/fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2/LICENSE
+  sha256: 605e9047a563c5c8396ffb18232aa4304ec56586aee537c45064c6fb425e44ad
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/homebrew8088/8088-PC-Compatible/fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2/README.md
+  sha256: e7053188e3dadbcad9df4262f61b5f0c50a7e6318c2da97d8aedbe3b94565add
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

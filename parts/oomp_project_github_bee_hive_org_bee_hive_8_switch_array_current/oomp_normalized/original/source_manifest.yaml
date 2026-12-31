@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/BeeHive-org/BeeHive.git
+upstream_commit: a7bbd36c15c2fb293a4699d9088aaf81921192e2
+upstream_ref: a7bbd36c15c2fb293a4699d9088aaf81921192e2
+upstream_design: hardware/PCBs/8_switch_array/8_switch_array
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/hardware/PCBs/8_switch_array/8_switch_array.kicad_pcb
+  sha256: e9a874470d2f9d8eef8cf8c85241470cefe29d88f2bd5f1416282915b2db3c80
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/hardware/PCBs/8_switch_array/8_switch_array.sch
+  sha256: 390445fe4120c6c62baeb6005b16a41f41e2d1ae573cfdfaa2adcc3bfad648b8
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/hardware/PCBs/8_switch_array/8_switch_array.pro
+  sha256: a9a25fe14200171f31535b12f3f01b31a246386efafef059797429963e662721
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/hardware/PCBs/8_switch_array/8_switch_array-cache.lib
+  sha256: 5f03851e0e8b8f6aa33f106a8334bea1bb61f60a3cb7bc5ab0823658d9a4e368
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/LICENSE
+  sha256: e67e0944f2f6be695e370e82782f01fdee46675e771b7a686e7ab88a3af801e0
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/README.md
+  sha256: 7fb6528f631c175e468681a6615a13006f725399eed0d804e1f164eedbea6898
+- path: upstream/3-readme.md
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/hardware/PCBs/8_switch_array/readme.md
+  sha256: aee7292b2c5c69e16e4021894a316fde2a2c1168ff73d1e1747c331e1fe28f70
+- path: upstream/4-README.md
+  source_url: https://raw.githubusercontent.com/BeeHive-org/BeeHive/a7bbd36c15c2fb293a4699d9088aaf81921192e2/hardware/README.md
+  sha256: 590274e34703b55821275cc540248ae668e6cce7f3dcbb91c6b574d7dd7218eb
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

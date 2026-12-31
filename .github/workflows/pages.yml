@@ -3,8 +3,6 @@ on:
   push:
     branches: [main]
     paths:
-      - 'parts/**/board_explorer.html'
-      - 'parts/**/ibom.html'
       - 'parts/**/functional_blocks.html'
       - 'parts/functional_block*/index.html'
       - 'parts/functional_block*/example/example_*/index.html'
@@ -17,6 +15,7 @@ on:
       - 'usage/**'
       - 'index.html'
       - 'tools/package_pages.py'
+      - 'tools/pages_404.html'
       - 'project_config.*'
       - 'component_library.py'
       - '.github/workflows/pages.yml'
@@ -38,16 +37,14 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /tools/package_pages.py
+            /tools/pages_404.html
             /project_config.py
             /component_library.py
             /project_config.json
             /usage/
             /index.html
             /.nojekyll
-            /parts/*/board_explorer.html
-            /parts/*/data/interactivehtmlbom/ibom.html
-            /parts/*/oomp_normalized/presentation/board_explorer.html
-            /parts/*/oomp_normalized/presentation/ibom.html
+            /parts/*/functional_blocks.html
             /parts/*/oomp_normalized/presentation/functional_blocks.html
             /parts/functional_block*/index.html
             /parts/functional_block*/example/example_*/index.html

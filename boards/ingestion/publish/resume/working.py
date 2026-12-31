@@ -60,6 +60,17 @@ def current_exports(base):
     return signature.hexdigest() == record["signature"]
 
 
+def full_inputs(work, files):
+    """Fingerprint the surviving full-build dependencies after temporary files go away.
+
+    current_publication checks every normalized CAD and presentation output separately.
+    """
+    from action_run_normalized_eagle import WorkbookStages, ensure_components
+    stages = WorkbookStages(work.parent/'cache', ensure_components(), regenerate_pngs=True)
+    graph = stages.make(["docs", "images", "ibom", "production", "blender"])
+    return {name:stages.inputs(name,work,files) for name in graph}
+
+
 def current_workbook(board):
     from action_run_normalized_eagle import (FileHashes, WorkbookStages, load_json, match_is_current,
                                              matched_analysis, ensure_components)
@@ -71,6 +82,9 @@ def current_workbook(board):
                                 with_coverage=True, files=files)
     work = analysis.parents[2]
     cache = work.parent/"cache"
+    checkpoint = load_json(work.parent/"checkpoint.json")
+    if checkpoint is not None:
+        return bool(checkpoint.get("full_inputs")) and checkpoint["full_inputs"] == full_inputs(work,files)
     jobs = load_json(cache/work.name/"jobs.json", {})
     stages = WorkbookStages(cache, ensure_components(), regenerate_pngs=True)
     graph = stages.make(["docs", "images", "ibom", "production", "blender"])

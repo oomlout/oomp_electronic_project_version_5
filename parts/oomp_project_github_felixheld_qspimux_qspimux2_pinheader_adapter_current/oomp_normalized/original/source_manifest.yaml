@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/felixheld/qspimux.git
+upstream_commit: e364de708087d132afa39893bdc16f7f18caa7cd
+upstream_ref: e364de708087d132afa39893bdc16f7f18caa7cd
+upstream_design: qspimux2-pinheader-adapter/qspimux2-pinheader-adapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/felixheld/qspimux/e364de708087d132afa39893bdc16f7f18caa7cd/qspimux2-pinheader-adapter/qspimux2-pinheader-adapter.kicad_pcb
+  sha256: caec900d5397d995eca15c4aea33de96212feba67d695d32a2e9804ddc052234
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/felixheld/qspimux/e364de708087d132afa39893bdc16f7f18caa7cd/qspimux2-pinheader-adapter/qspimux2-pinheader-adapter.sch
+  sha256: 74659324833088e05f027552c1bfacbd7eda61437d3a45c513d3d15167602e9a
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/felixheld/qspimux/e364de708087d132afa39893bdc16f7f18caa7cd/qspimux2-pinheader-adapter/qspimux2-pinheader-adapter.pro
+  sha256: e0d3a63196f0753cd732b2e46795c17b2f4268ae1a93a0dfef233c2a3864618f
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/felixheld/qspimux/e364de708087d132afa39893bdc16f7f18caa7cd/qspimux2-pinheader-adapter/qspimux2-pinheader-adapter-cache.lib
+  sha256: a01c43320c6979970836a4601807cb3313ca163e98da4b86b44f876d13920958
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/felixheld/qspimux/e364de708087d132afa39893bdc16f7f18caa7cd/LICENSE
+  sha256: 7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/felixheld/qspimux/e364de708087d132afa39893bdc16f7f18caa7cd/README.md
+  sha256: 7c149fddae3673ae01e2305c904d06f89f1c30f32b050d83863866f7ff0667da
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

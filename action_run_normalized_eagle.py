@@ -64,6 +64,9 @@ def conversion_inputs(board):
             if cfg.is_file() and read(cfg).get('catalogue_expansion',{}).get('linked_cad'):
                 from boards.ingestion.legacy_board import working as legacy
                 item['legacy_upgrade']=checksum(Path(legacy.__file__))
+                from boards.ingestion.processing.repairs import perimeter
+                if perimeter.applies(pcb_data):
+                    item['footprint_outline']=checksum(Path(perimeter.__file__))
         elif b'oval' in pcb_data:
             from boards.ingestion.expansion import oval
             if oval.SHORT.search(pcb_data):
@@ -86,9 +89,26 @@ def conversion_inputs(board):
             else:required.add('working-cache.lib')
             if not required<=records.keys():raise ValueError('Missing legacy sources')
             item['legacy_sheet']=checksum(Path(legacy_sch.__file__))
+            from boards.ingestion.processing.repairs import paper
+            sheet_data=(original/'working.sch').read_bytes()
+            if paper.layout(sheet_data):
+                item['legacy_paper']=checksum(Path(paper.__file__))
+            if 'symbol_recovery' not in item:
+                from boards.ingestion.processing.repairs import special, syntax
+                recipe=special.recipe(board.name,records)
+                if recipe:
+                    item['special_legacy']={'kind':recipe,'recipe':checksum(Path(special.TRANSLATORS[recipe].__file__))}
+                    if recipe=='ground':
+                        item['special_legacy']['export']=checksum(Path(special.single.__file__))
+                if syntax.applies(sheet_data) and syntax.normalize(sheet_data,(original/'working-cache.lib').read_bytes())[1]:
+                    item['legacy_syntax']=checksum(Path(syntax.__file__))
             from boards.ingestion.expansion import legacy_identity
             kind=legacy_identity.applies(board.name,records)
             if kind:item['legacy_identity']={'kind':kind,'recipe':checksum(Path(legacy_identity.__file__))}
+            elif 'legacy_upgrade' in item and 'symbol_recovery' not in item:
+                from boards.ingestion.processing.repairs import references
+                if references.applies(board.name,records):
+                    item['legacy_references']=checksum(Path(references.__file__))
         return item
     if manifest['format'] == 'eagle' and {'working.brd', 'working.sch'} <= records.keys():
         from boards.ingestion.expansion import eagle_labels
@@ -183,11 +203,40 @@ def convert_sources(board, run, inputs):
             subprocess.run([sys.executable,'-B','-m','boards.ingestion.legacy_recovery.production.board',
                             str(converted/'working.kicad_pcb')],cwd=ROOT,timeout=60,check=True,
                            creationflags=getattr(subprocess,'CREATE_NO_WINDOW',0))
+        elif inputs.get('footprint_outline'):
+            from boards.ingestion.processing.repairs.perimeter import upgrade
+            upgrade(converted/'working.kicad_pcb')
         elif inputs.get('legacy_upgrade'):
             from boards.ingestion.legacy_board.working import upgrade
             upgrade(converted/'working.kicad_pcb')
         if inputs.get('legacy_sheet'):
             from boards.ingestion.legacy_schematic.working import upgrade as convert_sheet
+            if inputs.get('special_legacy'):
+                from functools import partial
+                from boards.ingestion.processing.repairs import special
+                kind=inputs['special_legacy']['kind']
+                if kind=='single':
+                    if not inputs.get('footprint_outline'):
+                        raise ValueError('Missing verified footprint outline')
+                    convert_sheet=special.single.upgrade
+                elif kind=='ground':
+                    convert_sheet=special.ground.upgrade
+                elif kind in ('policies','symbols'):
+                    convert_sheet=partial(special.TRANSLATORS[kind].upgrade,convert_sheet)
+                else:
+                    raise ValueError('Unknown legacy recipe')
+            if inputs.get('legacy_paper'):
+                from functools import partial
+                from boards.ingestion.processing.repairs import paper
+                convert_sheet=partial(paper.upgrade,convert_sheet)
+            if inputs.get('legacy_references'):
+                from functools import partial
+                from boards.ingestion.processing.repairs import references
+                convert_sheet=partial(references.upgrade,convert_sheet)
+            if inputs.get('legacy_syntax'):
+                from functools import partial
+                from boards.ingestion.processing.repairs import syntax
+                convert_sheet=partial(syntax.upgrade,convert_sheet)
             if inputs.get('symbol_recovery'):
                 evidence=convert_sheet(converted,find_kicad_cli(),original/'working.kicad_pcb',
                                        recovery=ROOT/'config/part_details'/board.name)
@@ -371,6 +420,8 @@ def publish_outputs(board, run, published=('original_converted', 'oomp', 'presen
             current[name] = new
     if published == MATCH_OUTPUTS:
         current['match_needs_checkpoint'] = checkpoint_pending
+    if render_action in ('match','setup','full'):
+        current['analysis_run'] = run.name
     if render_action == 'match':
         render_queue.plan(board, current, load_json(run/'publish/oomp/matches.json'),
                           run/'workbook/data/generated_data/project.json')
@@ -412,12 +463,17 @@ def matched_analysis(board, converted, matches, *, with_coverage=False, files=No
     scratch = board/'data_not_in_git'
     primary=converted/'working.kicad_sch'
     extra=project_roots(primary)[1][1:] if primary.is_file() else []
-    for project in sorted(scratch.glob('run-*/workbook/data/generated_data/project.json'),
-                          key=lambda path: path.stat().st_mtime_ns, reverse=True):
+    from boards.ingestion.processing.retention.working import candidates
+    for project in candidates(scratch,load_json(scratch/'published_sha256.json',{})):
         if extra:
             child=project.parents[1]/'kicad_file_sheets'
-            if any(not (child/p.relative_to(converted.resolve())).is_file() or
-                   hash_file(child/p.relative_to(converted.resolve()))!=hash_file(p) for p in extra):
+            saved = load_json(project.parents[3]/'checkpoint.json', {}).get('sheets', {})
+            def saved_hash(p):
+                key = p.relative_to(converted.resolve())
+                if key.as_posix() in saved:
+                    return saved[key.as_posix()]
+                return hash_file(child/key) if (child/key).is_file() else None
+            if any(saved_hash(p) != hash_file(p) for p in extra):
                 continue
         if with_coverage and not (project.parents[1]/'blender/coverage.json').is_file():
             continue
@@ -454,11 +510,25 @@ def match_is_current(board, files):
     cache = work.parent/'cache'
     jobs = load_json(cache/work.name/'jobs.json', {})
     stages = WorkbookStages(cache)
+    state = load_json(work.parent/'checkpoint.json')
+    if state is not None:
+        from boards.ingestion.processing.retention.checkpoint import current
+        return current(board, work, files, state, stages)
     # Existing successful runs already saved the exact matcher, catalogue and
     # workbook hashes. Check those before comparing today's sources to the workbook.
+    migrated_inputs = False
     for stage in ('extract', 'match'):
-        if jobs.get(stage, {}).get('inputs') != stages.inputs(stage, work, files):
-            return False
+        previous = jobs.get(stage, {}).get('inputs')
+        actual = stages.inputs(stage, work, files)
+        from boards.ingestion.processing.repairs.parser_upgrade import comparable
+        previous = comparable(stage, previous, actual, converted)
+        if previous != actual:
+            from boards.matching.component_records.rollout.compatibility import export_only, migrated
+            if not export_only(stage, previous, actual):
+                return False
+            if not migrated_inputs and not migrated(board, work, files):
+                return False
+            migrated_inputs = True
     if (work/'working.yaml').read_text(encoding='utf-8') != workbook_settings(board):
         return False
     data = work/'data'
@@ -792,6 +862,8 @@ def run_action(board, mode, checkpoints=None, files=None, *, force=False):
         inputs = conversion_inputs(board) if mode in ('convert', 'full', 'setup') else None
         ledger = scratch/'published_sha256.json'
         if mode == 'match' and not force and match_is_current(board, files or FileHashes()):
+            from boards.ingestion.processing.retention.lifecycle import settle
+            settle(board,scratch)
             progress('Skipped matching | inputs unchanged and saved analysis available', indent=4)
             if checkpoints and load_json(ledger, {}).get('match_needs_checkpoint'):
                 checkpoint_call(checkpoints.resume)
@@ -1045,8 +1117,9 @@ def stage_conversion(board, run, inputs):
 
 
 def build_action(board, mode, scratch, inputs, checkpoint_pending=False):
+    from boards.ingestion.processing.retention import lifecycle
     normalized = board/'oomp_normalized'
-    run = Path(tempfile.mkdtemp(prefix='run-', dir=scratch))
+    run = lifecycle.start(board, scratch)
     publish = run/'publish'
     publish.mkdir()
     progress(f'Working files: {run}', indent=4)
@@ -1057,11 +1130,13 @@ def build_action(board, mode, scratch, inputs, checkpoint_pending=False):
         converted = stage_conversion(board, run, inputs) if mode == 'full' else convert_sources(board, run, inputs)
         if mode == 'convert':
             publish_outputs(board, run, ('original_converted',), inputs=inputs, checkpoint_pending=checkpoint_pending)
+            lifecycle.finish(board, run, mode)
             refresh_cad_record(board)
             return
 
     if mode == 'readme':
         publish_board_readme(board, run)
+        lifecycle.finish(board, run, mode)
         return
 
     work = prepare_workbook(board, run, converted)
@@ -1092,11 +1167,13 @@ def build_action(board, mode, scratch, inputs, checkpoint_pending=False):
             if mode == 'setup':
                 scene.replace(scratch/'studio.blend')
                 (scratch/'render_state.json').unlink(missing_ok=True)
+            lifecycle.finish(board, run, mode)
             return
         if mode == 'match':
             collect_matches(publish, work)
             publish_outputs(board, run, MATCH_OUTPUTS, checkpoint_pending=checkpoint_pending,
                             render_action=mode)
+            lifecycle.finish(board, run, mode)
             reason = load_json(render_queue.ledger(board)).get(render_queue.PENDING)
             progress(f'Queued for rendering | {reason}' if reason else
                      'No render queued | placement decisions unchanged', indent=4)

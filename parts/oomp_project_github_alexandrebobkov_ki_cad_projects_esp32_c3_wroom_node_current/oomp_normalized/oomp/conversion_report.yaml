@@ -1,0 +1,181 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 2786f1102e2ce1747269d758e1181648dc9b7212193c49d6dbfde2456d9c122b
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-rxshsn1j\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: a23f9d16b5443f93ff80d3d3378919b91bd9624f9a01002118af4994acc69dea
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-rxshsn1j\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: c0cd026326952935e03609ebc39dc0b460a336c8b08df50f0fa9458d9fc01039
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-rxshsn1j\oomp_project_input\data\kicad_file.kicad_pro
+  power-supply.kicad_sch:
+    sha256: 57b8e3c848ea7473408583359f80bba07d117d82724da920c225679239f60f49
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-rxshsn1j\oomp_project_input\data\kicad_file_sheets\power-supply.kicad_sch
+output_sha256:
+  working.kicad_pcb: 25e9acf33d82ecbbb59c8c891135888dbc7f195b1c4c88474e20e293bdec6c16
+  working.kicad_sch: fce8f210ff224fd395400e48f66b084dfa7539705923f8e2ade0dc1b1917b8fc
+  working.kicad_pro: c0cd026326952935e03609ebc39dc0b460a336c8b08df50f0fa9458d9fc01039
+  power-supply.kicad_sch: f07bdc909dfc78ba455caaefbb4eba95aac19c74ee8a0b70bf00563cebe4df8d
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 8
+  symbols_converted: 0
+  symbols_skipped: 19
+footprints:
+- reference: H1
+  source: Alexander Footprint Library:Board_65-40
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U1
+  source: Alexander Footprint Library:ESP32-C3-WROOM-02U_EXP
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: Resistor_SMD:R_1210_3225Metric_Pad1.30x2.65mm_HandSolder
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: Alexander Footprint Library:USB-C MOLEX 2171750001
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R4
+  source: Resistor_SMD:R_1210_3225Metric_Pad1.30x2.65mm_HandSolder
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R2
+  source: Resistor_SMD:R_1210_3225Metric_Pad1.30x2.65mm_HandSolder
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R3
+  source: Resistor_SMD:R_1210_3225Metric_Pad1.30x2.65mm_HandSolder
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: Alexander Footprint Library:USB-C GCT CONN16_USB4085-GF-A
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - '#PWR02'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: Alexander Symbol Library:ESP32-C3-WROOM-02U-N4
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H1
+  source: Alexander_Library_Symbols:Project_Box_Board_65x40
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR03'
+  source: power:+3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR06'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR011'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: power-supply.kicad_sch
+- references:
+  - '#PWR01'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: power-supply.kicad_sch
+- references:
+  - '#PWR09'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: power-supply.kicad_sch
+- references:
+  - R2
+  source: Device:R
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: power-supply.kicad_sch
+- references:
+  - J1
+  source: Alexander Symbol Library:USB-C_Receptacle_PowerOnly_6P_MOLEX-2171750001
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: power-supply.kicad_sch
+- references:
+  - '#PWR010'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: power-supply.kicad_sch
+- references:
+  - '#PWR04'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: power-supply.kicad_sch
+- references:
+  - '#PWR05'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: power-supply.kicad_sch
+- references:
+  - R3
+  source: Device:R
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: power-supply.kicad_sch
+- references:
+  - R1
+  source: Device:R
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: power-supply.kicad_sch
+- references:
+  - '#PWR08'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: power-supply.kicad_sch
+- references:
+  - R4
+  source: Device:R
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: power-supply.kicad_sch
+- references:
+  - J2
+  source: Alexander Symbol Library:USB-C_Receptacle_Data_16P_GCT-USB4085
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: power-supply.kicad_sch
+- references:
+  - '#PWR07'
+  source: power:VBUS
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: power-supply.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 8
+  netlist_nets: 29
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

@@ -15,6 +15,8 @@ from boards.ingestion.collect.catalogue import ROOT, SITE, checksum, load, requi
 from boards.ingestion.collect.transfer import utc
 from kicad_agents.work_queue import queue_lock
 from .sync import INTERVAL, Sync
+from .cleanup.working import clean
+from boards.matching.component_records.working import FORMAT
 
 OUT = ROOT / 'data_not_in_git/processing'
 RESERVE = 5 * 2**30
@@ -102,7 +104,16 @@ def current(row, saved, receipt):
     cad = board / 'oomp_normalized/oomp'
     try:
         if receipt is None:
-            return checksum(cad / 'matches.json') == saved['matches']
+            if checksum(cad / 'matches.json') != saved['matches']:
+                return False
+            if saved.get('component_format') == FORMAT:
+                return True
+            # Only reuse earlier checkpoints after a verified in-place export migration.
+            proof = ROOT / 'data_not_in_git/component_rollout/receipts' / (row['id'] + '.json')
+            if not proof.is_file() or load(proof).get('matches') != saved['matches']:
+                return False
+            from action_run_normalized_eagle import FileHashes, match_is_current
+            return match_is_current(board, FileHashes())
         return (checksum(cad / 'validation.json') == saved['validation']
                 and all((board / filename).is_file() for filename in ('README.md', 'README_AI.md')))
     except FileNotFoundError:
@@ -114,6 +125,8 @@ def execute(area, row, receipt, sync):
                   started=utc(), sync=sync)
     if receipt:
         record['matches'] = receipt['matches']
+    else:
+        record['component_format'] = FORMAT
     start = time.monotonic()
     with (area / (row['key'] + '.log')).open('a', encoding='utf8', buffering=1) as stream:
         print(record, file=stream)
@@ -136,6 +149,33 @@ def index():
 
 class Paused(Exception):
     pass
+
+
+def cleanup_only(rows, preview):
+    """Maintain existing checkpoints without changing the processor's stop flag."""
+    total = done = held = 0
+    area = OUT / 'match'
+    for row in rows:
+        state = area / (row['key'] + '.json')
+        if not state.is_file():
+            continue
+        try:
+            record = load(state)
+            require(record['id'] == row['id'] and record['key'] == row['key'], 'Checkpoint mismatch')
+            result = clean(ROOT, area, record, preview=preview)
+            if result is not None:
+                total += result
+                done += 1
+                if done % 20 == 0 or done == 1:
+                    print(f'    {done:,} verified | {total:,} scratch folders '
+                          f'{"eligible" if preview else "removed"} | {row["id"]}', flush=True)
+        except (ValueError, KeyError, OSError, RuntimeError) as exc:
+            held += 1
+            print(f'    Cleanup deferred for {row["id"]} | {exc}', flush=True)
+    print(f'Cleanup | {done:,} boards | {held:,} deferred | {total:,} scratch folders '
+          f'{"eligible" if preview else "removed"} | '
+          f'{shutil.disk_usage(ROOT).free / 2**30:.2f} GiB free')
+    return int(bool(held))
 
 
 def phase(name, rows, args, stop):
@@ -163,7 +203,12 @@ def phase(name, rows, args, stop):
             log(f'{name} {i:,}/{len(rows):,} | {row["id"]} | {len(rows)-i:,} after this board')
             log('    Verify sources, populate, convert and match' if receipt is None else
                 '    Build linked CAD, documentation and MCP views')
-            saved = execute(area, row, receipt, sync is not None)
+            from .retention.lifecycle import keep_latest
+            token = keep_latest.set(args.keep_scratch)
+            try:
+                saved = execute(area, row, receipt, sync is not None)
+            finally:
+                keep_latest.reset(token)
             detail = saved.get('error', saved.get('decisions', 'CAD and documentation verified'))
             log(f'    {saved["status"]} in {saved["seconds"]}s | {detail}')
             dirty = True
@@ -175,6 +220,14 @@ def phase(name, rows, args, stop):
         if saved['status'] == 'ok':
             if name == 'match':
                 passed.append((row, {'matches': saved['matches']}))
+                if not args.keep_scratch:
+                    try:
+                        removed = clean(ROOT, area, saved)
+                        if removed:
+                            log(f'    Cleanup | removed {removed} scratch folders | '
+                                f'{shutil.disk_usage(ROOT).free / 2**30:.2f} GiB free')
+                    except (ValueError, KeyError, OSError, RuntimeError) as exc:
+                        log(f'    Cleanup deferred for {row["id"]} | {exc}')
             if sync:
                 sync.add(saved)
                 if len(sync.todo) >= INTERVAL:
@@ -201,6 +254,9 @@ def main(argv=None):
     parser.add_argument('--match-only', action='store_true', help='Stop after matching')
     parser.add_argument('--retry-failed', action='store_true', help='Revisit failed checkpoints')
     parser.add_argument('--no-sync', action='store_true', help='Keep this run local')
+    group = parser.add_mutually_exclusive_group()
+    group.add_argument('--cleanup-only', action='store_true', help='Retire verified processing workspaces without production or Git')
+    group.add_argument('--keep-scratch', action='store_true', help='Skip automatic cleanup')
     parser.add_argument('--stop', action='store_true', help='Stop the active processor after this board')
     args = parser.parse_args(argv)
     if args.limit is not None and args.limit < 1:
@@ -215,6 +271,10 @@ def main(argv=None):
     rows = queue()[:args.limit]
     print(f'{len(rows):,} boards | {dict(Counter(r["format"] for r in rows))} | '
           f'{shutil.disk_usage(ROOT).free / 2**30:.1f} GiB free')
+    if args.cleanup_only:
+        print('Cleanup preview' if args.dry_run else 'Cleaning verified matches only. No processing or Git.')
+        with queue_lock(OUT), queue_lock(ROOT / 'data_not_in_git/make_all'):
+            return cleanup_only(rows, args.dry_run)
     print('Matching only' if args.match_only else 'Matching first, then linked CAD, documentation and MCP')
     print('Git disabled' if args.no_sync else
           f'Visible staged sync to origin/main every {INTERVAL} successful boards per pass and at pass end')

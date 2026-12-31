@@ -1,0 +1,22 @@
+format: kicad
+upstream_repository: https://github.com/land-boards/lb-boards.git
+upstream_commit: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_ref: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_design: Raspberry Pi Cards/PiATX/Rev-X2/PiATX
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/PiATX/Rev-X2/PiATX.kicad_pcb
+  sha256: ea276a97762a0648182fb26bb6acd79f8389a3f1ec1a4a2db491462b88fa1601
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/PiATX/Rev-X2/PiATX.sch
+  sha256: 8b3d9bb1c20621340d7f4ff103d30500b7cd3d57195cf26a5d361255ea12f65e
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/PiATX/Rev-X2/PiATX.pro
+  sha256: d0218e8718b6a59b325839b16c483b7f712c204f5adae0b92db389613d89a82e
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/PiATX/Rev-X2/PiATX-cache.lib
+  sha256: 7ed96e2d20f40d2142c0ae316fbc9a1e0ff72e9cf88739b1727430236c19de5b
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

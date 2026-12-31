@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/ciaa/Ponchos.git
+upstream_commit: 92e067c23c31273b9d5906778861d23fa7c6a0ec
+upstream_ref: 92e067c23c31273b9d5906778861d23fa7c6a0ec
+upstream_design: L298/Motor_Board
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ciaa/Ponchos/92e067c23c31273b9d5906778861d23fa7c6a0ec/L298/Motor_Board.kicad_pcb
+  sha256: a7f122d275d652678b107a639f5dbd6583d6cbf823468fab66d304db0404188c
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ciaa/Ponchos/92e067c23c31273b9d5906778861d23fa7c6a0ec/L298/Motor_Board.sch
+  sha256: 227ea9f5d6440239593408a35889fe1680277e40f46d96dcaefef6b7df3b28c1
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ciaa/Ponchos/92e067c23c31273b9d5906778861d23fa7c6a0ec/L298/Motor_Board.pro
+  sha256: d8daf3a945d40b84b741e23c2618e19c19e830a7decd0d1d97050f3c0c4ece6e
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ciaa/Ponchos/92e067c23c31273b9d5906778861d23fa7c6a0ec/L298/Motor_Board-cache.lib
+  sha256: e41eb3fb81882c91ae6dda2d0f72271f76a374c21b48ea9af0e525704d7d9e62
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/ciaa/Ponchos/92e067c23c31273b9d5906778861d23fa7c6a0ec/L298/README.md
+  sha256: 0bcf8ec10568dc433ab21d87b39b02e624e138894f8f754561a490d99c932672
+- path: upstream/2-Readme.md
+  source_url: https://raw.githubusercontent.com/ciaa/Ponchos/92e067c23c31273b9d5906778861d23fa7c6a0ec/Readme.md
+  sha256: d72bf00099dbac6c7970b4ae86fa56ef1bd4021ed58556c5166534f2e81bbb47
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

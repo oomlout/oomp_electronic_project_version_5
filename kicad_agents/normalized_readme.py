@@ -7,7 +7,28 @@ from urllib.parse import quote
 import yaml
 
 from kicad_agents.work_queue import load_json
-from project_config import BOARD_VIEWER_ROUTES, HOLDER_URL, PAGES_URL, ROOT
+from project_config import BOARD_VIEWER_ROUTES, HOLDER_URL, PAGES_URL, PROJECT_URL, ROOT
+
+
+DOWNLOADS = {'board_explorer.html': 'Board explorer', 'ibom.html': 'Interactive BOM'}
+
+
+def github_viewer_url(board_id, filename):
+    if filename not in DOWNLOADS:
+        raise ValueError(filename)
+    return (f"{PROJECT_URL.rstrip('/')}/blob/main/parts/{quote(board_id, safe='')}"
+            f"/oomp_normalized/presentation/{filename}")
+
+
+def github_viewer_links(text, board_id, presentation):
+    """Replace only this board's old Pages links when the downloads exist."""
+    for filename,label in DOWNLOADS.items():
+        old = f"{PAGES_URL.rstrip('/')}/parts/{quote(board_id, safe='')}/{BOARD_VIEWER_ROUTES[filename]}"
+        target = presentation/filename
+        if old in text and target.is_file() and target.stat().st_size:
+            url = github_viewer_url(board_id, filename)
+            text = text.replace(f"[{label}]({old})", f"[{label} on GitHub]({url})").replace(old,url)
+    return text
 
 
 @lru_cache(maxsize=1)
@@ -115,7 +136,11 @@ def board_readme(original, outputs, coverage):
     links = []
     for label, path in views:
         if (presentation/path).is_file() and (presentation/path).stat().st_size:
-            url = f"{board_url}/{BOARD_VIEWER_ROUTES[path]}" if path in BOARD_VIEWER_ROUTES else f"{media}/{path}"
+            if path in DOWNLOADS:
+                label += ' on GitHub'
+                url = github_viewer_url(board_id, path)
+            else:
+                url = f"{board_url}/{BOARD_VIEWER_ROUTES[path]}" if path in BOARD_VIEWER_ROUTES else f"{media}/{path}"
             links.append(f"[{label}]({url})")
     if (presentation / "images/schematic.svg").is_file():
         links.append(f"[Schematic sheets]({media}/images/schematic.svg)")

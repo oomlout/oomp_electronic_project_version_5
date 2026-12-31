@@ -1,0 +1,22 @@
+format: kicad
+upstream_repository: https://github.com/land-boards/lb-boards.git
+upstream_commit: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_ref: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_design: HamRadio/ANTUNER/ANTUNER
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/HamRadio/ANTUNER/ANTUNER.kicad_pcb
+  sha256: 87c7beb38adcf516fdee91d1a7bdc976f60c097efd3b7e409d526322e3ec22c6
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/HamRadio/ANTUNER/ANTUNER.sch
+  sha256: 69ef5f64066e8ecd57105424468d9aa0cf33b0fbb3b951efec56468f28414923
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/HamRadio/ANTUNER/ANTUNER.pro
+  sha256: 9ef51060da9d77598e5588e326f9f2cc67bf7ec6a1fa02ef53b157a5b47e1f62
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/HamRadio/ANTUNER/ANTUNER-cache.lib
+  sha256: 8a75c4ee3cd4a68a3ccf120ba267c7eea18aea6dfed2c2bbc79d7d79283f012f
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

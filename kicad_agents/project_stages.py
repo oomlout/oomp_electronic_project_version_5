@@ -18,9 +18,9 @@ def evidence_path(board, relative):
     """Explicit source refreshes and migrated builds can coexist."""
     original = board / relative
     staged = board / WORK / relative
-    if staged.is_file() and (not original.is_file() or staged.stat().st_mtime_ns >= original.stat().st_mtime_ns):
-        return staged
-    return original
+    saved = board / 'data_not_in_git/analysis/workbook' / relative
+    return max((p for p in (staged, saved, original) if p.is_file()),
+               key=lambda p: p.stat().st_mtime_ns, default=original)
 
 
 def prepare(board, files):

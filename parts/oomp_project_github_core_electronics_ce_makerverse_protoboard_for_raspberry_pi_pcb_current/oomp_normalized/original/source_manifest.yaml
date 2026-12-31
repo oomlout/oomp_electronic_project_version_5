@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/CoreElectronics/CE-Makerverse-Protoboard-For-Raspberry-Pi.git
+upstream_commit: a7874d476f19acc7389d5d9d1a4189f46fce6d99
+upstream_ref: a7874d476f19acc7389d5d9d1a4189f46fce6d99
+upstream_design: pcb/pcb
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-Makerverse-Protoboard-For-Raspberry-Pi/a7874d476f19acc7389d5d9d1a4189f46fce6d99/pcb/pcb.kicad_pcb
+  sha256: 2ccd86e01bc7c7b00b7bdbcb801ad854c148c76e3161a39929a77ac2f0891379
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-Makerverse-Protoboard-For-Raspberry-Pi/a7874d476f19acc7389d5d9d1a4189f46fce6d99/pcb/pcb.sch
+  sha256: efd0bc63fd4f4aadf8ab189c6765c2d60d4d33b3de46b4eadd159d42acc0dc40
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-Makerverse-Protoboard-For-Raspberry-Pi/a7874d476f19acc7389d5d9d1a4189f46fce6d99/pcb/pcb.pro
+  sha256: 3fdc724ff48658651cfef5a6e1fb4f1ffba13544d7128e6d8322042820cd790f
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-Makerverse-Protoboard-For-Raspberry-Pi/a7874d476f19acc7389d5d9d1a4189f46fce6d99/pcb/pcb-cache.lib
+  sha256: 2a0e32e04ff174af7bd738d210fe8cc86d1a3244d5127df9b4b63d9d3bdc89ea
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-Makerverse-Protoboard-For-Raspberry-Pi/a7874d476f19acc7389d5d9d1a4189f46fce6d99/LICENSE.md
+  sha256: 9c1de95396fd2b522c2f117f5ed07edc0abc4f90f40dc29c53161019b9c9e4a4
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-Makerverse-Protoboard-For-Raspberry-Pi/a7874d476f19acc7389d5d9d1a4189f46fce6d99/README.md
+  sha256: ed0ad630ee5c28a5da81b3743b70445ad29d3ea00fd063abab9b13725a2fecea
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

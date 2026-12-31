@@ -1,0 +1,79 @@
+{
+  "meta": {
+    "filename": "working.kicad_pro",
+    "version": 1
+  },
+  "board": {
+    "design_settings": {
+      "rules": {}
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.2,
+        "track_width": 0.25,
+        "via_diameter": 0.6,
+        "via_drill": 0.4,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1
+      },
+      {
+        "name": "VCC",
+        "clearance": 0.2,
+        "track_width": 0.4,
+        "via_diameter": 0.6,
+        "via_drill": 0.4,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "VCC",
+        "pattern": "/COM"
+      },
+      {
+        "netclass": "VCC",
+        "pattern": "/IN1"
+      },
+      {
+        "netclass": "VCC",
+        "pattern": "/IN2"
+      },
+      {
+        "netclass": "VCC",
+        "pattern": "/IN3"
+      },
+      {
+        "netclass": "VCC",
+        "pattern": "/IN4"
+      },
+      {
+        "netclass": "VCC",
+        "pattern": "/OUT1"
+      },
+      {
+        "netclass": "VCC",
+        "pattern": "/OUT2"
+      },
+      {
+        "netclass": "VCC",
+        "pattern": "/OUT3"
+      },
+      {
+        "netclass": "VCC",
+        "pattern": "/OUT4"
+      },
+      {
+        "netclass": "VCC",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "VCC",
+        "pattern": "VCC"
+      }
+    ]
+  }
+}

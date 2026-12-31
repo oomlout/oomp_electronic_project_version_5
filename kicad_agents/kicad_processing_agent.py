@@ -4,7 +4,6 @@ import argparse
 import json
 import math
 import re
-import shutil
 import traceback
 from collections import defaultdict
 from datetime import datetime, timezone
@@ -886,11 +885,6 @@ def _natural_reference_key(reference):
     return [int(piece) if piece.isdigit() else piece.lower() for piece in pieces]
 
 
-def _component_directory_name(reference):
-    directory_name = re.sub(r"[^A-Za-z0-9_.-]+", "_", reference).strip(".")
-    return directory_name or "unnamed_component"
-
-
 def _build_components(schematic_files, pcb_files):
     components = {}
 
@@ -1051,109 +1045,6 @@ def _write_yaml(path, data):
             width=120,
         ),
         encoding="utf-8",
-    )
-
-
-def _schematic_size_data(component):
-    return {
-        "reference": component["reference"],
-        "measurement_policy": "Only embedded symbol graphics are measured; pins, properties, and text are excluded.",
-        "units": [
-            {
-                "unit": unit["unit"],
-                "body_style": unit["body_style"],
-                "source_file": unit["source_file"],
-                "local_graphics": unit["size"]["local_graphics"],
-                "placed_graphics": unit["size"]["placed_graphics"],
-            }
-            for unit in component["schematic"]["units"]
-        ],
-    }
-
-
-def _pcb_size_data(component):
-    if not component.get("pcb"):
-        return {"reference": component["reference"], "available": False, "measurements": {}}
-    return {
-        "reference": component["reference"],
-        "available": True,
-        "measurement_policy": "Footprint text is excluded. Separate pad, courtyard, fabrication, silkscreen, and overall bounds are retained.",
-        "measurements": component["pcb"]["size"],
-    }
-
-
-def _write_component_tree(output_directory, components, part_index):
-    components_directory = output_directory / "components"
-    components_directory.mkdir(parents=True, exist_ok=True)
-    used_directory_names = set()
-    manifest_path = output_directory / "generated_manifest.json"
-    previous_directories = set()
-    if manifest_path.is_file():
-        try:
-            previous_manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
-            previous_directories = set(previous_manifest.get("component_directories", []))
-        except (json.JSONDecodeError, OSError):
-            previous_directories = set()
-
-    for component in components:
-        # Board artwork, fiducials, solder-jumper address links and other
-        # non-purchased features remain in project.yaml for connectivity and
-        # audit purposes, but must not become reconstructed component parts.
-        if component.get("oomp", {}).get("status") == "not_applicable":
-            continue
-        directory_name = _component_directory_name(component["reference"])
-        if directory_name in used_directory_names:
-            suffix = (component.get("pcb") or {}).get("uuid", "")[:8] or "duplicate"
-            directory_name = f"{directory_name}_{suffix}"
-        used_directory_names.add(directory_name)
-        component["generated_directory"] = f"components/{directory_name}"
-
-        component_directory = components_directory / directory_name
-        schematic_directory = component_directory / "schematic"
-        pcb_directory = component_directory / "pcb"
-        oomp_directory = component_directory / "oomp"
-        schematic_directory.mkdir(parents=True, exist_ok=True)
-        pcb_directory.mkdir(parents=True, exist_ok=True)
-        oomp_directory.mkdir(parents=True, exist_ok=True)
-
-        schematic_data = component["schematic"]
-        pcb_data = component["pcb"] or {"available": False, "reference": component["reference"]}
-        _write_yaml(schematic_directory / "working.yaml", schematic_data)
-        _write_yaml(schematic_directory / "size.yaml", _schematic_size_data(component))
-        _write_yaml(pcb_directory / "working.yaml", pcb_data)
-        _write_yaml(pcb_directory / "size.yaml", _pcb_size_data(component))
-        _write_yaml(oomp_directory / "match.yaml", component["oomp"])
-
-        matched_id = component["oomp"].get("oomp_id")
-        copied_working = oomp_directory / "working.yaml"
-        if matched_id and matched_id in part_index.by_id:
-            source_working = Path(part_index.by_id[matched_id]["working_yaml"])
-            if not source_working.is_file():
-                raise FileNotFoundError(
-                    f"Component record disappeared during matching: {source_working}. "
-                    "Restart the action after the electronics checkout is ready.")
-            shutil.copyfile(source_working, copied_working)
-        elif copied_working.exists():
-            copied_working.unlink()
-
-        _write_json(component_directory / "component.json", component)
-        _write_yaml(component_directory / "component.yaml", component)
-
-    stale_directories = previous_directories - used_directory_names
-    resolved_components_directory = components_directory.resolve()
-    for stale_directory_name in sorted(stale_directories):
-        stale_directory = (components_directory / stale_directory_name).resolve()
-        is_direct_child = stale_directory.parent == resolved_components_directory
-        has_generated_component_file = (stale_directory / "component.json").is_file()
-        if is_direct_child and has_generated_component_file:
-            shutil.rmtree(stale_directory)
-
-    _write_json(
-        manifest_path,
-        {
-            "generated_by": "kicad_agents.kicad_processing_agent",
-            "component_directories": sorted(used_directory_names),
-        },
     )
 
 
@@ -1500,7 +1391,8 @@ def process_project(project_directory, parts_directory, output_directory=None, l
 
     component_tree_items = list(components)
     component_tree_items.extend(mounting_hole_items)
-    _write_component_tree(output_directory, component_tree_items, part_index)
+    from boards.matching.component_records.working import write_components
+    write_components(output_directory, component_tree_items, part_index)
     unmatched_data = {
         "count": len(unmatched),
         "components": [
@@ -1508,7 +1400,7 @@ def process_project(project_directory, parts_directory, output_directory=None, l
                 "reference": component["reference"],
                 "fields": component_fields(component),
                 "match": component["oomp"],
-                "generated_directory": component["generated_directory"],
+                "generated_file": component["generated_file"],
             }
             for component in unmatched
         ],

@@ -1,0 +1,87 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: a1610cfd6732f31e3fdf90a462b0431847127df6cf67a221b7f679ed7811cd43
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-oemf14a1\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: f6e31944cab416fed6d44e1b475f773b5d6302b72c49f4812eba3f9753a4ec68
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-oemf14a1\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 042f085a9e77063b17ef21f1d510b9c563f4dd5081d1be73151e902cac81ef31
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-oemf14a1\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 511f3aef440fe508954f5f05638e7654657540024b72055db3dd754904847374
+  working.kicad_sch: 1a28412831822b14e2e43a67383d9e51167ae95f1b0d5ac996d3408e0eb60b69
+  working.kicad_pro: 042f085a9e77063b17ef21f1d510b9c563f4dd5081d1be73151e902cac81ef31
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 5
+  symbols_converted: 0
+  symbols_skipped: 6
+footprints:
+- reference: OLED1
+  source: Clicker:Oled 128x32
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R 10k
+  source: Clicker:Resistor
+  status: skipped
+  reason: No approved OOMP match.
+- reference: SEEEDUINO
+  source: seeeduino:Seeeduino XIAO-MOUDLE14P-2.54-21X17.8MM
+  status: skipped
+  reason: No approved OOMP match.
+- reference: SW
+  source: Clicker:Switch
+  status: skipped
+  reason: No approved OOMP match.
+- reference: CHARGER
+  source: LipoStepUp5V:Lipo Step Up
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - R1
+  source: Device:R
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - BT1
+  source: Device:Battery
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - MX1
+  source: kbd:SW_PUSH
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - CHARGER1
+  source: LipoCharger:Lipo_Charger_Step_Up_5V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - OLED1
+  source: kbd:OLED
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - SEEEDUINO1
+  source: Seeeduino_XIAO:SeeeduinoXIAO
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 6
+  netlist_nets: 22
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

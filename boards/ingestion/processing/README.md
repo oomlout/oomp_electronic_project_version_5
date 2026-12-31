@@ -15,11 +15,26 @@ Each pass separately counts 100 successful boards, then opens [the staged sync](
 
 New commits include the selected board definitions, originals, normalized outputs, board YAML and READMEs, and the matching index. This includes any manual changes in those paths. Other staged changes stay staged. As with any push, existing local commits on main also go to origin.
 
+## Automatic scratch cleanup
+
+New matches write [one plain YAML file per component](../../matching/component_records/README.md) with shared definitions for duplicates. Run `action_migrate_components.bat` before restarting this processor to convert existing workbooks. Verified migrations can reuse successful checkpoints when the only change is the export format. The processor still checks the CAD, component library, matcher and output hashes. It leaves compression off.
+
+The normalized runner keeps at most one managed processing attempt per board. When a replacement takes the board lock it retires the previous failed attempt immediately. A successful conversion or README update removes its staging folder. Once a match is published, the runner checks the report hash, analysis, component manifest, stage inputs and extraction hash. It removes the work copies of the CAD, extraction and publication backups. The previous verified analysis remains available until the replacement is published.
+
+The durable files live in each board’s `data_not_in_git/analysis/`. The checkpoint records settings, source and sheet hashes, the original job inputs and an evidence fingerprint. The generated analysis, per-component YAML and available model bindings support linked CAD, review, rendering and unchanged reruns. Render caches, source files, published outputs and logs have their own lifetimes. Historical review notes and overrides can be found in `review_notes/`.
+
+If ownership or verification fails, cleanup logs the reason and leaves the affected workspace for inspection. To catch up on the handoff run `./action_process_only.bat --cleanup-only`. This leaves the stop flag alone and skips Git, production and rendering. The 5 GiB production reserve still applies when resuming.
+
+For all published projects, preview with `.venv/Scripts/python.exe -B -m boards.ingestion.processing.retention.sweep --compact` and add `--apply` to execute. Without `--compact` this only retires superseded workspaces. An active processor’s handoff is excluded from compaction. The one-time upgrade command `--after-processor --apply` waits for that processor’s lock to be released and handles only the handoff. Each sweep writes a per-board JSONL audit in `data_not_in_git/processing/retire-*.jsonl`.
+
 ## Controls and recovery
 
 | Option | Effect |
 | --- | --- |
 | `--dry-run` | Check the queue and CLI paths without writing outputs or running Git |
+| `--cleanup-only --dry-run` | Count eligible workspaces without removing them |
+| `--cleanup-only` | Retire verified workspaces from successful matches |
+| `--keep-scratch` | Keep the latest match workspace for debugging |
 | `--limit 5` | Select the first five handoff rows |
 | `--match-only` | Stop after the matching pass |
 | `--no-sync` | Disable Git and leave work from this run unqueued for push |

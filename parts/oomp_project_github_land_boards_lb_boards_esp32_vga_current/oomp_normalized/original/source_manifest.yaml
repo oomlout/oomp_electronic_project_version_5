@@ -1,0 +1,22 @@
+format: kicad
+upstream_repository: https://github.com/land-boards/lb-boards.git
+upstream_commit: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_ref: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_design: ESP32/ESP32-49MM/Rev1/ESP32-VGA
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/ESP32/ESP32-49MM/Rev1/ESP32-VGA.kicad_pcb
+  sha256: a6e34d5611a91e0ad382ebfb29c61dcfecbadfdf91ea1322d9a9792e059e6056
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/ESP32/ESP32-49MM/Rev1/ESP32-VGA.sch
+  sha256: 6a39311737d2e33ee3a3aecbba5b7f48644b07b314c02bd7f3cef544d2380395
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/ESP32/ESP32-49MM/Rev1/ESP32-VGA.pro
+  sha256: 5b081801a583dba3c0217fff3cac35d0347ee538694f36cbfbaafde36e608ff8
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/ESP32/ESP32-49MM/Rev1/ESP32-VGA-cache.lib
+  sha256: b29e9b5e8c1e8153900afebfa18b5cf71eed616f4cf29332cc6b1946ff238e0e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

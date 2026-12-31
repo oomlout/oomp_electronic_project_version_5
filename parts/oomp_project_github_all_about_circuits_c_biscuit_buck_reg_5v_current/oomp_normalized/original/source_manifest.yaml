@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/AllAboutCircuits/C-BISCUIT.git
+upstream_commit: 9bb205924191c4365fbfb83973f3b0fd6a7e5aa6
+upstream_ref: 9bb205924191c4365fbfb83973f3b0fd6a7e5aa6
+upstream_design: core/power/buck-reg-5v/buck-reg-5v
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/AllAboutCircuits/C-BISCUIT/9bb205924191c4365fbfb83973f3b0fd6a7e5aa6/core/power/buck-reg-5v/buck-reg-5v.kicad_pcb
+  sha256: 1dd04a8a52630450f601bfdcd876a1b2b9e1de2981d6447cf06eac7535fdcc61
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/AllAboutCircuits/C-BISCUIT/9bb205924191c4365fbfb83973f3b0fd6a7e5aa6/core/power/buck-reg-5v/buck-reg-5v.sch
+  sha256: c8128cf70c9fb5d29303a7e8e238171d690a3aa0e5bb32493279f8ea6546d0f3
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/AllAboutCircuits/C-BISCUIT/9bb205924191c4365fbfb83973f3b0fd6a7e5aa6/core/power/buck-reg-5v/buck-reg-5v.pro
+  sha256: 7f96dd32b8528d4f8bc9ff72f36775d87ab1bf8274730150e43b6b1d8052295d
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/AllAboutCircuits/C-BISCUIT/9bb205924191c4365fbfb83973f3b0fd6a7e5aa6/core/power/buck-reg-5v/buck-reg-5v-cache.lib
+  sha256: fafa85ffb31e661f57e8a03ac1fc7f15d7766659490d4824e73227d61594b5b8
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/AllAboutCircuits/C-BISCUIT/9bb205924191c4365fbfb83973f3b0fd6a7e5aa6/LICENSE
+  sha256: c03cea027b4b40e4402fabd08557736727ec3d5bc54ad64ab6472de432198cad
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/AllAboutCircuits/C-BISCUIT/9bb205924191c4365fbfb83973f3b0fd6a7e5aa6/README.md
+  sha256: e8cbea2f5c3135531cd4b272069a42a9fdaefe2632baefcb1f7f13dd1f446a6f
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/AllAboutCircuits/C-BISCUIT/9bb205924191c4365fbfb83973f3b0fd6a7e5aa6/core/README.md
+  sha256: 5ff0ca55adeb24ba3791fb7db921d512c9b6feb82fb63da816f6e25b6d1b1092
+- path: upstream/4-README.md
+  source_url: https://raw.githubusercontent.com/AllAboutCircuits/C-BISCUIT/9bb205924191c4365fbfb83973f3b0fd6a7e5aa6/core/power/README.md
+  sha256: e2d59cdf8bce8ea4509f1d7f0662a0d2fcf6968d038fbf77421a94ba772ccbf9
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

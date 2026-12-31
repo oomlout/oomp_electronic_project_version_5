@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/hobbymachinist/els.git
+upstream_commit: 03cfc7efa513142ef48f77a85858262047a75a55
+upstream_ref: 03cfc7efa513142ef48f77a85858262047a75a55
+upstream_design: hw/lcd/lcd
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/hobbymachinist/els/03cfc7efa513142ef48f77a85858262047a75a55/hw/lcd/lcd.kicad_pcb
+  sha256: d8c434b62ca4d2b5f512a2abc79f2d9a12d8fb11f55d2b9e73e191ed7598975b
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/hobbymachinist/els/03cfc7efa513142ef48f77a85858262047a75a55/hw/lcd/lcd.sch
+  sha256: 862b061c27da0917cae4e08b12268829092b0f3b891ab48aaad591eef0fff4a9
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/hobbymachinist/els/03cfc7efa513142ef48f77a85858262047a75a55/hw/lcd/lcd.pro
+  sha256: 6ab2f6e69efc08eba527e97c978904ad0034f1ef4ed9e68e6c7a42283a4d56c2
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/hobbymachinist/els/03cfc7efa513142ef48f77a85858262047a75a55/hw/lcd/lcd-cache.lib
+  sha256: e7bfdf74d5664e6e06ef0f83de439ef017848e3f015bcd917f54dd8bdee92062
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/hobbymachinist/els/03cfc7efa513142ef48f77a85858262047a75a55/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/hobbymachinist/els/03cfc7efa513142ef48f77a85858262047a75a55/README.md
+  sha256: 5ca10407d7c3316c227d35bbd077553037bb68277bcedc39e3aca593711356eb
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

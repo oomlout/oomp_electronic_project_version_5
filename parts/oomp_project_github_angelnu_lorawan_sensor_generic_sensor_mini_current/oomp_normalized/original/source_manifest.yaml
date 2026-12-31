@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/angelnu/LorawanSensor.git
+upstream_commit: 333d283c6be5dca27425b8ab5e4768c4795e1b8f
+upstream_ref: 333d283c6be5dca27425b8ab5e4768c4795e1b8f
+upstream_design: devices/GenericSensor/KiCad/GenericSensorMini_v1
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/angelnu/LorawanSensor/333d283c6be5dca27425b8ab5e4768c4795e1b8f/devices/GenericSensor/KiCad/GenericSensorMini_v1.kicad_pcb
+  sha256: fa410983f4669d6b4db90a944111ce0300ee6dcd4178a8daa4e0c5d3072abe2c
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/angelnu/LorawanSensor/333d283c6be5dca27425b8ab5e4768c4795e1b8f/devices/GenericSensor/KiCad/GenericSensorMini_v1.sch
+  sha256: a603920c8d1410910ce333c049e164af9e56a72902dabd3ed472f386e4d69d4c
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/angelnu/LorawanSensor/333d283c6be5dca27425b8ab5e4768c4795e1b8f/devices/GenericSensor/KiCad/GenericSensorMini_v1.pro
+  sha256: 89fa55a72e7ff715e2cf991e020aedf8527dfcaf19fd56dddd69eb0267a16e94
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/angelnu/LorawanSensor/333d283c6be5dca27425b8ab5e4768c4795e1b8f/devices/GenericSensor/KiCad/GenericSensorMini_v1-cache.lib
+  sha256: 2e4a25d04dd790906f25207104c36a06070c3a0afd01fa96413ef3730694f273
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/angelnu/LorawanSensor/333d283c6be5dca27425b8ab5e4768c4795e1b8f/LICENSE
+  sha256: e5d14344dd2ecbc7482943149305e2ba5e3a038c79fa47ca77c3cea4cdee45bf
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/angelnu/LorawanSensor/333d283c6be5dca27425b8ab5e4768c4795e1b8f/README.md
+  sha256: e3a26df840a32ab6e03d1948dbd6cc268d8ca4a546a1c8e4cebd88be46bf16ea
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/angelnu/LorawanSensor/333d283c6be5dca27425b8ab5e4768c4795e1b8f/devices/GenericSensor/README.md
+  sha256: 6d49e0759820143143503a78ab19f7090caaeb726ea58ea34f3adb8b2ded4785
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

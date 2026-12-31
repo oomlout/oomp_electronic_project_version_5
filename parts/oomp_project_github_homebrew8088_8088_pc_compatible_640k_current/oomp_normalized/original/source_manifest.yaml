@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/homebrew8088/8088-PC-Compatible.git
+upstream_commit: fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2
+upstream_ref: fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2
+upstream_design: Kicad/Other PCBs/640K ISA/640k
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/homebrew8088/8088-PC-Compatible/fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2/Kicad/Other%20PCBs/640K%20ISA/640k.kicad_pcb
+  sha256: 181b34c6ae705361045bf50743f5c789547ca253e6820dc589f2a557ce640a12
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/homebrew8088/8088-PC-Compatible/fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2/Kicad/Other%20PCBs/640K%20ISA/640k.sch
+  sha256: b6b1d55fe698b26992f62aa2da174822f0f44d57f7cae4b88ebf82f16c831f51
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/homebrew8088/8088-PC-Compatible/fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2/Kicad/Other%20PCBs/640K%20ISA/640k.pro
+  sha256: 51b2fbbe218c1f4b57932f20fb43a38cd5d764fc5465809ae0f861b231bab8ec
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/homebrew8088/8088-PC-Compatible/fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2/Kicad/Other%20PCBs/640K%20ISA/640k-cache.lib
+  sha256: b802aeb58b2ad5aa971aec453049c4a04315f43d6bcfde455ec52e31a6f600cf
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/homebrew8088/8088-PC-Compatible/fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2/LICENSE
+  sha256: 605e9047a563c5c8396ffb18232aa4304ec56586aee537c45064c6fb425e44ad
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/homebrew8088/8088-PC-Compatible/fcfa57305bd2e9b9db9b1a38d4dad1bb37e1b3e2/README.md
+  sha256: e7053188e3dadbcad9df4262f61b5f0c50a7e6318c2da97d8aedbe3b94565add
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -167,14 +167,14 @@ class ProcessingAgentTests(unittest.TestCase):
         self.assertTrue((self.output_directory / 'mounting_holes.json').is_file())
         self.assertTrue((self.output_directory / 'mounting_holes.yaml').is_file())
 
-    def test_component_folder_contract_and_oomp_copy(self):
-        component_directory = self.output_directory / 'components' / 'C1'
-        expected_files = [component_directory / 'component.json', component_directory / 'component.yaml', component_directory / 'schematic' / 'working.yaml', component_directory / 'schematic' / 'size.yaml', component_directory / 'pcb' / 'working.yaml', component_directory / 'pcb' / 'size.yaml', component_directory / 'oomp' / 'match.yaml', component_directory / 'oomp' / 'working.yaml']
-        for expected_file in expected_files:
-            self.assertTrue(expected_file.is_file(), expected_file)
-        copied = component_directory / 'oomp' / 'working.yaml'
+    def test_component_yaml_and_oomp_snapshot(self):
+        from boards.matching.component_records.working import read_component
+        path = self.output_directory / 'components/C1.yaml'
+        record = read_component(path)
         source = PARTS_DIRECTORY / 'electronic_capacitor_0402_10_nano_farad' / 'working.yaml'
-        self.assertEqual(copied.read_bytes(), source.read_bytes())
+        self.assertEqual(record.pop('oomp_working_yaml').encode(), source.read_bytes())
+        self.assertEqual(record, self.components['C1'])
+        self.assertFalse(list(path.parent.rglob('*.json')))
 
     def test_unmatched_and_non_physical_are_separate(self):
         unmatched = json.loads((self.output_directory / 'unmatched_parts.json').read_text(encoding='utf-8'))

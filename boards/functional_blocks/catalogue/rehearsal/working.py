@@ -62,26 +62,15 @@ def main():
                             check(len(exercise(load(base(r)/'analysis/functional_blocks.yaml'),page)['images'])>1,
                                   'expected multiple hosted sheets')
                     items.append(k)
-                compact=None
-                for r in rows:
-                    path=site/'parts'/r['project_id']/'board_explorer.html'
-                    if not path.is_file():
-                        continue
-                    with path.open('rb') as stream:
-                        if b'Opening board explorer' not in stream.read(300):
-                            continue
-                    check(page.goto(root+path.relative_to(site).as_posix()).ok,'compressed explorer')
-                    page.wait_for_selector('#part-list',state='attached')
-                    check('Opening board explorer' not in page.title(),'gzip payload did not load')
-                    compact=r['short']
-                    break
+                for name in ('board_explorer.html', 'ibom.html'):
+                    check(not any(site.rglob(name)), 'Unexpected Pages download: '+name)
                 browser.close()
                 check(not errors,errors)
         finally:
             server.shutdown()
             server.server_close()
         stats=dict(checked=utc(),duration_s=round(time.monotonic()-start,2),bytes=total,limit=package_pages.LIMIT,
-                   hosted_boards=items,compressed_explorer=compact,viewer_sha256=digest(site/'functional_blocks/catalogue/viewer.js'),
+                   hosted_boards=items,viewer_sha256=digest(site/'functional_blocks/catalogue/viewer.js'),
                    loaders=len(list((D/'web/loaders').glob('*.html'))))
         put(D/'site_check.json',stats)
         print(stats)

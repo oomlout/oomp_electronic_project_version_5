@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/CoreElectronics/CE-Glowbit-Stick-1x8.git
+upstream_commit: e23beb31c1c38eb5360e7669ca9eff1f5d84e25a
+upstream_ref: e23beb31c1c38eb5360e7669ca9eff1f5d84e25a
+upstream_design: PCB/pcb
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-Glowbit-Stick-1x8/e23beb31c1c38eb5360e7669ca9eff1f5d84e25a/PCB/pcb.kicad_pcb
+  sha256: 4560e3bb6d70c9c2c4ed926870c173750f095595783bf0a57e5b070b6b8738ba
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-Glowbit-Stick-1x8/e23beb31c1c38eb5360e7669ca9eff1f5d84e25a/PCB/pcb.sch
+  sha256: 0c33d489681b70db40822c595d5d48cdf03cb2e81f53fc0cb651a325e0688b1f
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-Glowbit-Stick-1x8/e23beb31c1c38eb5360e7669ca9eff1f5d84e25a/PCB/pcb.pro
+  sha256: 0e658725a7198649c6f69c3533f82483e6c0974e39e49c3c8e39802305756923
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-Glowbit-Stick-1x8/e23beb31c1c38eb5360e7669ca9eff1f5d84e25a/PCB/pcb-cache.lib
+  sha256: 56d9ca8cb83d51ce56ecee3ae03dfa19d478fba85f9e97f0655741a8823f020c
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-Glowbit-Stick-1x8/e23beb31c1c38eb5360e7669ca9eff1f5d84e25a/LICENSE.md
+  sha256: 9c1de95396fd2b522c2f117f5ed07edc0abc4f90f40dc29c53161019b9c9e4a4
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/CoreElectronics/CE-Glowbit-Stick-1x8/e23beb31c1c38eb5360e7669ca9eff1f5d84e25a/README.md
+  sha256: 3e8b3387e836e32db9eb1b832611f0d858b94aa5a4aaacaf3adb18959fec01b9
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

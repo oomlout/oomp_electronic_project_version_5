@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/CRImier/MyKiCad.git
+upstream_commit: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_ref: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_design: ESP8266/esp12_ss_breakout/esp12_ss_breakout
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/ESP8266/esp12_ss_breakout/esp12_ss_breakout.kicad_pcb
+  sha256: 70db834f848634cfe10f6a7879ebe7b9f7fe52656eccba7b54fe92e2e9c943ba
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/ESP8266/esp12_ss_breakout/esp12_ss_breakout.sch
+  sha256: 6ae6de8f851ad7c1792d1560fe6c5f961393ca74ba23ba6b86996bcd41b1373a
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/ESP8266/esp12_ss_breakout/esp12_ss_breakout.pro
+  sha256: f46bc88e2edccb1a713b56378c96c0af2ee59976cbd8e161d6713ee048809d52
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/ESP8266/esp12_ss_breakout/esp12_ss_breakout-cache.lib
+  sha256: 2d226c6a15523e3fb530afefcf98696ed562690a8bf3ea50ddaaacca3cff985d
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/ESP8266/esp12_ss_breakout/README.md
+  sha256: 602a173f991faf0c87baf54a98fdfe1af9927561f9642795d47fb841da27fd40
+- path: upstream/2-LICENSE
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/README.md
+  sha256: aec666ab8cdcd776903d50766ef37690f9966132b5ca7e97987be1847faffe21
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

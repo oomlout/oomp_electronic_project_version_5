@@ -58,3 +58,231 @@ hardware_intake:
   notices: 0
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: f7de7121a09239babccdf7e5b35864514c237888f4533a469c9f62c1688ad777
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: c859e08c0feaaefaa4288abed68498a91d391063b5529c0749f9a814f0808620
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C4
+    value: 110pF
+    footprint: Capacitors_SMD:C_0805_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0805_110_pico_farad
+  - reference: L1
+    value: 22nH
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_inductor_0805_22_nano_henry
+  - reference: L3
+    value: 22nH
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_inductor_0805_22_nano_henry
+  - reference: L4
+    value: 330nH
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_inductor_0805_330_nano_henry
+  - reference: L5
+    value: 180nH
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_inductor_0805_180_nano_henry
+  - reference: L6
+    value: 180nH
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_inductor_0805_180_nano_henry
+  - reference: L7
+    value: 330nH
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_inductor_0805_330_nano_henry
+  - reference: C3
+    value: 100pF
+    footprint: Capacitors_SMD:C_0805_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_pico_farad
+    candidate: null
+  - reference: C1
+    value: 8pF
+    footprint: Capacitors_SMD:C_0603_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0603_8_pico_farad
+  - reference: C2
+    value: 110pF
+    footprint: Capacitors_SMD:C_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_110_pico_farad
+    candidate: null
+  - reference: C5
+    value: 15pF
+    footprint: Capacitors_SMD:C_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_15_pico_farad
+    candidate: null
+  - reference: C6
+    value: 15pF
+    footprint: Capacitors_SMD:C_0603_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_15_pico_farad
+    candidate: null
+  - reference: C7
+    value: 8pF
+    footprint: Capacitors_SMD:C_0603_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_capacitor_0603_8_pico_farad
+  - reference: L2
+    value: 27nH
+    footprint: Resistors_SMD:R_0603_HandSoldering
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: electronic_inductor_0603_27_nano_henry
+  - reference: P1
+    value: CONN_2
+    footprint: LandBoards_Conns:SMA_EDGE-F
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: P2
+    value: CONN_2
+    footprint: LandBoards_Conns:SMA_EDGE-F
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 47.1
+  height: 15.0
+  thickness: 1.6002
+  origin:
+  - 96.5
+  - 70.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 47.1
+      - 0.0
+  - - - 0.0
+      - 15.0
+    - - 0.0
+      - 0.0
+  - - - 47.1
+      - 0.0
+    - - 47.1
+      - 15.0
+  - - - 47.1
+      - 15.0
+    - - 0.0
+      - 15.0
+  holes: []
+  pins:
+  - reference: P1
+    pin: '1'
+    name: /IN
+    net: /IN
+    description: PCB net, function unverified
+    side: front
+    x: 2.6
+    y: 7.6
+  - reference: P1
+    pin: '2'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 2.6
+    y: 10.1
+  - reference: P1
+    pin: '2'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: back
+    x: 2.6
+    y: 10.1
+  - reference: P1
+    pin: '2'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 2.6
+    y: 5.1
+  - reference: P1
+    pin: '2'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: back
+    x: 2.6
+    y: 5.1
+  - reference: P2
+    pin: '1'
+    name: /OUT
+    net: /OUT
+    description: PCB net, function unverified
+    side: front
+    x: 44.5
+    y: 7.4
+  - reference: P2
+    pin: '2'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 44.5
+    y: 4.9
+  - reference: P2
+    pin: '2'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: back
+    x: 44.5
+    y: 4.9
+  - reference: P2
+    pin: '2'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 44.5
+    y: 9.9
+  - reference: P2
+    pin: '2'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: back
+    x: 44.5
+    y: 9.9
+# END generated CAD

@@ -1,0 +1,3555 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "9065a89c2f94572e44ad443a4579fc2bcee7b492bf49efa8bfc99c71046477e3",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-etxmp6se\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "51668f5831a3a91a47f250aced79f8e98c1e04753452060ad022c919d684f138",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-etxmp6se\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "625ec3a877fee552569955f204fe7d734c1c6221a0103c5777d6190a5106a694",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-etxmp6se\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    },
+    "cpu.kicad_sch": {
+      "sha256": "f8a9d4ba4a439f3937e1d80d756261593f0ee9899df8d502886324be055794d4",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-etxmp6se\\oomp_project_input\\data\\kicad_file_sheets\\cpu.kicad_sch"
+    },
+    "dram.kicad_sch": {
+      "sha256": "b4c122e92488f5b8b19efac2cc3159bf7cfd2403e0fa1bda0b95bdd2a90e9661",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-etxmp6se\\oomp_project_input\\data\\kicad_file_sheets\\dram.kicad_sch"
+    },
+    "one_bit_64k_dram.kicad_sch": {
+      "sha256": "8b48480b2c964812e37c823ae7bffaca45fa8d20831e355565154254a67d9763",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-etxmp6se\\oomp_project_input\\data\\kicad_file_sheets\\one_bit_64k_dram.kicad_sch"
+    },
+    "peripherals.kicad_sch": {
+      "sha256": "2dfdeec426c911738f284f2fb86f7c3af478f8a1bf6ce123fdc556ba889e56b0",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-etxmp6se\\oomp_project_input\\data\\kicad_file_sheets\\peripherals.kicad_sch"
+    },
+    "power.kicad_sch": {
+      "sha256": "3813d8099b0eb180b7aa69a0b958ad7ff19a5b69b0654e7edbacd08875c9da7c",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-etxmp6se\\oomp_project_input\\data\\kicad_file_sheets\\power.kicad_sch"
+    },
+    "roms.kicad_sch": {
+      "sha256": "33d865d2e5a1a22ff24c9b850f4cd789c97f5eeab482ce7479ae78a8171b7bc3",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-etxmp6se\\oomp_project_input\\data\\kicad_file_sheets\\roms.kicad_sch"
+    },
+    "sam.kicad_sch": {
+      "sha256": "fd826c7340e2cdefa4a000b6c254e2dc3c623d7c9f46fdd5828281418071fa62",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-etxmp6se\\oomp_project_input\\data\\kicad_file_sheets\\sam.kicad_sch"
+    },
+    "video.kicad_sch": {
+      "sha256": "1e4ee51056d552a6f7bb492befc1403289b9beb6067bc1ce4708cfbe1fd4aa34",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-etxmp6se\\oomp_project_input\\data\\kicad_file_sheets\\video.kicad_sch"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "0ee57c7fc8dfb07a5a52955c265e850dfa457898e741df3185c7771518509814",
+    "working.kicad_sch": "98eb7dba5dd05be594817704128e5d806815e734397caff128371130d06d7ca5",
+    "working.kicad_pro": "625ec3a877fee552569955f204fe7d734c1c6221a0103c5777d6190a5106a694",
+    "cpu.kicad_sch": "0daf78d3cab08ac8b0871298e81116e62c9f22f6bf4c2d560cd916a9533a746b",
+    "dram.kicad_sch": "c75c917b2c85535abad4e145383e5fca451be450cd31d1f94ae4c215c7bb5f5d",
+    "one_bit_64k_dram.kicad_sch": "e518cd2021d15c8ebe0f239b77fe1fe99277a7a1a39e63b13753fe8b33836023",
+    "peripherals.kicad_sch": "117bc5c00ef7046fd83ba6b429e5b20568935821e676765f841ffd6efb721dc8",
+    "power.kicad_sch": "fb9b6202ed880d091a9e89ec52d36db5b07ee467e2b152fb15c471bcd52144ff",
+    "roms.kicad_sch": "305e3e4d16e76649b519cd4d2b76dec7526746502e4a9bcebc805ccc7dececfc",
+    "sam.kicad_sch": "a554f31ced4152fd0ac371ee9141ab6436b00513fe8b1291be46da8b1cc28200",
+    "video.kicad_sch": "420bd097f67b769885d1f196402e6b394891bd19617ec8b29fa1d7fcabf460b7",
+    "sym-lib-table": "21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786",
+    "fp-lib-table": "01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 156,
+    "symbols_converted": 2,
+    "symbols_skipped": 267
+  },
+  "footprints": [
+    {
+      "reference": "C2",
+      "source": "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C4",
+      "source": "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C5",
+      "source": "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C6",
+      "source": "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C7",
+      "source": "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C8",
+      "source": "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C9",
+      "source": "Capacitor_THT:CP_Radial_D8.0mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C10",
+      "source": "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C11",
+      "source": "Capacitor_THT:CP_Radial_D8.0mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C14",
+      "source": "Capacitor_THT:C_Rect_L7.2mm_W3.0mm_P5.00mm_FKS2_FKP2_MKS2_MKP2",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C15",
+      "source": "Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C16",
+      "source": "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C17",
+      "source": "Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C18",
+      "source": "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C19",
+      "source": "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C20",
+      "source": "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C21",
+      "source": "Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C22",
+      "source": "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C23",
+      "source": "Capacitor_THT:C_Rect_L7.2mm_W2.5mm_P5.00mm_FKS2_FKP2_MKS2_MKP2",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C25",
+      "source": "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C24",
+      "source": "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C26",
+      "source": "Capacitor_THT:C_Disc_D8.0mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C27",
+      "source": "Capacitor_THT:C_Disc_D8.0mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C28",
+      "source": "Capacitor_THT:C_Disc_D8.0mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C29",
+      "source": "Capacitor_THT:C_Disc_D8.0mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C30",
+      "source": "Capacitor_THT:C_Disc_D8.0mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C31",
+      "source": "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C32",
+      "source": "Capacitor_THT:C_Radial_D5.0mm_H11.0mm_P2.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C33",
+      "source": "Capacitor_THT:C_Disc_D8.0mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C34",
+      "source": "Capacitor_THT:CP_Radial_D8.0mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C35",
+      "source": "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C37",
+      "source": "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C38",
+      "source": "Capacitor_THT:CP_Radial_D8.0mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C39",
+      "source": "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C40",
+      "source": "Capacitor_THT:C_Disc_D8.0mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C41",
+      "source": "Capacitor_THT:C_Disc_D8.0mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C43",
+      "source": "Capacitor_THT:C_Disc_D8.0mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C44",
+      "source": "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C55",
+      "source": "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C1",
+      "source": "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "D1",
+      "source": "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "D2",
+      "source": "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "D3",
+      "source": "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "D4",
+      "source": "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "D6",
+      "source": "Diode_THT:D_A-405_P10.16mm_Horizontal",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "FB1",
+      "source": "coco2:ferrite_bead",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "FB2",
+      "source": "coco2:ferrite_bead",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "FB3",
+      "source": "coco2:ferrite_bead",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "H999002",
+      "source": "MountingHole:MountingHole_4mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "J1",
+      "source": "Jumper:SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm_NumberLabels",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "J2",
+      "source": "Jumper:SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm_NumberLabels",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "J3",
+      "source": "Jumper:SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm_NumberLabels",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "J4",
+      "source": "Jumper:SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm_NumberLabels",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "J5",
+      "source": "Jumper:SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm_NumberLabels",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "J6",
+      "source": "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "Q1",
+      "source": "Package_TO_SOT_THT:TO-220-3_Horizontal_TabDown",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R1",
+      "source": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_10000_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "00000000-0000-0000-0000-000062940a5e"
+    },
+    {
+      "reference": "R2",
+      "source": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_10000_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "00000000-0000-0000-0000-000062940a75"
+    },
+    {
+      "reference": "R3",
+      "source": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_10000_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "00000000-0000-0000-0000-000062940a8c"
+    },
+    {
+      "reference": "R4",
+      "source": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_10000_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "00000000-0000-0000-0000-000062940aa3"
+    },
+    {
+      "reference": "R5",
+      "source": "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R6",
+      "source": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_100_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "00000000-0000-0000-0000-000062940ad1"
+    },
+    {
+      "reference": "R7",
+      "source": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_150_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "00000000-0000-0000-0000-000062940ae8"
+    },
+    {
+      "reference": "R8",
+      "source": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_10000_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "00000000-0000-0000-0000-000062940aff"
+    },
+    {
+      "reference": "R9",
+      "source": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_10000_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "00000000-0000-0000-0000-000062940b16"
+    },
+    {
+      "reference": "R10",
+      "source": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_4700_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "00000000-0000-0000-0000-000062940b2d"
+    },
+    {
+      "reference": "R11",
+      "source": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_100_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "00000000-0000-0000-0000-000062940b44"
+    },
+    {
+      "reference": "R12",
+      "source": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_100_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "00000000-0000-0000-0000-000062940b5b"
+    },
+    {
+      "reference": "R13",
+      "source": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_100000_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "00000000-0000-0000-0000-000062940b72"
+    },
+    {
+      "reference": "R14",
+      "source": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_100000_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "00000000-0000-0000-0000-000062940b89"
+    },
+    {
+      "reference": "R15",
+      "source": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_4700_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "00000000-0000-0000-0000-000062940ba0"
+    },
+    {
+      "reference": "R16",
+      "source": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_4700_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "00000000-0000-0000-0000-000062940bb7"
+    },
+    {
+      "reference": "R17",
+      "source": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_4700_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "00000000-0000-0000-0000-000062940bce"
+    },
+    {
+      "reference": "R18",
+      "source": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_4700_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "00000000-0000-0000-0000-000062940be5"
+    },
+    {
+      "reference": "R19",
+      "source": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_4700_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "00000000-0000-0000-0000-000062940bfc"
+    },
+    {
+      "reference": "R20",
+      "source": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_4700_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "00000000-0000-0000-0000-000062940c13"
+    },
+    {
+      "reference": "R21",
+      "source": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_1500_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "00000000-0000-0000-0000-000062940c2a"
+    },
+    {
+      "reference": "R22",
+      "source": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_510_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "00000000-0000-0000-0000-000062940c41"
+    },
+    {
+      "reference": "R23",
+      "source": "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R24",
+      "source": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R25",
+      "source": "Resistor_THT:R_Axial_DIN0309_L9.0mm_D3.2mm_P12.70mm_Horizontal",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R26",
+      "source": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_1000_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "00000000-0000-0000-0000-000062940c9d"
+    },
+    {
+      "reference": "R27",
+      "source": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_1000_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "00000000-0000-0000-0000-000062940cb4"
+    },
+    {
+      "reference": "R29",
+      "source": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_100_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "00000000-0000-0000-0000-000062940ce2"
+    },
+    {
+      "reference": "R31",
+      "source": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_33_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "00000000-0000-0000-0000-000062940d10"
+    },
+    {
+      "reference": "TC1",
+      "source": "coco2:C_Rect_L7.2mm_W7.2mm_P5.00mm_FKS2_FKP2_MKS2_MKP2",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "JK3",
+      "source": "coco2:CUI_SDS-40J",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "X1",
+      "source": "Crystal_coco2:Crystal_HC49-U_Horizontal",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "IC7",
+      "source": "Package_DIP:DIP-16_W7.62mm_Socket",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "SW3",
+      "source": "coco2:B3F3152",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "IC12",
+      "source": "Package_DIP:DIP-16_W7.62mm_Socket",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "IC6",
+      "source": "Package_DIP:DIP-20_W7.62mm_Socket",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "IC8",
+      "source": "Package_DIP:DIP-28_W15.24mm_Socket",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "IC11",
+      "source": "Package_DIP:DIP-18_W7.62mm_Socket",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "D9",
+      "source": "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "CN2",
+      "source": "Connector_PinHeader_2.54mm:PinHeader_1x16_P2.54mm_Vertical",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "IC2",
+      "source": "Package_DIP:DIP-40_W15.24mm_Socket",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "MDV-6",
+      "source": "coco2:CoCo_2_3134A_RF_Modulator",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "CN3",
+      "source": "coco2:PinSocket_1x12_P2.54mm_for_memory_board_adapter",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "IC1",
+      "source": "Package_DIP:DIP-40_W15.24mm_Socket",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "D11",
+      "source": "Diode_THT:D_DO-201AD_P15.24mm_Horizontal",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "IC4",
+      "source": "Package_DIP:DIP-40_W15.24mm_Socket",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "IC5",
+      "source": "Package_DIP:DIP-40_W15.24mm_Socket",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "D10",
+      "source": "Diode_THT:D_DO-201AD_P15.24mm_Horizontal",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "JK4",
+      "source": "coco2:CUI_SDS-50J",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "D8",
+      "source": "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "JK2",
+      "source": "coco2:CUI_SDS-60J",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "JK1",
+      "source": "coco2:CUI_SDS-60J",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "IC10",
+      "source": "Package_DIP:DIP-18_W7.62mm_Socket",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C36",
+      "source": "Capacitor_THT:CP_Radial_D16.0mm_P7.50mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "RY1",
+      "source": "coco2:RELAY_J0971CS5VDC.45",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "CN4",
+      "source": "coco2:PinSocket_1x12_P2.54mm_for_memory_board_adapter",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "SW1",
+      "source": "coco2:F2UEE",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C42",
+      "source": "Capacitor_THT:C_Disc_D8.0mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R28",
+      "source": "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "D5",
+      "source": "Diode_THT:D_A-405_P10.16mm_Horizontal",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "CN1",
+      "source": "coco2:EBC20DRAS",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R30",
+      "source": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_33_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "00000000-0000-0000-0000-000062ad7167"
+    },
+    {
+      "reference": "FB5",
+      "source": "coco2:ferrite_bead",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C13",
+      "source": "Capacitor_THT:C_Disc_D7.5mm_W5.0mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "H999003",
+      "source": "MountingHole:MountingHole_4mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "FB4",
+      "source": "coco2:ferrite_bead",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C12",
+      "source": "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "LOGO3",
+      "source": "coco2:OSHW-Logo2_7.3x6mm_SilkScreen",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "A1",
+      "source": "coco2:power_connector_post",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "A2",
+      "source": "coco2:power_connector_post",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "A3",
+      "source": "coco2:power_connector_post",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "JP8",
+      "source": "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "IC14",
+      "source": "Package_DIP:DIP-16_W7.62mm_Socket",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C50",
+      "source": "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "LOGO2",
+      "source": "coco2:coco2_3134B_layout_top_a",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "D7",
+      "source": "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C45",
+      "source": "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C53",
+      "source": "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "IC22",
+      "source": "Package_DIP:DIP-14_W7.62mm_Socket",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "IC16",
+      "source": "Package_DIP:DIP-16_W7.62mm_Socket",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "IC20",
+      "source": "Package_DIP:DIP-16_W7.62mm_Socket",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C54",
+      "source": "Capacitor_THT:CP_Radial_D8.0mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "IC19",
+      "source": "Package_DIP:DIP-16_W7.62mm_Socket",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "LOGO4",
+      "source": "coco2:gah",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "IC17",
+      "source": "Package_DIP:DIP-16_W7.62mm_Socket",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C48",
+      "source": "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "D12",
+      "source": "Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C46",
+      "source": "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "J7",
+      "source": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
+      "status": "skipped",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_2_pin",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "b31d75de-0b9a-489b-9b42-d7827bba6b65"
+    },
+    {
+      "reference": "J8",
+      "source": "Connector_PinHeader_2.54mm:PinHeader_1x09_P2.54mm_Vertical",
+      "status": "skipped",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_9_pin",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "c2ad2ee6-de70-4fc0-b8c3-01c076723df4"
+    },
+    {
+      "reference": "C51",
+      "source": "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "IC21",
+      "source": "Package_DIP:DIP-16_W7.62mm_Socket",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "SW2",
+      "source": "coco2:MFS201N-16-Z",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R32",
+      "source": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_4700_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "d14f4466-0b83-4c72-b0a1-ba79a93adec9"
+    },
+    {
+      "reference": "IC18",
+      "source": "Package_DIP:DIP-16_W7.62mm_Socket",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C49",
+      "source": "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C47",
+      "source": "Capacitor_THT:C_Disc_D4.7mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "LOGO1",
+      "source": "coco2:coco2_3134B_layout_bottom_a",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "IC3",
+      "source": "Package_DIP:DIP-40_W15.24mm_Socket",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "IC15",
+      "source": "Package_DIP:DIP-16_W7.62mm_Socket",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "LOGO3"
+      ],
+      "source": "coco2-rescue:Logo_Open_Hardware_Large-Graphic",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "CN1"
+      ],
+      "source": "coco2-rescue:Conn_02x20_Odd_Even-Connector_Generic",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999003"
+      ],
+      "source": "coco2-rescue:+5V-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "C1"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999004"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999005"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999002"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999001"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "H999002"
+      ],
+      "source": "coco2-rescue:MountingHole-Mechanical",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "H999003"
+      ],
+      "source": "coco2-rescue:MountingHole-Mechanical",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "LOGO2"
+      ],
+      "source": "coco2:coco2_3134x_layout_top",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "LOGO1"
+      ],
+      "source": "coco2:coco2_3134x_layout",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "C54"
+      ],
+      "source": "coco2-rescue:CP_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "LOGO4"
+      ],
+      "source": "Graphic:SYM_Magnet_Small",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "IC1"
+      ],
+      "source": "coco2:MC6809E-CPU_NXP_6800",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "cpu.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999035"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "cpu.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999030"
+      ],
+      "source": "coco2-rescue:+5V-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "cpu.kicad_sch"
+    },
+    {
+      "references": [
+        "C10"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "cpu.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999031"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "cpu.kicad_sch"
+    },
+    {
+      "references": [
+        "R17"
+      ],
+      "source": "coco2-rescue:R_Small_US-Device",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_4700_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "00000000-0000-0000-0000-0000602f0a61",
+      "file": "cpu.kicad_sch"
+    },
+    {
+      "references": [
+        "R15"
+      ],
+      "source": "coco2-rescue:R_Small_US-Device",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_4700_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "00000000-0000-0000-0000-0000602f2ddd",
+      "file": "cpu.kicad_sch"
+    },
+    {
+      "references": [
+        "R16"
+      ],
+      "source": "coco2-rescue:R_Small_US-Device",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_4700_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "00000000-0000-0000-0000-0000602f33e5",
+      "file": "cpu.kicad_sch"
+    },
+    {
+      "references": [
+        "R18"
+      ],
+      "source": "coco2-rescue:R_Small_US-Device",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_4700_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "00000000-0000-0000-0000-0000602f38e0",
+      "file": "cpu.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999033"
+      ],
+      "source": "coco2-rescue:+5V-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "cpu.kicad_sch"
+    },
+    {
+      "references": [
+        "C14"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "cpu.kicad_sch"
+    },
+    {
+      "references": [
+        "C15"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "cpu.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999034"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "cpu.kicad_sch"
+    },
+    {
+      "references": [
+        "R14"
+      ],
+      "source": "coco2-rescue:R_Small_US-Device",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_100000_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "00000000-0000-0000-0000-000060456beb",
+      "file": "cpu.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999032"
+      ],
+      "source": "coco2-rescue:+5V-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "cpu.kicad_sch"
+    },
+    {
+      "references": [
+        "C8"
+      ],
+      "source": "coco2-rescue:CP_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "cpu.kicad_sch"
+    },
+    {
+      "references": [
+        "C9"
+      ],
+      "source": "coco2-rescue:CP_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "cpu.kicad_sch"
+    },
+    {
+      "references": [
+        "#FLG0102"
+      ],
+      "source": "coco2-rescue:PWR_FLAG-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "cpu.kicad_sch"
+    },
+    {
+      "references": [
+        "C5"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "dram.kicad_sch"
+    },
+    {
+      "references": [
+        "C6"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "dram.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999022"
+      ],
+      "source": "coco2-rescue:+5V-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "dram.kicad_sch"
+    },
+    {
+      "references": [
+        "IC10"
+      ],
+      "source": "coco2:TMS4416",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "dram.kicad_sch"
+    },
+    {
+      "references": [
+        "IC11"
+      ],
+      "source": "coco2:TMS4416",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "dram.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0101"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "dram.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0102"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "dram.kicad_sch"
+    },
+    {
+      "references": [
+        "FB5"
+      ],
+      "source": "coco2-rescue:Ferrite_Bead_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "dram.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0103"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "dram.kicad_sch"
+    },
+    {
+      "references": [
+        "CN3"
+      ],
+      "source": "coco2-rescue:Conn_01x12_Female-Connector",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "dram.kicad_sch"
+    },
+    {
+      "references": [
+        "CN4"
+      ],
+      "source": "coco2-rescue:Conn_01x12_Female-Connector",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "dram.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0104"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "dram.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0105"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "dram.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0106"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "dram.kicad_sch"
+    },
+    {
+      "references": [
+        "#FLG0101"
+      ],
+      "source": "coco2-rescue:PWR_FLAG-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "dram.kicad_sch"
+    },
+    {
+      "references": [
+        "J8"
+      ],
+      "source": "Connector_Generic:Conn_01x09",
+      "status": "converted",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_9_pin",
+      "target": "OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_9_pin",
+      "linked_uuid": "6b2defe2-32d7-457a-a824-4f19e7fe800e",
+      "file": "dram.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0139"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "one_bit_64k_dram.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0141"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "one_bit_64k_dram.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0143"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "one_bit_64k_dram.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0145"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "one_bit_64k_dram.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0147"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "one_bit_64k_dram.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0149"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "one_bit_64k_dram.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0151"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "one_bit_64k_dram.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0153"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "one_bit_64k_dram.kicad_sch"
+    },
+    {
+      "references": [
+        "C47"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "one_bit_64k_dram.kicad_sch"
+    },
+    {
+      "references": [
+        "C48"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "one_bit_64k_dram.kicad_sch"
+    },
+    {
+      "references": [
+        "C49"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "one_bit_64k_dram.kicad_sch"
+    },
+    {
+      "references": [
+        "C50"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "one_bit_64k_dram.kicad_sch"
+    },
+    {
+      "references": [
+        "C51"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "one_bit_64k_dram.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0154"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "one_bit_64k_dram.kicad_sch"
+    },
+    {
+      "references": [
+        "C53"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "one_bit_64k_dram.kicad_sch"
+    },
+    {
+      "references": [
+        "IC14"
+      ],
+      "source": "coco2:KM4164",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "one_bit_64k_dram.kicad_sch"
+    },
+    {
+      "references": [
+        "IC15"
+      ],
+      "source": "coco2:KM4164",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "one_bit_64k_dram.kicad_sch"
+    },
+    {
+      "references": [
+        "IC16"
+      ],
+      "source": "coco2:KM4164",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "one_bit_64k_dram.kicad_sch"
+    },
+    {
+      "references": [
+        "IC17"
+      ],
+      "source": "coco2:KM4164",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "one_bit_64k_dram.kicad_sch"
+    },
+    {
+      "references": [
+        "IC21"
+      ],
+      "source": "coco2:KM4164",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "one_bit_64k_dram.kicad_sch"
+    },
+    {
+      "references": [
+        "IC20"
+      ],
+      "source": "coco2:KM4164",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "one_bit_64k_dram.kicad_sch"
+    },
+    {
+      "references": [
+        "IC19"
+      ],
+      "source": "coco2:KM4164",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "one_bit_64k_dram.kicad_sch"
+    },
+    {
+      "references": [
+        "IC18"
+      ],
+      "source": "coco2:KM4164",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "one_bit_64k_dram.kicad_sch"
+    },
+    {
+      "references": [
+        "C45"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "one_bit_64k_dram.kicad_sch"
+    },
+    {
+      "references": [
+        "C46"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "one_bit_64k_dram.kicad_sch"
+    },
+    {
+      "references": [
+        "C32"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "R27"
+      ],
+      "source": "coco2-rescue:R_Small_US-Device",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_1000_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "00000000-0000-0000-0000-00006069711e",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "R26"
+      ],
+      "source": "coco2-rescue:R_Small_US-Device",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_1000_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "00000000-0000-0000-0000-0000606b36e8",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "R23"
+      ],
+      "source": "coco2-rescue:R_Small_US-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "R22"
+      ],
+      "source": "coco2-rescue:R_Small_US-Device",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_510_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "00000000-0000-0000-0000-000060807e87",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999069"
+      ],
+      "source": "coco2-rescue:+5V-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "C44"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999073"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "Q1"
+      ],
+      "source": "coco2-rescue:Q_NPN_BCE-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "IC7"
+      ],
+      "source": "coco2:SC77527P",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "C36"
+      ],
+      "source": "coco2-rescue:CP_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999064"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "C35"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999070"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999066"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "R24"
+      ],
+      "source": "coco2-rescue:R_Small_US-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "R25"
+      ],
+      "source": "coco2-rescue:R_Small_US-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "C34"
+      ],
+      "source": "coco2-rescue:CP_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999065"
+      ],
+      "source": "coco2-rescue:+5V-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "#FLG0999001"
+      ],
+      "source": "coco2-rescue:PWR_FLAG-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "RY1"
+      ],
+      "source": "coco2:J0971CS5VDC.45",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "IC4"
+      ],
+      "source": "coco2-rescue:6821-Interface",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "IC6"
+      ],
+      "source": "custom_dac:SC77526",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "IC5"
+      ],
+      "source": "coco2-rescue:6822-Interface",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "CN2"
+      ],
+      "source": "coco2-rescue:Conn_01x16_Female-Connector",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "R4"
+      ],
+      "source": "coco2-rescue:R_Small_US-Device",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_10000_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "00000000-0000-0000-0000-000060b75d10",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999082"
+      ],
+      "source": "coco2-rescue:+5V-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999068"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999061"
+      ],
+      "source": "coco2-rescue:+5V-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "C2"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "C18"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "R2"
+      ],
+      "source": "coco2-rescue:R_Small_US-Device",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_10000_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "00000000-0000-0000-0000-000060e3c2aa",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "R3"
+      ],
+      "source": "coco2-rescue:R_Small_US-Device",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_10000_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "00000000-0000-0000-0000-000060e4ec10",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "R10"
+      ],
+      "source": "coco2-rescue:R_Small_US-Device",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_4700_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "00000000-0000-0000-0000-000060e5552e",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999062"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999071"
+      ],
+      "source": "coco2-rescue:+5V-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999072"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999083"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999078"
+      ],
+      "source": "coco2-rescue:+5V-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999074"
+      ],
+      "source": "coco2-rescue:+5V-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "JK3"
+      ],
+      "source": "coco2:DIN-4-Connector",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "JK1"
+      ],
+      "source": "coco2:DIN-6-Connector",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "D4"
+      ],
+      "source": "coco2-rescue:1N4148-Diode",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "D5"
+      ],
+      "source": "coco2-rescue:D_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "JK4"
+      ],
+      "source": "coco2:DIN-5_180degree-Connector",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "C28"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "C27"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "C33"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "C26"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999081"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999079"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "R5"
+      ],
+      "source": "coco2-rescue:R_Small_US-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "C25"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "R28"
+      ],
+      "source": "coco2-rescue:R_Small_US-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "J6"
+      ],
+      "source": "coco2-rescue:SolderJumper_2_Open-Jumper",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0120"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0121"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0122"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0123"
+      ],
+      "source": "coco2-rescue:+5V-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "D6"
+      ],
+      "source": "coco2-rescue:D_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "C29"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "C24"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "JK2"
+      ],
+      "source": "coco2:DIN-6-Connector",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "C30"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0124"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0125"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0126"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0127"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0128"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0129"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0130"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "R9"
+      ],
+      "source": "coco2-rescue:R_Small_US-Device",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_10000_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "00000000-0000-0000-0000-000063f65466",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0132"
+      ],
+      "source": "coco2-rescue:+5V-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "R1"
+      ],
+      "source": "coco2-rescue:R_Small_US-Device",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_10000_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "00000000-0000-0000-0000-000063fde7c5",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0133"
+      ],
+      "source": "coco2-rescue:+5V-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0115"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0116"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "peripherals.kicad_sch"
+    },
+    {
+      "references": [
+        "C42"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "C43"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "C40"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "C41"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "D8"
+      ],
+      "source": "coco2-rescue:1N4002-Diode",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "D9"
+      ],
+      "source": "coco2-rescue:1N4002-Diode",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "D10"
+      ],
+      "source": "coco2-rescue:1N5401-Diode",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "D11"
+      ],
+      "source": "coco2-rescue:1N5401-Diode",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "A3"
+      ],
+      "source": "coco2-rescue:Conn_01x01_Male-Connector",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "A1"
+      ],
+      "source": "coco2-rescue:Conn_01x01_Male-Connector",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "A2"
+      ],
+      "source": "coco2-rescue:Conn_01x01_Male-Connector",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "SW1"
+      ],
+      "source": "coco2-rescue:SW_DPDT_x2-Switch",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "SW1"
+      ],
+      "source": "coco2-rescue:SW_DPDT_x2-Switch",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999085"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "FB2"
+      ],
+      "source": "coco2-rescue:Ferrite_Bead_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "FB1"
+      ],
+      "source": "coco2-rescue:Ferrite_Bead_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "C37"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999087"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999086"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999084"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "C38"
+      ],
+      "source": "coco2-rescue:CP_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#FLG0999002"
+      ],
+      "source": "coco2-rescue:PWR_FLAG-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#FLG0999003"
+      ],
+      "source": "coco2-rescue:PWR_FLAG-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "SW3"
+      ],
+      "source": "coco2:SW_Push-Switch",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999089"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "C7"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999088"
+      ],
+      "source": "coco2-rescue:+5V-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "R13"
+      ],
+      "source": "coco2-rescue:R_Small_US-Device",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_100000_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "00000000-0000-0000-0000-0000604035ac",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "D2"
+      ],
+      "source": "coco2-rescue:1N4148-Diode",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "D1"
+      ],
+      "source": "coco2-rescue:1N4148-Diode",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "D3"
+      ],
+      "source": "coco2-rescue:1N4148-Diode",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "C39"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0119"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "power.kicad_sch"
+    },
+    {
+      "references": [
+        "C4"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "roms.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999025"
+      ],
+      "source": "coco2-rescue:+5V-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "roms.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999028"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "roms.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0109"
+      ],
+      "source": "coco2-rescue:+5V-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "roms.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0110"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "roms.kicad_sch"
+    },
+    {
+      "references": [
+        "IC8"
+      ],
+      "source": "coco2-rescue:27C128-Memory_EPROM",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "roms.kicad_sch"
+    },
+    {
+      "references": [
+        "J1"
+      ],
+      "source": "coco2-rescue:SolderJumper_3_Open-Jumper",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "roms.kicad_sch"
+    },
+    {
+      "references": [
+        "J2"
+      ],
+      "source": "coco2-rescue:SolderJumper_3_Open-Jumper",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "roms.kicad_sch"
+    },
+    {
+      "references": [
+        "J3"
+      ],
+      "source": "coco2-rescue:SolderJumper_3_Open-Jumper",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "roms.kicad_sch"
+    },
+    {
+      "references": [
+        "J4"
+      ],
+      "source": "coco2-rescue:SolderJumper_3_Open-Jumper",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "roms.kicad_sch"
+    },
+    {
+      "references": [
+        "J5"
+      ],
+      "source": "coco2-rescue:SolderJumper_3_Open-Jumper",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "roms.kicad_sch"
+    },
+    {
+      "references": [
+        "R20"
+      ],
+      "source": "coco2-rescue:R_Small_US-Device",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_4700_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "00000000-0000-0000-0000-000062d1c05e",
+      "file": "roms.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0107"
+      ],
+      "source": "coco2-rescue:+5V-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "roms.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0108"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "roms.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR03"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "roms.kicad_sch"
+    },
+    {
+      "references": [
+        "JP8"
+      ],
+      "source": "coco2-rescue:SolderJumper_2_Open-Jumper",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "roms.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0114"
+      ],
+      "source": "coco2-rescue:+5V-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "roms.kicad_sch"
+    },
+    {
+      "references": [
+        "#FLG0105"
+      ],
+      "source": "coco2-rescue:PWR_FLAG-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "roms.kicad_sch"
+    },
+    {
+      "references": [
+        "#FLG0107"
+      ],
+      "source": "coco2-rescue:PWR_FLAG-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "roms.kicad_sch"
+    },
+    {
+      "references": [
+        "#FLG0106"
+      ],
+      "source": "coco2-rescue:PWR_FLAG-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "roms.kicad_sch"
+    },
+    {
+      "references": [
+        "R32"
+      ],
+      "source": "coco2-rescue:R_Small_US-Device",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_4700_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "ffe3660a-b122-49ed-bce6-61c5e3059900",
+      "file": "roms.kicad_sch"
+    },
+    {
+      "references": [
+        "R19"
+      ],
+      "source": "coco2-rescue:R_Small_US-Device",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_4700_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "00000000-0000-0000-0000-00006034a0da",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999043"
+      ],
+      "source": "coco2-rescue:+5V-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999046"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999041"
+      ],
+      "source": "coco2-rescue:+5V-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999042"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999048"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "R29"
+      ],
+      "source": "coco2-rescue:R_Small_US-Device",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_100_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "00000000-0000-0000-0000-0000603c2fe6",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "C17"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "IC2"
+      ],
+      "source": "Memory_Controller_Motorola:MC6883",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "FB4"
+      ],
+      "source": "coco2-rescue:Ferrite_Bead_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "C12"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999038"
+      ],
+      "source": "coco2-rescue:+5V-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999039"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "FB3"
+      ],
+      "source": "coco2-rescue:Ferrite_Bead_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999044"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "R11"
+      ],
+      "source": "coco2-rescue:R_Small_US-Device",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_100_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "00000000-0000-0000-0000-0000607400db",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "R12"
+      ],
+      "source": "coco2-rescue:R_Small_US-Device",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_100_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "00000000-0000-0000-0000-0000607419ea",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "X1"
+      ],
+      "source": "coco2-rescue:Crystal_GND3-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "R21"
+      ],
+      "source": "coco2-rescue:R_Small_US-Device",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_1500_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "00000000-0000-0000-0000-000060759b00",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999045"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "C13"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "TC1"
+      ],
+      "source": "coco2-rescue:C_Variable-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "IC12"
+      ],
+      "source": "coco2-rescue:74LS138-74xx",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999047"
+      ],
+      "source": "coco2-rescue:+5V-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "C55"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0113"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "R30"
+      ],
+      "source": "coco2-rescue:R_Small_US-Device",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_33_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "00000000-0000-0000-0000-000062abfbf5",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "R31"
+      ],
+      "source": "coco2-rescue:R_Small_US-Device",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_33_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "00000000-0000-0000-0000-000062ac27b2",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "C11"
+      ],
+      "source": "coco2-rescue:CP_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "C16"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "D7"
+      ],
+      "source": "coco2-rescue:1N4148-Diode",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "IC22"
+      ],
+      "source": "74xx:74LS02",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "#FLG0104"
+      ],
+      "source": "coco2-rescue:PWR_FLAG-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "IC22"
+      ],
+      "source": "74xx:74LS02",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "J7"
+      ],
+      "source": "Connector_Generic:Conn_01x02",
+      "status": "converted",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_2_pin",
+      "target": "OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_2_pin",
+      "linked_uuid": "97e21934-3901-4c6e-869c-dbbc29d4de3e",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "IC22"
+      ],
+      "source": "74xx:74LS02",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "D12"
+      ],
+      "source": "coco2-rescue:1N4148-Diode",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0112"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "IC22"
+      ],
+      "source": "74xx:74LS02",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0111"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "IC22"
+      ],
+      "source": "74xx:74LS02",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "sam.kicad_sch"
+    },
+    {
+      "references": [
+        "MDV-6"
+      ],
+      "source": "RF_Module_Tandy:RF_modulator_313xA",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "video.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999051"
+      ],
+      "source": "coco2-rescue:+5V-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "video.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999058"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "video.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999057"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "video.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999056"
+      ],
+      "source": "coco2-rescue:+5V-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "video.kicad_sch"
+    },
+    {
+      "references": [
+        "R7"
+      ],
+      "source": "coco2-rescue:R_Small_US-Device",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_150_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "00000000-0000-0000-0000-0000607ca1e6",
+      "file": "video.kicad_sch"
+    },
+    {
+      "references": [
+        "R8"
+      ],
+      "source": "coco2-rescue:R_Small_US-Device",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_10000_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "00000000-0000-0000-0000-0000607cd01e",
+      "file": "video.kicad_sch"
+    },
+    {
+      "references": [
+        "C23"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "video.kicad_sch"
+    },
+    {
+      "references": [
+        "C21"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "video.kicad_sch"
+    },
+    {
+      "references": [
+        "R6"
+      ],
+      "source": "coco2-rescue:R_Small_US-Device",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_100_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "00000000-0000-0000-0000-0000608c6535",
+      "file": "video.kicad_sch"
+    },
+    {
+      "references": [
+        "C20"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "video.kicad_sch"
+    },
+    {
+      "references": [
+        "C19"
+      ],
+      "source": "coco2-rescue:CP_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "video.kicad_sch"
+    },
+    {
+      "references": [
+        "C31"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "video.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0999052"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "video.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0117"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "video.kicad_sch"
+    },
+    {
+      "references": [
+        "C22"
+      ],
+      "source": "coco2-rescue:C_Small-Device",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "video.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0118"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "video.kicad_sch"
+    },
+    {
+      "references": [
+        "IC3"
+      ],
+      "source": "coco2:MC6847T1",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "video.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0135"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "video.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0134"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "video.kicad_sch"
+    },
+    {
+      "references": [
+        "SW2"
+      ],
+      "source": "coco2:SW_DPDT_x2-Switch",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "video.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0131"
+      ],
+      "source": "coco2-rescue:GNDS-power",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "video.kicad_sch"
+    },
+    {
+      "references": [
+        "SW2"
+      ],
+      "source": "coco2:SW_DPDT_x2-Switch",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "video.kicad_sch"
+    },
+    {
+      "references": [
+        "SW2"
+      ],
+      "source": "coco2:SW_DPDT_x2-Switch",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "video.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 156,
+    "netlist_nets": 199,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}

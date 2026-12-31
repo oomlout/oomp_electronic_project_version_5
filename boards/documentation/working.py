@@ -4,7 +4,7 @@ import re
 
 from boards.definitions.working import definition_path,read
 from boards.presentation.publication.working import START,END,digest
-from kicad_agents.normalized_readme import board_readme
+from kicad_agents.normalized_readme import board_readme, github_viewer_links
 from kicad_agents.work_queue import load_json,save_json
 
 
@@ -49,6 +49,7 @@ def update(board):
         new = before + "### Matched parts" + matches + "### Unmatched parts" + after
     else:
         return False
+    new = github_viewer_links(new, board.name, norm/'presentation')
     if text == new:
         return False
     if digest(path) != current:

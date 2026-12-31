@@ -58,3 +58,156 @@ hardware_intake:
   notices: 0
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 0003ff6b0a43341b92fbe980d910bab96cfd4ad9c21b8a1aaaa681ea542aff25
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 56475744da4a0a77d15e51e75139644d91cca11e303682e7dc6ac2eefa2a0e5e
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: P1
+    value: SMA
+    footprint: Connector_Coaxial:SMA_Samtec_SMA-J-P-H-ST-EM1_EdgeMount
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_01x04
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: J2
+    value: Conn_01x03
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+    candidate: null
+  status: ready
+  width: 15.5
+  height: 13.97
+  thickness: 1.6
+  origin:
+  - 27.94
+  - 22.86
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 13.97
+  - - - 0.0
+      - 0.0
+    - - 15.5
+      - 0.0
+  - - - 0.0
+      - 13.97
+    - - 15.5
+      - 13.97
+  - - - 15.5
+      - 13.97
+    - - 15.5
+      - 0.0
+  holes: []
+  pins:
+  - reference: P1
+    pin: '1'
+    name: /SIG
+    net: /SIG
+    description: PCB net, function unverified
+    side: front
+    x: 1.9082
+    y: 6.985
+  - reference: P1
+    pin: '2'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 2.1082
+    y: 9.81
+  - reference: P1
+    pin: '2'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: back
+    x: 2.1082
+    y: 9.81
+  - reference: P1
+    pin: '2'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 2.1082
+    y: 4.16
+  - reference: P1
+    pin: '2'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: back
+    x: 2.1082
+    y: 4.16
+  - reference: J1
+    pin: '1'
+    name: /SIG
+    net: /SIG
+    description: PCB net, function unverified
+    side: front
+    x: 12.5
+    y: 3.5
+  - reference: J1
+    pin: '2'
+    name: /SIG
+    net: /SIG
+    description: PCB net, function unverified
+    side: front
+    x: 12.5
+    y: 6.04
+  - reference: J1
+    pin: '3'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 12.5
+    y: 8.58
+  - reference: J1
+    pin: '4'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 12.5
+    y: 11.12
+  - reference: J2
+    pin: '1'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 8.0
+    y: 4.5
+  - reference: J2
+    pin: '2'
+    name: /SIG
+    net: /SIG
+    description: PCB net, function unverified
+    side: front
+    x: 8.0
+    y: 7.04
+  - reference: J2
+    pin: '3'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 8.0
+    y: 9.58
+# END generated CAD

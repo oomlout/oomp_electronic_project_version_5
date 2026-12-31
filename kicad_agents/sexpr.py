@@ -7,6 +7,11 @@ class SExpressionError(ValueError):
     """Raised when a KiCad S-expression cannot be parsed."""
 
 
+# A quoted keyboard legend such as ")" is an atom, even when it looks
+# exactly like a delimiter once its quotes have been removed.
+_OPEN, _CLOSE = object(), object()
+
+
 def _tokens(text):
     index = 0
     length = len(text)
@@ -24,7 +29,7 @@ def _tokens(text):
             continue
 
         if character in "()":
-            yield character
+            yield _OPEN if character == "(" else _CLOSE
             index += 1
             continue
 
@@ -64,7 +69,7 @@ def loads(text):
     stack = []
 
     for token in _tokens(text):
-        if token == "(":
+        if token is _OPEN:
             node = []
             if stack:
                 stack[-1].append(node)
@@ -73,7 +78,7 @@ def loads(text):
             else:
                 root = node
             stack.append(node)
-        elif token == ")":
+        elif token is _CLOSE:
             if not stack:
                 raise SExpressionError("Unexpected closing parenthesis")
             stack.pop()

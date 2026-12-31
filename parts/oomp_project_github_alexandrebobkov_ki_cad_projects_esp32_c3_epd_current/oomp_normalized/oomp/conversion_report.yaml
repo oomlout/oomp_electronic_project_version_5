@@ -1,0 +1,63 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 75ffd13dd1d6215b4e87feefb50692238ad7c343a73fe2d99f95fcfb8d9490e0
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-l5hmnvr5\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 75c325e6736deeb36462bb71115893a962b538e3cee20b548c1d477f1f73e0c2
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-l5hmnvr5\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 7beff0486ce9df04270e528d3f2755dbdc1dda384b0fabd5897a57d38802c9af
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-l5hmnvr5\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: bdafbdcbc6c92f32574d608a213b3bd492ccaad938ce6d5808eeb776c0fb7586
+  working.kicad_sch: 25567e8044673479d54d8813a64585892afb88d36f47144eeba6eb346b4ad22f
+  working.kicad_pro: 7beff0486ce9df04270e528d3f2755dbdc1dda384b0fabd5897a57d38802c9af
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 2
+  symbols_converted: 0
+  symbols_skipped: 4
+footprints:
+- reference: J1
+  source: Alexander Footprints Library:Conn_ePaper
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U1
+  source: Alexander Footprints Library:ESP32-C3_SuperMini
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - U1
+  source: Alexander Symbols Library:ESP32-C3-SuperMini
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Alexander Symbols Library:Conn_ePaper_01x08
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U2
+  source: Alexander Symbols Library 1:ESP32-C3_Mini
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 3
+  netlist_nets: 27
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

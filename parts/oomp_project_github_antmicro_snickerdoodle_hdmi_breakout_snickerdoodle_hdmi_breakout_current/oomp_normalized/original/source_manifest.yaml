@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/antmicro/snickerdoodle-hdmi-breakout.git
+upstream_commit: 9db37622e9689cb15c963ae09098debdce183cd1
+upstream_ref: 9db37622e9689cb15c963ae09098debdce183cd1
+upstream_design: snickerdoodle-hdmi-breakout
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/antmicro/snickerdoodle-hdmi-breakout/9db37622e9689cb15c963ae09098debdce183cd1/snickerdoodle-hdmi-breakout.kicad_pcb
+  sha256: bdc23ed404020d90c72e1e561ca735dfd4c5e6565c92144c545e3451a36c2d45
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/antmicro/snickerdoodle-hdmi-breakout/9db37622e9689cb15c963ae09098debdce183cd1/snickerdoodle-hdmi-breakout.sch
+  sha256: ce5709106e0dc3f24c3223458ccb6c2807d1a4e05708f71b98680ddb7f25e91a
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/antmicro/snickerdoodle-hdmi-breakout/9db37622e9689cb15c963ae09098debdce183cd1/snickerdoodle-hdmi-breakout.pro
+  sha256: 73ff6ca70da59a0f5de2eb434d01954e68f92256fe3a9af4e3e7c6e660d6d42c
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/antmicro/snickerdoodle-hdmi-breakout/9db37622e9689cb15c963ae09098debdce183cd1/snickerdoodle-hdmi-breakout-cache.lib
+  sha256: c2a40964dc224bb59b3806edadc3f7f940976af09f13bb8bae5d6074efb5994c
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/antmicro/snickerdoodle-hdmi-breakout/9db37622e9689cb15c963ae09098debdce183cd1/LICENSE
+  sha256: a811694afc28d400996148898d4f17099d2a21bc902c522f210df5ed6a0e335c
+- path: upstream/2-README.rst
+  source_url: https://raw.githubusercontent.com/antmicro/snickerdoodle-hdmi-breakout/9db37622e9689cb15c963ae09098debdce183cd1/README.rst
+  sha256: f7432fff8b6ac6b676a4bdd976c21b251d531ba9ac5215ed64d4f4f3c19d8713
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/ElectronicCats/CatSat.git
+upstream_commit: fad75007304b271cecf7428c48812e015e39a7cc
+upstream_ref: fad75007304b271cecf7428c48812e015e39a7cc
+upstream_design: MainBoard/MainBoard
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatSat/fad75007304b271cecf7428c48812e015e39a7cc/MainBoard/MainBoard.kicad_pcb
+  sha256: cca0f83f02a7c65dda858570f1b0965a6536d76d5a06b45ab343da926f41fed3
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatSat/fad75007304b271cecf7428c48812e015e39a7cc/MainBoard/MainBoard.sch
+  sha256: df3c7433b88806b4cb82b4b183a0ca55e33614d7847b35dae048c7f2d55643b3
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatSat/fad75007304b271cecf7428c48812e015e39a7cc/MainBoard/MainBoard.pro
+  sha256: 5db83a52e5bf9bf4aa98550be6574033bf73cca8725e3a26123b39ec16329203
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatSat/fad75007304b271cecf7428c48812e015e39a7cc/MainBoard/MainBoard-cache.lib
+  sha256: 456fa749024f1008c057fe5d06245b842de5e063269b48352fb47ee298cc93ef
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatSat/fad75007304b271cecf7428c48812e015e39a7cc/LICENSE
+  sha256: c00d6e73abe8346ecabddb59b143aff4ce7f6d73eceda08edf00b3b7110f228b
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatSat/fad75007304b271cecf7428c48812e015e39a7cc/README.md
+  sha256: 800be9ac9842aacaf3fc5c4d98b82772078ce5f038e3df54149318785933f71f
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

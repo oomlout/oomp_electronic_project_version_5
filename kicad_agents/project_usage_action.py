@@ -17,10 +17,10 @@ REPOSITORY_ROOT = Path(__file__).resolve().parents[1]
 if str(REPOSITORY_ROOT) not in sys.path:
     sys.path.insert(0, str(REPOSITORY_ROOT))
 
-from project_config import PROJECT_URL, PAGES_URL
+from project_config import PROJECT_URL
+from kicad_agents.normalized_readme import github_viewer_url
 from kicad_agents.project_stages import evidence_path
 REPOSITORY_PARTS_URL = PROJECT_URL + "/tree/main/parts"
-PAGES_PARTS_URL = PAGES_URL + "/parts"
 
 
 def reference_sort_key(reference):
@@ -57,7 +57,9 @@ def build_usage_index(parts_directory="parts", projects=None):
             "github_url": github_url,
             "board_url": metadata.get("project_board_url") or github_url,
             "oomp_url": f"{REPOSITORY_PARTS_URL}/{quote(project_id)}",
-            "board_explorer_url": f"{PAGES_PARTS_URL}/{quote(project_id)}/board_explorer.html",
+            "board_explorer_url": (github_viewer_url(project_id,'board_explorer.html')
+                                   if (project_directory/'oomp_normalized').is_dir() else
+                                   f"{PROJECT_URL}/blob/main/parts/{quote(project_id)}/board_explorer.html"),
         }
         placements = {}
         for collection in ["components", "mounting_hole_items"]:

@@ -1,0 +1,2173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project aplyard/Oled-Clicker Seeeduino Clicker current board explorer</title>
+<style id="oomp-board-style">
+:root {
+  --page: #f3f1e9;
+  --panel: #ffffff;
+  --ink: #171717;
+  --muted: #686868;
+  --line: #c9c5ba;
+  --accent: #ff5c35;
+  --accent-soft: #ffe4db;
+  --board: #f8f8f5;
+  --copper: #7a8790;
+  --net: #d9480f;
+  --selected-pin: #007d8a;
+  --copper-front: #d9480f;
+  --copper-back: #2563eb;
+  --copper-inner-1: #9333ea;
+  --copper-inner-2: #16803c;
+  --copper-multilayer: #674b26;
+  /* Quieter cousins of the layer colours: the unselected copper keeps just
+     enough hue to read its layer while the components stay legible. */
+  --copper-front-muted: #c9988a;
+  --copper-back-muted: #8298cc;
+  --copper-inner-1-muted: #b58fcf;
+  --copper-inner-2-muted: #6da385;
+  --copper-multilayer-muted: #96876f;
+  --shadow: 0 18px 50px rgba(20, 20, 20, .14);
+  --radius: 18px;
+  --selection-status-height: 180px;
+  --font: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --header-bg: #171717;
+  --header-fg: #ffffff;
+  --header-muted: #cfcfcf;
+  --header-line: #555555;
+  --float-bg: rgba(255, 255, 255, .97);
+  --toolbar-bg: rgba(255, 255, 255, .94);
+  --sch-page: #ffffff;
+  --sch-ink: #171717;
+  --sch-muted: #686868;
+  --sch-note: #8a7f6a;
+  --sch-body: #f0ede4;
+  --brd-page: var(--board);
+  --brd-board-fill: #ffffff;
+  --brd-board-outline: #1f1f1f;
+  --brd-component-fill: #ffffff;
+  --brd-component-outline: #1f1f1f;
+  --brd-text: #171717;
+  --brd-plate: #ffffff;
+  --brd-plate-text: #171717;
+  --brd-pad-fill: #ffffff;
+  --brd-pad-outline: #1f1f1f;
+}
+html[data-theme="dark"] {
+  --page: #14161a;
+  --panel: #1d2127;
+  --ink: #e8e6e1;
+  --muted: #9aa0a6;
+  --line: #33383f;
+  --accent: #ff6b47;
+  --accent-soft: #3c2a23;
+  --board: #0f1114;
+  --copper: #93a1ad;
+  --net: #ff7a45;
+  --selected-pin: #3fb7c9;
+  --copper-front-muted: #a9776a;
+  --copper-back-muted: #6f87b0;
+  --copper-inner-1-muted: #9a7fb3;
+  --copper-inner-2-muted: #61917a;
+  --copper-multilayer-muted: #8d8168;
+  --shadow: 0 18px 50px rgba(0, 0, 0, .55);
+  --header-bg: #0b0c0f;
+  --header-muted: #8f959d;
+  --header-line: #3a3f46;
+  --float-bg: rgba(34, 38, 44, .97);
+  --toolbar-bg: rgba(23, 26, 30, .94);
+  --sch-page: #1d2127;
+  --sch-ink: #e8e6e1;
+  --sch-muted: #9aa0a6;
+  --sch-note: #b3a58f;
+  --sch-body: #2c313a;
+  --brd-page: var(--board);
+  --brd-board-fill: #1d2127;
+  --brd-board-outline: #9aa0a6;
+  --brd-component-fill: #262b33;
+  --brd-component-outline: #b8bdc4;
+  --brd-text: #e8e6e1;
+  --brd-plate: #2c313a;
+  --brd-plate-text: #e8e6e1;
+  --brd-pad-fill: #1d2127;
+  --brd-pad-outline: #b8bdc4;
+}
+html[data-theme="rainbow"] {
+  --page: #fdf7ee;
+  --ink: #2b2118;
+  --muted: #857767;
+  --line: #ecdcc3;
+  --accent: #ff5c35;
+  --accent-soft: #ffe8cc;
+  --board: #fbf5ea;
+  --copper: #9d4edd;
+  --net: #d946ef;
+  --selected-pin: #06b6d4;
+  --copper-front: #ff5c35;
+  --copper-back: #00b4d8;
+  --copper-inner-1: #70e000;
+  --copper-inner-2: #9d4edd;
+  --copper-multilayer: #ffb703;
+  --copper-front-muted: #d5a08d;
+  --copper-back-muted: #83c4d1;
+  --copper-inner-1-muted: #a9c470;
+  --copper-inner-2-muted: #bb8ed2;
+  --copper-multilayer-muted: #d3b268;
+  --sch-page: #fffbf2;
+  --sch-ink: #6d28d9;
+  --sch-muted: #c2410c;
+  --sch-note: #0f766e;
+  --sch-body: #ede9fe;
+  --brd-page: var(--board);
+  --brd-board-fill: #fff8ec;
+  --brd-board-outline: #6d28d9;
+  --brd-component-fill: #fdf4ff;
+  --brd-component-outline: #9333ea;
+  --brd-text: #7e22ce;
+  --brd-plate: #fce7f3;
+  --brd-plate-text: #be185d;
+  --brd-pad-fill: #fef08a;
+  --brd-pad-outline: #ca8a04;
+  --rainbow: linear-gradient(90deg, #ff5c35, #ffb703, #70e000, #00b4d8, #9d4edd);
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 100%; height: 100%; background: var(--page); color: var(--ink); font-family: var(--font); }
+body { display: grid; grid-template-rows: auto minmax(0, 1fr); overflow: hidden; }
+header { display: flex; align-items: center; gap: 18px; padding: 16px 22px; background: var(--header-bg); color: var(--header-fg); }
+header h1 { margin: 0; font-size: clamp(18px, 2.1vw, 30px); letter-spacing: -.03em; }
+header p { margin: 2px 0 0; color: var(--header-muted); font-size: 13px; }
+.badge { margin-left: auto; border: 1px solid var(--header-line); border-radius: 999px; padding: 7px 11px; font-size: 12px; white-space: nowrap; }
+.github-link { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border: 1px solid var(--header-line); border-radius: 999px; color: var(--header-fg); flex: none; }
+.github-link:hover { border-color: var(--header-fg); background: rgba(255, 255, 255, .12); }
+.github-link svg { fill: currentColor; }
+.theme-select { display: inline-flex; align-items: center; gap: 7px; margin-left: auto; font-size: 12px; color: var(--header-muted); white-space: nowrap; }
+.theme-select select { width: auto; padding: 7px 9px; border: 1px solid var(--header-line); border-radius: 999px; background: transparent; color: var(--header-fg); font: inherit; font-size: 12px; cursor: pointer; }
+.theme-select select option { color: var(--ink); background: var(--panel); }
+.badge ~ .theme-select { margin-left: 0; }
+.project-card { padding: 12px 14px; border-bottom: 1px solid var(--line); font-size: 12px; }
+.project-card-title { font-weight: 650; font-size: 13px; letter-spacing: -.01em; }
+.project-card-meta { color: var(--muted); margin-top: 3px; overflow-wrap: anywhere; }
+.project-card-link { display: inline-block; margin-top: 7px; color: var(--accent); text-decoration: none; font-weight: 600; }
+.project-card-link:hover { text-decoration: underline; }
+.popup-overlay { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; padding: 20px; background: rgba(23, 23, 23, .45); }
+.popup-overlay[hidden] { display: none; }
+.popup-card { width: min(440px, 100%); display: grid; gap: 8px; padding: 16px 18px; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); }
+.popup-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 13px; }
+.popup-close { width: auto; padding: 0 6px; border: none; background: none; font-size: 20px; line-height: 1; cursor: pointer; color: var(--muted); }
+.popup-close:hover { color: var(--ink); }
+.popup-row { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 9px 11px; border: 1px solid var(--line); border-radius: 10px; color: inherit; text-decoration: none; font-size: 12px; }
+.popup-row:hover { border-color: var(--accent); background: var(--accent-soft); }
+.popup-name { min-width: 0; overflow-wrap: anywhere; font-weight: 600; }
+.popup-number { flex: none; font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; color: var(--muted); }
+.layout { height: 100%; min-height: 0; display: grid; grid-template-columns: minmax(190px, 260px) minmax(0, 1fr) minmax(260px, 360px); gap: 14px; padding: 14px; overflow: hidden; }
+.panel { min-width: 0; min-height: 0; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; box-shadow: 0 4px 18px rgba(0,0,0,.05); }
+.list-panel { display: grid; grid-template-rows: auto auto minmax(0, 1fr); min-width: 0; }
+.search-wrap { padding: 14px; border-bottom: 1px solid var(--line); }
+input { width: 100%; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--board); color: var(--ink); font: inherit; }
+.part-list { min-width: 0; overflow: auto; padding: 7px; }
+.part-row { position: relative; min-width: 0; }
+.category-group { border-bottom: 1px solid var(--line); padding-bottom: 5px; }
+.category-group > summary { display: flex; align-items: center; gap: 7px; padding: 10px 3px; cursor: pointer; font-size: 12px; font-weight: 750; }
+.category-group > summary::before { content: '▸'; }
+.category-group[open] > summary::before { content: '▾'; }
+.category-group > summary span { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.category-group > summary small { color: var(--muted); font-weight: 400; }
+.category-select, .part-select { width: 14px; height: 14px; margin: 0; padding: 0; flex: 0 0 auto; cursor: pointer; accent-color: var(--accent); }
+.part-select { position: absolute; left: 5px; top: 12px; }
+.part-row > .part-button { padding-left: 25px; }
+.part-button.selected { background: var(--accent-soft); }
+.selection-status-header { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.selection-status-header button { border: 0; background: transparent; color: var(--ink); text-decoration: underline; cursor: pointer; font: inherit; font-size: 11px; }
+.match-rows { display: flex; flex-wrap: wrap; gap: 3px 12px; margin-top: 4px; }
+.match-rows span { font-size: 11px; color: var(--muted); }
+.match-rows b { color: var(--ink); font-weight: 650; }
+.net-results { display: flex; flex-direction: column; gap: 2px; padding: 2px 3px 6px; }
+.net-results .net-link { display: flex; justify-content: space-between; gap: 8px; padding: 6px 8px; border: 0; border-radius: 8px; background: transparent; text-align: left; cursor: pointer; font-size: 12px; }
+.net-results .net-link:hover { background: var(--accent-soft); }
+.net-results .net-link small { color: var(--muted); font-size: 10px; }
+.part-button { width: 100%; min-width: 0; display: grid; grid-template-columns: 50px minmax(0, 1fr); gap: 3px 8px; padding: 9px 32px 9px 9px; border: 0; border-radius: 10px; background: transparent; color: inherit; text-align: left; cursor: pointer; }
+.part-button:hover, .part-button.active { background: var(--accent-soft); }
+.part-button.active:not(.selected) { background: transparent; box-shadow: inset 0 0 0 1px var(--line); }
+.part-button strong { font-size: 13px; }
+.part-button span { overflow: hidden; color: var(--muted); font-size: 11px; text-overflow: ellipsis; white-space: nowrap; }
+.part-button .oomp-id { grid-column: 1 / -1; overflow-wrap: anywhere; text-overflow: clip; white-space: normal; }
+.part-link { position: absolute; top: 8px; right: 7px; display: grid; width: 24px; height: 24px; place-items: center; border-radius: 7px; color: var(--ink); text-decoration: none; }
+.part-link:hover { background: var(--ink); color: white; }
+.board-panel { position: relative; display: grid; place-items: center; overflow: auto; padding: 18px; background: var(--board); }
+.board-toolbar { position: absolute; z-index: 10; top: 12px; left: 12px; right: 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 5px; padding: 5px; border: 1px solid var(--line); border-radius: 12px; background: var(--toolbar-bg); color: var(--ink); box-shadow: 0 4px 14px rgba(0,0,0,.08); }
+.side-button { padding: 7px 11px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); font: inherit; font-size: 12px; font-weight: 750; cursor: pointer; }
+.side-button:hover, .side-button.active { background: var(--ink); color: var(--panel); }
+.zoom-divider { width: 1px; margin: 4px 2px; background: var(--line); }
+.zoom-button { width: 31px; padding: 7px 0; border: 0; border-radius: 8px; background: transparent; color: var(--ink); font: inherit; font-weight: 850; cursor: pointer; }
+.zoom-button:hover { background: var(--accent-soft); }
+.zoom-label { min-width: 43px; align-self: center; color: var(--muted); font-size: 11px; text-align: center; }
+.zoom-reset { width: auto; min-width: 47px; padding-inline: 7px; font-size: 11px; }
+.board-stage { width: 100%; height: 100%; min-width: 0; min-height: 0; display: grid; place-items: center; cursor: grab; touch-action: none; user-select: none; }
+.board-stage.is-panning { cursor: grabbing; }
+.board-stage.split { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); place-items: stretch; gap: 8px; position: relative; }
+.board-stage.split::after { content: ''; position: absolute; left: 50%; top: 6px; bottom: 6px; width: 1px; background: var(--line); transform: translateX(-0.5px); pointer-events: none; }
+.board-stage.split .board-view:not([hidden]), .board-stage.split .schematic-view:not([hidden]) { width: auto; }
+.board-view { width: 100%; height: 100%; min-width: 0; min-height: 0; }
+/* Per-part artwork keeps its print palette as baked presentation attributes
+   (#FFFFFF fills, #000000 strokes); the rules below re-ink the strokes, the
+   pin-one markers and the pads with the page theme.  White body fills stay
+   governed by the transparent-geometry rule further down. */
+.board-component [fill="#000000"] { fill: var(--brd-component-outline); }
+.board-component [stroke="#000000"] { stroke: var(--brd-component-outline); }
+.board-component .pad { fill: var(--brd-pad-fill); stroke: var(--brd-pad-outline); }
+.board-view[hidden], .schematic-view[hidden] { display: none; }
+.board-view > svg, .schematic-view > svg { display: block; width: 100%; height: 100%; max-width: 100%; max-height: 100%; margin: auto; filter: drop-shadow(0 9px 13px rgba(0,0,0,.12)); }
+.schematic-view { width: 100%; height: 100%; min-width: 0; min-height: 0; overflow: hidden; border-radius: 8px; }
+/* Schematic symbols reuse the component hover/select machinery.  They stay
+   black whether selected or not — selection is shown only by the accent
+   rectangle drawn around them, exactly like the board view. */
+.schematic-view .sch-symbol { cursor: pointer; outline: none; transition: opacity .13s ease; }
+.schematic-view .sch-wire.on-net { stroke: var(--net); }
+.schematic-view .sch-wire-hit.on-net { stroke: var(--net); stroke-opacity: .25; }
+.schematic-view .sch-junction.on-net { fill: var(--net); }
+.schematic-view.has-net .sch-wire:not(.on-net), .schematic-view.has-net .sch-wire-hit:not(.on-net) { opacity: .18; }
+.schematic-view .sch-global.on-net .sch-label-pill { fill: var(--net); fill-opacity: 1; }
+.schematic-view .sch-global.on-net .sch-label-pill-text { fill: #ffffff; }
+.schematic-view .sch-label-tag.on-net .sch-label-pill { fill: var(--net); stroke: var(--net); fill-opacity: 1; }
+.schematic-view .sch-label-tag.on-net .sch-label-pill-text { fill: #ffffff; }
+.schematic-view .sch-label.on-net { fill: var(--net); font-weight: 700; }
+.board-stage .board-component { cursor: pointer; outline: none; transition: opacity .13s ease; shape-rendering: geometricPrecision; }
+.board-stage .board-component > .component { fill: none; }
+/* Only the explorer makes white assembly geometry transparent. Labels and
+   black outlines stay above the actual pad/track shapes; source SVGs stay white.
+   The part artwork carries class="pad" primitives: they stay solid white
+   (with their black outline) so pins remain readable over routed copper;
+   every other white-filled artwork shape stays transparent as before. */
+.board-stage .board-component :is(rect, path, polygon, circle, ellipse):is([fill="#FFFFFF"], [fill="#ffffff"], [fill="#fff"], [fill="white"]):not(.pad) { fill: none; }
+/* Never stroke an ancestor of the pin labels: SVG text inherits that stroke,
+   which can be several times wider than the letters at physical board scale. */
+.board-stage .board-component text { stroke: none; }
+.board-stage.has-selection .board-component:not(.is-active) { opacity: .55; }
+.component-highlights { pointer-events: none; }
+.selection-box, .hover-box { fill: none; stroke: var(--accent); stroke-width: 1.2; stroke-linejoin: round; stroke-linecap: round; shape-rendering: geometricPrecision; vector-effect: non-scaling-stroke; pointer-events: none; }
+.selection-box { stroke-width: 2.8; }
+.hover-box { stroke-width: 1.6; opacity: .65; }
+.board-stage .indicator { pointer-events: none; }
+.detail { display: grid; grid-template-rows: minmax(0, 1fr) var(--selection-status-height); gap: 14px; padding: 18px; }
+.part-detail-scroll { min-width: 0; min-height: 0; overflow: auto; overflow-wrap: anywhere; scrollbar-gutter: stable; }
+.selection-status { min-width: 0; min-height: 0; display: grid; grid-template-rows: auto minmax(0, 1fr); gap: 8px; padding: 12px; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.eyebrow { color: var(--accent); font-size: 11px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+.detail h2 { margin: 5px 0 0; font-size: 30px; letter-spacing: -.04em; }
+.value { margin: 4px 0 18px; color: var(--muted); }
+.facts { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 7px 10px; margin: 0 0 18px; font-size: 13px; }
+.facts dt { color: var(--muted); }
+.facts dd { margin: 0; overflow-wrap: anywhere; }
+.pinout { height: 240px; display: grid; place-items: center; margin: 12px 0; padding: 10px; border: 1px solid var(--line); border-radius: 14px; background: white; overflow: hidden; touch-action: none; cursor: grab; }
+.pinout.is-panning { cursor: grabbing; }
+.pinout svg { width: 100%; height: 100%; max-height: none; }
+.pinout.sch-preview { background: var(--sch-page); }
+.pin-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+.pin-table th, .pin-table td { padding: 6px; border-bottom: 1px solid var(--line); text-align: left; }
+.pin-table { table-layout: fixed; overflow-wrap: anywhere; }
+.pin-table th:first-child { width: 45px; }
+.pin-menu { margin: 0 7px 9px; font-size: 12px; }
+.pin-menu summary { cursor: pointer; padding: 5px; color: var(--muted); }
+.pin-menu-body { max-height: 260px; overflow: auto; }
+.pin-button, .net-link { font: inherit; text-align: left; cursor: pointer; border: 0; border-radius: 5px; color: inherit; background: transparent; overflow-wrap: anywhere; }
+.pin-button { display: block; width: 100%; padding: 6px; border-left: 3px solid transparent; }
+.pin-button small { display: block; color: var(--muted); overflow-wrap: anywhere; }
+.pin-button:hover, .net-link:hover { background: var(--accent-soft); }
+.pin-button.on-net, .net-link.on-net { background: var(--accent-soft); }
+.pin-button.selected-pin { border-left-color: var(--selected-pin); color: var(--selected-pin); font-weight: 750; }
+.net-link { color: var(--net); padding: 3px; text-decoration: underline; }
+.board-toolbar select { width: 100%; min-width: 0; max-width: 100%; padding: 6px; border: 1px solid var(--line); border-radius: 6px; background: white; font: inherit; }
+.net-status { min-width: 0; min-height: 0; overflow: auto; overflow-wrap: anywhere; font-size: 12px; line-height: 1.5; scrollbar-gutter: stable; }
+.net-status button { font-size: 11px; }
+.board-toolbar select { width: auto; max-width: 155px; font-size: 11px; }
+.board-toolbar label { font-size: 11px; white-space: nowrap; }
+.board-toolbar input { width: auto; }
+.net-selection-controls { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; max-width: 100%; }
+.copper-feature { color: var(--layer-color, var(--copper)); cursor: pointer; shape-rendering: geometricPrecision; }
+.copper-segment, .copper-arc, .copper-via { fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; }
+.copper-pad, .copper-zone { fill: currentColor; stroke: none; }
+.copper-base .copper-feature { opacity: .48; }
+.copper-base .copper-zone { opacity: .10; pointer-events: none; }
+.copper-base .copper-pad { opacity: .28; }
+.copper-feature.layer-hidden, .copper-feature.fill-hidden { display: none; }
+.board-stage.hide-traces .copper-base { display: none; }
+.board-stage.has-net .copper-base .copper-feature { opacity: .18; }
+.board-stage.has-net .board-component { opacity: .25; }
+.board-stage.has-net .board-component.on-net { opacity: 1; }
+.board-stage.has-net .board-component.is-active { opacity: 1; }
+.copper-overlay .copper-feature { color: var(--layer-color, var(--net)); opacity: 1; }
+.copper-overlay .copper-zone { opacity: .18; pointer-events: none; }
+/* Use the exact native circle/rounded-rectangle/custom pad boundary. The old
+   pixel-width white border caused jagged seams, especially on custom pads. */
+.copper-overlay .copper-pad .pad-anchor { stroke: none; }
+.copper-overlay .selected-pin { color: var(--selected-pin); }
+.net-note { font-size: 11px; color: var(--muted); }
+.layer-legend { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 11px; margin-top: 6px; }
+.layer-key { display: inline-flex; align-items: center; gap: 4px; }
+.layer-swatch { width: 10px; height: 10px; border-radius: 50%; background: var(--layer-color); }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; }
+.actions a { display: inline-block; padding: 9px 12px; border-radius: 10px; background: var(--ink); color: var(--panel); text-decoration: none; font-size: 12px; }
+.actions a.secondary, .actions button.secondary { border: 0; cursor: pointer; font: inherit; background: var(--accent-soft); color: var(--ink); }
+.actions a.secondary, .actions button.secondary { padding: 9px 12px; border-radius: 10px; font-size: 12px; }
+.empty { color: var(--muted); line-height: 1.55; }
+.hover-card { position: fixed; z-index: 20; display: none; width: 245px; padding: 11px 13px; border: 1px solid var(--line); border-radius: 12px; background: var(--float-bg); box-shadow: var(--shadow); pointer-events: none; }
+.hover-card.visible { display: block; }
+.hover-card strong { display: block; }
+.hover-card span { display: block; margin-top: 3px; color: var(--muted); font-size: 12px; }
+@media (max-width: 920px) { html, body { height: auto; min-height: 100%; } body { overflow: auto; } .layout { height: auto; overflow: visible; grid-template-columns: 190px minmax(0, 1fr); grid-template-rows: minmax(560px, 75vh) auto; } .detail.panel { grid-column: 1 / -1; height: min(680px, 80vh); min-height: 360px; } }
+@media (max-width: 640px) { body { display: block; } header { flex-wrap: wrap; } .layout { display: block; } .panel { margin-bottom: 12px; } .list-panel { height: 520px; } .board-panel { height: 70vh; min-height: 400px; } }
+html[data-theme="rainbow"] header { background: var(--rainbow); }
+html[data-theme="rainbow"] .panel { border: 1px solid transparent; background: linear-gradient(var(--panel), var(--panel)) padding-box, var(--rainbow) border-box; }
+html[data-theme="rainbow"] .actions a { background: linear-gradient(135deg, #ff5c35, #ff8a00); }
+html[data-theme="rainbow"] .actions a.secondary, html[data-theme="rainbow"] .actions button.secondary { background: var(--accent-soft); color: var(--ink); }
+html[data-theme="rainbow"] .category-group > summary::before { color: #ff5c35; }
+html[data-theme="rainbow"] .layer-swatch { box-shadow: 0 0 0 1px rgba(0, 0, 0, .18); }
+html[data-theme="rainbow"] .board-view > svg, html[data-theme="rainbow"] .schematic-view > svg { filter: drop-shadow(0 9px 13px rgba(157, 78, 221, .22)); }
+html[data-theme="rainbow"] .eyebrow { color: #9d4edd; }
+html[data-theme="rainbow"] .side-button:hover, html[data-theme="rainbow"] .side-button.active { background: var(--accent); }
+html[data-theme="rainbow"] .zoom-button:hover { color: #9d4edd; }
+html[data-theme="rainbow"] .schematic-view .sch-pin { stroke: #9333ea; }
+</style>
+<script>
+// Apply the saved theme before first paint so switching pages never flashes.
+(function () {
+  var theme = 'light';
+  try { theme = localStorage.getItem('oomp-board-theme') || 'light'; } catch (error) {}
+  if (['light', 'dark', 'rainbow'].indexOf(theme) < 0) theme = 'light';
+  document.documentElement.dataset.theme = theme;
+})();
+</script>
+</head>
+<body>
+<header><div><h1>Project aplyard/Oled-Clicker Seeeduino Clicker current</h1><p>Offline OOMP board explorer · components, pins &amp; routed nets</p></div><div class="badge">5 items · 19 nets</div>
+  <label class="theme-select">Theme
+    <select id="theme-select" aria-label="Colour theme">
+      <option value="light">Light</option>
+      <option value="dark">Dark</option>
+      <option value="rainbow">Rainbow</option>
+    </select>
+  </label>
+  <a class="github-link" href="https://github.com/Aplyard/Oled-Clicker/blob/35fc9adfa3167737d3f36cb051b724516a3d33d5/Seeduino%20XIAO%20rev2/PCB/Seeeduino%20Clicker/Seeeduino%20Clicker.kicad_pcb" target="_blank" rel="noopener" aria-label="Open the project repository on GitHub" title="https://github.com/Aplyard/Oled-Clicker/blob/35fc9adfa3167737d3f36cb051b724516a3d33d5/Seeduino%20XIAO%20rev2/PCB/Seeeduino%20Clicker/Seeeduino%20Clicker.kicad_pcb"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></a></header>
+<main class="layout">
+  <section class="panel list-panel">
+    <div class="project-card"><div class="project-card-title">Project aplyard/Oled-Clicker Seeeduino Clicker current</div><div class="project-card-meta">aplyard/Oled-Clicker · current · 5 items · 19 nets</div><a class="project-card-link" href="https://github.com/Aplyard/Oled-Clicker/blob/35fc9adfa3167737d3f36cb051b724516a3d33d5/Seeduino%20XIAO%20rev2/PCB/Seeeduino%20Clicker/Seeeduino%20Clicker.kicad_pcb" target="_blank" rel="noopener">View project on GitHub ↗</a></div>
+    <div class="search-wrap"><input id="search" type="search" placeholder="Filter components, pins or nets…" aria-label="Filter components and nets"><div id="layer-legend" class="layer-legend" aria-label="Highlighted copper layer colours"></div></div>
+    <div id="part-list" class="part-list"></div>
+  </section>
+  <section class="panel board-panel">
+    <div class="board-toolbar" aria-label="Board view">
+      <button class="side-button view-button active" type="button" data-view="board">Board</button>
+      <button class="side-button view-button" type="button" data-view="schematic">Schematic</button>
+      <button class="side-button view-button" type="button" data-view="split">Split</button>
+      <span class="zoom-divider"></span>
+      <button class="side-button active" type="button" data-side="front">Top · 5</button>
+      <button class="side-button" type="button" data-side="back">Bottom · 0</button>
+      <span class="zoom-divider"></span>
+      <button id="zoom-out" class="zoom-button" type="button" aria-label="Zoom out">−</button>
+      <button id="zoom-fit" class="zoom-label side-button" type="button" aria-label="Fit board"><span id="zoom-label">100%</span></button>
+      <button id="zoom-in" class="zoom-button" type="button" aria-label="Zoom in">+</button>
+      <button id="zoom-reset" class="zoom-button zoom-reset" type="button" aria-label="Reset board zoom to 100%">100%</button>
+      <span class="zoom-divider"></span>
+      <select id="copper-layer" aria-label="Copper layers"><option value="side">Visible side copper</option><option value="all" selected>All copper layers</option><option value="F.Cu">F.Cu</option><option value="B.Cu">B.Cu</option></select>
+      <label><input id="show-traces" type="checkbox" checked> Traces</label>
+      <label><input id="show-fills" type="checkbox" checked> Fills</label>
+      <span class="net-selection-controls">
+        <label><input id="zoom-to-net" type="checkbox"> Zoom to net</label>
+        <label><input id="highlight-selected-nets" type="checkbox"> Highlight all selected nets</label>
+      </span>
+    </div>
+    <div id="board-stage" class="board-stage">
+      <div class="board-view" data-side="front"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="172.5000 75.5000 37.0000 52.5000">
+<defs>
+<style>
+.page { fill: var(--brd-page, #FFFFFF); }
+.board { fill: var(--brd-board-fill, #FFFFFF); stroke: var(--brd-board-outline, #000000); stroke-width: 0.35; }
+.edge-cut { fill: none; stroke: var(--brd-board-outline, #000000); stroke-width: 0.25; }
+.component { fill: var(--brd-component-fill, #FFFFFF); stroke: var(--brd-component-outline, #000000); stroke-width: 0.18; }
+.mechanical-pad { fill: var(--brd-page, #FFFFFF); stroke: var(--brd-component-outline, #000000); stroke-width: 0.18; }
+.mounting-hole { fill: var(--brd-page, #FFFFFF); stroke: var(--brd-component-outline, #000000); stroke-width: 0.22; }
+.reference { fill: var(--brd-text, #000000); font-family: Arial, sans-serif; font-size: 0.72px; text-anchor: middle; paint-order: stroke; stroke: var(--brd-plate, #FFFFFF); stroke-width: 0.35px; }
+.indicator-plate { fill: var(--brd-plate, #FFFFFF); fill-opacity: .55; }
+.indicator-text { fill: var(--brd-plate-text, #000000); }
+</style>
+</defs>
+<rect class="page" x="172.5000" y="75.5000" width="37.0000" height="52.5000" />
+<rect class="board" x="178.5000" y="81.5000" width="25.0000" height="40.5000" rx="1.0" />
+<polyline class="edge-cut" points="178.5000,106.0000 178.5000,82.5000" />
+<polyline class="edge-cut" points="178.5000,118.5000 178.5000,121.0000" />
+<polyline class="edge-cut" points="179.5000,107.0000 180.0000,107.0000" />
+<polyline class="edge-cut" points="179.5000,117.5000 180.0000,117.5000" />
+<polyline class="edge-cut" points="179.5000,122.0000 202.5000,122.0000" />
+<polyline class="edge-cut" points="181.0000,116.5000 181.0000,108.0000" />
+<polyline class="edge-cut" points="202.5000,81.5000 179.5000,81.5000" />
+<polyline class="edge-cut" points="203.5000,121.0000 203.5000,82.5000" />
+<polyline class="edge-cut" points="178.5000,82.5000 178.5086,82.3695 178.5341,82.2412 178.5761,82.1173 178.6340,82.0000 178.7066,81.8912 178.7929,81.7929 178.8912,81.7066 179.0000,81.6340 179.1173,81.5761 179.2412,81.5341 179.3695,81.5086 179.5000,81.5000" />
+<polyline class="edge-cut" points="178.5000,118.5000 178.5086,118.3695 178.5341,118.2412 178.5761,118.1173 178.6340,118.0000 178.7066,117.8912 178.7929,117.7929 178.8912,117.7066 179.0000,117.6340 179.1173,117.5761 179.2412,117.5341 179.3695,117.5086 179.5000,117.5000" />
+<polyline class="edge-cut" points="179.5000,107.0000 179.3695,106.9914 179.2412,106.9659 179.1173,106.9239 179.0000,106.8660 178.8912,106.7934 178.7929,106.7071 178.7066,106.6088 178.6340,106.5000 178.5761,106.3827 178.5341,106.2588 178.5086,106.1305 178.5000,106.0000" />
+<polyline class="edge-cut" points="179.5000,122.0000 179.3695,121.9914 179.2412,121.9659 179.1173,121.9239 179.0000,121.8660 178.8912,121.7934 178.7929,121.7071 178.7066,121.6088 178.6340,121.5000 178.5761,121.3827 178.5341,121.2588 178.5086,121.1305 178.5000,121.0000" />
+<polyline class="edge-cut" points="180.0000,107.0000 180.1305,107.0086 180.2588,107.0341 180.3827,107.0761 180.5000,107.1340 180.6088,107.2066 180.7071,107.2929 180.7934,107.3912 180.8660,107.5000 180.9239,107.6173 180.9659,107.7412 180.9914,107.8695 181.0000,108.0000" />
+<polyline class="edge-cut" points="181.0000,116.5000 180.9914,116.6305 180.9659,116.7588 180.9239,116.8827 180.8660,117.0000 180.7934,117.1088 180.7071,117.2071 180.6088,117.2934 180.5000,117.3660 180.3827,117.4239 180.2588,117.4659 180.1305,117.4914 180.0000,117.5000" />
+<polyline class="edge-cut" points="202.5000,81.5000 202.6305,81.5086 202.7588,81.5341 202.8827,81.5761 203.0000,81.6340 203.1088,81.7066 203.2071,81.7929 203.2934,81.8912 203.3660,82.0000 203.4239,82.1173 203.4659,82.2412 203.4914,82.3695 203.5000,82.5000" />
+<polyline class="edge-cut" points="203.5000,121.0000 203.4914,121.1305 203.4659,121.2588 203.4239,121.3827 203.3660,121.5000 203.2934,121.6088 203.2071,121.7071 203.1088,121.7934 203.0000,121.8660 202.8827,121.9239 202.7588,121.9659 202.6305,121.9914 202.5000,122.0000" />
+<g class="copper-base" transform=""><g class="copper-feature copper-segment" data-net-id="net_0_7" data-layers="B.Cu" data-reference="" data-pin=""><title>/Vout</title><path d="M 180.25 97.35 L 180.25 98.75" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_7" data-layers="B.Cu" data-reference="" data-pin=""><title>/Vout</title><path d="M 180.25 98.75 L 184.5 103.0" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_7" data-layers="B.Cu" data-reference="" data-pin=""><title>/Vout</title><path d="M 192.25 103.0 L 194.55 100.7" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_7" data-layers="B.Cu" data-reference="" data-pin=""><title>/Vout</title><path d="M 184.5 103.0 L 192.25 103.0" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_6" data-layers="B.Cu" data-reference="" data-pin=""><title>/Vin</title><path d="M 185.0 102.5 L 190.2 102.5" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_6" data-layers="B.Cu" data-reference="" data-pin=""><title>/Vin</title><path d="M 190.2 102.5 L 192.0 100.7" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_6" data-layers="B.Cu" data-reference="" data-pin=""><title>/Vin</title><path d="M 180.35 89.85 L 183.0 92.5" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_6" data-layers="B.Cu" data-reference="" data-pin=""><title>/Vin</title><path d="M 180.25 89.85 L 180.35 89.85" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_6" data-layers="B.Cu" data-reference="" data-pin=""><title>/Vin</title><path d="M 183.0 92.5 L 183.0 100.5" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_6" data-layers="B.Cu" data-reference="" data-pin=""><title>/Vin</title><path d="M 183.0 100.5 L 185.0 102.5" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_0" data-layers="F.Cu" data-reference="" data-pin=""><title>/A0</title><path d="M 201.25 106.35 L 201.25 105.25" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_3" data-layers="F.Cu" data-reference="" data-pin=""><title>/D2</title><path d="M 181.0 86.0 L 184.46218 89.46218" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_3" data-layers="F.Cu" data-reference="" data-pin=""><title>/D2</title><path d="M 184.46218 89.46218 L 185.13312 89.46218" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_3" data-layers="F.Cu" data-reference="" data-pin=""><title>/D2</title><path d="M 185.13312 89.46218 L 186.46218 89.46218" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_4" data-layers="F.Cu" data-reference="" data-pin=""><title>/SCL</title><path d="M 188.0 103.0 L 188.0 98.0" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_4" data-layers="F.Cu" data-reference="" data-pin=""><title>/SCL</title><path d="M 191.4 118.4 L 191.4 114.4" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_4" data-layers="F.Cu" data-reference="" data-pin=""><title>/SCL</title><path d="M 188.0 98.0 L 187.08218 97.08218" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_4" data-layers="F.Cu" data-reference="" data-pin=""><title>/SCL</title><path d="M 186.5 104.5 L 188.0 103.0" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_4" data-layers="F.Cu" data-reference="" data-pin=""><title>/SCL</title><path d="M 191.4 114.4 L 186.5 109.5" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_4" data-layers="F.Cu" data-reference="" data-pin=""><title>/SCL</title><path d="M 187.08218 97.08218 L 185.13312 97.08218" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_4" data-layers="F.Cu" data-reference="" data-pin=""><title>/SCL</title><path d="M 186.5 109.5 L 186.5 104.5" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_5" data-layers="F.Cu" data-reference="" data-pin=""><title>/SDA</title><path d="M 184.5 104.5 L 182.5 102.5" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_5" data-layers="F.Cu" data-reference="" data-pin=""><title>/SDA</title><path d="M 182.5 95.0 L 182.95782 94.54218" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_5" data-layers="F.Cu" data-reference="" data-pin=""><title>/SDA</title><path d="M 189.4 114.4 L 184.5 109.5" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_5" data-layers="F.Cu" data-reference="" data-pin=""><title>/SDA</title><path d="M 189.4 114.6 L 189.4 114.4" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_5" data-layers="F.Cu" data-reference="" data-pin=""><title>/SDA</title><path d="M 182.5 102.5 L 182.5 95.0" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_5" data-layers="F.Cu" data-reference="" data-pin=""><title>/SDA</title><path d="M 189.4 118.4 L 189.4 114.6" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_5" data-layers="F.Cu" data-reference="" data-pin=""><title>/SDA</title><path d="M 182.95782 94.54218 L 185.13312 94.54218" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_5" data-layers="F.Cu" data-reference="" data-pin=""><title>/SDA</title><path d="M 184.5 109.5 L 184.5 104.5" stroke-width="0.25"/></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_1" data-layers="F.Cu B.Cu" data-reference="OLED1" data-pin="1"><title>OLED1 · 1 · /Ard5v</title><g transform="translate(185.4 118.4) rotate(0)"><circle class="pad-anchor" r="0.8"/><rect class="pad-drill" x="-0.4" y="-0.4" width="0.8" height="0.8" rx="0.4" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_2" data-layers="F.Cu B.Cu" data-reference="OLED1" data-pin="2"><title>OLED1 · 2 · /ArdGND</title><g transform="translate(187.4 118.4) rotate(0)"><rect class="pad-anchor" x="-0.8" y="-0.8" width="1.6" height="1.6" rx="0"/><rect class="pad-drill" x="-0.4" y="-0.4" width="0.8" height="0.8" rx="0.4" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_5" data-layers="F.Cu B.Cu" data-reference="OLED1" data-pin="3"><title>OLED1 · 3 · /SDA</title><g transform="translate(189.4 118.4) rotate(0)"><circle class="pad-anchor" r="0.8"/><rect class="pad-drill" x="-0.4" y="-0.4" width="0.8" height="0.8" rx="0.4" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_4" data-layers="F.Cu B.Cu" data-reference="OLED1" data-pin="4"><title>OLED1 · 4 · /SCL</title><g transform="translate(191.4 118.4) rotate(0)"><circle class="pad-anchor" r="0.8"/><rect class="pad-drill" x="-0.4" y="-0.4" width="0.8" height="0.8" rx="0.4" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_3" data-layers="F.Cu B.Cu" data-reference="R 10k" data-pin="1"><title>R 10k · 1 · /D2</title><g transform="translate(196.0 106.1) rotate(-270.0)"><circle class="pad-anchor" r="1.0"/><rect class="pad-drill" x="-0.4" y="-0.4" width="0.8" height="0.8" rx="0.4" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_2" data-layers="F.Cu B.Cu" data-reference="R 10k" data-pin="2"><title>R 10k · 2 · /ArdGND</title><g transform="translate(196.0 118.4) rotate(-270.0)"><rect class="pad-anchor" x="-1.0" y="-1.0" width="2.0" height="2.0" rx="0.2"/><rect class="pad-drill" x="-0.4" y="-0.4" width="0.8" height="0.8" rx="0.4" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_0" data-layers="F.Cu B.Cu" data-reference="SEEEDUINO" data-pin="1"><title>SEEEDUINO · 1 · /A0</title><g transform="translate(185.13312 84.38218) rotate(0)"><rect class="pad-anchor" x="-1.37414" y="-0.99949" width="2.74828" height="1.99898" rx="0.99949"/><rect class="pad-drill" x="-0.5" y="-0.5" width="1.0" height="1.0" rx="0.5" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_14" data-layers="F.Cu B.Cu" data-reference="SEEEDUINO" data-pin="2"><title>SEEEDUINO · 2 · Net-(SEEEDUINO1-Pad2)</title><g transform="translate(185.13312 86.92218) rotate(0)"><rect class="pad-anchor" x="-1.37414" y="-0.99949" width="2.74828" height="1.99898" rx="0.99949"/><rect class="pad-drill" x="-0.5" y="-0.5" width="1.0" height="1.0" rx="0.5" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_3" data-layers="F.Cu B.Cu" data-reference="SEEEDUINO" data-pin="3"><title>SEEEDUINO · 3 · /D2</title><g transform="translate(185.13312 89.46218) rotate(0)"><rect class="pad-anchor" x="-1.37414" y="-0.99949" width="2.74828" height="1.99898" rx="0.99949"/><rect class="pad-drill" x="-0.5" y="-0.5" width="1.0" height="1.0" rx="0.5" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_15" data-layers="F.Cu B.Cu" data-reference="SEEEDUINO" data-pin="4"><title>SEEEDUINO · 4 · Net-(SEEEDUINO1-Pad4)</title><g transform="translate(185.13312 92.00218) rotate(0)"><rect class="pad-anchor" x="-1.37414" y="-0.99949" width="2.74828" height="1.99898" rx="0.99949"/><rect class="pad-drill" x="-0.5" y="-0.5" width="1.0" height="1.0" rx="0.5" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_5" data-layers="F.Cu B.Cu" data-reference="SEEEDUINO" data-pin="5"><title>SEEEDUINO · 5 · /SDA</title><g transform="translate(185.13312 94.54218) rotate(0)"><rect class="pad-anchor" x="-1.37414" y="-0.99949" width="2.74828" height="1.99898" rx="0.99949"/><rect class="pad-drill" x="-0.5" y="-0.5" width="1.0" height="1.0" rx="0.5" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_4" data-layers="F.Cu B.Cu" data-reference="SEEEDUINO" data-pin="6"><title>SEEEDUINO · 6 · /SCL</title><g transform="translate(185.13312 97.08218) rotate(0)"><rect class="pad-anchor" x="-1.37414" y="-0.99949" width="2.74828" height="1.99898" rx="0.99949"/><rect class="pad-drill" x="-0.5" y="-0.5" width="1.0" height="1.0" rx="0.5" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_16" data-layers="F.Cu B.Cu" data-reference="SEEEDUINO" data-pin="7"><title>SEEEDUINO · 7 · Net-(SEEEDUINO1-Pad7)</title><g transform="translate(185.13312 99.62218) rotate(0)"><rect class="pad-anchor" x="-1.37414" y="-0.99949" width="2.74828" height="1.99898" rx="0.99949"/><rect class="pad-drill" x="-0.5" y="-0.5" width="1.0" height="1.0" rx="0.5" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_17" data-layers="F.Cu B.Cu" data-reference="SEEEDUINO" data-pin="8"><title>SEEEDUINO · 8 · Net-(SEEEDUINO1-Pad8)</title><g transform="translate(201.29768 99.62218) rotate(0)"><rect class="pad-anchor" x="-1.37414" y="-0.99949" width="2.74828" height="1.99898" rx="0.99949"/><rect class="pad-drill" x="-0.5" y="-0.5" width="1.0" height="1.0" rx="0.5" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_18" data-layers="F.Cu B.Cu" data-reference="SEEEDUINO" data-pin="9"><title>SEEEDUINO · 9 · Net-(SEEEDUINO1-Pad9)</title><g transform="translate(201.29768 97.08218) rotate(0)"><rect class="pad-anchor" x="-1.37414" y="-0.99949" width="2.74828" height="1.99898" rx="0.99949"/><rect class="pad-drill" x="-0.5" y="-0.5" width="1.0" height="1.0" rx="0.5" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_8" data-layers="F.Cu B.Cu" data-reference="SEEEDUINO" data-pin="10"><title>SEEEDUINO · 10 · Net-(SEEEDUINO1-Pad10)</title><g transform="translate(201.29768 94.54218) rotate(0)"><rect class="pad-anchor" x="-1.37414" y="-0.99949" width="2.74828" height="1.99898" rx="0.99949"/><rect class="pad-drill" x="-0.5" y="-0.5" width="1.0" height="1.0" rx="0.5" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_9" data-layers="F.Cu B.Cu" data-reference="SEEEDUINO" data-pin="11"><title>SEEEDUINO · 11 · Net-(SEEEDUINO1-Pad11)</title><g transform="translate(201.29768 92.00218) rotate(0)"><rect class="pad-anchor" x="-1.37414" y="-0.99949" width="2.74828" height="1.99898" rx="0.99949"/><rect class="pad-drill" x="-0.5" y="-0.5" width="1.0" height="1.0" rx="0.5" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_10" data-layers="F.Cu B.Cu" data-reference="SEEEDUINO" data-pin="12"><title>SEEEDUINO · 12 · Net-(SEEEDUINO1-Pad12)</title><g transform="translate(201.29768 89.46218) rotate(0)"><rect class="pad-anchor" x="-1.37414" y="-0.99949" width="2.74828" height="1.99898" rx="0.99949"/><rect class="pad-drill" x="-0.5" y="-0.5" width="1.0" height="1.0" rx="0.5" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_2" data-layers="F.Cu B.Cu" data-reference="SEEEDUINO" data-pin="13"><title>SEEEDUINO · 13 · /ArdGND</title><g transform="translate(201.29768 86.92218) rotate(0)"><rect class="pad-anchor" x="-1.37414" y="-0.99949" width="2.74828" height="1.99898" rx="0.99949"/><rect class="pad-drill" x="-0.5" y="-0.5" width="1.0" height="1.0" rx="0.5" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_1" data-layers="F.Cu B.Cu" data-reference="SEEEDUINO" data-pin="14"><title>SEEEDUINO · 14 · /Ard5v</title><g transform="translate(201.29768 84.38218) rotate(0)"><rect class="pad-anchor" x="-1.37414" y="-0.99949" width="2.74828" height="1.99898" rx="0.99949"/><rect class="pad-drill" x="-0.5" y="-0.5" width="1.0" height="1.0" rx="0.5" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_6" data-layers="F.Cu B.Cu" data-reference="SEEEDUINO" data-pin="15"><title>SEEEDUINO · 15 · /Vin</title><g transform="translate(192.0 100.7) rotate(-90.0)"><rect class="pad-anchor" x="-1.016" y="-0.508" width="2.032" height="1.016" rx="0.20015200000000002"/><rect class="pad-drill" x="-0.5" y="-0.5" width="1.0" height="1.0" rx="0.5" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_7" data-layers="F.Cu B.Cu" data-reference="SEEEDUINO" data-pin="16"><title>SEEEDUINO · 16 · /Vout</title><g transform="translate(194.55 100.7) rotate(-90.0)"><rect class="pad-anchor" x="-1.016" y="-0.508" width="2.032" height="1.016" rx="0.20015200000000002"/><rect class="pad-drill" x="-0.5" y="-0.5" width="1.0" height="1.0" rx="0.5" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_11" data-layers="F.Cu" data-reference="SEEEDUINO" data-pin="17"><title>SEEEDUINO · 17 · Net-(SEEEDUINO1-Pad17)</title><g transform="translate(191.998803 83.695813) rotate(-90.0)"><circle class="pad-anchor" r="0.5715"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_12" data-layers="F.Cu" data-reference="SEEEDUINO" data-pin="18"><title>SEEEDUINO · 18 · Net-(SEEEDUINO1-Pad18)</title><g transform="translate(194.538803 83.695813) rotate(-90.0)"><circle class="pad-anchor" r="0.5715"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_13" data-layers="F.Cu" data-reference="SEEEDUINO" data-pin="19"><title>SEEEDUINO · 19 · Net-(SEEEDUINO1-Pad19)</title><g transform="translate(191.998803 86.235813) rotate(-90.0)"><circle class="pad-anchor" r="0.5715"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_2" data-layers="F.Cu" data-reference="SEEEDUINO" data-pin="20"><title>SEEEDUINO · 20 · /ArdGND</title><g transform="translate(194.538803 86.235813) rotate(-90.0)"><circle class="pad-anchor" r="0.5715"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_3" data-layers="F.Cu B.Cu" data-reference="SW" data-pin="1"><title>SW · 1 · /D2</title><g transform="translate(181.0 86.0) rotate(-270.0)"><rect class="pad-anchor" x="-0.5" y="-1.0" width="1.0" height="2.0" rx="0.5"/><rect class="pad-drill" x="-0.4" y="-0.4" width="0.8" height="0.8" rx="0.4" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_1" data-layers="F.Cu B.Cu" data-reference="SW" data-pin="2"><title>SW · 2 · /Ard5v</title><g transform="translate(181.0 84.0) rotate(-270.0)"><rect class="pad-anchor" x="-0.5" y="-1.0" width="1.0" height="2.0" rx="0"/><rect class="pad-drill" x="-0.4" y="-0.4" width="0.8" height="0.8" rx="0.4" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="" data-layers="F.Cu B.Cu" data-reference="CHARGER" data-pin="1"><title>CHARGER · 1</title><g transform="translate(180.75 119.85) rotate(-90.0)"><rect class="pad-anchor" x="-1.5" y="-1.5" width="3.0" height="3.0" rx="0"/><rect class="pad-drill" x="-0.75" y="-0.75" width="1.5" height="1.5" rx="0.75" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="" data-layers="F.Cu B.Cu" data-reference="CHARGER" data-pin="2"><title>CHARGER · 2</title><g transform="translate(180.75 104.35) rotate(-90.0)"><rect class="pad-anchor" x="-1.5" y="-1.5" width="3.0" height="3.0" rx="0"/><rect class="pad-drill" x="-0.75" y="-0.75" width="1.5" height="1.5" rx="0.75" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_7" data-layers="F.Cu B.Cu" data-reference="CHARGER" data-pin="3"><title>CHARGER · 3 · /Vout</title><g transform="translate(180.25 97.35) rotate(-90.0)"><rect class="pad-anchor" x="-1.0" y="-1.0" width="2.0" height="2.0" rx="0"/><rect class="pad-drill" x="-0.75" y="-0.75" width="1.5" height="1.5" rx="0.75" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_6" data-layers="F.Cu B.Cu" data-reference="CHARGER" data-pin="4"><title>CHARGER · 4 · /Vin</title><g transform="translate(180.25 89.85) rotate(-90.0)"><rect class="pad-anchor" x="-1.0" y="-1.0" width="2.0" height="2.0" rx="0"/><rect class="pad-drill" x="-0.75" y="-0.75" width="1.5" height="1.5" rx="0.75" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="" data-layers="F.Cu B.Cu" data-reference="CHARGER" data-pin="5"><title>CHARGER · 5</title><g transform="translate(201.25 115.85) rotate(-90.0)"><rect class="pad-anchor" x="-1.5" y="-1.5" width="3.0" height="3.0" rx="0"/><rect class="pad-drill" x="-0.75" y="-0.75" width="1.5" height="1.5" rx="0.75" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_0" data-layers="F.Cu B.Cu" data-reference="CHARGER" data-pin="6"><title>CHARGER · 6 · /A0</title><g transform="translate(201.25 106.35) rotate(-90.0)"><rect class="pad-anchor" x="-1.5" y="-1.5" width="3.0" height="3.0" rx="0"/><rect class="pad-drill" x="-0.75" y="-0.75" width="1.5" height="1.5" rx="0.75" style="fill: white; stroke: none"/></g></g></g><g class="copper-overlay" transform=""></g><g class="component-highlights" pointer-events="none"></g><g class="board-component" data-reference="CHARGER" data-oomp-id="" tabindex="0" transform="translate(191.0000 105.1000) rotate(-90.0000)">
+<rect class="component" x="-16.5600" y="-12.0600" width="33.1200" height="24.1200" rx="0.2" />
+</g>
+<g class="board-component" data-reference="SEEEDUINO" data-oomp-id="" tabindex="0" transform="translate(184.3000 102.5000) rotate(0.0000)">
+<rect class="component" x="-1.1430" y="-22.4866" width="19.5148" height="22.5851" rx="0.2" />
+</g>
+<g class="board-component" data-reference="OLED1" data-oomp-id="" tabindex="0" transform="translate(188.6000 103.5000) rotate(0.0000)">
+<rect class="component" x="-6.7600" y="-15.3600" width="13.1200" height="31.6200" rx="0.2" />
+</g>
+<g class="board-component" data-reference="R 10k" data-oomp-id="" tabindex="0" transform="translate(196.0000 105.9000) rotate(90.0000)">
+<rect class="component" x="-1.0750" y="-1.8750" width="14.8500" height="3.7500" rx="0.2" />
+</g>
+<g class="board-component" data-reference="SW" data-oomp-id="" tabindex="0" transform="translate(181.0000 85.0000) rotate(90.0000)">
+<rect class="component" x="-2.0000" y="-1.3500" width="4.0000" height="2.7000" rx="0.2" />
+</g>
+<g class="indicator" transform="translate(191.0000 105.1000)"><rect class="indicator-plate" x="-3.6415" y="-0.8948" width="7.2829" height="1.5031" rx="0.0864" stroke="none" /><text class="indicator-text" x="0" y="-0.2756" font-family="Arial, sans-serif" font-size="0.7200" font-weight="bold" text-anchor="middle">CHARGER</text><text class="indicator-text" x="0" y="0.4176" font-family="Arial, sans-serif" font-size="0.4752" text-anchor="middle">Lipo_Charger_Step_Up_5V</text></g>
+<g class="indicator" transform="translate(192.9144 91.3059)"><rect class="indicator-plate" x="-2.6064" y="-0.8948" width="5.2128" height="1.5031" rx="0.0864" stroke="none" /><text class="indicator-text" x="0" y="-0.2756" font-family="Arial, sans-serif" font-size="0.7200" font-weight="bold" text-anchor="middle">SEEEDUINO</text><text class="indicator-text" x="0" y="0.4176" font-family="Arial, sans-serif" font-size="0.4752" text-anchor="middle">SeeeduinoXIAO</text></g>
+<g class="indicator" transform="translate(188.4000 103.9500)"><rect class="indicator-plate" x="-1.5120" y="-0.8948" width="3.0240" height="1.5031" rx="0.0864" stroke="none" /><text class="indicator-text" x="0" y="-0.2756" font-family="Arial, sans-serif" font-size="0.7200" font-weight="bold" text-anchor="middle">OLED1</text><text class="indicator-text" x="0" y="0.4176" font-family="Arial, sans-serif" font-size="0.4752" text-anchor="middle">OLED</text></g>
+<g class="indicator" transform="translate(196.0000 112.2500)"><rect class="indicator-plate" x="-1.5120" y="-0.8948" width="3.0240" height="1.5031" rx="0.0864" stroke="none" /><text class="indicator-text" x="0" y="-0.2756" font-family="Arial, sans-serif" font-size="0.7200" font-weight="bold" text-anchor="middle">R 10k</text><text class="indicator-text" x="0" y="0.4176" font-family="Arial, sans-serif" font-size="0.4752" text-anchor="middle">10k</text></g>
+<g class="indicator" transform="translate(181.0000 85.0000)"><rect class="indicator-plate" x="-1.2084" y="-0.8948" width="2.4169" height="1.5031" rx="0.0864" stroke="none" /><text class="indicator-text" x="0" y="-0.2756" font-family="Arial, sans-serif" font-size="0.7200" font-weight="bold" text-anchor="middle">SW</text><text class="indicator-text" x="0" y="0.4176" font-family="Arial, sans-serif" font-size="0.4752" text-anchor="middle">SW_PUSH</text></g>
+</svg>
+</div>
+      <div class="board-view" data-side="back" hidden><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="172.5000 75.5000 37.0000 52.5000">
+<defs>
+<style>
+.page { fill: var(--brd-page, #FFFFFF); }
+.board { fill: var(--brd-board-fill, #FFFFFF); stroke: var(--brd-board-outline, #000000); stroke-width: 0.35; }
+.edge-cut { fill: none; stroke: var(--brd-board-outline, #000000); stroke-width: 0.25; }
+.component { fill: var(--brd-component-fill, #FFFFFF); stroke: var(--brd-component-outline, #000000); stroke-width: 0.18; }
+.mechanical-pad { fill: var(--brd-page, #FFFFFF); stroke: var(--brd-component-outline, #000000); stroke-width: 0.18; }
+.mounting-hole { fill: var(--brd-page, #FFFFFF); stroke: var(--brd-component-outline, #000000); stroke-width: 0.22; }
+.reference { fill: var(--brd-text, #000000); font-family: Arial, sans-serif; font-size: 0.72px; text-anchor: middle; paint-order: stroke; stroke: var(--brd-plate, #FFFFFF); stroke-width: 0.35px; }
+.indicator-plate { fill: var(--brd-plate, #FFFFFF); fill-opacity: .55; }
+.indicator-text { fill: var(--brd-plate-text, #000000); }
+</style>
+</defs>
+<rect class="page" x="172.5000" y="75.5000" width="37.0000" height="52.5000" />
+<rect class="board" x="178.5000" y="81.5000" width="25.0000" height="40.5000" rx="1.0" />
+<polyline class="edge-cut" points="203.5000,106.0000 203.5000,82.5000" />
+<polyline class="edge-cut" points="203.5000,118.5000 203.5000,121.0000" />
+<polyline class="edge-cut" points="202.5000,107.0000 202.0000,107.0000" />
+<polyline class="edge-cut" points="202.5000,117.5000 202.0000,117.5000" />
+<polyline class="edge-cut" points="202.5000,122.0000 179.5000,122.0000" />
+<polyline class="edge-cut" points="201.0000,116.5000 201.0000,108.0000" />
+<polyline class="edge-cut" points="179.5000,81.5000 202.5000,81.5000" />
+<polyline class="edge-cut" points="178.5000,121.0000 178.5000,82.5000" />
+<polyline class="edge-cut" points="203.5000,82.5000 203.4914,82.3695 203.4659,82.2412 203.4239,82.1173 203.3660,82.0000 203.2934,81.8912 203.2071,81.7929 203.1088,81.7066 203.0000,81.6340 202.8827,81.5761 202.7588,81.5341 202.6305,81.5086 202.5000,81.5000" />
+<polyline class="edge-cut" points="203.5000,118.5000 203.4914,118.3695 203.4659,118.2412 203.4239,118.1173 203.3660,118.0000 203.2934,117.8912 203.2071,117.7929 203.1088,117.7066 203.0000,117.6340 202.8827,117.5761 202.7588,117.5341 202.6305,117.5086 202.5000,117.5000" />
+<polyline class="edge-cut" points="202.5000,107.0000 202.6305,106.9914 202.7588,106.9659 202.8827,106.9239 203.0000,106.8660 203.1088,106.7934 203.2071,106.7071 203.2934,106.6088 203.3660,106.5000 203.4239,106.3827 203.4659,106.2588 203.4914,106.1305 203.5000,106.0000" />
+<polyline class="edge-cut" points="202.5000,122.0000 202.6305,121.9914 202.7588,121.9659 202.8827,121.9239 203.0000,121.8660 203.1088,121.7934 203.2071,121.7071 203.2934,121.6088 203.3660,121.5000 203.4239,121.3827 203.4659,121.2588 203.4914,121.1305 203.5000,121.0000" />
+<polyline class="edge-cut" points="202.0000,107.0000 201.8695,107.0086 201.7412,107.0341 201.6173,107.0761 201.5000,107.1340 201.3912,107.2066 201.2929,107.2929 201.2066,107.3912 201.1340,107.5000 201.0761,107.6173 201.0341,107.7412 201.0086,107.8695 201.0000,108.0000" />
+<polyline class="edge-cut" points="201.0000,116.5000 201.0086,116.6305 201.0341,116.7588 201.0761,116.8827 201.1340,117.0000 201.2066,117.1088 201.2929,117.2071 201.3912,117.2934 201.5000,117.3660 201.6173,117.4239 201.7412,117.4659 201.8695,117.4914 202.0000,117.5000" />
+<polyline class="edge-cut" points="179.5000,81.5000 179.3695,81.5086 179.2412,81.5341 179.1173,81.5761 179.0000,81.6340 178.8912,81.7066 178.7929,81.7929 178.7066,81.8912 178.6340,82.0000 178.5761,82.1173 178.5341,82.2412 178.5086,82.3695 178.5000,82.5000" />
+<polyline class="edge-cut" points="178.5000,121.0000 178.5086,121.1305 178.5341,121.2588 178.5761,121.3827 178.6340,121.5000 178.7066,121.6088 178.7929,121.7071 178.8912,121.7934 179.0000,121.8660 179.1173,121.9239 179.2412,121.9659 179.3695,121.9914 179.5000,122.0000" />
+<g class="copper-base" transform="translate(382.000000 0) scale(-1 1)"><g class="copper-feature copper-segment" data-net-id="net_0_7" data-layers="B.Cu" data-reference="" data-pin=""><title>/Vout</title><path d="M 180.25 97.35 L 180.25 98.75" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_7" data-layers="B.Cu" data-reference="" data-pin=""><title>/Vout</title><path d="M 180.25 98.75 L 184.5 103.0" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_7" data-layers="B.Cu" data-reference="" data-pin=""><title>/Vout</title><path d="M 192.25 103.0 L 194.55 100.7" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_7" data-layers="B.Cu" data-reference="" data-pin=""><title>/Vout</title><path d="M 184.5 103.0 L 192.25 103.0" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_6" data-layers="B.Cu" data-reference="" data-pin=""><title>/Vin</title><path d="M 185.0 102.5 L 190.2 102.5" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_6" data-layers="B.Cu" data-reference="" data-pin=""><title>/Vin</title><path d="M 190.2 102.5 L 192.0 100.7" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_6" data-layers="B.Cu" data-reference="" data-pin=""><title>/Vin</title><path d="M 180.35 89.85 L 183.0 92.5" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_6" data-layers="B.Cu" data-reference="" data-pin=""><title>/Vin</title><path d="M 180.25 89.85 L 180.35 89.85" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_6" data-layers="B.Cu" data-reference="" data-pin=""><title>/Vin</title><path d="M 183.0 92.5 L 183.0 100.5" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_6" data-layers="B.Cu" data-reference="" data-pin=""><title>/Vin</title><path d="M 183.0 100.5 L 185.0 102.5" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_0" data-layers="F.Cu" data-reference="" data-pin=""><title>/A0</title><path d="M 201.25 106.35 L 201.25 105.25" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_3" data-layers="F.Cu" data-reference="" data-pin=""><title>/D2</title><path d="M 181.0 86.0 L 184.46218 89.46218" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_3" data-layers="F.Cu" data-reference="" data-pin=""><title>/D2</title><path d="M 184.46218 89.46218 L 185.13312 89.46218" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_3" data-layers="F.Cu" data-reference="" data-pin=""><title>/D2</title><path d="M 185.13312 89.46218 L 186.46218 89.46218" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_4" data-layers="F.Cu" data-reference="" data-pin=""><title>/SCL</title><path d="M 188.0 103.0 L 188.0 98.0" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_4" data-layers="F.Cu" data-reference="" data-pin=""><title>/SCL</title><path d="M 191.4 118.4 L 191.4 114.4" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_4" data-layers="F.Cu" data-reference="" data-pin=""><title>/SCL</title><path d="M 188.0 98.0 L 187.08218 97.08218" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_4" data-layers="F.Cu" data-reference="" data-pin=""><title>/SCL</title><path d="M 186.5 104.5 L 188.0 103.0" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_4" data-layers="F.Cu" data-reference="" data-pin=""><title>/SCL</title><path d="M 191.4 114.4 L 186.5 109.5" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_4" data-layers="F.Cu" data-reference="" data-pin=""><title>/SCL</title><path d="M 187.08218 97.08218 L 185.13312 97.08218" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_4" data-layers="F.Cu" data-reference="" data-pin=""><title>/SCL</title><path d="M 186.5 109.5 L 186.5 104.5" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_5" data-layers="F.Cu" data-reference="" data-pin=""><title>/SDA</title><path d="M 184.5 104.5 L 182.5 102.5" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_5" data-layers="F.Cu" data-reference="" data-pin=""><title>/SDA</title><path d="M 182.5 95.0 L 182.95782 94.54218" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_5" data-layers="F.Cu" data-reference="" data-pin=""><title>/SDA</title><path d="M 189.4 114.4 L 184.5 109.5" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_5" data-layers="F.Cu" data-reference="" data-pin=""><title>/SDA</title><path d="M 189.4 114.6 L 189.4 114.4" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_5" data-layers="F.Cu" data-reference="" data-pin=""><title>/SDA</title><path d="M 182.5 102.5 L 182.5 95.0" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_5" data-layers="F.Cu" data-reference="" data-pin=""><title>/SDA</title><path d="M 189.4 118.4 L 189.4 114.6" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_5" data-layers="F.Cu" data-reference="" data-pin=""><title>/SDA</title><path d="M 182.95782 94.54218 L 185.13312 94.54218" stroke-width="0.25"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_5" data-layers="F.Cu" data-reference="" data-pin=""><title>/SDA</title><path d="M 184.5 109.5 L 184.5 104.5" stroke-width="0.25"/></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_1" data-layers="F.Cu B.Cu" data-reference="OLED1" data-pin="1"><title>OLED1 · 1 · /Ard5v</title><g transform="translate(185.4 118.4) rotate(0)"><circle class="pad-anchor" r="0.8"/><rect class="pad-drill" x="-0.4" y="-0.4" width="0.8" height="0.8" rx="0.4" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_2" data-layers="F.Cu B.Cu" data-reference="OLED1" data-pin="2"><title>OLED1 · 2 · /ArdGND</title><g transform="translate(187.4 118.4) rotate(0)"><rect class="pad-anchor" x="-0.8" y="-0.8" width="1.6" height="1.6" rx="0"/><rect class="pad-drill" x="-0.4" y="-0.4" width="0.8" height="0.8" rx="0.4" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_5" data-layers="F.Cu B.Cu" data-reference="OLED1" data-pin="3"><title>OLED1 · 3 · /SDA</title><g transform="translate(189.4 118.4) rotate(0)"><circle class="pad-anchor" r="0.8"/><rect class="pad-drill" x="-0.4" y="-0.4" width="0.8" height="0.8" rx="0.4" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_4" data-layers="F.Cu B.Cu" data-reference="OLED1" data-pin="4"><title>OLED1 · 4 · /SCL</title><g transform="translate(191.4 118.4) rotate(0)"><circle class="pad-anchor" r="0.8"/><rect class="pad-drill" x="-0.4" y="-0.4" width="0.8" height="0.8" rx="0.4" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_3" data-layers="F.Cu B.Cu" data-reference="R 10k" data-pin="1"><title>R 10k · 1 · /D2</title><g transform="translate(196.0 106.1) rotate(-270.0)"><circle class="pad-anchor" r="1.0"/><rect class="pad-drill" x="-0.4" y="-0.4" width="0.8" height="0.8" rx="0.4" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_2" data-layers="F.Cu B.Cu" data-reference="R 10k" data-pin="2"><title>R 10k · 2 · /ArdGND</title><g transform="translate(196.0 118.4) rotate(-270.0)"><rect class="pad-anchor" x="-1.0" y="-1.0" width="2.0" height="2.0" rx="0.2"/><rect class="pad-drill" x="-0.4" y="-0.4" width="0.8" height="0.8" rx="0.4" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_0" data-layers="F.Cu B.Cu" data-reference="SEEEDUINO" data-pin="1"><title>SEEEDUINO · 1 · /A0</title><g transform="translate(185.13312 84.38218) rotate(0)"><rect class="pad-anchor" x="-1.37414" y="-0.99949" width="2.74828" height="1.99898" rx="0.99949"/><rect class="pad-drill" x="-0.5" y="-0.5" width="1.0" height="1.0" rx="0.5" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_14" data-layers="F.Cu B.Cu" data-reference="SEEEDUINO" data-pin="2"><title>SEEEDUINO · 2 · Net-(SEEEDUINO1-Pad2)</title><g transform="translate(185.13312 86.92218) rotate(0)"><rect class="pad-anchor" x="-1.37414" y="-0.99949" width="2.74828" height="1.99898" rx="0.99949"/><rect class="pad-drill" x="-0.5" y="-0.5" width="1.0" height="1.0" rx="0.5" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_3" data-layers="F.Cu B.Cu" data-reference="SEEEDUINO" data-pin="3"><title>SEEEDUINO · 3 · /D2</title><g transform="translate(185.13312 89.46218) rotate(0)"><rect class="pad-anchor" x="-1.37414" y="-0.99949" width="2.74828" height="1.99898" rx="0.99949"/><rect class="pad-drill" x="-0.5" y="-0.5" width="1.0" height="1.0" rx="0.5" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_15" data-layers="F.Cu B.Cu" data-reference="SEEEDUINO" data-pin="4"><title>SEEEDUINO · 4 · Net-(SEEEDUINO1-Pad4)</title><g transform="translate(185.13312 92.00218) rotate(0)"><rect class="pad-anchor" x="-1.37414" y="-0.99949" width="2.74828" height="1.99898" rx="0.99949"/><rect class="pad-drill" x="-0.5" y="-0.5" width="1.0" height="1.0" rx="0.5" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_5" data-layers="F.Cu B.Cu" data-reference="SEEEDUINO" data-pin="5"><title>SEEEDUINO · 5 · /SDA</title><g transform="translate(185.13312 94.54218) rotate(0)"><rect class="pad-anchor" x="-1.37414" y="-0.99949" width="2.74828" height="1.99898" rx="0.99949"/><rect class="pad-drill" x="-0.5" y="-0.5" width="1.0" height="1.0" rx="0.5" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_4" data-layers="F.Cu B.Cu" data-reference="SEEEDUINO" data-pin="6"><title>SEEEDUINO · 6 · /SCL</title><g transform="translate(185.13312 97.08218) rotate(0)"><rect class="pad-anchor" x="-1.37414" y="-0.99949" width="2.74828" height="1.99898" rx="0.99949"/><rect class="pad-drill" x="-0.5" y="-0.5" width="1.0" height="1.0" rx="0.5" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_16" data-layers="F.Cu B.Cu" data-reference="SEEEDUINO" data-pin="7"><title>SEEEDUINO · 7 · Net-(SEEEDUINO1-Pad7)</title><g transform="translate(185.13312 99.62218) rotate(0)"><rect class="pad-anchor" x="-1.37414" y="-0.99949" width="2.74828" height="1.99898" rx="0.99949"/><rect class="pad-drill" x="-0.5" y="-0.5" width="1.0" height="1.0" rx="0.5" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_17" data-layers="F.Cu B.Cu" data-reference="SEEEDUINO" data-pin="8"><title>SEEEDUINO · 8 · Net-(SEEEDUINO1-Pad8)</title><g transform="translate(201.29768 99.62218) rotate(0)"><rect class="pad-anchor" x="-1.37414" y="-0.99949" width="2.74828" height="1.99898" rx="0.99949"/><rect class="pad-drill" x="-0.5" y="-0.5" width="1.0" height="1.0" rx="0.5" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_18" data-layers="F.Cu B.Cu" data-reference="SEEEDUINO" data-pin="9"><title>SEEEDUINO · 9 · Net-(SEEEDUINO1-Pad9)</title><g transform="translate(201.29768 97.08218) rotate(0)"><rect class="pad-anchor" x="-1.37414" y="-0.99949" width="2.74828" height="1.99898" rx="0.99949"/><rect class="pad-drill" x="-0.5" y="-0.5" width="1.0" height="1.0" rx="0.5" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_8" data-layers="F.Cu B.Cu" data-reference="SEEEDUINO" data-pin="10"><title>SEEEDUINO · 10 · Net-(SEEEDUINO1-Pad10)</title><g transform="translate(201.29768 94.54218) rotate(0)"><rect class="pad-anchor" x="-1.37414" y="-0.99949" width="2.74828" height="1.99898" rx="0.99949"/><rect class="pad-drill" x="-0.5" y="-0.5" width="1.0" height="1.0" rx="0.5" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_9" data-layers="F.Cu B.Cu" data-reference="SEEEDUINO" data-pin="11"><title>SEEEDUINO · 11 · Net-(SEEEDUINO1-Pad11)</title><g transform="translate(201.29768 92.00218) rotate(0)"><rect class="pad-anchor" x="-1.37414" y="-0.99949" width="2.74828" height="1.99898" rx="0.99949"/><rect class="pad-drill" x="-0.5" y="-0.5" width="1.0" height="1.0" rx="0.5" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_10" data-layers="F.Cu B.Cu" data-reference="SEEEDUINO" data-pin="12"><title>SEEEDUINO · 12 · Net-(SEEEDUINO1-Pad12)</title><g transform="translate(201.29768 89.46218) rotate(0)"><rect class="pad-anchor" x="-1.37414" y="-0.99949" width="2.74828" height="1.99898" rx="0.99949"/><rect class="pad-drill" x="-0.5" y="-0.5" width="1.0" height="1.0" rx="0.5" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_2" data-layers="F.Cu B.Cu" data-reference="SEEEDUINO" data-pin="13"><title>SEEEDUINO · 13 · /ArdGND</title><g transform="translate(201.29768 86.92218) rotate(0)"><rect class="pad-anchor" x="-1.37414" y="-0.99949" width="2.74828" height="1.99898" rx="0.99949"/><rect class="pad-drill" x="-0.5" y="-0.5" width="1.0" height="1.0" rx="0.5" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_1" data-layers="F.Cu B.Cu" data-reference="SEEEDUINO" data-pin="14"><title>SEEEDUINO · 14 · /Ard5v</title><g transform="translate(201.29768 84.38218) rotate(0)"><rect class="pad-anchor" x="-1.37414" y="-0.99949" width="2.74828" height="1.99898" rx="0.99949"/><rect class="pad-drill" x="-0.5" y="-0.5" width="1.0" height="1.0" rx="0.5" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_6" data-layers="F.Cu B.Cu" data-reference="SEEEDUINO" data-pin="15"><title>SEEEDUINO · 15 · /Vin</title><g transform="translate(192.0 100.7) rotate(-90.0)"><rect class="pad-anchor" x="-1.016" y="-0.508" width="2.032" height="1.016" rx="0.20015200000000002"/><rect class="pad-drill" x="-0.5" y="-0.5" width="1.0" height="1.0" rx="0.5" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_7" data-layers="F.Cu B.Cu" data-reference="SEEEDUINO" data-pin="16"><title>SEEEDUINO · 16 · /Vout</title><g transform="translate(194.55 100.7) rotate(-90.0)"><rect class="pad-anchor" x="-1.016" y="-0.508" width="2.032" height="1.016" rx="0.20015200000000002"/><rect class="pad-drill" x="-0.5" y="-0.5" width="1.0" height="1.0" rx="0.5" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_11" data-layers="F.Cu" data-reference="SEEEDUINO" data-pin="17"><title>SEEEDUINO · 17 · Net-(SEEEDUINO1-Pad17)</title><g transform="translate(191.998803 83.695813) rotate(-90.0)"><circle class="pad-anchor" r="0.5715"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_12" data-layers="F.Cu" data-reference="SEEEDUINO" data-pin="18"><title>SEEEDUINO · 18 · Net-(SEEEDUINO1-Pad18)</title><g transform="translate(194.538803 83.695813) rotate(-90.0)"><circle class="pad-anchor" r="0.5715"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_13" data-layers="F.Cu" data-reference="SEEEDUINO" data-pin="19"><title>SEEEDUINO · 19 · Net-(SEEEDUINO1-Pad19)</title><g transform="translate(191.998803 86.235813) rotate(-90.0)"><circle class="pad-anchor" r="0.5715"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_2" data-layers="F.Cu" data-reference="SEEEDUINO" data-pin="20"><title>SEEEDUINO · 20 · /ArdGND</title><g transform="translate(194.538803 86.235813) rotate(-90.0)"><circle class="pad-anchor" r="0.5715"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_3" data-layers="F.Cu B.Cu" data-reference="SW" data-pin="1"><title>SW · 1 · /D2</title><g transform="translate(181.0 86.0) rotate(-270.0)"><rect class="pad-anchor" x="-0.5" y="-1.0" width="1.0" height="2.0" rx="0.5"/><rect class="pad-drill" x="-0.4" y="-0.4" width="0.8" height="0.8" rx="0.4" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_1" data-layers="F.Cu B.Cu" data-reference="SW" data-pin="2"><title>SW · 2 · /Ard5v</title><g transform="translate(181.0 84.0) rotate(-270.0)"><rect class="pad-anchor" x="-0.5" y="-1.0" width="1.0" height="2.0" rx="0"/><rect class="pad-drill" x="-0.4" y="-0.4" width="0.8" height="0.8" rx="0.4" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="" data-layers="F.Cu B.Cu" data-reference="CHARGER" data-pin="1"><title>CHARGER · 1</title><g transform="translate(180.75 119.85) rotate(-90.0)"><rect class="pad-anchor" x="-1.5" y="-1.5" width="3.0" height="3.0" rx="0"/><rect class="pad-drill" x="-0.75" y="-0.75" width="1.5" height="1.5" rx="0.75" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="" data-layers="F.Cu B.Cu" data-reference="CHARGER" data-pin="2"><title>CHARGER · 2</title><g transform="translate(180.75 104.35) rotate(-90.0)"><rect class="pad-anchor" x="-1.5" y="-1.5" width="3.0" height="3.0" rx="0"/><rect class="pad-drill" x="-0.75" y="-0.75" width="1.5" height="1.5" rx="0.75" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_7" data-layers="F.Cu B.Cu" data-reference="CHARGER" data-pin="3"><title>CHARGER · 3 · /Vout</title><g transform="translate(180.25 97.35) rotate(-90.0)"><rect class="pad-anchor" x="-1.0" y="-1.0" width="2.0" height="2.0" rx="0"/><rect class="pad-drill" x="-0.75" y="-0.75" width="1.5" height="1.5" rx="0.75" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_6" data-layers="F.Cu B.Cu" data-reference="CHARGER" data-pin="4"><title>CHARGER · 4 · /Vin</title><g transform="translate(180.25 89.85) rotate(-90.0)"><rect class="pad-anchor" x="-1.0" y="-1.0" width="2.0" height="2.0" rx="0"/><rect class="pad-drill" x="-0.75" y="-0.75" width="1.5" height="1.5" rx="0.75" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="" data-layers="F.Cu B.Cu" data-reference="CHARGER" data-pin="5"><title>CHARGER · 5</title><g transform="translate(201.25 115.85) rotate(-90.0)"><rect class="pad-anchor" x="-1.5" y="-1.5" width="3.0" height="3.0" rx="0"/><rect class="pad-drill" x="-0.75" y="-0.75" width="1.5" height="1.5" rx="0.75" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_0" data-layers="F.Cu B.Cu" data-reference="CHARGER" data-pin="6"><title>CHARGER · 6 · /A0</title><g transform="translate(201.25 106.35) rotate(-90.0)"><rect class="pad-anchor" x="-1.5" y="-1.5" width="3.0" height="3.0" rx="0"/><rect class="pad-drill" x="-0.75" y="-0.75" width="1.5" height="1.5" rx="0.75" style="fill: white; stroke: none"/></g></g></g><g class="copper-overlay" transform="translate(382.000000 0) scale(-1 1)"></g><g class="component-highlights" pointer-events="none"></g></svg>
+</div>
+      <div id="schematic-view" class="schematic-view" hidden data-side="schematic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="72.4700 57.6745 163.7492 66.0710">
+<style>.sch-page { fill: var(--sch-page, #ffffff); }.sch-wire { fill: none; stroke: var(--net-color, var(--sch-ink, #171717)); stroke-linecap: round; }.sch-wire-hit { stroke: #000000; stroke-opacity: 0; stroke-width: 1.0; pointer-events: stroke; cursor: pointer; }.sch-pin-hit { fill: none; stroke: #000000; stroke-opacity: 0; stroke-width: 0.9; pointer-events: stroke; cursor: pointer; }.sch-junction { fill: var(--sch-ink, #171717); stroke: none; }.sch-no-connect { stroke: var(--sch-note, #b0543f); fill: none; stroke-width: 0.25; stroke-linecap: round; }.sch-pin { fill: none; stroke: var(--sch-ink, #171717); stroke-width: 0.3048; stroke-linecap: round; }.sch-pin-number { fill: var(--sch-ink, #171717); }.sch-pin-name { fill: var(--sch-ink, #171717); font-weight: 700; }.sch-ref { fill: var(--sch-ink, #171717); font-weight: 800; }.sch-value { fill: var(--sch-ink, #171717); }.sch-label { fill: var(--net-color, var(--sch-ink, #171717)); }.sch-label-pill { fill: var(--accent-soft, #ffe4db); fill-opacity: .55; stroke: var(--accent, #ff5c35); stroke-width: 0.2; }.sch-label-pill-text { fill: var(--accent, #ff5c35); font-weight: 600; }.sch-note { fill: none; stroke: var(--sch-note, #8a7f6a); }.sch-note-text { fill: var(--sch-note, #8a7f6a); }.sch-sheet-box { fill: var(--sch-page, #ffffff); stroke: var(--sch-ink, #171717); stroke-width: 0.254; }.sch-sheet-text { fill: var(--sch-ink, #171717); }.sch-missing { fill: none; stroke: var(--sch-note, #b0543f); stroke-width: 0.2; stroke-dasharray: 0.8 0.5; }.sch-filled-body { fill: var(--sch-body, #f0ede4); stroke: var(--sch-ink, #171717); }.sch-filled-page { fill: var(--sch-page, #ffffff); stroke: var(--sch-ink, #171717); }.sch-graphic { fill: none; stroke: var(--sch-ink, #171717); }.sch-ref, .sch-value, .sch-pin-number, .sch-pin-name, .sch-label, .sch-label-pill-text, .sch-note-text, .sch-sheet-text { font-family: 'Segoe UI', Arial, sans-serif; }</style>
+<rect class="sch-page" x="72.4700" y="57.6745" width="163.7492" height="66.0710" />
+<g class="sch-page" data-page="kicad_file.kicad_sch" transform="translate(0.0000 0.0000)">
+<path class="sch-wire" data-net="A0" data-run="kicad_file.kicad_sch:82.5500,101.6000" stroke-width="0.3000" d="M82.5500 101.6000 L86.3600 101.6000" />
+<path class="sch-wire sch-wire-hit" data-net="A0" data-run="kicad_file.kicad_sch:82.5500,101.6000" d="M82.5500 101.6000 L86.3600 101.6000" />
+<path class="sch-wire" data-net="A0" data-run="kicad_file.kicad_sch:82.5500,101.6000" stroke-width="0.3000" d="M86.3600 101.6000 L90.1700 101.6000" />
+<path class="sch-wire sch-wire-hit" data-net="A0" data-run="kicad_file.kicad_sch:82.5500,101.6000" d="M86.3600 101.6000 L90.1700 101.6000" />
+<path class="sch-wire" data-net="A0" data-run="kicad_file.kicad_sch:82.5500,101.6000" stroke-width="0.3000" d="M86.3600 111.7600 L86.3600 101.6000" />
+<path class="sch-wire sch-wire-hit" data-net="A0" data-run="kicad_file.kicad_sch:82.5500,101.6000" d="M86.3600 111.7600 L86.3600 101.6000" />
+<path class="sch-wire" data-run="kicad_file.kicad_sch:92.7100,101.6000" stroke-width="0.3000" d="M92.7100 101.6000 L96.5200 101.6000" />
+<path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:92.7100,101.6000" d="M92.7100 101.6000 L96.5200 101.6000" />
+<path class="sch-wire" data-run="kicad_file.kicad_sch:92.7100,101.6000" stroke-width="0.3000" d="M96.5200 101.6000 L96.5200 111.7600" />
+<path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:92.7100,101.6000" d="M96.5200 101.6000 L96.5200 111.7600" />
+<path class="sch-wire" data-net="A0" data-run="kicad_file.kicad_sch:116.8400,86.3600" stroke-width="0.3000" d="M116.8400 86.3600 L123.1900 86.3600" />
+<path class="sch-wire sch-wire-hit" data-net="A0" data-run="kicad_file.kicad_sch:116.8400,86.3600" d="M116.8400 86.3600 L123.1900 86.3600" />
+<path class="sch-wire" data-net="D2" data-run="kicad_file.kicad_sch:116.8400,93.9800" stroke-width="0.3000" d="M116.8400 93.9800 L123.1900 93.9800" />
+<path class="sch-wire sch-wire-hit" data-net="D2" data-run="kicad_file.kicad_sch:116.8400,93.9800" d="M116.8400 93.9800 L123.1900 93.9800" />
+<path class="sch-wire" data-net="SDA" data-run="kicad_file.kicad_sch:116.8400,101.6000" stroke-width="0.3000" d="M116.8400 101.6000 L123.1900 101.6000" />
+<path class="sch-wire sch-wire-hit" data-net="SDA" data-run="kicad_file.kicad_sch:116.8400,101.6000" d="M116.8400 101.6000 L123.1900 101.6000" />
+<path class="sch-wire" data-net="SCL" data-run="kicad_file.kicad_sch:118.1100,105.4100" stroke-width="0.3000" d="M118.1100 105.4100 L123.1900 105.4100" />
+<path class="sch-wire sch-wire-hit" data-net="SCL" data-run="kicad_file.kicad_sch:118.1100,105.4100" d="M118.1100 105.4100 L123.1900 105.4100" />
+<path class="sch-wire" data-net="Vin" data-run="kicad_file.kicad_sch:138.4300,121.9200" stroke-width="0.3000" d="M138.4300 121.9200 L142.2400 121.9200" />
+<path class="sch-wire sch-wire-hit" data-net="Vin" data-run="kicad_file.kicad_sch:138.4300,121.9200" d="M138.4300 121.9200 L142.2400 121.9200" />
+<path class="sch-wire" data-net="Vin" data-run="kicad_file.kicad_sch:138.4300,121.9200" stroke-width="0.3000" d="M142.2400 119.3800 L142.2400 121.9200" />
+<path class="sch-wire sch-wire-hit" data-net="Vin" data-run="kicad_file.kicad_sch:138.4300,121.9200" d="M142.2400 119.3800 L142.2400 121.9200" />
+<path class="sch-wire" data-net="Vout" data-run="kicad_file.kicad_sch:147.3200,119.3800" stroke-width="0.3000" d="M147.3200 119.3800 L147.3200 121.9200" />
+<path class="sch-wire sch-wire-hit" data-net="Vout" data-run="kicad_file.kicad_sch:147.3200,119.3800" d="M147.3200 119.3800 L147.3200 121.9200" />
+<path class="sch-wire" data-net="Vout" data-run="kicad_file.kicad_sch:147.3200,119.3800" stroke-width="0.3000" d="M147.3200 121.9200 L149.8600 121.9200" />
+<path class="sch-wire sch-wire-hit" data-net="Vout" data-run="kicad_file.kicad_sch:147.3200,119.3800" d="M147.3200 121.9200 L149.8600 121.9200" />
+<path class="sch-wire" data-net="ArdGND" data-run="kicad_file.kicad_sch:151.1300,71.1200" stroke-width="0.3000" d="M151.1300 71.1200 L151.1300 74.9300" />
+<path class="sch-wire sch-wire-hit" data-net="ArdGND" data-run="kicad_file.kicad_sch:151.1300,71.1200" d="M151.1300 71.1200 L151.1300 74.9300" />
+<path class="sch-wire" data-net="Ard5v" data-run="kicad_file.kicad_sch:165.1000,86.3600" stroke-width="0.3000" d="M165.1000 86.3600 L170.1800 86.3600" />
+<path class="sch-wire sch-wire-hit" data-net="Ard5v" data-run="kicad_file.kicad_sch:165.1000,86.3600" d="M165.1000 86.3600 L170.1800 86.3600" />
+<path class="sch-wire" data-net="ArdGND" data-run="kicad_file.kicad_sch:165.1000,90.1700" stroke-width="0.3000" d="M165.1000 90.1700 L171.4500 90.1700" />
+<path class="sch-wire sch-wire-hit" data-net="ArdGND" data-run="kicad_file.kicad_sch:165.1000,90.1700" d="M165.1000 90.1700 L171.4500 90.1700" />
+<path class="sch-wire" data-net="ArdGND" data-run="kicad_file.kicad_sch:181.6100,109.2200" stroke-width="0.3000" d="M181.6100 109.2200 L185.4200 109.2200" />
+<path class="sch-wire sch-wire-hit" data-net="ArdGND" data-run="kicad_file.kicad_sch:181.6100,109.2200" d="M181.6100 109.2200 L185.4200 109.2200" />
+<path class="sch-wire" data-net="D2" data-run="kicad_file.kicad_sch:182.8800,97.7900" stroke-width="0.3000" d="M185.4200 97.7900 L182.8800 97.7900" />
+<path class="sch-wire sch-wire-hit" data-net="D2" data-run="kicad_file.kicad_sch:182.8800,97.7900" d="M185.4200 97.7900 L182.8800 97.7900" />
+<path class="sch-wire" data-net="D2" data-run="kicad_file.kicad_sch:182.8800,97.7900" stroke-width="0.3000" d="M185.4200 100.3300 L185.4200 97.7900" />
+<path class="sch-wire sch-wire-hit" data-net="D2" data-run="kicad_file.kicad_sch:182.8800,97.7900" d="M185.4200 100.3300 L185.4200 97.7900" />
+<path class="sch-wire" data-net="ArdGND" data-run="kicad_file.kicad_sch:181.6100,109.2200" stroke-width="0.3000" d="M185.4200 109.2200 L185.4200 107.9500" />
+<path class="sch-wire sch-wire-hit" data-net="ArdGND" data-run="kicad_file.kicad_sch:181.6100,109.2200" d="M185.4200 109.2200 L185.4200 107.9500" />
+<path class="sch-wire" data-net="D2" data-run="kicad_file.kicad_sch:194.3100,96.5200" stroke-width="0.3000" d="M194.3100 96.5200 L199.3900 96.5200" />
+<path class="sch-wire sch-wire-hit" data-net="D2" data-run="kicad_file.kicad_sch:194.3100,96.5200" d="M194.3100 96.5200 L199.3900 96.5200" />
+<path class="sch-wire" data-net="Ard5v" data-run="kicad_file.kicad_sch:194.3100,114.3000" stroke-width="0.3000" d="M194.3100 114.3000 L199.3900 114.3000" />
+<path class="sch-wire sch-wire-hit" data-net="Ard5v" data-run="kicad_file.kicad_sch:194.3100,114.3000" d="M194.3100 114.3000 L199.3900 114.3000" />
+<path class="sch-wire" data-net="D2" data-run="kicad_file.kicad_sch:194.3100,96.5200" stroke-width="0.3000" d="M199.3900 96.5200 L199.3900 97.7900" />
+<path class="sch-wire sch-wire-hit" data-net="D2" data-run="kicad_file.kicad_sch:194.3100,96.5200" d="M199.3900 96.5200 L199.3900 97.7900" />
+<path class="sch-wire" data-net="Ard5v" data-run="kicad_file.kicad_sch:194.3100,114.3000" stroke-width="0.3000" d="M199.3900 113.0300 L199.3900 114.3000" />
+<path class="sch-wire sch-wire-hit" data-net="Ard5v" data-run="kicad_file.kicad_sch:194.3100,114.3000" d="M199.3900 113.0300 L199.3900 114.3000" />
+<path class="sch-no-connect" d="M164.5000 104.8100 L165.7000 106.0100 M164.5000 106.0100 L165.7000 104.8100" />
+<path class="sch-no-connect" d="M122.5900 97.1900 L123.7900 98.3900 M122.5900 98.3900 L123.7900 97.1900" />
+<path class="sch-no-connect" d="M164.5000 101.0000 L165.7000 102.2000 M164.5000 102.2000 L165.7000 101.0000" />
+<path class="sch-no-connect" d="M76.8700 85.7600 L78.0700 86.9600 M76.8700 86.9600 L78.0700 85.7600" />
+<path class="sch-no-connect" d="M122.5900 108.6200 L123.7900 109.8200 M122.5900 109.8200 L123.7900 108.6200" />
+<path class="sch-no-connect" d="M164.5000 108.6200 L165.7000 109.8200 M164.5000 109.8200 L165.7000 108.6200" />
+<path class="sch-no-connect" d="M164.5000 93.3800 L165.7000 94.5800 M164.5000 94.5800 L165.7000 93.3800" />
+<path class="sch-no-connect" d="M146.7200 74.3300 L147.9200 75.5300 M146.7200 75.5300 L147.9200 74.3300" />
+<path class="sch-no-connect" d="M142.9100 74.3300 L144.1100 75.5300 M142.9100 75.5300 L144.1100 74.3300" />
+<path class="sch-no-connect" d="M164.5000 97.1900 L165.7000 98.3900 M164.5000 98.3900 L165.7000 97.1900" />
+<path class="sch-no-connect" d="M139.1000 74.3300 L140.3000 75.5300 M139.1000 75.5300 L140.3000 74.3300" />
+<path class="sch-no-connect" d="M122.5900 89.5700 L123.7900 90.7700 M122.5900 90.7700 L123.7900 89.5700" />
+<path class="sch-no-connect" d="M76.8700 89.5700 L78.0700 90.7700 M76.8700 90.7700 L78.0700 89.5700" />
+<circle class="sch-junction" cx="86.3600" cy="101.6000" r="0.4500" />
+<g class="sch-symbol" data-reference="R1" data-value="10k" tabindex="0"
+ data-bounds="184.0540,101.2500,2.7320,5.7800"
+>
+<g transform="translate(185.4200 104.1400)">
+<rect class="sch-graphic" stroke-width="0.3000" x="-1.0160" y="-2.5400" width="2.0320" height="5.0800" />
+<line class="sch-pin" x1="0.0000" y1="-3.8100" x2="-0.0000" y2="-2.5400" />
+<line class="sch-pin" x1="0.0000" y1="3.8100" x2="0.0000" y2="2.5400" />
+</g>
+<line class="sch-pin-hit" data-reference="R1" data-pin="1" data-net="D2" data-run="kicad_file.kicad_sch:182.8800,97.7900" x1="185.4200" y1="100.3300" x2="185.4200" y2="101.6000" />
+<text class="sch-pin-number" x="184.5700" y="100.7110" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
+<text class="sch-pin-name" x="186.3200" y="101.2190" font-size="1.4000" text-anchor="middle" dominant-baseline="central">~</text>
+<line class="sch-pin-hit" data-reference="R1" data-pin="2" data-net="ArdGND" data-run="kicad_file.kicad_sch:181.6100,109.2200" x1="185.4200" y1="107.9500" x2="185.4200" y2="106.6800" />
+<text class="sch-pin-number" x="186.2700" y="107.5690" font-size="1.4000" text-anchor="middle" dominant-baseline="central">2</text>
+<text class="sch-pin-name" x="184.5200" y="107.0610" font-size="1.4000" text-anchor="middle" dominant-baseline="central">~</text>
+<text class="sch-ref" x="181.9076" y="104.1400" font-size="1.3447" text-anchor="middle" dominant-baseline="central" transform="rotate(90.0000 181.9076 104.1400)">R1</text>
+<text class="sch-value" x="180.2948" y="104.1400" font-size="0.9676" text-anchor="middle" dominant-baseline="central" transform="rotate(90.0000 180.2948 104.1400)">10k</text>
+</g>
+<g class="sch-symbol" data-reference="BT1" data-value="Lipo 400mah 3.7v" tabindex="0"
+ data-bounds="87.9150,109.3780,6.3642,4.7640"
+>
+<g transform="translate(91.4400 111.7600) rotate(-90.0000)">
+<rect class="sch-graphic sch-filled-body" stroke-width="0.3000" x="-2.0320" y="1.3970" width="4.0640" height="0.2540" />
+<rect class="sch-graphic sch-filled-body" stroke-width="0.3000" x="-2.0320" y="-1.7780" width="4.0640" height="0.2540" />
+<rect class="sch-graphic sch-filled-body" stroke-width="0.3000" x="-1.3208" y="1.9812" width="2.5908" height="0.5080" />
+<rect class="sch-graphic sch-filled-body" stroke-width="0.3000" x="-1.3208" y="-1.1938" width="2.5908" height="0.5080" />
+<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 1.5240 L0.0000 1.2700" />
+<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 1.0160 L0.0000 0.7620" />
+<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 0.5080 L0.0000 0.2540" />
+<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -0.0000 L0.0000 -0.2540" />
+<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -0.5080 L0.0000 -0.7620" />
+<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -1.7780 L0.0000 -2.5400" />
+<path class="sch-graphic" stroke-width="0.3000" d="M0.2540 -2.6670 L1.2700 -2.6670" />
+<path class="sch-graphic" stroke-width="0.3000" d="M0.7620 -3.1750 L0.7620 -2.1590" />
+<line class="sch-pin" x1="0.0000" y1="-5.0800" x2="-0.0000" y2="-2.5400" />
+<line class="sch-pin" x1="0.0000" y1="5.0800" x2="0.0000" y2="2.5400" />
+</g>
+<line class="sch-pin-hit" data-reference="BT1" data-pin="1" data-net="A0" data-run="kicad_file.kicad_sch:82.5500,101.6000" x1="86.3600" y1="111.7600" x2="88.9000" y2="111.7600" />
+<text class="sch-pin-number" x="87.1220" y="112.6100" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
+<text class="sch-pin-name" x="88.1380" y="110.8600" font-size="1.4000" text-anchor="middle" dominant-baseline="central">+</text>
+<line class="sch-pin-hit" data-reference="BT1" data-pin="2" data-run="kicad_file.kicad_sch:92.7100,101.6000" x1="96.5200" y1="111.7600" x2="93.9800" y2="111.7600" />
+<text class="sch-pin-number" x="95.7580" y="110.9100" font-size="1.4000" text-anchor="middle" dominant-baseline="central">2</text>
+<text class="sch-pin-name" x="94.7420" y="112.6600" font-size="1.4000" text-anchor="middle" dominant-baseline="central">-</text>
+<text class="sch-ref" x="91.0971" y="115.7886" font-size="1.7929" text-anchor="middle" dominant-baseline="central" transform="rotate(180.0000 91.0971 115.7886)">BT1</text>
+<text class="sch-value" x="91.0971" y="117.1022" font-size="0.3629" text-anchor="middle" dominant-baseline="central" transform="rotate(180.0000 91.0971 117.1022)">400mah 3.7v</text>
+<text class="sch-value" x="91.0971" y="117.6737" font-size="0.3629" text-anchor="middle" dominant-baseline="central" transform="rotate(180.0000 91.0971 117.6737)">Lipo</text>
+</g>
+<g class="sch-symbol" data-reference="MX1" data-value="SW_PUSH" tabindex="0"
+ data-bounds="200.3100,100.7420,1.7160,9.3360"
+>
+<g transform="translate(199.3900 105.4100) rotate(-270.0000)">
+<rect class="sch-graphic" stroke-width="0.3000" x="-4.3180" y="-1.5240" width="8.6360" height="0.2540" />
+<path class="sch-graphic" stroke-width="0.3000" d="M-1.0160 -1.5240 L-0.7620 -2.2860 L0.7620 -2.2860 L1.0160 -1.5240" />
+<line class="sch-pin" x1="-7.6200" y1="-0.0000" x2="-2.5400" y2="-0.0000" />
+<line class="sch-pin" x1="7.6200" y1="-0.0000" x2="2.5400" y2="-0.0000" />
+</g>
+<line class="sch-pin-hit" data-reference="MX1" data-pin="1" data-net="D2" data-run="kicad_file.kicad_sch:194.3100,96.5200" x1="199.3900" y1="97.7900" x2="199.3900" y2="102.8700" />
+<line class="sch-pin-hit" data-reference="MX1" data-pin="2" data-net="Ard5v" data-run="kicad_file.kicad_sch:194.3100,114.3000" x1="199.3900" y1="113.0300" x2="199.3900" y2="107.9500" />
+<text class="sch-ref" x="203.7032" y="105.4100" font-size="3.4544" text-anchor="middle" dominant-baseline="central" transform="rotate(270.0000 203.7032 105.4100)">MX1</text>
+<text class="sch-value" x="207.1937" y="105.4100" font-size="1.7624" text-anchor="middle" dominant-baseline="central" transform="rotate(270.0000 207.1937 105.4100)">SW_PUSH</text>
+</g>
+<g class="sch-symbol" data-reference="CHARGER1" data-value="Lipo_Charger_Step_Up_5V" tabindex="0"
+ data-bounds="82.2000,83.4700,19.7500,13.4000"
+>
+<g transform="translate(91.4400 90.1700)">
+<rect class="sch-graphic" stroke-width="0.3000" x="-8.8900" y="-6.3500" width="19.0500" height="12.7000" />
+<line class="sch-pin" x1="1.2700" y1="11.4300" x2="1.2700" y2="6.3500" />
+<line class="sch-pin" x1="-13.9700" y1="-0.0000" x2="-8.8900" y2="-0.0000" />
+<line class="sch-pin" x1="-1.2700" y1="11.4300" x2="-1.2700" y2="6.3500" />
+<line class="sch-pin" x1="-13.9700" y1="-3.8100" x2="-8.8900" y2="-3.8100" />
+<line class="sch-pin" x1="15.2400" y1="-3.8100" x2="10.1600" y2="-3.8100" />
+<line class="sch-pin" x1="15.2400" y1="-0.0000" x2="10.1600" y2="-0.0000" />
+</g>
+<line class="sch-pin-hit" data-reference="CHARGER1" data-pin="4" data-run="kicad_file.kicad_sch:92.7100,101.6000" x1="92.7100" y1="101.6000" x2="92.7100" y2="96.5200" />
+<text class="sch-pin-number" x="93.5600" y="100.0760" font-size="1.4000" text-anchor="middle" dominant-baseline="central">4</text>
+<text class="sch-pin-name" x="92.7100" y="96.1450" font-size="1.5000" text-anchor="middle" dominant-baseline="central">BAT-</text>
+<line class="sch-pin-hit" data-reference="CHARGER1" data-pin="2" data-run="kicad_file.kicad_sch:77.4700,90.1700" x1="77.4700" y1="90.1700" x2="82.5500" y2="90.1700" />
+<text class="sch-pin-number" x="78.9940" y="91.0200" font-size="1.4000" text-anchor="middle" dominant-baseline="central">2</text>
+<text class="sch-pin-name" x="83.2250" y="90.1700" font-size="1.5000" text-anchor="start" dominant-baseline="central">IN-</text>
+<line class="sch-pin-hit" data-reference="CHARGER1" data-pin="3" data-net="A0" data-run="kicad_file.kicad_sch:82.5500,101.6000" x1="90.1700" y1="101.6000" x2="90.1700" y2="96.5200" />
+<text class="sch-pin-number" x="91.0200" y="100.0760" font-size="1.4000" text-anchor="middle" dominant-baseline="central">3</text>
+<line class="sch-pin-hit" data-reference="CHARGER1" data-pin="1" data-run="kicad_file.kicad_sch:77.4700,86.3600" x1="77.4700" y1="86.3600" x2="82.5500" y2="86.3600" />
+<text class="sch-pin-number" x="78.9940" y="87.2100" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
+<text class="sch-pin-name" x="83.2250" y="86.3600" font-size="1.5000" text-anchor="start" dominant-baseline="central">IN+</text>
+<line class="sch-pin-hit" data-reference="CHARGER1" data-pin="5" data-net="Vin" data-run="kicad_file.kicad_sch:106.6800,86.3600" x1="106.6800" y1="86.3600" x2="101.6000" y2="86.3600" />
+<text class="sch-pin-number" x="105.1560" y="85.5100" font-size="1.4000" text-anchor="middle" dominant-baseline="central">5</text>
+<text class="sch-pin-name" x="100.9250" y="86.3600" font-size="1.5000" text-anchor="end" dominant-baseline="central">OUT+</text>
+<line class="sch-pin-hit" data-reference="CHARGER1" data-pin="6" data-net="Vout" data-run="kicad_file.kicad_sch:106.6800,90.1700" x1="106.6800" y1="90.1700" x2="101.6000" y2="90.1700" />
+<text class="sch-pin-number" x="105.1560" y="89.3200" font-size="1.4000" text-anchor="middle" dominant-baseline="central">6</text>
+<text class="sch-pin-name" x="100.9250" y="90.1700" font-size="1.5000" text-anchor="end" dominant-baseline="central">OUT-</text>
+<text class="sch-ref" x="92.0750" y="81.9442" font-size="3.1517" text-anchor="middle" dominant-baseline="central">CHARGER1</text>
+<text class="sch-value" x="92.0750" y="79.1429" font-size="1.1832" text-anchor="middle" dominant-baseline="central">Step_Up_5V</text>
+<text class="sch-value" x="92.0750" y="77.2793" font-size="1.1832" text-anchor="middle" dominant-baseline="central">Lipo_Charger_</text>
+</g>
+<g class="sch-symbol" data-reference="OLED1" data-value="OLED" tabindex="0"
+ data-bounds="200.3100,74.5800,29.9100,17.2100"
+>
+<g transform="translate(214.6300 83.8200)">
+<rect class="sch-graphic" stroke-width="0.3000" x="-13.9700" y="-8.8900" width="29.2100" height="16.5100" />
+<line class="sch-pin" x1="-19.0500" y1="-6.3500" x2="-13.9700" y2="-6.3500" />
+<line class="sch-pin" x1="-19.0500" y1="-2.5400" x2="-13.9700" y2="-2.5400" />
+<line class="sch-pin" x1="-19.0500" y1="1.2700" x2="-13.9700" y2="1.2700" />
+<line class="sch-pin" x1="-19.0500" y1="5.0800" x2="-13.9700" y2="5.0800" />
+</g>
+<line class="sch-pin-hit" data-reference="OLED1" data-pin="1" data-net="SDA" data-run="kicad_file.kicad_sch:195.5800,77.4700" x1="195.5800" y1="77.4700" x2="200.6600" y2="77.4700" />
+<text class="sch-pin-number" x="197.1040" y="78.3200" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
+<text class="sch-pin-name" x="201.3350" y="77.4700" font-size="1.5000" text-anchor="start" dominant-baseline="central">SDA</text>
+<line class="sch-pin-hit" data-reference="OLED1" data-pin="2" data-net="SCL" data-run="kicad_file.kicad_sch:195.5800,81.2800" x1="195.5800" y1="81.2800" x2="200.6600" y2="81.2800" />
+<text class="sch-pin-number" x="197.1040" y="82.1300" font-size="1.4000" text-anchor="middle" dominant-baseline="central">2</text>
+<text class="sch-pin-name" x="201.3350" y="81.2800" font-size="1.5000" text-anchor="start" dominant-baseline="central">SCL</text>
+<line class="sch-pin-hit" data-reference="OLED1" data-pin="3" data-net="Ard5v" data-run="kicad_file.kicad_sch:195.5800,85.0900" x1="195.5800" y1="85.0900" x2="200.6600" y2="85.0900" />
+<text class="sch-pin-number" x="197.1040" y="85.9400" font-size="1.4000" text-anchor="middle" dominant-baseline="central">3</text>
+<text class="sch-pin-name" x="201.3350" y="85.0900" font-size="1.5000" text-anchor="start" dominant-baseline="central">VCC</text>
+<line class="sch-pin-hit" data-reference="OLED1" data-pin="4" data-net="ArdGND" data-run="kicad_file.kicad_sch:195.5800,88.9000" x1="195.5800" y1="88.9000" x2="200.6600" y2="88.9000" />
+<text class="sch-pin-number" x="197.1040" y="89.7500" font-size="1.4000" text-anchor="middle" dominant-baseline="central">4</text>
+<text class="sch-pin-name" x="201.3350" y="88.9000" font-size="1.5000" text-anchor="start" dominant-baseline="central">GND</text>
+<text class="sch-ref" x="215.2650" y="72.8300" font-size="3.6000" text-anchor="middle" dominant-baseline="central">OLED1</text>
+<text class="sch-value" x="215.2650" y="68.2508" font-size="2.8800" text-anchor="middle" dominant-baseline="central">OLED</text>
+</g>
+<g class="sch-symbol" data-reference="SEEEDUINO1" data-value="SeeeduinoXIAO" tabindex="0"
+ data-bounds="125.3800,77.1200,37.5300,40.0700"
+>
+<g transform="translate(144.7800 97.7900)">
+<rect class="sch-graphic" stroke-width="0.3000" x="-19.0500" y="-20.3200" width="36.8300" height="39.3700" />
+<line class="sch-pin" x1="-21.5900" y1="-11.4300" x2="-19.0500" y2="-11.4300" />
+<line class="sch-pin" x1="20.3200" y1="3.8100" x2="17.7800" y2="3.8100" />
+<line class="sch-pin" x1="20.3200" y1="-0.0000" x2="17.7800" y2="-0.0000" />
+<line class="sch-pin" x1="20.3200" y1="-3.8100" x2="17.7800" y2="-3.8100" />
+<line class="sch-pin" x1="20.3200" y1="-7.6200" x2="17.7800" y2="-7.6200" />
+<line class="sch-pin" x1="20.3200" y1="-11.4300" x2="17.7800" y2="-11.4300" />
+<line class="sch-pin" x1="-2.5400" y1="21.5900" x2="-2.5400" y2="19.0500" />
+<line class="sch-pin" x1="2.5400" y1="21.5900" x2="2.5400" y2="19.0500" />
+<line class="sch-pin" x1="-5.0800" y1="-22.8600" x2="-5.0800" y2="-20.3200" />
+<line class="sch-pin" x1="-1.2700" y1="-22.8600" x2="-1.2700" y2="-20.3200" />
+<line class="sch-pin" x1="2.5400" y1="-22.8600" x2="2.5400" y2="-20.3200" />
+<line class="sch-pin" x1="-21.5900" y1="-7.6200" x2="-19.0500" y2="-7.6200" />
+<line class="sch-pin" x1="6.3500" y1="-22.8600" x2="6.3500" y2="-20.3200" />
+<line class="sch-pin" x1="-21.5900" y1="-3.8100" x2="-19.0500" y2="-3.8100" />
+<line class="sch-pin" x1="-21.5900" y1="-0.0000" x2="-19.0500" y2="-0.0000" />
+<line class="sch-pin" x1="-21.5900" y1="3.8100" x2="-19.0500" y2="3.8100" />
+<line class="sch-pin" x1="-21.5900" y1="7.6200" x2="-19.0500" y2="7.6200" />
+<line class="sch-pin" x1="-21.5900" y1="11.4300" x2="-19.0500" y2="11.4300" />
+<line class="sch-pin" x1="20.3200" y1="11.4300" x2="17.7800" y2="11.4300" />
+<line class="sch-pin" x1="20.3200" y1="7.6200" x2="17.7800" y2="7.6200" />
+</g>
+<line class="sch-pin-hit" data-reference="SEEEDUINO1" data-pin="1" data-net="A0" data-run="kicad_file.kicad_sch:116.8400,86.3600" x1="123.1900" y1="86.3600" x2="125.7300" y2="86.3600" />
+<text class="sch-pin-number" x="123.9520" y="87.2100" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
+<text class="sch-pin-name" x="126.4050" y="86.3600" font-size="1.5000" text-anchor="start" dominant-baseline="central">PA02_A0_D0</text>
+<line class="sch-pin-hit" data-reference="SEEEDUINO1" data-pin="10" data-run="kicad_file.kicad_sch:165.1000,101.6000" x1="165.1000" y1="101.6000" x2="162.5600" y2="101.6000" />
+<text class="sch-pin-number" x="164.3380" y="100.7500" font-size="1.4000" text-anchor="middle" dominant-baseline="central">10</text>
+<text class="sch-pin-name" x="161.8850" y="101.6000" font-size="1.5000" text-anchor="end" dominant-baseline="central">PA5_A9_D9_MISO</text>
+<line class="sch-pin-hit" data-reference="SEEEDUINO1" data-pin="11" data-run="kicad_file.kicad_sch:165.1000,97.7900" x1="165.1000" y1="97.7900" x2="162.5600" y2="97.7900" />
+<text class="sch-pin-number" x="164.3380" y="96.9400" font-size="1.4000" text-anchor="middle" dominant-baseline="central">11</text>
+<text class="sch-pin-name" x="161.8850" y="97.7900" font-size="1.5000" text-anchor="end" dominant-baseline="central">PA6_A10_D10_MOSI</text>
+<line class="sch-pin-hit" data-reference="SEEEDUINO1" data-pin="12" data-run="kicad_file.kicad_sch:165.1000,93.9800" x1="165.1000" y1="93.9800" x2="162.5600" y2="93.9800" />
+<text class="sch-pin-number" x="164.3380" y="93.1300" font-size="1.4000" text-anchor="middle" dominant-baseline="central">12</text>
+<text class="sch-pin-name" x="161.8850" y="93.9800" font-size="1.5000" text-anchor="end" dominant-baseline="central">3V3</text>
+<line class="sch-pin-hit" data-reference="SEEEDUINO1" data-pin="13" data-net="ArdGND" data-run="kicad_file.kicad_sch:165.1000,90.1700" x1="165.1000" y1="90.1700" x2="162.5600" y2="90.1700" />
+<text class="sch-pin-number" x="164.3380" y="89.3200" font-size="1.4000" text-anchor="middle" dominant-baseline="central">13</text>
+<text class="sch-pin-name" x="161.8850" y="90.1700" font-size="1.5000" text-anchor="end" dominant-baseline="central">GND</text>
+<line class="sch-pin-hit" data-reference="SEEEDUINO1" data-pin="14" data-net="Ard5v" data-run="kicad_file.kicad_sch:165.1000,86.3600" x1="165.1000" y1="86.3600" x2="162.5600" y2="86.3600" />
+<text class="sch-pin-number" x="164.3380" y="85.5100" font-size="1.4000" text-anchor="middle" dominant-baseline="central">14</text>
+<text class="sch-pin-name" x="161.8850" y="86.3600" font-size="1.5000" text-anchor="end" dominant-baseline="central">5V</text>
+<line class="sch-pin-hit" data-reference="SEEEDUINO1" data-pin="15" data-net="Vin" data-run="kicad_file.kicad_sch:138.4300,121.9200" x1="142.2400" y1="119.3800" x2="142.2400" y2="116.8400" />
+<text class="sch-pin-number" x="143.0900" y="118.6180" font-size="1.4000" text-anchor="middle" dominant-baseline="central">15</text>
+<text class="sch-pin-name" x="142.2400" y="116.4650" font-size="1.5000" text-anchor="middle" dominant-baseline="central">5V</text>
+<line class="sch-pin-hit" data-reference="SEEEDUINO1" data-pin="16" data-net="Vout" data-run="kicad_file.kicad_sch:147.3200,119.3800" x1="147.3200" y1="119.3800" x2="147.3200" y2="116.8400" />
+<text class="sch-pin-number" x="148.1700" y="118.6180" font-size="1.4000" text-anchor="middle" dominant-baseline="central">16</text>
+<text class="sch-pin-name" x="147.3200" y="116.4650" font-size="1.5000" text-anchor="middle" dominant-baseline="central">GND</text>
+<line class="sch-pin-hit" data-reference="SEEEDUINO1" data-pin="17" data-run="kicad_file.kicad_sch:139.7000,74.9300" x1="139.7000" y1="74.9300" x2="139.7000" y2="77.4700" />
+<text class="sch-pin-number" x="138.8500" y="75.6920" font-size="1.4000" text-anchor="middle" dominant-baseline="central">17</text>
+<text class="sch-pin-name" x="139.7000" y="78.6700" font-size="1.5000" text-anchor="middle" dominant-baseline="central">PA31_SWDIO</text>
+<line class="sch-pin-hit" data-reference="SEEEDUINO1" data-pin="18" data-run="kicad_file.kicad_sch:143.5100,74.9300" x1="143.5100" y1="74.9300" x2="143.5100" y2="77.4700" />
+<text class="sch-pin-number" x="142.6600" y="75.6920" font-size="1.4000" text-anchor="middle" dominant-baseline="central">18</text>
+<line class="sch-pin-hit" data-reference="SEEEDUINO1" data-pin="19" data-run="kicad_file.kicad_sch:147.3200,74.9300" x1="147.3200" y1="74.9300" x2="147.3200" y2="77.4700" />
+<text class="sch-pin-number" x="146.4700" y="75.6920" font-size="1.4000" text-anchor="middle" dominant-baseline="central">19</text>
+<text class="sch-pin-name" x="147.3200" y="78.6700" font-size="1.5000" text-anchor="middle" dominant-baseline="central">RESET</text>
+<line class="sch-pin-hit" data-reference="SEEEDUINO1" data-pin="2" data-run="kicad_file.kicad_sch:123.1900,90.1700" x1="123.1900" y1="90.1700" x2="125.7300" y2="90.1700" />
+<text class="sch-pin-number" x="123.9520" y="91.0200" font-size="1.4000" text-anchor="middle" dominant-baseline="central">2</text>
+<text class="sch-pin-name" x="126.4050" y="90.1700" font-size="1.5000" text-anchor="start" dominant-baseline="central">PA4_A1_D1</text>
+<line class="sch-pin-hit" data-reference="SEEEDUINO1" data-pin="20" data-net="ArdGND" data-run="kicad_file.kicad_sch:151.1300,71.1200" x1="151.1300" y1="74.9300" x2="151.1300" y2="77.4700" />
+<text class="sch-pin-number" x="150.2800" y="75.6920" font-size="1.4000" text-anchor="middle" dominant-baseline="central">20</text>
+<line class="sch-pin-hit" data-reference="SEEEDUINO1" data-pin="3" data-net="D2" data-run="kicad_file.kicad_sch:116.8400,93.9800" x1="123.1900" y1="93.9800" x2="125.7300" y2="93.9800" />
+<text class="sch-pin-number" x="123.9520" y="94.8300" font-size="1.4000" text-anchor="middle" dominant-baseline="central">3</text>
+<text class="sch-pin-name" x="126.4050" y="93.9800" font-size="1.5000" text-anchor="start" dominant-baseline="central">PA10_A2_D2</text>
+<line class="sch-pin-hit" data-reference="SEEEDUINO1" data-pin="4" data-run="kicad_file.kicad_sch:123.1900,97.7900" x1="123.1900" y1="97.7900" x2="125.7300" y2="97.7900" />
+<text class="sch-pin-number" x="123.9520" y="98.6400" font-size="1.4000" text-anchor="middle" dominant-baseline="central">4</text>
+<text class="sch-pin-name" x="126.4050" y="97.7900" font-size="1.5000" text-anchor="start" dominant-baseline="central">PA11_A3_D3</text>
+<line class="sch-pin-hit" data-reference="SEEEDUINO1" data-pin="5" data-net="SDA" data-run="kicad_file.kicad_sch:116.8400,101.6000" x1="123.1900" y1="101.6000" x2="125.7300" y2="101.6000" />
+<text class="sch-pin-number" x="123.9520" y="102.4500" font-size="1.4000" text-anchor="middle" dominant-baseline="central">5</text>
+<text class="sch-pin-name" x="126.4050" y="101.6000" font-size="1.5000" text-anchor="start" dominant-baseline="central">PA8_A4_D4_SDA</text>
+<line class="sch-pin-hit" data-reference="SEEEDUINO1" data-pin="6" data-net="SCL" data-run="kicad_file.kicad_sch:118.1100,105.4100" x1="123.1900" y1="105.4100" x2="125.7300" y2="105.4100" />
+<text class="sch-pin-number" x="123.9520" y="106.2600" font-size="1.4000" text-anchor="middle" dominant-baseline="central">6</text>
+<text class="sch-pin-name" x="126.4050" y="105.4100" font-size="1.5000" text-anchor="start" dominant-baseline="central">PA9_A5_D5_SCL</text>
+<line class="sch-pin-hit" data-reference="SEEEDUINO1" data-pin="7" data-run="kicad_file.kicad_sch:123.1900,109.2200" x1="123.1900" y1="109.2200" x2="125.7300" y2="109.2200" />
+<text class="sch-pin-number" x="123.9520" y="110.0700" font-size="1.4000" text-anchor="middle" dominant-baseline="central">7</text>
+<text class="sch-pin-name" x="126.4050" y="109.2200" font-size="1.5000" text-anchor="start" dominant-baseline="central">PB08_A6_D6_TX</text>
+<line class="sch-pin-hit" data-reference="SEEEDUINO1" data-pin="8" data-run="kicad_file.kicad_sch:165.1000,109.2200" x1="165.1000" y1="109.2200" x2="162.5600" y2="109.2200" />
+<text class="sch-pin-number" x="164.3380" y="108.3700" font-size="1.4000" text-anchor="middle" dominant-baseline="central">8</text>
+<text class="sch-pin-name" x="161.8850" y="109.2200" font-size="1.5000" text-anchor="end" dominant-baseline="central">PB09_A7_D7_RX</text>
+<line class="sch-pin-hit" data-reference="SEEEDUINO1" data-pin="9" data-run="kicad_file.kicad_sch:165.1000,105.4100" x1="165.1000" y1="105.4100" x2="162.5600" y2="105.4100" />
+<text class="sch-pin-number" x="164.3380" y="104.5600" font-size="1.4000" text-anchor="middle" dominant-baseline="central">9</text>
+<text class="sch-pin-name" x="161.8850" y="105.4100" font-size="1.5000" text-anchor="end" dominant-baseline="central">PA7_A8_D8_SCK</text>
+<text class="sch-ref" x="144.1450" y="75.3700" font-size="3.6000" text-anchor="middle" dominant-baseline="central">SEEEDUINO1</text>
+<text class="sch-value" x="144.1450" y="70.7908" font-size="2.8800" text-anchor="middle" dominant-baseline="central">inoXIAO</text>
+<text class="sch-value" x="144.1450" y="66.2548" font-size="2.8800" text-anchor="middle" dominant-baseline="central">Seeedu</text>
+</g>
+<g class="sch-label-tag" data-net="A0" data-run="kicad_file.kicad_sch:82.5500,101.6000">
+<path class="sch-label-pill" d="M81.9060 98.9100 L83.1940 98.9100 L84.2020 100.0300 L83.1940 101.1500 L81.9060 101.1500 L80.8980 100.0300 Z" />
+<text class="sch-label-pill-text" x="82.5500" y="100.0300" font-size="1.4000" text-anchor="middle" dominant-baseline="central">A0</text>
+</g>
+<g class="sch-label-tag" data-net="Vin" data-run="kicad_file.kicad_sch:106.6800,86.3600">
+<path class="sch-label-pill" d="M105.5950 83.6700 L107.7650 83.6700 L108.7730 84.7900 L107.7650 85.9100 L105.5950 85.9100 L104.5870 84.7900 Z" />
+<text class="sch-label-pill-text" x="106.6800" y="84.7900" font-size="1.4000" text-anchor="middle" dominant-baseline="central">Vin</text>
+</g>
+<g class="sch-label-tag" data-net="Vout" data-run="kicad_file.kicad_sch:106.6800,90.1700">
+<path class="sch-label-pill" d="M105.1540 87.4800 L108.2060 87.4800 L109.2140 88.6000 L108.2060 89.7200 L105.1540 89.7200 L104.1460 88.6000 Z" />
+<text class="sch-label-pill-text" x="106.6800" y="88.6000" font-size="1.4000" text-anchor="middle" dominant-baseline="central">Vout</text>
+</g>
+<g class="sch-label-tag" data-net="A0" data-run="kicad_file.kicad_sch:116.8400,86.3600">
+<path class="sch-label-pill" d="M116.1960 83.6700 L117.4840 83.6700 L118.4920 84.7900 L117.4840 85.9100 L116.1960 85.9100 L115.1880 84.7900 Z" />
+<text class="sch-label-pill-text" x="116.8400" y="84.7900" font-size="1.4000" text-anchor="middle" dominant-baseline="central">A0</text>
+</g>
+<g class="sch-label-tag" data-net="D2" data-run="kicad_file.kicad_sch:116.8400,93.9800">
+<path class="sch-label-pill" d="M116.1960 91.2900 L117.4840 91.2900 L118.4920 92.4100 L117.4840 93.5300 L116.1960 93.5300 L115.1880 92.4100 Z" />
+<text class="sch-label-pill-text" x="116.8400" y="92.4100" font-size="1.4000" text-anchor="middle" dominant-baseline="central">D2</text>
+</g>
+<g class="sch-label-tag" data-net="SDA" data-run="kicad_file.kicad_sch:116.8400,101.6000">
+<path class="sch-label-pill" d="M115.7550 98.9100 L117.9250 98.9100 L118.9330 100.0300 L117.9250 101.1500 L115.7550 101.1500 L114.7470 100.0300 Z" />
+<text class="sch-label-pill-text" x="116.8400" y="100.0300" font-size="1.4000" text-anchor="middle" dominant-baseline="central">SDA</text>
+</g>
+<g class="sch-label-tag" data-net="SCL" data-run="kicad_file.kicad_sch:118.1100,105.4100">
+<path class="sch-label-pill" d="M117.0250 102.7200 L119.1950 102.7200 L120.2030 103.8400 L119.1950 104.9600 L117.0250 104.9600 L116.0170 103.8400 Z" />
+<text class="sch-label-pill-text" x="118.1100" y="103.8400" font-size="1.4000" text-anchor="middle" dominant-baseline="central">SCL</text>
+</g>
+<g class="sch-label-tag" data-net="Vin" data-run="kicad_file.kicad_sch:138.4300,121.9200">
+<path class="sch-label-pill" d="M137.3450 119.2300 L139.5150 119.2300 L140.5230 120.3500 L139.5150 121.4700 L137.3450 121.4700 L136.3370 120.3500 Z" />
+<text class="sch-label-pill-text" x="138.4300" y="120.3500" font-size="1.4000" text-anchor="middle" dominant-baseline="central">Vin</text>
+</g>
+<g class="sch-label-tag" data-net="Vout" data-run="kicad_file.kicad_sch:147.3200,119.3800">
+<path class="sch-label-pill" d="M148.3340 119.2300 L151.3860 119.2300 L152.3940 120.3500 L151.3860 121.4700 L148.3340 121.4700 L147.3260 120.3500 Z" />
+<text class="sch-label-pill-text" x="149.8600" y="120.3500" font-size="1.4000" text-anchor="middle" dominant-baseline="central">Vout</text>
+</g>
+<g class="sch-label-tag" data-net="ArdGND" data-run="kicad_file.kicad_sch:151.1300,71.1200">
+<path class="sch-label-pill" d="M148.7220 68.4300 L153.5380 68.4300 L154.5460 69.5500 L153.5380 70.6700 L148.7220 70.6700 L147.7140 69.5500 Z" />
+<text class="sch-label-pill-text" x="151.1300" y="69.5500" font-size="1.4000" text-anchor="middle" dominant-baseline="central">ArdGND</text>
+</g>
+<g class="sch-label-tag" data-net="Ard5v" data-run="kicad_file.kicad_sch:165.1000,86.3600">
+<path class="sch-label-pill" d="M168.2130 83.6700 L172.1470 83.6700 L173.1550 84.7900 L172.1470 85.9100 L168.2130 85.9100 L167.2050 84.7900 Z" />
+<text class="sch-label-pill-text" x="170.1800" y="84.7900" font-size="1.4000" text-anchor="middle" dominant-baseline="central">Ard5v</text>
+</g>
+<g class="sch-label-tag" data-net="ArdGND" data-run="kicad_file.kicad_sch:165.1000,90.1700">
+<path class="sch-label-pill" d="M169.0420 87.4800 L173.8580 87.4800 L174.8660 88.6000 L173.8580 89.7200 L169.0420 89.7200 L168.0340 88.6000 Z" />
+<text class="sch-label-pill-text" x="171.4500" y="88.6000" font-size="1.4000" text-anchor="middle" dominant-baseline="central">ArdGND</text>
+</g>
+<g class="sch-label-tag" data-net="ArdGND" data-run="kicad_file.kicad_sch:181.6100,109.2200">
+<path class="sch-label-pill" d="M179.2020 106.5300 L184.0180 106.5300 L185.0260 107.6500 L184.0180 108.7700 L179.2020 108.7700 L178.1940 107.6500 Z" />
+<text class="sch-label-pill-text" x="181.6100" y="107.6500" font-size="1.4000" text-anchor="middle" dominant-baseline="central">ArdGND</text>
+</g>
+<g class="sch-label-tag" data-net="D2" data-run="kicad_file.kicad_sch:182.8800,97.7900">
+<path class="sch-label-pill" d="M182.2360 95.1000 L183.5240 95.1000 L184.5320 96.2200 L183.5240 97.3400 L182.2360 97.3400 L181.2280 96.2200 Z" />
+<text class="sch-label-pill-text" x="182.8800" y="96.2200" font-size="1.4000" text-anchor="middle" dominant-baseline="central">D2</text>
+</g>
+<g class="sch-label-tag" data-net="D2" data-run="kicad_file.kicad_sch:194.3100,96.5200">
+<path class="sch-label-pill" d="M193.6660 93.8300 L194.9540 93.8300 L195.9620 94.9500 L194.9540 96.0700 L193.6660 96.0700 L192.6580 94.9500 Z" />
+<text class="sch-label-pill-text" x="194.3100" y="94.9500" font-size="1.4000" text-anchor="middle" dominant-baseline="central">D2</text>
+</g>
+<g class="sch-label-tag" data-net="Ard5v" data-run="kicad_file.kicad_sch:194.3100,114.3000">
+<path class="sch-label-pill" d="M192.3430 111.6100 L196.2770 111.6100 L197.2850 112.7300 L196.2770 113.8500 L192.3430 113.8500 L191.3350 112.7300 Z" />
+<text class="sch-label-pill-text" x="194.3100" y="112.7300" font-size="1.4000" text-anchor="middle" dominant-baseline="central">Ard5v</text>
+</g>
+<g class="sch-label-tag" data-net="SDA" data-run="kicad_file.kicad_sch:195.5800,77.4700">
+<path class="sch-label-pill" d="M194.4950 74.7800 L196.6650 74.7800 L197.6730 75.9000 L196.6650 77.0200 L194.4950 77.0200 L193.4870 75.9000 Z" />
+<text class="sch-label-pill-text" x="195.5800" y="75.9000" font-size="1.4000" text-anchor="middle" dominant-baseline="central">SDA</text>
+</g>
+<g class="sch-label-tag" data-net="SCL" data-run="kicad_file.kicad_sch:195.5800,81.2800">
+<path class="sch-label-pill" d="M194.4950 78.5900 L196.6650 78.5900 L197.6730 79.7100 L196.6650 80.8300 L194.4950 80.8300 L193.4870 79.7100 Z" />
+<text class="sch-label-pill-text" x="195.5800" y="79.7100" font-size="1.4000" text-anchor="middle" dominant-baseline="central">SCL</text>
+</g>
+<g class="sch-label-tag" data-net="Ard5v" data-run="kicad_file.kicad_sch:195.5800,85.0900">
+<path class="sch-label-pill" d="M193.6130 82.4000 L197.5470 82.4000 L198.5550 83.5200 L197.5470 84.6400 L193.6130 84.6400 L192.6050 83.5200 Z" />
+<text class="sch-label-pill-text" x="195.5800" y="83.5200" font-size="1.4000" text-anchor="middle" dominant-baseline="central">Ard5v</text>
+</g>
+<g class="sch-label-tag" data-net="ArdGND" data-run="kicad_file.kicad_sch:195.5800,88.9000">
+<path class="sch-label-pill" d="M193.1720 86.2100 L197.9880 86.2100 L198.9960 87.3300 L197.9880 88.4500 L193.1720 88.4500 L192.1640 87.3300 Z" />
+<text class="sch-label-pill-text" x="195.5800" y="87.3300" font-size="1.4000" text-anchor="middle" dominant-baseline="central">ArdGND</text>
+</g>
+</g>
+</svg>
+</div>
+    </div>
+  </section>
+  <aside class="panel detail">
+    <div class="part-detail-scroll"><div id="detail"><p class="empty">Choose a component to inspect its placement, OOMP match and pins.</p></div></div>
+    <section class="selection-status" aria-labelledby="selection-status-title">
+      <div class="selection-status-header"><div id="selection-status-title" class="eyebrow">Selection status</div><button id="clear-selection" type="button">Clear</button></div>
+      <div id="net-status" class="net-status" role="status" aria-live="polite"></div>
+    </section>
+  </aside>
+</main>
+<div id="hover-card" class="hover-card" role="status"></div>
+<div id="lcsc-popup" class="popup-overlay" hidden></div>
+<script id="component-data" type="application/json">[{"reference": "CHARGER", "category": "other", "category_name": "Other", "category_source": "unmatched_kicad_hint", "value": "Lipo_Charger_Step_Up_5V", "footprint": "LipoStepUp5V:Lipo Step Up", "side": "front", "position": {"x": 191.0, "y": 105.1, "rotation": -90.0, "rotation_kicad": 90.0, "units": "mm"}, "source_file": "data/kicad_file.kicad_pcb", "oomp_id": "", "match_status": "unmatched", "confidence": 0.0, "part_url": "", "lcsc_part_number": "", "lcsc_url": "", "lcsc_options": [], "lcsc_search": "Lipo_Charger_Step_Up_5V", "supplier": "", "pads": [{"number": "1", "name": "IN+", "net": "", "type": "thru_hole", "net_id": ""}, {"number": "2", "name": "IN-", "net": "", "type": "thru_hole", "net_id": ""}, {"number": "3", "name": "BAT+", "net": "/Vout", "type": "thru_hole", "net_id": "net_0_7"}, {"number": "4", "name": "BAT-", "net": "/Vin", "type": "thru_hole", "net_id": "net_0_6"}, {"number": "5", "name": "OUT+", "net": "", "type": "thru_hole", "net_id": ""}, {"number": "6", "name": "OUT-", "net": "/A0", "type": "thru_hole", "net_id": "net_0_0"}], "pinout_svg": "", "symbol_svg": ""}, {"reference": "OLED1", "category": "other", "category_name": "Other", "category_source": "unmatched_kicad_hint", "value": "OLED", "footprint": "Clicker:Oled 128x32", "side": "front", "position": {"x": 188.6, "y": 103.5, "rotation": 0.0, "rotation_kicad": 0.0, "units": "mm"}, "source_file": "data/kicad_file.kicad_pcb", "oomp_id": "", "match_status": "unmatched", "confidence": 0.0, "part_url": "", "lcsc_part_number": "", "lcsc_url": "", "lcsc_options": [], "lcsc_search": "OLED", "supplier": "", "pads": [{"number": "1", "name": "SDA", "net": "/Ard5v", "type": "thru_hole", "net_id": "net_0_1"}, {"number": "2", "name": "SCL", "net": "/ArdGND", "type": "thru_hole", "net_id": "net_0_2"}, {"number": "3", "name": "VCC", "net": "/SDA", "type": "thru_hole", "net_id": "net_0_5"}, {"number": "4", "name": "GND", "net": "/SCL", "type": "thru_hole", "net_id": "net_0_4"}], "pinout_svg": "", "symbol_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"193.0800 63.7708 39.6393 25.1692\">\n<style>.sch-page { fill: var(--sch-page, #ffffff); }.sch-wire { fill: none; stroke: var(--net-color, var(--sch-ink, #171717)); stroke-linecap: round; }.sch-wire-hit { stroke: #000000; stroke-opacity: 0; stroke-width: 1.0; pointer-events: stroke; cursor: pointer; }.sch-pin-hit { fill: none; stroke: #000000; stroke-opacity: 0; stroke-width: 0.9; pointer-events: stroke; cursor: pointer; }.sch-junction { fill: var(--sch-ink, #171717); stroke: none; }.sch-no-connect { stroke: var(--sch-note, #b0543f); fill: none; stroke-width: 0.25; stroke-linecap: round; }.sch-pin { fill: none; stroke: var(--sch-ink, #171717); stroke-width: 0.3048; stroke-linecap: round; }.sch-pin-number { fill: var(--sch-ink, #171717); }.sch-pin-name { fill: var(--sch-ink, #171717); font-weight: 700; }.sch-ref { fill: var(--sch-ink, #171717); font-weight: 800; }.sch-value { fill: var(--sch-ink, #171717); }.sch-label { fill: var(--net-color, var(--sch-ink, #171717)); }.sch-label-pill { fill: var(--accent-soft, #ffe4db); fill-opacity: .55; stroke: var(--accent, #ff5c35); stroke-width: 0.2; }.sch-label-pill-text { fill: var(--accent, #ff5c35); font-weight: 600; }.sch-note { fill: none; stroke: var(--sch-note, #8a7f6a); }.sch-note-text { fill: var(--sch-note, #8a7f6a); }.sch-sheet-box { fill: var(--sch-page, #ffffff); stroke: var(--sch-ink, #171717); stroke-width: 0.254; }.sch-sheet-text { fill: var(--sch-ink, #171717); }.sch-missing { fill: none; stroke: var(--sch-note, #b0543f); stroke-width: 0.2; stroke-dasharray: 0.8 0.5; }.sch-filled-body { fill: var(--sch-body, #f0ede4); stroke: var(--sch-ink, #171717); }.sch-filled-page { fill: var(--sch-page, #ffffff); stroke: var(--sch-ink, #171717); }.sch-graphic { fill: none; stroke: var(--sch-ink, #171717); }.sch-ref, .sch-value, .sch-pin-number, .sch-pin-name, .sch-label, .sch-label-pill-text, .sch-note-text, .sch-sheet-text { font-family: 'Segoe UI', Arial, sans-serif; }<\/style>\n<g class=\"sch-symbol\" data-reference=\"OLED1\" data-value=\"OLED\" tabindex=\"0\"\n data-bounds=\"200.3100,74.5800,29.9100,17.2100\"\n>\n<g transform=\"translate(214.6300 83.8200)\">\n<rect class=\"sch-graphic\" stroke-width=\"0.3000\" x=\"-13.9700\" y=\"-8.8900\" width=\"29.2100\" height=\"16.5100\" />\n<line class=\"sch-pin\" x1=\"-19.0500\" y1=\"-6.3500\" x2=\"-13.9700\" y2=\"-6.3500\" />\n<line class=\"sch-pin\" x1=\"-19.0500\" y1=\"-2.5400\" x2=\"-13.9700\" y2=\"-2.5400\" />\n<line class=\"sch-pin\" x1=\"-19.0500\" y1=\"1.2700\" x2=\"-13.9700\" y2=\"1.2700\" />\n<line class=\"sch-pin\" x1=\"-19.0500\" y1=\"5.0800\" x2=\"-13.9700\" y2=\"5.0800\" />\n<\/g>\n<line class=\"sch-pin-hit\" data-reference=\"OLED1\" data-pin=\"1\" data-net=\"SDA\" data-run=\"kicad_file.kicad_sch:195.5800,77.4700\" x1=\"195.5800\" y1=\"77.4700\" x2=\"200.6600\" y2=\"77.4700\" />\n<text class=\"sch-pin-number\" x=\"197.1040\" y=\"78.3200\" font-size=\"1.4000\" text-anchor=\"middle\" dominant-baseline=\"central\">1<\/text>\n<text class=\"sch-pin-name\" x=\"201.3350\" y=\"77.4700\" font-size=\"1.5000\" text-anchor=\"start\" dominant-baseline=\"central\">SDA<\/text>\n<line class=\"sch-pin-hit\" data-reference=\"OLED1\" data-pin=\"2\" data-net=\"SCL\" data-run=\"kicad_file.kicad_sch:195.5800,81.2800\" x1=\"195.5800\" y1=\"81.2800\" x2=\"200.6600\" y2=\"81.2800\" />\n<text class=\"sch-pin-number\" x=\"197.1040\" y=\"82.1300\" font-size=\"1.4000\" text-anchor=\"middle\" dominant-baseline=\"central\">2<\/text>\n<text class=\"sch-pin-name\" x=\"201.3350\" y=\"81.2800\" font-size=\"1.5000\" text-anchor=\"start\" dominant-baseline=\"central\">SCL<\/text>\n<line class=\"sch-pin-hit\" data-reference=\"OLED1\" data-pin=\"3\" data-net=\"Ard5v\" data-run=\"kicad_file.kicad_sch:195.5800,85.0900\" x1=\"195.5800\" y1=\"85.0900\" x2=\"200.6600\" y2=\"85.0900\" />\n<text class=\"sch-pin-number\" x=\"197.1040\" y=\"85.9400\" font-size=\"1.4000\" text-anchor=\"middle\" dominant-baseline=\"central\">3<\/text>\n<text class=\"sch-pin-name\" x=\"201.3350\" y=\"85.0900\" font-size=\"1.5000\" text-anchor=\"start\" dominant-baseline=\"central\">VCC<\/text>\n<line class=\"sch-pin-hit\" data-reference=\"OLED1\" data-pin=\"4\" data-net=\"ArdGND\" data-run=\"kicad_file.kicad_sch:195.5800,88.9000\" x1=\"195.5800\" y1=\"88.9000\" x2=\"200.6600\" y2=\"88.9000\" />\n<text class=\"sch-pin-number\" x=\"197.1040\" y=\"89.7500\" font-size=\"1.4000\" text-anchor=\"middle\" dominant-baseline=\"central\">4<\/text>\n<text class=\"sch-pin-name\" x=\"201.3350\" y=\"88.9000\" font-size=\"1.5000\" text-anchor=\"start\" dominant-baseline=\"central\">GND<\/text>\n<text class=\"sch-ref\" x=\"215.2650\" y=\"72.8300\" font-size=\"3.6000\" text-anchor=\"middle\" dominant-baseline=\"central\">OLED1<\/text>\n<text class=\"sch-value\" x=\"215.2650\" y=\"68.2508\" font-size=\"2.8800\" text-anchor=\"middle\" dominant-baseline=\"central\">OLED<\/text>\n<\/g>\n<\/svg>\n"}, {"reference": "R 10k", "category": "other", "category_name": "Other", "category_source": "unmatched_kicad_hint", "value": "10k", "footprint": "Clicker:Resistor", "side": "front", "position": {"x": 196.0, "y": 105.9, "rotation": 90.0, "rotation_kicad": -90.0, "units": "mm"}, "source_file": "data/kicad_file.kicad_pcb", "oomp_id": "", "match_status": "unmatched", "confidence": 0.0, "part_url": "", "lcsc_part_number": "", "lcsc_url": "", "lcsc_options": [], "lcsc_search": "10kΩ", "supplier": "", "pads": [{"number": "1", "name": "/D2", "net": "/D2", "type": "thru_hole", "net_id": "net_0_3"}, {"number": "2", "name": "/ArdGND", "net": "/ArdGND", "type": "thru_hole", "net_id": "net_0_2"}], "pinout_svg": "", "symbol_svg": ""}, {"reference": "SEEEDUINO", "category": "other", "category_name": "Other", "category_source": "unmatched_kicad_hint", "value": "SeeeduinoXIAO", "footprint": "seeeduino:Seeeduino XIAO-MOUDLE14P-2.54-21X17.8MM", "side": "front", "position": {"x": 184.3, "y": 102.5, "rotation": 0.0, "rotation_kicad": 0.0, "units": "mm"}, "source_file": "data/kicad_file.kicad_pcb", "oomp_id": "", "match_status": "unmatched", "confidence": 0.0, "part_url": "", "lcsc_part_number": "", "lcsc_url": "", "lcsc_options": [], "lcsc_search": "SeeeduinoXIAO", "supplier": "", "pads": [{"number": "1", "name": "PA02_A0_D0", "net": "/A0", "type": "thru_hole", "net_id": "net_0_0"}, {"number": "2", "name": "PA4_A1_D1", "net": "Net-(SEEEDUINO1-Pad2)", "type": "thru_hole", "net_id": "net_0_14"}, {"number": "3", "name": "PA10_A2_D2", "net": "/D2", "type": "thru_hole", "net_id": "net_0_3"}, {"number": "4", "name": "PA11_A3_D3", "net": "Net-(SEEEDUINO1-Pad4)", "type": "thru_hole", "net_id": "net_0_15"}, {"number": "5", "name": "PA8_A4_D4_SDA", "net": "/SDA", "type": "thru_hole", "net_id": "net_0_5"}, {"number": "6", "name": "PA9_A5_D5_SCL", "net": "/SCL", "type": "thru_hole", "net_id": "net_0_4"}, {"number": "7", "name": "PB08_A6_D6_TX", "net": "Net-(SEEEDUINO1-Pad7)", "type": "thru_hole", "net_id": "net_0_16"}, {"number": "8", "name": "PB09_A7_D7_RX", "net": "Net-(SEEEDUINO1-Pad8)", "type": "thru_hole", "net_id": "net_0_17"}, {"number": "9", "name": "PA7_A8_D8_SCK", "net": "Net-(SEEEDUINO1-Pad9)", "type": "thru_hole", "net_id": "net_0_18"}, {"number": "10", "name": "PA5_A9_D9_MISO", "net": "Net-(SEEEDUINO1-Pad10)", "type": "thru_hole", "net_id": "net_0_8"}, {"number": "11", "name": "PA6_A10_D10_MOSI", "net": "Net-(SEEEDUINO1-Pad11)", "type": "thru_hole", "net_id": "net_0_9"}, {"number": "12", "name": "3V3", "net": "Net-(SEEEDUINO1-Pad12)", "type": "thru_hole", "net_id": "net_0_10"}, {"number": "13", "name": "GND", "net": "/ArdGND", "type": "thru_hole", "net_id": "net_0_2"}, {"number": "14", "name": "5V", "net": "/Ard5v", "type": "thru_hole", "net_id": "net_0_1"}, {"number": "15", "name": "5V", "net": "/Vin", "type": "thru_hole", "net_id": "net_0_6"}, {"number": "16", "name": "GND", "net": "/Vout", "type": "thru_hole", "net_id": "net_0_7"}, {"number": "17", "name": "PA31_SWDIO", "net": "Net-(SEEEDUINO1-Pad17)", "type": "smd", "net_id": "net_0_11"}, {"number": "18", "name": "PA30_SWCLK", "net": "Net-(SEEEDUINO1-Pad18)", "type": "smd", "net_id": "net_0_12"}, {"number": "19", "name": "RESET", "net": "Net-(SEEEDUINO1-Pad19)", "type": "smd", "net_id": "net_0_13"}, {"number": "20", "name": "GND", "net": "/ArdGND", "type": "smd", "net_id": "net_0_2"}], "pinout_svg": "", "symbol_svg": ""}, {"reference": "SW", "category": "switch", "category_name": "Switch", "category_source": "unmatched_kicad_hint", "value": "SW_PUSH", "footprint": "Clicker:Switch", "side": "front", "position": {"x": 181.0, "y": 85.0, "rotation": 90.0, "rotation_kicad": -90.0, "units": "mm"}, "source_file": "data/kicad_file.kicad_pcb", "oomp_id": "", "match_status": "unmatched", "confidence": 0.0, "part_url": "", "lcsc_part_number": "", "lcsc_url": "", "lcsc_options": [], "lcsc_search": "SW_PUSH", "supplier": "", "pads": [{"number": "1", "name": "1", "net": "/D2", "type": "thru_hole", "net_id": "net_0_3"}, {"number": "2", "name": "2", "net": "/Ard5v", "type": "thru_hole", "net_id": "net_0_1"}], "pinout_svg": "", "symbol_svg": ""}]</script>
+<script id="copper-data" type="application/json">{"nets": [{"id": "net_0_0", "name": "/A0", "source_file": "data/kicad_file.kicad_pcb", "pins": [{"reference": "SEEEDUINO", "number": "1", "layers": ["F.Cu", "B.Cu"]}, {"reference": "CHARGER", "number": "6", "layers": ["F.Cu", "B.Cu"]}], "track_count": 1, "via_count": 0, "fill_count": 0, "layers": ["F.Cu", "B.Cu"]}, {"id": "net_0_1", "name": "/Ard5v", "source_file": "data/kicad_file.kicad_pcb", "pins": [{"reference": "OLED1", "number": "1", "layers": ["F.Cu", "B.Cu"]}, {"reference": "SEEEDUINO", "number": "14", "layers": ["F.Cu", "B.Cu"]}, {"reference": "SW", "number": "2", "layers": ["F.Cu", "B.Cu"]}], "track_count": 0, "via_count": 0, "fill_count": 0, "layers": ["F.Cu", "B.Cu"]}, {"id": "net_0_2", "name": "/ArdGND", "source_file": "data/kicad_file.kicad_pcb", "pins": [{"reference": "OLED1", "number": "2", "layers": ["F.Cu", "B.Cu"]}, {"reference": "R 10k", "number": "2", "layers": ["F.Cu", "B.Cu"]}, {"reference": "SEEEDUINO", "number": "13", "layers": ["F.Cu", "B.Cu"]}, {"reference": "SEEEDUINO", "number": "20", "layers": ["F.Cu"]}], "track_count": 0, "via_count": 0, "fill_count": 0, "layers": ["F.Cu", "B.Cu"]}, {"id": "net_0_3", "name": "/D2", "source_file": "data/kicad_file.kicad_pcb", "pins": [{"reference": "R 10k", "number": "1", "layers": ["F.Cu", "B.Cu"]}, {"reference": "SEEEDUINO", "number": "3", "layers": ["F.Cu", "B.Cu"]}, {"reference": "SW", "number": "1", "layers": ["F.Cu", "B.Cu"]}], "track_count": 3, "via_count": 0, "fill_count": 0, "layers": ["F.Cu", "B.Cu"]}, {"id": "net_0_4", "name": "/SCL", "source_file": "data/kicad_file.kicad_pcb", "pins": [{"reference": "OLED1", "number": "4", "layers": ["F.Cu", "B.Cu"]}, {"reference": "SEEEDUINO", "number": "6", "layers": ["F.Cu", "B.Cu"]}], "track_count": 7, "via_count": 0, "fill_count": 0, "layers": ["F.Cu", "B.Cu"]}, {"id": "net_0_5", "name": "/SDA", "source_file": "data/kicad_file.kicad_pcb", "pins": [{"reference": "OLED1", "number": "3", "layers": ["F.Cu", "B.Cu"]}, {"reference": "SEEEDUINO", "number": "5", "layers": ["F.Cu", "B.Cu"]}], "track_count": 8, "via_count": 0, "fill_count": 0, "layers": ["F.Cu", "B.Cu"]}, {"id": "net_0_6", "name": "/Vin", "source_file": "data/kicad_file.kicad_pcb", "pins": [{"reference": "SEEEDUINO", "number": "15", "layers": ["F.Cu", "B.Cu"]}, {"reference": "CHARGER", "number": "4", "layers": ["F.Cu", "B.Cu"]}], "track_count": 6, "via_count": 0, "fill_count": 0, "layers": ["B.Cu", "F.Cu"]}, {"id": "net_0_7", "name": "/Vout", "source_file": "data/kicad_file.kicad_pcb", "pins": [{"reference": "SEEEDUINO", "number": "16", "layers": ["F.Cu", "B.Cu"]}, {"reference": "CHARGER", "number": "3", "layers": ["F.Cu", "B.Cu"]}], "track_count": 4, "via_count": 0, "fill_count": 0, "layers": ["B.Cu", "F.Cu"]}, {"id": "net_0_8", "name": "Net-(SEEEDUINO1-Pad10)", "source_file": "data/kicad_file.kicad_pcb", "pins": [{"reference": "SEEEDUINO", "number": "10", "layers": ["F.Cu", "B.Cu"]}], "track_count": 0, "via_count": 0, "fill_count": 0, "layers": ["F.Cu", "B.Cu"]}, {"id": "net_0_9", "name": "Net-(SEEEDUINO1-Pad11)", "source_file": "data/kicad_file.kicad_pcb", "pins": [{"reference": "SEEEDUINO", "number": "11", "layers": ["F.Cu", "B.Cu"]}], "track_count": 0, "via_count": 0, "fill_count": 0, "layers": ["F.Cu", "B.Cu"]}, {"id": "net_0_10", "name": "Net-(SEEEDUINO1-Pad12)", "source_file": "data/kicad_file.kicad_pcb", "pins": [{"reference": "SEEEDUINO", "number": "12", "layers": ["F.Cu", "B.Cu"]}], "track_count": 0, "via_count": 0, "fill_count": 0, "layers": ["F.Cu", "B.Cu"]}, {"id": "net_0_11", "name": "Net-(SEEEDUINO1-Pad17)", "source_file": "data/kicad_file.kicad_pcb", "pins": [{"reference": "SEEEDUINO", "number": "17", "layers": ["F.Cu"]}], "track_count": 0, "via_count": 0, "fill_count": 0, "layers": ["F.Cu"]}, {"id": "net_0_12", "name": "Net-(SEEEDUINO1-Pad18)", "source_file": "data/kicad_file.kicad_pcb", "pins": [{"reference": "SEEEDUINO", "number": "18", "layers": ["F.Cu"]}], "track_count": 0, "via_count": 0, "fill_count": 0, "layers": ["F.Cu"]}, {"id": "net_0_13", "name": "Net-(SEEEDUINO1-Pad19)", "source_file": "data/kicad_file.kicad_pcb", "pins": [{"reference": "SEEEDUINO", "number": "19", "layers": ["F.Cu"]}], "track_count": 0, "via_count": 0, "fill_count": 0, "layers": ["F.Cu"]}, {"id": "net_0_14", "name": "Net-(SEEEDUINO1-Pad2)", "source_file": "data/kicad_file.kicad_pcb", "pins": [{"reference": "SEEEDUINO", "number": "2", "layers": ["F.Cu", "B.Cu"]}], "track_count": 0, "via_count": 0, "fill_count": 0, "layers": ["F.Cu", "B.Cu"]}, {"id": "net_0_15", "name": "Net-(SEEEDUINO1-Pad4)", "source_file": "data/kicad_file.kicad_pcb", "pins": [{"reference": "SEEEDUINO", "number": "4", "layers": ["F.Cu", "B.Cu"]}], "track_count": 0, "via_count": 0, "fill_count": 0, "layers": ["F.Cu", "B.Cu"]}, {"id": "net_0_16", "name": "Net-(SEEEDUINO1-Pad7)", "source_file": "data/kicad_file.kicad_pcb", "pins": [{"reference": "SEEEDUINO", "number": "7", "layers": ["F.Cu", "B.Cu"]}], "track_count": 0, "via_count": 0, "fill_count": 0, "layers": ["F.Cu", "B.Cu"]}, {"id": "net_0_17", "name": "Net-(SEEEDUINO1-Pad8)", "source_file": "data/kicad_file.kicad_pcb", "pins": [{"reference": "SEEEDUINO", "number": "8", "layers": ["F.Cu", "B.Cu"]}], "track_count": 0, "via_count": 0, "fill_count": 0, "layers": ["F.Cu", "B.Cu"]}, {"id": "net_0_18", "name": "Net-(SEEEDUINO1-Pad9)", "source_file": "data/kicad_file.kicad_pcb", "pins": [{"reference": "SEEEDUINO", "number": "9", "layers": ["F.Cu", "B.Cu"]}], "track_count": 0, "via_count": 0, "fill_count": 0, "layers": ["F.Cu", "B.Cu"]}], "layers": ["F.Cu", "B.Cu"], "warnings": []}</script>
+<script>
+const components = JSON.parse(document.getElementById('component-data').textContent);
+const copper = JSON.parse(document.getElementById('copper-data').textContent);
+const byNet = new Map(copper.nets.map(net => [net.id, net]));
+const byReference = new Map(components.map(component => [component.reference, component]));
+const list = document.getElementById('part-list');
+const detail = document.getElementById('detail');
+const search = document.getElementById('search');
+const stage = document.getElementById('board-stage');
+const hoverCard = document.getElementById('hover-card');
+let activeReference = '';
+let activeSide = 'front';
+let zoomScale = 1;
+let mousePan = null;
+let touchPan = null;
+let suppressBoardClick = false;
+const activePointers = new Map();
+let activeNet = '';
+let activePin = null;
+const selectedReferences = new Set();
+const selectedPins = [];
+const collapsedCategories = new Set(components.map(component => component.category));
+const highlightSelectedNets = document.getElementById('highlight-selected-nets');
+const expandedReferences = new Set();
+const layerSelect = document.getElementById('copper-layer');
+const baseFeatures = [...document.querySelectorAll('.copper-base .copper-feature')];
+const boardViewports = new Map();
+document.querySelectorAll('.board-view > svg').forEach(svg => {
+  const originalText = svg.getAttribute('viewBox');
+  const original = originalText.split(/\s+/).map(Number);
+  boardViewports.set(svg, {original, originalText, target: [...original], box: [...original], scale: 1});
+});
+const schematicView = document.getElementById('schematic-view');
+const schematicSvg = schematicView ? schematicView.querySelector('svg') : null;
+if (schematicSvg) {
+  const originalText = schematicSvg.getAttribute('viewBox');
+  const original = originalText.split(/\s+/).map(Number);
+  boardViewports.set(schematicSvg, {original, originalText, target: [...original], box: [...original], scale: 1});
+}
+// Schematic wires and labels are tagged with plain net names; the copper data
+// keys its nets by id, so keep the bridge handy in both directions.  KiCad
+// prefixes hierarchical net names with their sheet path ("/PB5") while the
+// sheet labels carry the bare name, so index that spelling too.
+const netIdByName = new Map();
+copper.nets.forEach(net => {
+  if (!netIdByName.has(net.name)) netIdByName.set(net.name, net.id);
+  const bare = net.name.split('/').pop();
+  if (bare && bare !== net.name && !netIdByName.has(bare)) netIdByName.set(bare, net.id);
+});
+// Unlabelled sheet runs only carry a run id; their copper net is recovered
+// through any pin sitting on the run (the part's PCB pad knows its net).
+const padNetByPin = new Map();
+components.forEach(component => {
+  for (const pad of component.pads) {
+    if (pad.net) padNetByPin.set(`${component.reference}.${pad.number}`, pad.net);
+  }
+});
+const runNetByName = new Map();
+if (schematicSvg) {
+  schematicSvg.querySelectorAll('.sch-pin-hit[data-run]').forEach(element => {
+    const padNet = padNetByPin.get(`${element.dataset.reference}.${element.dataset.pin}`);
+    if (padNet && !runNetByName.has(element.dataset.run)) runNetByName.set(element.dataset.run, padNet);
+  });
+}
+const schematicNetElements = schematicSvg ? [...schematicSvg.querySelectorAll('[data-net], [data-run]')] : [];
+const schematicSymbols = schematicSvg ? [...schematicSvg.querySelectorAll('.sch-symbol')] : [];
+let manualSchematicRun = '';
+// Explicit editable colours for the common stack; additional internal layers
+// get evenly spaced hues without changing the familiar front/back colours.
+const layerColors = {'F.Cu': 'var(--copper-front)', 'B.Cu': 'var(--copper-back)',
+  'In1.Cu': 'var(--copper-inner-1)', 'In2.Cu': 'var(--copper-inner-2)'};
+// The unselected copper reads a step quieter than the highlighted overlay,
+// keeping each layer's hue while letting the components come forward.
+const layerColorsMuted = {'F.Cu': 'var(--copper-front-muted)', 'B.Cu': 'var(--copper-back-muted)',
+  'In1.Cu': 'var(--copper-inner-1-muted)', 'In2.Cu': 'var(--copper-inner-2-muted)'};
+copper.layers.forEach((layer, index) => {
+  if (!layerColors[layer]) layerColors[layer] = `hsl(${(index * 137.5) % 360} 65% 38%)`;
+  if (!layerColorsMuted[layer]) layerColorsMuted[layer] = `hsl(${(index * 137.5) % 360} 30% 55%)`;
+});
+
+function layerColor(element, muted = false) {
+  const layers = element.dataset.layers.split(' ');
+  const palette = muted ? layerColorsMuted : layerColors;
+  const requested = layerSelect.value === 'side' ? (activeSide === 'back' ? 'B.Cu' : 'F.Cu') : layerSelect.value;
+  if (requested !== 'all' && layers.includes(requested)) return palette[requested];
+  return layers.length === 1 ? palette[layers[0]] : (muted ? 'var(--copper-multilayer-muted)' : 'var(--copper-multilayer)');
+}
+
+function renderLayerLegend() {
+  const legend = document.getElementById('layer-legend');
+  legend.replaceChildren();
+  const items = copper.layers.map(layer => [layer, layerColors[layer]]);
+  items.push(['Via / through-hole', 'var(--copper-multilayer)']);
+  items.push(['Selected pin', 'var(--selected-pin)']);
+  for (const [label, color] of items) {
+    const key = document.createElement('span');
+    key.className = 'layer-key';
+    key.style.setProperty('--layer-color', color);
+    const swatch = document.createElement('span');
+    swatch.className = 'layer-swatch';
+    key.append(swatch, document.createTextNode(label));
+    legend.appendChild(key);
+  }
+}
+
+function escapeHtml(value) {
+  return String(value ?? '').replace(/[&<>'"]/g, character => ({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[character]));
+}
+
+function additiveClick(event) {
+  return event.ctrlKey || event.metaKey;
+}
+
+function selectedPinIndex(reference, number, netId) {
+  for (let index = 0; index < selectedPins.length; index++) {
+    const pin = selectedPins[index];
+    if (pin.reference === reference && pin.number === number && pin.net_id === (netId || '')) return index;
+  }
+  return -1;
+}
+
+function syncActivePin() {
+  activePin = selectedPins.length ? selectedPins[selectedPins.length - 1] : null;
+  activeNet = selectedPins.length === 1 ? selectedPins[0].net_id : '';
+}
+
+function toggleCategory(category) {
+  const members = components.filter(component => component.category === category);
+  const deselect = members.every(component => selectedReferences.has(component.reference));
+  for (const component of members) {
+    if (deselect) selectedReferences.delete(component.reference);
+    else selectedReferences.add(component.reference);
+  }
+  selectionChanged(true);
+}
+
+function toggleComponent(reference) {
+  if (selectedReferences.has(reference)) selectedReferences.delete(reference);
+  else selectedReferences.add(reference);
+  activeReference = reference;
+  selectionChanged(true);
+}
+
+function renderList(filterText = '') {
+  const filter = filterText.trim().toLowerCase();
+  const scrollTop = list.scrollTop;
+  list.innerHTML = '';
+  // Net names are searchable in the main box; matching nets lead the results
+  // so a typed name can be followed straight from the list.
+  if (filter) {
+    const matchingNets = copper.nets.filter(net => net.name.toLowerCase().includes(filter));
+    if (matchingNets.length) {
+      const group = document.createElement('details');
+      group.className = 'category-group net-group';
+      group.open = true;
+      const heading = document.createElement('summary');
+      const title = document.createElement('span');
+      title.textContent = 'Nets';
+      const count = document.createElement('small');
+      count.textContent = `${matchingNets.length}`;
+      heading.append(title, count);
+      group.appendChild(heading);
+      const body = document.createElement('div');
+      body.className = 'net-results';
+      for (const net of matchingNets) {
+        const netButton = document.createElement('button');
+        netButton.type = 'button';
+        netButton.className = 'net-link' + (net.id === activeNet ? ' on-net' : '');
+        netButton.dataset.netId = net.id;
+        netButton.innerHTML = `${escapeHtml(net.name)}<small>${net.pins.length} pins · ${net.track_count} traces</small>`;
+        netButton.addEventListener('click', () => toggleNet(net.id));
+        body.appendChild(netButton);
+      }
+      group.appendChild(body);
+      list.appendChild(group);
+    }
+  }
+  const groups = new Map();
+  const visible = components.filter(component => {
+    const haystack = [component.reference, component.value, component.category, component.category_name, component.oomp_id, component.footprint, ...component.pads.map(pin => `${pin.number} ${pin.name} ${pin.net}`)].join(' ').toLowerCase();
+    return component.side === activeSide && haystack.includes(filter);
+  });
+  for (const component of visible) {
+    if (!groups.has(component.category)) groups.set(component.category, []);
+    groups.get(component.category).push(component);
+  }
+  for (const [category, members] of [...groups].sort((a, b) => a[0].localeCompare(b[0]))) {
+    const allMembers = components.filter(component => component.category === category);
+    const selectedCount = allMembers.filter(component => selectedReferences.has(component.reference)).length;
+    const group = document.createElement('details');
+    group.className = 'category-group';
+    group.dataset.category = category;
+    group.open = !!filter || !collapsedCategories.has(category);
+    const heading = document.createElement('summary');
+    heading.title = 'Click to expand; Ctrl-click to select or deselect this category';
+    heading.addEventListener('click', event => {
+      if (!additiveClick(event)) return;
+      event.preventDefault();
+      toggleCategory(category);
+    });
+    const select = document.createElement('input');
+    select.type = 'checkbox';
+    select.className = 'category-select';
+    select.dataset.category = category;
+    select.checked = selectedCount === allMembers.length;
+    select.indeterminate = selectedCount > 0 && selectedCount < allMembers.length;
+    select.setAttribute('aria-label', `Select all ${members[0].category_name} components on both sides`);
+    select.addEventListener('click', event => event.stopPropagation());
+    select.addEventListener('change', () => {
+      for (const component of allMembers) {
+        if (select.checked) selectedReferences.add(component.reference);
+        else selectedReferences.delete(component.reference);
+      }
+      selectionChanged(true);
+    });
+    heading.appendChild(select);
+    const title = document.createElement('span');
+    title.textContent = members[0].category_name;
+    heading.appendChild(title);
+    const count = document.createElement('small');
+    count.textContent = `${selectedCount}/${allMembers.length}`;
+    count.title = `${selectedCount} selected of ${allMembers.length} on both sides; ${members.length} visible`;
+    heading.appendChild(count);
+    group.appendChild(heading);
+    group.addEventListener('toggle', () => {
+      if (filter) return;
+      if (group.open) collapsedCategories.delete(category);
+      else collapsedCategories.add(category);
+    });
+    for (const component of members) {
+    const row = document.createElement('div');
+    row.className = 'part-row';
+    const selectPart = document.createElement('input');
+    selectPart.type = 'checkbox';
+    selectPart.className = 'part-select';
+    selectPart.dataset.reference = component.reference;
+    selectPart.checked = selectedReferences.has(component.reference);
+    selectPart.setAttribute('aria-label', `Select ${component.reference}`);
+    selectPart.addEventListener('change', () => {
+      if (selectPart.checked) selectedReferences.add(component.reference);
+      else selectedReferences.delete(component.reference);
+      selectionChanged(true);
+    });
+    row.appendChild(selectPart);
+    const button = document.createElement('button');
+    button.className = 'part-button' + (component.reference === activeReference ? ' active' : '') + (selectedReferences.has(component.reference) ? ' selected' : '');
+    button.dataset.reference = component.reference;
+    button.innerHTML = `<strong>${escapeHtml(component.reference)}</strong><span>${escapeHtml(component.value || 'unlabelled')}</span><span class="oomp-id">${escapeHtml(component.oomp_id || 'unmatched')}</span>`;
+    button.setAttribute('aria-pressed', selectedReferences.has(component.reference));
+    button.addEventListener('click', event => {
+      if (additiveClick(event)) toggleComponent(component.reference);
+      else selectComponent(component.reference);
+    });
+    row.appendChild(button);
+    if (component.part_url) {
+      const link = document.createElement('a');
+      link.className = 'part-link';
+      link.href = component.part_url;
+      link.target = '_blank';
+      link.rel = 'noopener';
+      link.title = `Open ${component.oomp_id}`;
+      link.textContent = '↗';
+      row.appendChild(link);
+    }
+    const menu = document.createElement('details');
+    menu.className = 'pin-menu';
+    menu.open = expandedReferences.has(component.reference);
+    const summary = document.createElement('summary');
+    summary.textContent = `Pins · ${component.pads.length}`;
+    summary.title = 'Click to expand; Ctrl-click to select or deselect all pins';
+    summary.addEventListener('click', event => {
+      if (!additiveClick(event)) return;
+      event.preventDefault();
+      toggleComponentPins(component.reference);
+    });
+    menu.appendChild(summary);
+    const body = document.createElement('div');
+    body.className = 'pin-menu-body';
+    component.pads.forEach(pin => {
+      const pinButton = document.createElement('button');
+      pinButton.type = 'button';
+      pinButton.className = pinClass(component, pin);
+      pinButton.dataset.pin = pin.number;
+      pinButton.dataset.reference = component.reference;
+      pinButton.innerHTML = `${escapeHtml(pin.number || 'Pad')} · ${escapeHtml(pin.name || 'unnamed')}<small>${escapeHtml(pin.net || 'No assigned net')}</small>`;
+      pinButton.setAttribute('aria-pressed', selectedPinIndex(component.reference, pin.number, pin.net_id) >= 0);
+      pinButton.addEventListener('click', event => selectPin(component.reference, pin.number, pin.net_id, additiveClick(event)));
+      body.appendChild(pinButton);
+    });
+    menu.appendChild(body);
+    menu.addEventListener('toggle', () => {
+      if (menu.open) expandedReferences.add(component.reference);
+      else expandedReferences.delete(component.reference);
+    });
+    row.appendChild(menu);
+    group.appendChild(row);
+    }
+    list.appendChild(group);
+  }
+  list.scrollTop = scrollTop;
+}
+
+function highlightedNetIds() {
+  const ids = new Set();
+  if (highlightSelectedNets.checked) {
+    for (const reference of selectedReferences) {
+      for (const pin of byReference.get(reference).pads) {
+        if (pin.net_id && byNet.has(pin.net_id)) ids.add(pin.net_id);
+      }
+    }
+  } else if (byNet.has(activeNet)) ids.add(activeNet);
+  for (const pin of selectedPins) {
+    if (byNet.has(pin.net_id)) ids.add(pin.net_id);
+  }
+  return ids;
+}
+
+function renderInitialDetail() {
+  detail.innerHTML = '<p class="empty">Choose a component to inspect its placement, OOMP match and pins.</p>';
+}
+
+function refreshDetail() {
+  const component = byReference.get(activeReference);
+  if (component) renderDetail(component);
+  else renderInitialDetail();
+}
+
+function selectionChanged(preservePins = false) {
+  if (!preservePins) {
+    selectedPins.length = 0;
+    activeNet = '';
+    activePin = null;
+  }
+  updateSelectionBoxes();
+  updateNetHighlight();
+  renderList(search.value);
+  refreshDetail();
+}
+
+function pinClass(component, pin) {
+  const selected = selectedPinIndex(component.reference, pin.number, pin.net_id) >= 0;
+  return 'pin-button' + (highlightedNetIds().has(pin.net_id) ? ' on-net' : '') + (selected ? ' selected-pin' : '');
+}
+
+function pinRows(component) {
+  if (!component.pads.length) return '<p class="empty">No PCB pads were extracted for this item.</p>';
+  return `<table class="pin-table"><thead><tr><th>Pin</th><th>Name</th><th>Net</th></tr></thead><tbody>${component.pads.map((pin, index) => `<tr><td><button class="${pinClass(component, pin)}" data-pin-index="${index}">${escapeHtml(pin.number || 'Pad')}</button></td><td>${escapeHtml(pin.name || '—')}</td><td>${pin.net_id ? `<button class="net-link${activeNet === pin.net_id ? ' on-net' : ''}" data-net-id="${escapeHtml(pin.net_id)}">${escapeHtml(pin.net)}</button>` : 'No net'}</td></tr>`).join('')}</tbody></table>`;
+}
+
+function renderDetail(component) {
+  const position = component.position || {};
+  const match = component.oomp_id ? 'Matched OOMP part' : 'Needs OOMP match';
+  const lcscAction = component.lcsc_options && component.lcsc_options.length > 1
+    ? `<button class="secondary lcsc-link" type="button" data-reference="${escapeHtml(component.reference)}" title="Choose between ${component.lcsc_options.length} LCSC options">LCSC options (${component.lcsc_options.length})</button>`
+    : component.lcsc_url ? `<a class="secondary lcsc-link" href="${escapeHtml(component.lcsc_url)}" target="_blank" rel="noopener noreferrer" title="${escapeHtml(component.lcsc_part_number)}">Open LCSC</a>` : '';
+  const lcscSearch = component.lcsc_search || '';
+  const searchAction = lcscSearch
+    ? `<a class="secondary" href="https://www.lcsc.com/search?q=${encodeURIComponent(lcscSearch)}" target="_blank" rel="noopener noreferrer" title="LCSC search: ${escapeHtml(lcscSearch)}">Search LCSC</a>` : '';
+  const actions = [
+    component.part_url ? `<a href="${escapeHtml(component.part_url)}" target="_blank" rel="noopener">Open OOMP part</a>` : '',
+    lcscAction,
+    searchAction,
+    component.supplier ? `<a class="secondary" href="${escapeHtml(component.supplier)}" target="_blank" rel="noopener">Supplier source</a>` : ''
+  ].join('');
+  detail.innerHTML = `
+    <div class="eyebrow">${escapeHtml(match)}</div>
+    <h2>${escapeHtml(component.reference)}</h2>
+    <div class="value">${escapeHtml(component.value || 'No value')}</div>
+    <dl class="facts">
+      <dt>OOMP</dt><dd>${escapeHtml(component.oomp_id || 'unmatched')}</dd>
+      <dt>Category</dt><dd>${escapeHtml(component.category_name)}${component.category_source === 'unmatched_kicad_hint' ? ' (KiCad hint)' : ''}</dd>
+      <dt>Footprint</dt><dd>${escapeHtml(component.footprint || '—')}</dd>
+      <dt>LCSC search</dt><dd>${escapeHtml(lcscSearch || '—')}</dd>
+      <dt>Side</dt><dd>${escapeHtml(component.side || '—')}</dd>
+      <dt>Position</dt><dd>${escapeHtml(position.x ?? '—')}, ${escapeHtml(position.y ?? '—')} mm</dd>
+      <dt>Rotation</dt><dd>${escapeHtml(position.rotation_kicad ?? position.rotation ?? '—')}°</dd>
+    </dl>
+    <div class="actions">${actions}</div>
+    ${component.symbol_svg ? `<div class="eyebrow">Schematic symbol</div><div class="pinout sch-preview">${component.symbol_svg}</div>` : ''}
+    <div class="eyebrow">Pinout</div>
+    ${component.pinout_svg ? `<div class="pinout">${component.pinout_svg}</div>` : ''}
+    ${pinRows(component)}`;
+}
+
+const lcscPopup = document.getElementById('lcsc-popup');
+
+function openLcscPopup(component) {
+  const rows = (component.lcsc_options || []).map(option =>
+    `<a class="popup-row" href="${escapeHtml(option.url)}" target="_blank" rel="noopener noreferrer">` +
+    `<span class="popup-name">${escapeHtml(option.product_name || 'LCSC option')}</span>` +
+    `<span class="popup-number">${escapeHtml(option.part_number)}</span></a>`).join('');
+  lcscPopup.innerHTML = `<div class="popup-card" role="dialog" aria-label="LCSC options">` +
+    `<div class="popup-head"><strong>LCSC options · ${escapeHtml(component.reference)}</strong>` +
+    `<button class="popup-close" type="button" aria-label="Close">&times;</button></div>${rows}</div>`;
+  lcscPopup.hidden = false;
+}
+
+function closeLcscPopup() {
+  lcscPopup.hidden = true;
+}
+
+lcscPopup.addEventListener('click', event => {
+  if (event.target === lcscPopup || event.target.closest('.popup-close')) closeLcscPopup();
+});
+
+detail.addEventListener('click', event => {
+  const button = event.target.closest('button.lcsc-link');
+  if (!button) return;
+  const component = byReference.get(button.dataset.reference);
+  if (component && (component.lcsc_options || []).length > 1) openLcscPopup(component);
+});
+
+function selectComponent(reference, preserveNet = false, expandCategory = true) {
+  const component = byReference.get(reference);
+  if (!component) return;
+  // Selection never flips the board view; components on the hidden side stay
+  // reachable through the side buttons instead.
+  // Clicking a selected component (list button, board artwork or Enter)
+  // deselects it, keeping any other selections intact.
+  if (!preserveNet && selectedReferences.has(reference)) {
+    selectedReferences.delete(reference);
+    if (activeReference === reference) activeReference = [...selectedReferences][0] || '';
+    selectionChanged();
+    return;
+  }
+  activeReference = reference;
+  if (expandCategory) collapsedCategories.delete(component.category);
+  if (!selectedReferences.has(reference)) {
+    selectedReferences.clear();
+    selectedReferences.add(reference);
+  }
+  if (!preserveNet) { activeNet = ''; activePin = null; selectedPins.length = 0; }
+  updateSelectionBoxes();
+  renderDetail(component);
+  renderList(search.value);
+  updateNetHighlight();
+}
+
+function selectPin(reference, number, netId, additive = false) {
+  // Clicking a pin that is already selected deselects it again, whichever
+  // surface the click came from; its part stays populated in the detail pane.
+  const index = selectedPinIndex(reference, number, netId);
+  if (index >= 0) {
+    selectedPins.splice(index, 1);
+    syncActivePin();
+    selectionChanged(true);
+    return;
+  }
+  if (!additive) {
+    highlightSelectedNets.checked = false;
+    selectedPins.length = 0;
+  }
+  selectedPins.push({reference, number, net_id: netId || ''});
+  syncActivePin();
+  expandedReferences.add(reference);
+  // A pin selection always populates its owning part in the detail pane.
+  const component = byReference.get(reference);
+  if (component) {
+    activeReference = reference;
+    collapsedCategories.delete(component.category);
+    // Additive clicks only borrow the detail pane; the component selection
+    // itself is untouched so grouped selections survive.
+    if (!additive && !selectedReferences.has(reference)) {
+      selectedReferences.clear();
+      selectedReferences.add(reference);
+    }
+  }
+  selectionChanged(true);
+}
+
+function toggleComponentPins(reference) {
+  const component = byReference.get(reference);
+  const deselect = component.pads.every(pin => selectedPinIndex(reference, pin.number, pin.net_id) >= 0);
+  for (const pin of component.pads) {
+    const index = selectedPinIndex(reference, pin.number, pin.net_id);
+    if (deselect && index >= 0) selectedPins.splice(index, 1);
+    else if (!deselect && index < 0) selectedPins.push({reference, number: pin.number, net_id: pin.net_id || ''});
+  }
+  syncActivePin();
+  activeReference = reference;
+  selectionChanged(true);
+}
+
+function toggleNet(netId) {
+  selectNet(activeNet === netId ? '' : netId);
+}
+
+function selectNet(netId) {
+  highlightSelectedNets.checked = false;
+  manualSchematicRun = '';
+  activeNet = byNet.has(netId) ? netId : '';
+  activePin = null;
+  selectedPins.length = 0;
+  if (activeNet) {
+    // Following copper keeps the selected part when it sits on that net and
+    // otherwise shows one of the parts the copper connects to.
+    const net = byNet.get(activeNet);
+    const current = byReference.get(activeReference);
+    const connected = current && net.pins.some(pin => pin.reference === current.reference);
+    if (!connected) {
+      // Prefer a part on the shown side so the detail pane follows copper to a
+      // part that is actually visible; the board view itself never flips.
+      const pins = net.pins.filter(pin => byReference.has(pin.reference));
+      const candidate = pins.find(pin => byReference.get(pin.reference).side === activeSide) || pins[0];
+      if (candidate) {
+        const component = byReference.get(candidate.reference);
+        activeReference = candidate.reference;
+        selectedReferences.clear();
+        selectedReferences.add(candidate.reference);
+        collapsedCategories.delete(component.category);
+      }
+    }
+  }
+  updateSelectionBoxes();
+  updateNetHighlight();
+  renderList(search.value);
+  refreshDetail();
+}
+
+function matchingSummary() {
+  // The catch-all "other" bucket says nothing about matching progress, so the
+  // summary counts real component categories only.
+  const counted = components.filter(component => component.category !== 'other');
+  const categories = new Map();
+  for (const component of counted) {
+    if (!categories.has(component.category_name)) categories.set(component.category_name, {total: 0, matched: 0});
+    const entry = categories.get(component.category_name);
+    entry.total += 1;
+    if (component.oomp_id) entry.matched += 1;
+  }
+  const rows = [...categories.entries()].sort((a, b) => b[1].total - a[1].total || a[0].localeCompare(b[0]));
+  const total = counted.length;
+  const matched = counted.filter(component => component.oomp_id).length;
+  const percent = total ? Math.round((matched / total) * 100) : 0;
+  return `<strong>OOMP matching</strong> ${matched}/${total} matched · ${percent}%<div class="match-rows">${rows.map(([name, entry]) => `<span>${escapeHtml(name)} <b>${entry.matched}/${entry.total}</b></span>`).join('')}</div><span class="net-note">Filter and click a component to inspect it; search a net name to follow its copper.</span>`;
+}
+
+function featureVisible(element) {
+  const layer = layerSelect.value;
+  const selectedLayer = layer === 'side' ? (activeSide === 'back' ? 'B.Cu' : 'F.Cu') : layer;
+  return layer === 'all' || element.dataset.layers.split(' ').includes(selectedLayer);
+}
+
+function updateNetHighlight() {
+  const net = byNet.get(activeNet);
+  const netIds = highlightedNetIds();
+  const connectedReferences = new Set();
+  for (const id of netIds) {
+    for (const pin of byNet.get(id).pins) connectedReferences.add(pin.reference);
+  }
+  const fills = document.getElementById('show-fills').checked;
+  stage.classList.toggle('has-net', netIds.size > 0);
+  stage.classList.toggle('hide-traces', !document.getElementById('show-traces').checked);
+  baseFeatures.forEach(element => {
+    element.classList.toggle('layer-hidden', !featureVisible(element));
+    element.classList.toggle('fill-hidden', element.classList.contains('copper-zone') && !fills);
+    // Unselected copper keeps a quiet version of its own layer colour so what
+    // remains visible still reads as that layer without shouting over the
+    // highlighted net or the component artwork.
+    element.style.setProperty('--layer-color', layerColor(element, true));
+  });
+  document.querySelectorAll('.copper-overlay').forEach(overlay => {
+    overlay.replaceChildren();
+    const base = overlay.closest('svg').querySelector('.copper-base');
+    base.querySelectorAll('.copper-feature').forEach(element => {
+      const selectedPin = element.classList.contains('copper-pad') && selectedPinIndex(element.dataset.reference, element.dataset.pin, element.dataset.netId) >= 0;
+      if (!netIds.has(element.dataset.netId) && !selectedPin) return;
+      const clone = element.cloneNode(true);
+      clone.style.setProperty('--layer-color', layerColor(element));
+      clone.classList.toggle('selected-pin', !!selectedPin);
+      overlay.appendChild(clone);
+    });
+  });
+  document.querySelectorAll('.board-component').forEach(element => {
+    element.classList.toggle('on-net', connectedReferences.has(element.dataset.reference));
+  });
+  // The sheet mirrors the copper: same net names light the wires, labels and
+  // symbols; unlabelled runs join through the copper net their pins share.
+  if (schematicSvg) {
+    const netNames = new Set([...netIds].map(id => byNet.get(id).name));
+    schematicNetElements.forEach(element => {
+      const name = element.dataset.net || runNetByName.get(element.dataset.run) || '';
+      // Sheet labels use bare net names while copper keys hierarchical ones
+      // ("/PB5"), so resolve through the alias map before comparing.
+      const elementNetId = name ? netIdByName.get(name) : '';
+      element.classList.toggle('on-net', !!elementNetId && netIds.has(elementNetId));
+    });
+    if (manualSchematicRun) {
+      schematicNetElements.forEach(element => {
+        if (element.dataset.run === manualSchematicRun) element.classList.add('on-net');
+      });
+    }
+    schematicSymbols.forEach(element => {
+      element.classList.toggle('on-net', connectedReferences.has(element.dataset.reference));
+    });
+    schematicView.classList.toggle('has-net', netIds.size > 0 || !!manualSchematicRun);
+  }
+  const status = document.getElementById('net-status');
+  if (highlightSelectedNets.checked || selectedPins.length > 1) {
+    const selectionLabel = highlightSelectedNets.checked ? `${selectedReferences.size} components · ${selectedPins.length} pins` : `${selectedPins.length} selected pins`;
+    status.innerHTML = `<strong>${selectionLabel} · ${netIds.size} nets</strong><br><span class="net-note">All connected pins and copper on the shown layers. Click a net below to follow it alone.</span><div>${[...netIds].map(id => `<button class="net-link" data-net-id="${escapeHtml(id)}">${escapeHtml(byNet.get(id).name)}</button>`).join(' ')}</div>`;
+  } else if (net) {
+    const visiblePins = net.pins.filter(pin => layerSelect.value === 'all' || pin.layers.includes(layerSelect.value === 'side' ? (activeSide === 'back' ? 'B.Cu' : 'F.Cu') : layerSelect.value));
+    status.innerHTML = `<strong>${escapeHtml(net.name)}</strong><br>${net.track_count} traces · ${net.via_count} vias · ${net.fill_count} saved fills<br>${visiblePins.length} / ${net.pins.length} pins on shown layers<br><span class="net-note">${escapeHtml(net.layers.join(' · '))}</span><div>${net.pins.map(pin => byReference.has(pin.reference) ? `<button class="net-link" data-reference="${escapeHtml(pin.reference)}" data-pin="${escapeHtml(pin.number)}">${escapeHtml(pin.reference)}.${escapeHtml(pin.number || 'pad')}</button>` : `<span>${escapeHtml(pin.reference)}.${escapeHtml(pin.number)} (not in BOM) </span>`).join('')}</div>`;
+  } else if (activePin) {
+    status.textContent = `${activePin.reference}.${activePin.number}: no assigned net; only this pin is highlighted.`;
+  } else if (activeReference && byReference.has(activeReference)) {
+    const component = byReference.get(activeReference);
+    status.innerHTML = `<strong>${escapeHtml(component.reference)}</strong> selected · ${escapeHtml(component.oomp_id || 'no OOMP match yet')}<br><span class="net-note">Expand Pins or click a net name to follow its copper. Click the component again to deselect it.</span>`;
+  } else {
+    status.innerHTML = matchingSummary();
+  }
+  if (document.getElementById('zoom-to-net').checked) fitSelectionViews();
+}
+
+function updateSelectionBoxes() {
+  document.querySelectorAll('.component-highlights').forEach(layer => layer.replaceChildren());
+  stage.classList.toggle('has-selection', selectedReferences.size > 0);
+  if (schematicSvg) {
+    schematicView.classList.toggle('has-selection', selectedReferences.size > 0);
+    schematicSymbols.forEach(element => {
+      element.classList.toggle('is-active', selectedReferences.has(element.dataset.reference));
+    });
+  }
+  // Symbols get the same accent rectangle treatment as board parts: the sheet
+  // drawing itself never changes colour, selected or not.
+  if (schematicSvg && !schematicView.hidden) {
+    let symbolLayer = schematicSvg.querySelector('.component-highlights');
+    if (!symbolLayer) {
+      symbolLayer = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+      symbolLayer.setAttribute('class', 'component-highlights');
+      schematicSvg.appendChild(symbolLayer);
+    }
+    schematicSymbols.forEach(element => {
+      const selected = selectedReferences.has(element.dataset.reference);
+      if (!selected && !element.matches(':hover') && !element.matches(':focus')) return;
+      // The generator records the tight body rectangle; the group's own bbox
+      // would stretch over pin stubs and the label block.
+      const boundsData = (element.dataset.bounds || '').split(',').map(Number);
+      let bx, by, bw, bh;
+      if (boundsData.length === 4 && boundsData.every(value => Number.isFinite(value))) {
+        [bx, by, bw, bh] = boundsData;
+      } else {
+        const bounds = element.getBBox();
+        if (!(bounds.width > 0) && !(bounds.height > 0)) return;
+        bx = bounds.x; by = bounds.y; bw = bounds.width; bh = bounds.height;
+      }
+      const box = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+      box.setAttribute('class', selected ? 'selection-box' : 'hover-box');
+      box.dataset.reference = element.dataset.reference;
+      box.setAttribute('x', bx);
+      box.setAttribute('y', by);
+      box.setAttribute('width', bw);
+      box.setAttribute('height', bh);
+      box.setAttribute('rx', '0.3');
+      symbolLayer.appendChild(box);
+    });
+  }
+  document.querySelectorAll('.board-component').forEach(element => {
+    const selected = selectedReferences.has(element.dataset.reference);
+    element.classList.toggle('is-active', selected);
+    if (!selected && !element.matches(':hover') && !element.matches(':focus')) return;
+    const layer = element.closest('.board-view').querySelector('.component-highlights');
+    if (!layer) return;
+    const bounds = element.getBBox();
+    const pad = Math.max(0.7, Math.min(bounds.width, bounds.height) * 0.18);
+    const boxWidth = Math.max(bounds.width + pad * 2, 2.4);
+    const boxHeight = Math.max(bounds.height + pad * 2, 2.4);
+    const box = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+    box.setAttribute('class', selected ? 'selection-box' : 'hover-box');
+    box.dataset.reference = element.dataset.reference;
+    // The generator emits each component and this underlay in board coordinates.
+    // Copy its placement, including the bottom-side position and rotation.
+    box.setAttribute('transform', element.getAttribute('transform') || '');
+    box.setAttribute('x', bounds.x + bounds.width / 2 - boxWidth / 2);
+    box.setAttribute('y', bounds.y + bounds.height / 2 - boxHeight / 2);
+    box.setAttribute('width', boxWidth);
+    box.setAttribute('height', boxHeight);
+    box.setAttribute('rx', '0.15');
+    layer.appendChild(box);
+  });
+}
+
+function activeBoardSvg(clientX = null, clientY = null) {
+  // In split view the pointer decides which half zooms and pans: wheel or
+  // drag over the board moves the board, over the sheet moves the sheet.
+  if (clientX !== null && stage.classList.contains('split')) {
+    for (const view of document.querySelectorAll('.board-view:not([hidden]), .schematic-view:not([hidden])')) {
+      const rect = view.getBoundingClientRect();
+      if (clientX >= rect.left && clientX <= rect.right && clientY >= rect.top && clientY <= rect.bottom) {
+        return view.querySelector('svg');
+      }
+    }
+  }
+  return document.querySelector('.board-view:not([hidden]) > svg, .schematic-view:not([hidden]) > svg');
+}
+
+let activeView = 'board';
+
+function setView(view) {
+  // The schematic needs no side flipping, so side buttons are board-only:
+  // pressing one while the sheet is shown returns to the board drawing.
+  activeView = ['board', 'schematic', 'split'].includes(view) && schematicView ? view : 'board';
+  stage.classList.toggle('split', activeView === 'split');
+  document.querySelectorAll('.board-view').forEach(viewElement => {
+    viewElement.hidden = activeView === 'schematic' || (activeView === 'split' && viewElement.dataset.side !== activeSide);
+  });
+  if (schematicView) schematicView.hidden = activeView === 'board';
+  document.querySelectorAll('.view-button').forEach(button => button.classList.toggle('active', button.dataset.view === activeView));
+  const viewport = boardViewports.get(activeBoardSvg());
+  zoomScale = viewport ? viewport.scale || 1 : 1;
+  updateZoomLabel();
+}
+
+function applyViewport(svg, viewport) {
+  // Restoring the fit view reuses the source viewBox text so regeneration
+  // stays byte-identical; Number formatting would drop trailing zeros.
+  const isOriginal = viewport.box.every((value, index) => value === viewport.original[index]);
+  svg.setAttribute('viewBox', isOriginal ? viewport.originalText : viewport.box.join(' '));
+}
+
+function updateZoomLabel() {
+  document.getElementById('zoom-label').textContent = `${Math.round(zoomScale * 100)}%`;
+}
+
+function clientPointInSvg(svg, clientX, clientY) {
+  const matrix = svg.getScreenCTM();
+  if (!matrix) return null;
+  return new DOMPoint(clientX, clientY).matrixTransform(matrix.inverse());
+}
+
+function setZoom(nextZoom, clientX = null, clientY = null) {
+  const svg = activeBoardSvg(clientX, clientY);
+  if (!svg) return;
+  const viewport = boardViewports.get(svg);
+  // Zooming out past the fit view is allowed (down to 15%) so a sheet or
+  // board that opens tightly framed can be pulled back for context.
+  const next = Math.max(0.15, Math.min(12, nextZoom));
+  const previous = viewport.scale || 1;
+  if (Math.abs(next - previous) < 0.0001) return;
+  let anchor = null;
+  if (Number.isFinite(clientX) && Number.isFinite(clientY)) {
+    anchor = clientPointInSvg(svg, clientX, clientY);
+  }
+  const [x, y, width, height] = viewport.box;
+  if (!anchor) anchor = new DOMPoint(x + width / 2, y + height / 2);
+  const ratio = previous / next;
+  viewport.box = [
+    anchor.x - (anchor.x - x) * ratio,
+    anchor.y - (anchor.y - y) * ratio,
+    width * ratio,
+    height * ratio,
+  ];
+  viewport.scale = next;
+  zoomScale = next;
+  applyViewport(svg, viewport);
+  updateZoomLabel();
+}
+
+function fitBoard() {
+  boardViewports.forEach((viewport, svg) => {
+    viewport.target = [...viewport.original];
+    viewport.box = [...viewport.original];
+    viewport.scale = 1;
+    applyViewport(svg, viewport);
+  });
+  zoomScale = 1;
+  updateZoomLabel();
+}
+
+function panActiveBoard(fromX, fromY, toX, toY) {
+  const svg = activeBoardSvg(fromX, fromY);
+  if (!svg) return;
+  const start = clientPointInSvg(svg, fromX, fromY);
+  const end = clientPointInSvg(svg, toX, toY);
+  if (!start || !end) return;
+  const viewport = boardViewports.get(svg);
+  viewport.box[0] -= end.x - start.x;
+  viewport.box[1] -= end.y - start.y;
+  applyViewport(svg, viewport);
+}
+
+function touchCentroid() {
+  const points = [...activePointers.values()];
+  if (points.length < 2) return null;
+  return {
+    x: (points[0].x + points[1].x) / 2,
+    y: (points[0].y + points[1].y) / 2,
+  };
+}
+
+function visibleExplorerSvgs() {
+  return [...document.querySelectorAll('.board-view:not([hidden]) > svg, .schematic-view:not([hidden]) > svg')];
+}
+
+function fitSelectionViews() {
+  // With a net active the view frames the highlighted copper (board) or the
+  // lit wires and labels (sheet).  With only components selected — and "zoom
+  // to net" ticked — it frames the selected parts in both windows instead.
+  const componentOnly = highlightedNetIds().size === 0 && selectedReferences.size > 0;
+  if (!highlightedNetIds().size && !componentOnly) { fitBoard(); return; }
+  let fittedAny = false;
+  for (const svg of visibleExplorerSvgs()) {
+    const view = svg.closest('.board-view, .schematic-view');
+    const isSchematic = view.classList.contains('schematic-view');
+    let elements;
+    if (componentOnly) {
+      elements = isSchematic
+        ? svg.querySelectorAll('.sch-symbol.is-active')
+        : svg.querySelectorAll('.board-component.is-active');
+    } else if (isSchematic) {
+      elements = svg.querySelectorAll('.sch-wire.on-net, .sch-label-tag.on-net, .sch-global.on-net, .sch-junction.on-net, .sch-symbol.on-net');
+    } else {
+      elements = svg.querySelectorAll('.copper-overlay .copper-feature:not(.layer-hidden):not(.fill-hidden), .board-component.on-net');
+    }
+    let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
+    for (const element of elements) {
+      const box = element.getBBox();
+      if (!(box.width > 0) && !(box.height > 0)) continue;
+      // Convert through the SVG matrices so the bottom reflection is included,
+      // but current screen size and zoom never contaminate PCB millimetres.
+      const matrix = svg.getCTM().inverse().multiply(element.getCTM());
+      const corners = [[box.x, box.y], [box.x + box.width, box.y],
+        [box.x, box.y + box.height], [box.x + box.width, box.y + box.height]];
+      for (const [x, y] of corners) {
+        const p = new DOMPoint(x, y).matrixTransform(matrix);
+        minX = Math.min(minX, p.x); minY = Math.min(minY, p.y);
+        maxX = Math.max(maxX, p.x); maxY = Math.max(maxY, p.y);
+      }
+    }
+    if (!Number.isFinite(minX)) continue;
+    // Frame the selection generously: roughly a third of the selection again
+    // on every side, so the zoom keeps some context around what is lit.
+    const pad = Math.max(1.5, Math.max(maxX - minX, maxY - minY) * .3);
+    const viewport = boardViewports.get(svg);
+    viewport.target = [minX - pad, minY - pad, maxX - minX + pad * 2, maxY - minY + pad * 2];
+    viewport.box = [...viewport.target];
+    // Keep the zoom percentage honest: it reads against the original fit view.
+    viewport.scale = Math.max(0.0001, viewport.original[2] / viewport.box[2]);
+    applyViewport(svg, viewport);
+    fittedAny = true;
+  }
+  if (!fittedAny) { fitBoard(); return; }
+  const viewport = boardViewports.get(activeBoardSvg());
+  zoomScale = viewport ? Math.min(12, viewport.scale || 1) : 1;
+  updateZoomLabel();
+}
+
+function setSide(side) {
+  // Side flipping only makes sense on the board drawing; leaving the sheet.
+  if (activeView === 'schematic') setView('board');
+  activeSide = side === 'back' ? 'back' : 'front';
+  document.querySelectorAll('.board-view').forEach(view => { view.hidden = view.dataset.side !== activeSide; });
+  if (schematicView) schematicView.hidden = activeView !== 'split';
+  document.querySelectorAll('.side-button[data-side]').forEach(button => button.classList.toggle('active', button.dataset.side === activeSide));
+  const viewport = boardViewports.get(activeBoardSvg());
+  zoomScale = viewport ? viewport.scale || 1 : 1;
+  updateZoomLabel();
+  renderList(search.value);
+  updateNetHighlight();
+}
+
+function showHover(event, reference) {
+  const component = byReference.get(reference);
+  if (!component) return;
+  hoverCard.innerHTML = `<strong>${escapeHtml(component.reference)} · ${escapeHtml(component.value || 'unlabelled')}</strong><span>${escapeHtml(component.oomp_id || 'Unmatched — click for extracted pins')}</span>`;
+  hoverCard.classList.add('visible');
+  moveHover(event);
+}
+
+function moveHover(event) {
+  if (mousePan) return;
+  const gap = 15;
+  const width = 245;
+  let x = event.clientX + gap;
+  let y = event.clientY + gap;
+  if (x + width > window.innerWidth) x = event.clientX - width - gap;
+  if (y + 90 > window.innerHeight) y = event.clientY - 100;
+  hoverCard.style.left = `${Math.max(8, x)}px`;
+  hoverCard.style.top = `${Math.max(8, y)}px`;
+}
+
+stage.addEventListener('wheel', event => {
+  event.preventDefault();
+  const deltaUnit = event.deltaMode === 1 ? 16 : (event.deltaMode === 2 ? stage.clientHeight : 1);
+  const exponent = Math.max(-1, Math.min(1, -event.deltaY * deltaUnit * 0.0015));
+  setZoom(zoomScale * Math.exp(exponent), event.clientX, event.clientY);
+}, {passive: false});
+
+stage.addEventListener('pointerdown', event => {
+  if (event.pointerType === 'touch') {
+    activePointers.set(event.pointerId, {x: event.clientX, y: event.clientY});
+    if (activePointers.size === 2) {
+      touchPan = {last: touchCentroid(), moved: false};
+      stage.classList.add('is-panning');
+      hoverCard.classList.remove('visible');
+      // Capture only once a two-finger pan really starts; capturing every
+      // touch would retarget the tap's click to the stage and break selection.
+      for (const pointerId of activePointers.keys()) {
+        try { stage.setPointerCapture(pointerId); } catch (error) {}
+      }
+    }
+    return;
+  }
+  if (event.button !== 0) return;
+  // Deliberately no pointer capture for the mouse: capturing here retargets
+  // the compat mouseup/click to the stage, so component artwork and copper
+  // features would never receive clicks. Window listeners track the drag.
+  mousePan = {pointerId: event.pointerId, lastX: event.clientX, lastY: event.clientY, distance: 0};
+  hoverCard.classList.remove('visible');
+});
+
+window.addEventListener('pointermove', event => {
+  if (event.pointerType === 'touch') {
+    if (!activePointers.has(event.pointerId)) return;
+    activePointers.set(event.pointerId, {x: event.clientX, y: event.clientY});
+    if (!touchPan || activePointers.size !== 2) return;
+    const next = touchCentroid();
+    const distance = Math.hypot(next.x - touchPan.last.x, next.y - touchPan.last.y);
+    if (distance > 0) {
+      panActiveBoard(touchPan.last.x, touchPan.last.y, next.x, next.y);
+      touchPan.last = next;
+      touchPan.moved = touchPan.moved || distance > 1;
+    }
+    event.preventDefault();
+    return;
+  }
+  if (!mousePan || mousePan.pointerId !== event.pointerId) return;
+  const delta = Math.hypot(event.clientX - mousePan.lastX, event.clientY - mousePan.lastY);
+  if (delta > 0) {
+    if (mousePan.distance === 0) stage.classList.add('is-panning');
+    panActiveBoard(mousePan.lastX, mousePan.lastY, event.clientX, event.clientY);
+    mousePan.lastX = event.clientX;
+    mousePan.lastY = event.clientY;
+    mousePan.distance += delta;
+  }
+  event.preventDefault();
+});
+
+function finishPointerPan(event) {
+  if (event.pointerType === 'touch') {
+    activePointers.delete(event.pointerId);
+    if (touchPan && touchPan.moved) suppressBoardClick = true;
+    if (activePointers.size < 2) {
+      touchPan = null;
+      stage.classList.remove('is-panning');
+    }
+  } else if (mousePan && mousePan.pointerId === event.pointerId) {
+    if (mousePan.distance > 3) suppressBoardClick = true;
+    mousePan = null;
+    stage.classList.remove('is-panning');
+  }
+  if (stage.hasPointerCapture(event.pointerId)) stage.releasePointerCapture(event.pointerId);
+  if (suppressBoardClick) setTimeout(() => { suppressBoardClick = false; }, 0);
+}
+
+window.addEventListener('pointerup', finishPointerPan);
+window.addEventListener('pointercancel', finishPointerPan);
+stage.addEventListener('click', event => {
+  if (!suppressBoardClick) return;
+  event.preventDefault();
+  event.stopImmediatePropagation();
+  suppressBoardClick = false;
+}, true);
+
+document.querySelectorAll('.board-component').forEach(element => {
+  const reference = element.dataset.reference;
+  element.addEventListener('mouseenter', event => { showHover(event, reference); updateSelectionBoxes(); });
+  element.addEventListener('mousemove', moveHover);
+  element.addEventListener('mouseleave', () => { hoverCard.classList.remove('visible'); updateSelectionBoxes(); });
+  element.addEventListener('focus', updateSelectionBoxes);
+  element.addEventListener('blur', updateSelectionBoxes);
+  element.addEventListener('click', event => {
+    if (additiveClick(event)) toggleComponent(reference);
+    else selectComponent(reference);
+  });
+  element.addEventListener('keydown', event => {
+    if (event.key !== 'Enter' && event.key !== ' ') return;
+    event.preventDefault();
+    if (additiveClick(event)) toggleComponent(reference);
+    else selectComponent(reference);
+  });
+});
+search.addEventListener('input', () => renderList(search.value));
+detail.addEventListener('click', event => {
+  const pinButton = event.target.closest('[data-pin-index]');
+  const netButton = event.target.closest('.net-link[data-net-id]');
+  if (pinButton) {
+    const component = byReference.get(activeReference);
+    const pin = component.pads[Number(pinButton.dataset.pinIndex)];
+    selectPin(component.reference, pin.number, pin.net_id, additiveClick(event));
+  } else if (netButton) toggleNet(netButton.dataset.netId);
+});
+// The detail pane's preview boxes (pinout artwork and schematic symbol) are
+// wheel-zoomable and draggable, anchored at the pointer. State lives per
+// rendered box and resets naturally when a new part re-renders the pane.
+// Zooming moves the viewBox instead of CSS-transforming the element, so the
+// browser re-rasterises the vectors at every scale and stays crisp.
+const previewZooms = new WeakMap();
+
+function previewState(container) {
+  const svg = container.querySelector('svg');
+  if (!svg) return null;
+  let state = previewZooms.get(container);
+  if (!state) {
+    let original = (svg.getAttribute('viewBox') || '').split(/[\s,]+/).map(Number);
+    if (original.length !== 4 || original.some(value => !Number.isFinite(value))) {
+      // Fall back to the mm width/height, which SVG user units match.
+      const width = parseFloat(svg.getAttribute('width')) || 10;
+      const height = parseFloat(svg.getAttribute('height')) || 10;
+      original = [0, 0, width, height];
+    }
+    state = {box: [...original], original};
+    previewZooms.set(container, state);
+  }
+  return state;
+}
+
+function applyPreviewBox(container) {
+  const svg = container.querySelector('svg');
+  const state = previewZooms.get(container);
+  if (!svg || !state) return;
+  svg.setAttribute('viewBox', state.box.map(value => value.toFixed(4)).join(' '));
+}
+
+function previewScaleAtPointer(container, event) {
+  const svg = container.querySelector('svg');
+  const matrix = svg.getScreenCTM();
+  if (!matrix) return null;
+  return new DOMPoint(event.clientX, event.clientY).matrixTransform(matrix.inverse());
+}
+
+detail.addEventListener('wheel', event => {
+  const container = event.target.closest('.pinout');
+  if (!container || !container.querySelector('svg')) return;
+  event.preventDefault();
+  const state = previewState(container);
+  if (!state) return;
+  const anchor = previewScaleAtPointer(container, event);
+  if (!anchor) return;
+  const deltaUnit = event.deltaMode === 1 ? 16 : 1;
+  const factor = Math.exp(Math.max(-1, Math.min(1, -event.deltaY * deltaUnit * 0.0016)));
+  const current = state.original[2] / state.box[2];
+  const next = Math.max(0.35, Math.min(24, current * factor));
+  const ratio = current / next;
+  const [x, y, width, height] = state.box;
+  state.box = [
+    anchor.x - (anchor.x - x) * ratio,
+    anchor.y - (anchor.y - y) * ratio,
+    width * ratio,
+    height * ratio,
+  ];
+  applyPreviewBox(container);
+}, {passive: false});
+
+let previewPan = null;
+
+detail.addEventListener('pointerdown', event => {
+  const container = event.target.closest('.pinout');
+  if (!container || !container.querySelector('svg')) return;
+  previewPan = {container, last: {x: event.clientX, y: event.clientY}};
+  container.classList.add('is-panning');
+});
+
+window.addEventListener('pointermove', event => {
+  if (!previewPan) return;
+  const state = previewState(previewPan.container);
+  if (state) {
+    const point = previewScaleAtPointer(previewPan.container, event);
+    const svg = previewPan.container.querySelector('svg');
+    if (point && svg && svg.getScreenCTM()) {
+      const previous = new DOMPoint(previewPan.last.x, previewPan.last.y).matrixTransform(svg.getScreenCTM().inverse());
+      state.box[0] += previous.x - point.x;
+      state.box[1] += previous.y - point.y;
+      applyPreviewBox(previewPan.container);
+    }
+  }
+  previewPan.last = {x: event.clientX, y: event.clientY};
+  event.preventDefault();
+});
+
+window.addEventListener('pointerup', () => {
+  if (!previewPan) return;
+  previewPan.container.classList.remove('is-panning');
+  previewPan = null;
+});
+stage.addEventListener('click', event => {
+  const feature = event.target.closest('.copper-feature');
+  if (!feature) return;
+  if (feature.classList.contains('copper-pad') && byReference.has(feature.dataset.reference)) {
+    selectPin(feature.dataset.reference, feature.dataset.pin, feature.dataset.netId, additiveClick(event));
+  } else selectNet(feature.dataset.netId);
+});
+document.getElementById('net-status').addEventListener('click', event => {
+  const netButton = event.target.closest('button[data-net-id]');
+  if (netButton) { toggleNet(netButton.dataset.netId); return; }
+  const button = event.target.closest('button[data-reference]');
+  if (!button) return;
+  // Resolve the pad's real net instead of assuming the currently shown one.
+  const component = byReference.get(button.dataset.reference);
+  const pad = component && component.pads.find(pin => String(pin.number) === button.dataset.pin);
+  selectPin(button.dataset.reference, button.dataset.pin, pad ? pad.net_id : activeNet, additiveClick(event));
+});
+document.getElementById('clear-selection').addEventListener('click', () => {
+  selectedReferences.clear();
+  activeReference = '';
+  selectionChanged();
+});
+highlightSelectedNets.addEventListener('change', () => selectionChanged(true));
+document.addEventListener('keydown', event => {
+  if (event.key !== 'Escape') return;
+  // Escape closes the LCSC options popup first; only then does it clear the
+  // pin/net selection.
+  if (!lcscPopup.hidden) {
+    closeLcscPopup();
+    return;
+  }
+  selectNet('');
+});
+for (const id of ['copper-layer', 'show-traces', 'show-fills']) {
+  document.getElementById(id).addEventListener('change', updateNetHighlight);
+}
+document.getElementById('zoom-to-net').addEventListener('change', event => {
+  if (event.target.checked) fitSelectionViews();
+  else fitBoard();
+});
+document.querySelectorAll('.side-button[data-side]').forEach(button => button.addEventListener('click', () => setSide(button.dataset.side)));
+document.querySelectorAll('.view-button').forEach(button => button.addEventListener('click', () => setView(button.dataset.view)));
+// Sheet symbols mirror the board artwork: same hover card, same selection
+// rules, so either drawing drives the same component state.
+schematicSymbols.forEach(element => {
+  const reference = element.dataset.reference;
+  element.addEventListener('mouseenter', event => showHover(event, reference));
+  element.addEventListener('mousemove', moveHover);
+  element.addEventListener('mouseleave', () => hoverCard.classList.remove('visible'));
+  element.addEventListener('click', event => {
+    if (additiveClick(event)) toggleComponent(reference);
+    else selectComponent(reference);
+  });
+  element.addEventListener('keydown', event => {
+    if (event.key !== 'Enter' && event.key !== ' ') return;
+    event.preventDefault();
+    if (additiveClick(event)) toggleComponent(reference);
+    else selectComponent(reference);
+  });
+});
+if (schematicSvg) {
+  schematicSvg.addEventListener('click', event => {
+    const netElement = event.target.closest('[data-net], [data-run]');
+    if (!netElement) return;
+    // Named runs map straight to their copper net; unlabelled runs borrow the
+    // net their pins carry on the PCB.  Runs with neither highlight alone.
+    const name = netElement.dataset.net || runNetByName.get(netElement.dataset.run) || '';
+    const netId = netIdByName.get(name);
+    if (netId) {
+      manualSchematicRun = '';
+      toggleNet(netId);
+    } else if (netElement.dataset.run) {
+      manualSchematicRun = manualSchematicRun === netElement.dataset.run ? '' : netElement.dataset.run;
+      updateNetHighlight();
+    }
+  });
+  // Clicking a pin selects that pin together with the net the sheet says it
+  // belongs to; the click must not also select the owning symbol.
+  schematicSvg.querySelectorAll('.sch-pin-hit').forEach(element => {
+    element.addEventListener('click', event => {
+      event.stopPropagation();
+      const pinName = `${element.dataset.reference}.${element.dataset.pin}`;
+      const name = padNetByPin.get(pinName) || element.dataset.net || runNetByName.get(element.dataset.run) || '';
+      const netId = netIdByName.get(name);
+      if (netId) manualSchematicRun = '';
+      selectPin(element.dataset.reference, element.dataset.pin, netId || '', additiveClick(event));
+    });
+  });
+}
+document.getElementById('zoom-in').addEventListener('click', () => setZoom(zoomScale + 0.25));
+document.getElementById('zoom-out').addEventListener('click', () => setZoom(zoomScale - 0.25));
+document.getElementById('zoom-fit').addEventListener('click', fitBoard);
+document.getElementById('zoom-reset').addEventListener('click', fitBoard);
+const themeSelect = document.getElementById('theme-select');
+themeSelect.value = document.documentElement.dataset.theme || 'light';
+// Rainbow mode gives every schematic net its own vivid hue so the sheet reads
+// like wiring loom art; the other themes fall back to the single ink colour.
+function schematicNetColor(name) {
+  const text = String(name || '');
+  let hash = 0;
+  for (let index = 0; index < text.length; index++) hash = (hash * 31 + text.charCodeAt(index)) >>> 0;
+  return `hsl(${hash % 360} 80% 38%)`;
+}
+function applyNetColors() {
+  if (!schematicSvg) return;
+  const rainbow = themeSelect.value === 'rainbow';
+  schematicSvg.querySelectorAll('.sch-wire[data-net], .sch-label[data-net]').forEach(element => {
+    if (rainbow) element.style.setProperty('--net-color', schematicNetColor(element.dataset.net));
+    else element.style.removeProperty('--net-color');
+  });
+}
+themeSelect.addEventListener('change', () => {
+  const theme = ['light', 'dark', 'rainbow'].includes(themeSelect.value) ? themeSelect.value : 'light';
+  document.documentElement.dataset.theme = theme;
+  try { localStorage.setItem('oomp-board-theme', theme); } catch (error) {}
+  applyNetColors();
+});
+applyNetColors();
+renderLayerLegend();
+setZoom(1);
+// Starting unselected also means setSide's first render opens with the OOMP
+// matching summary in the status box and the empty prompt in the detail pane.
+setSide('front', false);
+</script>
+</body>
+</html>

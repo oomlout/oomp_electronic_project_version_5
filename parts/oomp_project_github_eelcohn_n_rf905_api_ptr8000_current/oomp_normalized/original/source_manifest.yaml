@@ -1,0 +1,22 @@
+format: kicad
+upstream_repository: https://github.com/eelcohn/nRF905-API.git
+upstream_commit: 228f9d6da316d60b5c31782bf4ee621c6bac2fdf
+upstream_ref: 228f9d6da316d60b5c31782bf4ee621c6bac2fdf
+upstream_design: hardware/PTR8000/PTR8000
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/eelcohn/nRF905-API/228f9d6da316d60b5c31782bf4ee621c6bac2fdf/hardware/PTR8000/PTR8000.kicad_pcb
+  sha256: fc4215d389f871dd513bb4b40a23ad7243e6fc8b5e19899f14aa4e3a120a45a1
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/eelcohn/nRF905-API/228f9d6da316d60b5c31782bf4ee621c6bac2fdf/hardware/PTR8000/PTR8000.sch
+  sha256: 84d6031d6b025c4ec13d04d4b5c592ba5dee7569fd7c2669b09ca1415f9f20b9
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/eelcohn/nRF905-API/228f9d6da316d60b5c31782bf4ee621c6bac2fdf/hardware/PTR8000/PTR8000.pro
+  sha256: 198a024fd70e72c80161d56f5ee60f2979e4b9ed607fa6e78a2b8e72642d86ab
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/eelcohn/nRF905-API/228f9d6da316d60b5c31782bf4ee621c6bac2fdf/hardware/PTR8000/PTR8000-cache.lib
+  sha256: b576ab097ce98766001c63a8f4404a3f5fa3fb5a087d27c50faa62e200e560ae
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

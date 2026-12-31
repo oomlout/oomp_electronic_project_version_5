@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/ElectronicCats/CatSat.git
+upstream_commit: fad75007304b271cecf7428c48812e015e39a7cc
+upstream_ref: fad75007304b271cecf7428c48812e015e39a7cc
+upstream_design: GroundStation/GroundStation
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatSat/fad75007304b271cecf7428c48812e015e39a7cc/GroundStation/GroundStation.kicad_pcb
+  sha256: 23c54883cae0872aafe00180297a6c29c519fc31fb50717d64a3ca358bd2a4b1
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatSat/fad75007304b271cecf7428c48812e015e39a7cc/GroundStation/GroundStation.sch
+  sha256: 7283262359e5eae90d02d5d9c26812fa15017a6c43d001196d9ac94b01966fde
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatSat/fad75007304b271cecf7428c48812e015e39a7cc/GroundStation/GroundStation.pro
+  sha256: ce838e828c25cb906745e0af9f7d6de4bb4285b0387a705ac9bb6c7fa03a6bd7
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatSat/fad75007304b271cecf7428c48812e015e39a7cc/GroundStation/GroundStation-cache.lib
+  sha256: a0576f57ad39d309ff9f0c5715346423d01bd0483e1e5783df9774ef20656500
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatSat/fad75007304b271cecf7428c48812e015e39a7cc/LICENSE
+  sha256: c00d6e73abe8346ecabddb59b143aff4ce7f6d73eceda08edf00b3b7110f228b
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatSat/fad75007304b271cecf7428c48812e015e39a7cc/README.md
+  sha256: 800be9ac9842aacaf3fc5c4d98b82772078ce5f038e3df54149318785933f71f
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

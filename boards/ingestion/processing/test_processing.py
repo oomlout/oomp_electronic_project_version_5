@@ -8,6 +8,16 @@ from boards.ingestion.processing import working as w
 from boards.ingestion.processing.sync import Sync
 
 
+def test_refresh_legacy_match_once(tmp_path, monkeypatch):
+    monkeypatch.setattr(w, 'ROOT', tmp_path)
+    row = dict(id='oomp_project_github_fixture', manifest='abc')
+    path = tmp_path / 'parts' / row['id'] / 'oomp_normalized/oomp/matches.json'
+    w.put(path, {})
+    saved = dict(row, status='ok', matches=w.checksum(path))
+    assert not w.current(row, saved, None)
+    assert w.current(row, dict(saved, component_format=w.FORMAT), None)
+
+
 def test_live_stages(tmp_path, monkeypatch, capsys):
     def stage(row, receipt):
         print('Reading PCB')

@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/ElectronicCats/CatSat.git
+upstream_commit: fad75007304b271cecf7428c48812e015e39a7cc
+upstream_ref: fad75007304b271cecf7428c48812e015e39a7cc
+upstream_design: breakout/breakout
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatSat/fad75007304b271cecf7428c48812e015e39a7cc/breakout/breakout.kicad_pcb
+  sha256: b9184d77c38fe1980613a3bdfdd683750ed3203f5df7299c97573630b04901fa
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatSat/fad75007304b271cecf7428c48812e015e39a7cc/breakout/breakout.sch
+  sha256: 569a5a548d9706b418d1a7f0db79cbdd0e6539a8a5f17083f4e87603e1d24c30
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatSat/fad75007304b271cecf7428c48812e015e39a7cc/breakout/breakout.pro
+  sha256: ec41dd28737f9889cc6572289d641036f984d3c347a25824aad160ba6918dcbd
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatSat/fad75007304b271cecf7428c48812e015e39a7cc/breakout/breakout-cache.lib
+  sha256: 08da9d4fc0105b44e4c06a31cec0b5d300fabf2f2c3ed220a85d617e5c89ea5f
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatSat/fad75007304b271cecf7428c48812e015e39a7cc/LICENSE
+  sha256: c00d6e73abe8346ecabddb59b143aff4ce7f6d73eceda08edf00b3b7110f228b
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ElectronicCats/CatSat/fad75007304b271cecf7428c48812e015e39a7cc/README.md
+  sha256: 800be9ac9842aacaf3fc5c4d98b82772078ce5f038e3df54149318785933f71f
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

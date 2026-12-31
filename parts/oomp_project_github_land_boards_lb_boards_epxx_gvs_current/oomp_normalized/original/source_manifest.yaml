@@ -1,0 +1,22 @@
+format: kicad
+upstream_repository: https://github.com/land-boards/lb-boards.git
+upstream_commit: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_ref: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_design: FPGA Cards/EPXX-GVS/Rev1/EPXX-GVS
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/FPGA%20Cards/EPXX-GVS/Rev1/EPXX-GVS.kicad_pcb
+  sha256: 7765ce91fc09822853f2eb377a8609bf359dffcf0500e3b5b8398e3ce10ea56d
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/FPGA%20Cards/EPXX-GVS/Rev1/EPXX-GVS.sch
+  sha256: 5989bd865024153cff102529289423f3d2ef1203ccd120c09d20a044f8e6aaf0
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/FPGA%20Cards/EPXX-GVS/Rev1/EPXX-GVS.pro
+  sha256: c0fdaeb6312f0aca3dccc8a190824bed492cc0f834a7ffa19547f4220ecd8ad8
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/FPGA%20Cards/EPXX-GVS/Rev1/EPXX-GVS-cache.lib
+  sha256: 8f0a8352d4a76202eb6f895e726b4b480a02edfbcf84c9b04f41db3bc6418b58
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

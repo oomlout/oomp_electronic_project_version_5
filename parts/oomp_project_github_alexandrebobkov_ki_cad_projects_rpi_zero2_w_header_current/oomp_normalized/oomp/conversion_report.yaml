@@ -1,0 +1,61 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: ed9adfb00480f0968b15ab0187b745445c46b7b076c2e6c3dadb7177f4b42ded
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-jegv92e2\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: e573e090b1874a4ff23a3eb8969e0c3a168b0d60628b7e07a873521d00ede346
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-jegv92e2\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 416851983b75b2b1ea0f63b2c89eaefb9e0fd616294d73f2d2f241cebac23fee
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-jegv92e2\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: dab3c7bf15542ad532dff73b2ec236165fd78678005c3faeffdb03f5011be7d7
+  working.kicad_sch: e505cdf0bc477556bc948b99aa224f4650476ce05d7b05e39e4223a1cf8d1b78
+  working.kicad_pro: 416851983b75b2b1ea0f63b2c89eaefb9e0fd616294d73f2d2f241cebac23fee
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 2
+  symbols_converted: 0
+  symbols_skipped: 3
+footprints:
+- reference: H1
+  source: PCM_SL_Mechanical:MountingHole_3.2mm_Pad
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 52db82fd-1978-4af8-bb38-b434d025678a
+- reference: RaspberryPi-Zero2W1
+  source: Alexander Footprint Library:RaspberryPiZero2W
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - '#PWR01'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - RaspberryPi-Zero2W1
+  source: Alexander KiCad Libraries:BRD_RPI-Zero-2W
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H1
+  source: PCM_SL_Mechanical:MountingHole_M3_3.2mm_Pad
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 8a47453f-b05c-4e24-836e-9df1218b6cf6
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 2
+  netlist_nets: 34
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

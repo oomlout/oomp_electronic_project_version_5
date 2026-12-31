@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/goran-mahovlic/ulx3s-extensions.git
+upstream_commit: e40e76ac9fefc5821d9be046c94c1b8111ea6c4c
+upstream_ref: e40e76ac9fefc5821d9be046c94c1b8111ea6c4c
+upstream_design: VGA/VGA
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/goran-mahovlic/ulx3s-extensions/e40e76ac9fefc5821d9be046c94c1b8111ea6c4c/VGA/VGA.kicad_pcb
+  sha256: 550c7c38e2ac7248d91a4c52f3fa90cb67cffffd92121dfa9f9819296add2e70
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/goran-mahovlic/ulx3s-extensions/e40e76ac9fefc5821d9be046c94c1b8111ea6c4c/VGA/VGA.sch
+  sha256: 8964487965a06ee12d0fa21e6a54144e1b9e220919a8b8103daec497a28e1592
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/goran-mahovlic/ulx3s-extensions/e40e76ac9fefc5821d9be046c94c1b8111ea6c4c/VGA/VGA.pro
+  sha256: 89fa55a72e7ff715e2cf991e020aedf8527dfcaf19fd56dddd69eb0267a16e94
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/goran-mahovlic/ulx3s-extensions/e40e76ac9fefc5821d9be046c94c1b8111ea6c4c/VGA/VGA-cache.lib
+  sha256: 494997801f5d15568cf1b558afb2b1a1d8c8d186cf00b765ec731fdcf641c94b
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/goran-mahovlic/ulx3s-extensions/e40e76ac9fefc5821d9be046c94c1b8111ea6c4c/LICENSE.md
+  sha256: f00beedd06b2f95ca177a266cfcd2f6d227355f4d6ebb655adcc6c5aad17fe51
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/goran-mahovlic/ulx3s-extensions/e40e76ac9fefc5821d9be046c94c1b8111ea6c4c/README.md
+  sha256: d95c9fe77e5de6ef9f6366b5da9022599ced4d568d5b8a4714a4fde1ad942a06
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

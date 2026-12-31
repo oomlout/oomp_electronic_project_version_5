@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/baldengineer/bit-preserve.git
+upstream_commit: 4aa6498587234fc2db62ca5c24188e3d340d881b
+upstream_ref: 4aa6498587234fc2db62ca5c24188e3d340d881b
+upstream_design: Commodore/Plus4/Commodore Plus 4
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/baldengineer/bit-preserve/4aa6498587234fc2db62ca5c24188e3d340d881b/Commodore/Plus4/Commodore%20Plus%204.kicad_pcb
+  sha256: 3da697e7e5fddd373e517d7d971b110944a8ef2bc18fea3108f4659d0dc7551b
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/baldengineer/bit-preserve/4aa6498587234fc2db62ca5c24188e3d340d881b/Commodore/Plus4/Commodore%20Plus%204.sch
+  sha256: 52ae592d990ec88c91b4ebd0907e4d55266648d595473e1066f802d57e6e4da4
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/baldengineer/bit-preserve/4aa6498587234fc2db62ca5c24188e3d340d881b/Commodore/Plus4/Commodore%20Plus%204.pro
+  sha256: 89fa55a72e7ff715e2cf991e020aedf8527dfcaf19fd56dddd69eb0267a16e94
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/baldengineer/bit-preserve/4aa6498587234fc2db62ca5c24188e3d340d881b/Commodore/Plus4/Commodore%20Plus%204-cache.lib
+  sha256: 75bf4ec222aabd46bcc8a694da84f4364243f5c586f5ade89a2ff073cfc8a440
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/baldengineer/bit-preserve/4aa6498587234fc2db62ca5c24188e3d340d881b/Commodore/Plus4/README.md
+  sha256: e7a2e42221dfbcfe2f8188e1f820c745da0a4ec872226ca7b33a8b971853bcf0
+- path: upstream/2-readme.md
+  source_url: https://raw.githubusercontent.com/baldengineer/bit-preserve/4aa6498587234fc2db62ca5c24188e3d340d881b/Commodore/readme.md
+  sha256: bb0e4a6a0ce489d7d8dfe476e88fa2ce2296b05f78c73131f4642aae97acb1a7
+- path: upstream/3-LICENSE.md
+  source_url: https://raw.githubusercontent.com/baldengineer/bit-preserve/4aa6498587234fc2db62ca5c24188e3d340d881b/LICENSE.md
+  sha256: 05d712141cda7a280193145ce1ecb0a5ee7806b60070b524c363c1623187434f
+- path: upstream/4-readme.md
+  source_url: https://raw.githubusercontent.com/baldengineer/bit-preserve/4aa6498587234fc2db62ca5c24188e3d340d881b/readme.md
+  sha256: b4dce08a4ed1c8b95244c921a78272b58cd0f36fed81f32fc2cf9f518db4d43e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

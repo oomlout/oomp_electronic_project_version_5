@@ -1,0 +1,22 @@
+format: kicad
+upstream_repository: https://github.com/land-boards/lb-boards.git
+upstream_commit: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_ref: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_design: HamRadio/CLK-GEN/CLK-GEN
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/HamRadio/CLK-GEN/CLK-GEN.kicad_pcb
+  sha256: 2f5aa227502f1446b2dc22848849d14e366d486c97dd569ad743a7c2e8f36ee6
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/HamRadio/CLK-GEN/CLK-GEN.sch
+  sha256: ff8b8219bcee8c665157208ec7f869a929e800f865b1402fcf6828e1b8a3a9fb
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/HamRadio/CLK-GEN/CLK-GEN.pro
+  sha256: 50c437ac0bbeb9784a3d66e2e8db0cdf07487cc026ea805277984354b582b6f8
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/HamRadio/CLK-GEN/CLK-GEN-cache.lib
+  sha256: 3ebf4b651efe3cf8258cfe9681fd72b3f5edbef2c7b4de92e746cc06c9e6f1b1
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

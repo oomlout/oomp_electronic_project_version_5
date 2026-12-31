@@ -1,0 +1,22 @@
+format: kicad
+upstream_repository: https://github.com/land-boards/lb-boards.git
+upstream_commit: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_ref: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_design: Projects/PowerMon/PowerMon
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Projects/PowerMon/PowerMon.kicad_pcb
+  sha256: 38cc8c67e614e91641aaa4a2718d4d4ea8b9ad416c2c8a376ed9cc527667e04f
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Projects/PowerMon/PowerMon.sch
+  sha256: 1b4dfa664dcecc46f5546d03b4325bfa78e5ee786e162ad7cfd2fa43d30766eb
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Projects/PowerMon/PowerMon.pro
+  sha256: 9259abac7d030d2ad1fa2a3fb5c68b31e30905fa05b6af02231ac9c2629dc54b
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Projects/PowerMon/PowerMon-cache.lib
+  sha256: dad795a567f7b3b8976a6b9ffd3517b3ed6d56967164460c0fdad4bbded55c4a
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

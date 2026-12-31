@@ -1,0 +1,22 @@
+format: kicad
+upstream_repository: https://github.com/land-boards/lb-boards.git
+upstream_commit: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_ref: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_design: ESP32/ESP-BKOUT/ESP-BKOUT
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/ESP32/ESP-BKOUT/ESP-BKOUT.kicad_pcb
+  sha256: c0f8956471696916eeb1d792bd22748dc8f737312429745bedfc219140c3094a
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/ESP32/ESP-BKOUT/ESP-BKOUT.sch
+  sha256: 432ab15d9d441edd29a187defc58d0e59a9f36266e8ead6b017adae6bec9b0db
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/ESP32/ESP-BKOUT/ESP-BKOUT.pro
+  sha256: ec69a07d74facbb25d33927704bca145a2a61747f19723d98525c8f2d29277b7
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/ESP32/ESP-BKOUT/ESP-BKOUT-cache.lib
+  sha256: a9e524dfad942446d5c213674572b0f1ec5899d455bbc5ec14f0f32c7ab4ab6b
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

@@ -1,0 +1,22 @@
+format: kicad
+upstream_repository: https://github.com/land-boards/lb-boards.git
+upstream_commit: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_ref: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_design: ESP32/ESP32-Hub/Rev_2/ESP32-Hub
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/ESP32/ESP32-Hub/Rev_2/ESP32-Hub.kicad_pcb
+  sha256: 4bd0ad493bb1d8c26b3f690e77a79812d862b77e4dbe3eb9e7b38db1f19b9613
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/ESP32/ESP32-Hub/Rev_2/ESP32-Hub.sch
+  sha256: 6762eb2f7f05a78eaaf38c557f828c5715edc4d7f9eb9f118698bf979b9dbd30
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/ESP32/ESP32-Hub/Rev_2/ESP32-Hub.pro
+  sha256: c4593b957d4f099f98b581d9d3717636b20556c65aa6ee8bc30616db98d10c47
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/ESP32/ESP32-Hub/Rev_2/ESP32-Hub-cache.lib
+  sha256: a9f44849c0d89810cb6785348c557255aceefbfd2e9fbcd903b26fcbb56bc372
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

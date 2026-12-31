@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/CRImier/MyKiCad.git
+upstream_commit: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_ref: 255caa472a7b637a0361374b25d09a5ff3fc75e7
+upstream_design: Laptop mods/nvme_to_dual_ssd/nvme_to_dual_ssd
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Laptop%20mods/nvme_to_dual_ssd/nvme_to_dual_ssd.kicad_pcb
+  sha256: 9987af3ba348029753466f81a28ec4519a1b0ebd731a6564d4ebb4c60a673063
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Laptop%20mods/nvme_to_dual_ssd/nvme_to_dual_ssd.sch
+  sha256: 92bb635df5d8a7866fa29747d59a07cb4ad76a036431d3067984974208a4f6d0
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Laptop%20mods/nvme_to_dual_ssd/nvme_to_dual_ssd.pro
+  sha256: ce5205d5e58d1d1c213c71645af1d3c7c0adc803936e10f12617bbb8b10fa5bc
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Laptop%20mods/nvme_to_dual_ssd/nvme_to_dual_ssd-cache.lib
+  sha256: 5b6260084aa8e224aa4825088d35fa205eeb5153dc60087cb4efca76880c5c5c
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/Laptop%20mods/nvme_to_dual_ssd/README.md
+  sha256: 4438a9525e927619f9a3b756abc065d0ff0315eb6633f3b3929b13a106811807
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/CRImier/MyKiCad/255caa472a7b637a0361374b25d09a5ff3fc75e7/README.md
+  sha256: aec666ab8cdcd776903d50766ef37690f9966132b5ca7e97987be1847faffe21
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

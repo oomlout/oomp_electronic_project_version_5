@@ -23,7 +23,7 @@ from .schematic_svg import build_symbol_preview_svg, build_schematic_svg
 ROOT_DIRECTORY = Path(__file__).resolve().parents[1]
 SUMMARY_TEMPLATE = ROOT_DIRECTORY / "source_file" / "template_jinja" / "project_summary" / "working.md.j2"
 STYLE_TEMPLATE = ROOT_DIRECTORY / "styles" / "style_project_summary.yaml"
-from project_config import PROJECT_URL, COMPONENT_URL, PAGES_URL, component_artwork
+from project_config import PROJECT_URL, COMPONENT_URL, component_artwork
 OOMP_REPOSITORY_URL = PROJECT_URL
 PROJECT_RAW_URL = PROJECT_URL.replace('https://github.com/', 'https://raw.githubusercontent.com/')
 OOMP_REPOSITORY_BRANCH = "main"
@@ -1556,8 +1556,8 @@ def generate_project_summary(
         "schematic": f"{OOMP_REPOSITORY_URL}/blob/{OOMP_REPOSITORY_BRANCH}/{repository_part_path}/data/generated_data/src/schematic.svg",
         "schematic_raw": f"{PROJECT_RAW_URL}/{OOMP_REPOSITORY_BRANCH}/{repository_part_path}/data/generated_data/src/schematic.svg",
         "parts": f"{COMPONENT_URL}/tree/{OOMP_REPOSITORY_BRANCH}/parts",
-        "explorer": f"{PAGES_URL}/{repository_part_path}/board_explorer.html",
-        "interactivehtmlbom": f"{PAGES_URL}/{repository_part_path}/data/interactivehtmlbom/ibom.html",
+        "explorer": f"{OOMP_REPOSITORY_URL}/blob/{OOMP_REPOSITORY_BRANCH}/{repository_part_path}/board_explorer.html",
+        "interactivehtmlbom": f"{OOMP_REPOSITORY_URL}/blob/{OOMP_REPOSITORY_BRANCH}/{repository_part_path}/data/interactivehtmlbom/ibom.html",
         "lcsc_review": f"{OOMP_REPOSITORY_URL}/blob/{OOMP_REPOSITORY_BRANCH}/{repository_part_path}/data/generated_data/lcsc_review.yaml",
         "browser_research_queue": f"{OOMP_REPOSITORY_URL}/blob/{OOMP_REPOSITORY_BRANCH}/{repository_part_path}/data/generated_data/browser_research_queue.md",
         "navigation": navigation_relative,

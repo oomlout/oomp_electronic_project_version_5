@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/angelnu/LorawanSensor.git
+upstream_commit: 333d283c6be5dca27425b8ab5e4768c4795e1b8f
+upstream_ref: 333d283c6be5dca27425b8ab5e4768c4795e1b8f
+upstream_design: devices/SoilSensor/KiCad/SoilSensor
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/angelnu/LorawanSensor/333d283c6be5dca27425b8ab5e4768c4795e1b8f/devices/SoilSensor/KiCad/SoilSensor.kicad_pcb
+  sha256: 249cf2e04a7872d87539afc5ef4f3c9496dc9e99c210cd165133b21d5804f777
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/angelnu/LorawanSensor/333d283c6be5dca27425b8ab5e4768c4795e1b8f/devices/SoilSensor/KiCad/SoilSensor.sch
+  sha256: e97ef38be2528fa546f39fbc32aed6574e8961881b1f3721660472f96d971f6d
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/angelnu/LorawanSensor/333d283c6be5dca27425b8ab5e4768c4795e1b8f/devices/SoilSensor/KiCad/SoilSensor.pro
+  sha256: e668f818020853d3b06302c1375d0176579fe920c0069b88d410e8680c7025c3
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/angelnu/LorawanSensor/333d283c6be5dca27425b8ab5e4768c4795e1b8f/devices/SoilSensor/KiCad/SoilSensor-cache.lib
+  sha256: 1fdab8260f6ccb5d64f1e2504b0a13463ca2402ffbc8f746b5211b71fea74134
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/angelnu/LorawanSensor/333d283c6be5dca27425b8ab5e4768c4795e1b8f/LICENSE
+  sha256: e5d14344dd2ecbc7482943149305e2ba5e3a038c79fa47ca77c3cea4cdee45bf
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/angelnu/LorawanSensor/333d283c6be5dca27425b8ab5e4768c4795e1b8f/README.md
+  sha256: e3a26df840a32ab6e03d1948dbd6cc268d8ca4a546a1c8e4cebd88be46bf16ea
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/angelnu/LorawanSensor/333d283c6be5dca27425b8ab5e4768c4795e1b8f/devices/SoilSensor/README.md
+  sha256: e740f746d53c1461e0122715c6c115cbb1f34a4aa0368edc90d490a9ad0c1425
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4
