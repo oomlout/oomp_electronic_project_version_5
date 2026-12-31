@@ -1,0 +1,213 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "a1aea0f204d8feae8ed7deedb745ce342d297307337f00de95fce4b803d53771",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-1pa9ssoo\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "3e156d3147e451400ec8eaed34c56218b44d43f1653c9a909e0718bb3ffb842a",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-1pa9ssoo\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "c83262984f08360ca56ecfb5e9a49a730515923d291548ce5aca1f187cdd20a2",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-1pa9ssoo\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    },
+    "fp-lib-table": {
+      "sha256": "37274e006514792ead3de92e040b970bf56a123724398689389953f2a2e1411c",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-1pa9ssoo\\oomp_project_input\\data\\fp-lib-table"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "3df540354626974c2e84412e545dd34247a27d533bf633164ccf729f72fed4d6",
+    "working.kicad_sch": "c19307a9dc0c4e938109731403d68467b0577f1ceab7df60a9e68b808480274f",
+    "working.kicad_pro": "c83262984f08360ca56ecfb5e9a49a730515923d291548ce5aca1f187cdd20a2",
+    "sym-lib-table": "21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786",
+    "fp-lib-table": "327783348a1d08becf1193e0a1660b7d0521a01bb4d6d193499c0924d9e0e76b"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 7,
+    "symbols_converted": 1,
+    "symbols_skipped": 12
+  },
+  "footprints": [
+    {
+      "reference": "R1",
+      "source": "Resistor_SMD:R_0603_1608Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0603_1000_ohm",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "12fbaea6-ed41-424f-988a-e1bffb8c70db"
+    },
+    {
+      "reference": "H1",
+      "source": "MountingHole:MountingHole_4.3mm_M4_ISO7380",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "U1",
+      "source": "Package_TO_SOT_SMD:SOT-23W",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "H2",
+      "source": "sensor_smd_lib:hole_9.4",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "D1",
+      "source": "LED_SMD:LED_0603_1608Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_led_0603_red",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "c4624069-cb00-414e-bcc2-973f716b79e4"
+    },
+    {
+      "reference": "J1",
+      "source": "sensor_smd_lib:header_3",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "JP1",
+      "source": "sensor_smd_lib:SolderJumper-2_P1.3mm_Bridged_Pad1.0x1.5mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "JP1"
+      ],
+      "source": "Jumper:Jumper_2_Bridged",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0104"
+      ],
+      "source": "power:VDD",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0101"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "U1"
+      ],
+      "source": "Sensor_Magnetic:A1101ELHL",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0103"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "H1"
+      ],
+      "source": "Mechanical:MountingHole",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#FLG01"
+      ],
+      "source": "power:PWR_FLAG",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "H2"
+      ],
+      "source": "Mechanical:MountingHole",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J1"
+      ],
+      "source": "Connector:Conn_01x03_Male",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#FLG02"
+      ],
+      "source": "power:PWR_FLAG",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "D1"
+      ],
+      "source": "Device:LED_Small",
+      "status": "skipped",
+      "oomp_id": "electronic_led_0603_red",
+      "reason": "OOMP canonical symbol differs in graphics, pins or units.",
+      "linked_uuid": "e40b31b6-953e-4e42-9093-099a9a1bfd04",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0102"
+      ],
+      "source": "power:VDD",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "R1"
+      ],
+      "source": "Device:R_Small",
+      "status": "converted",
+      "oomp_id": "electronic_resistor_0603_1000_ohm",
+      "target": "OOMP:electronic_resistor_0603_1000_ohm",
+      "linked_uuid": "fee601a4-ebd8-4835-b8f7-cf8ad763c827",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 7,
+    "netlist_nets": 5,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}

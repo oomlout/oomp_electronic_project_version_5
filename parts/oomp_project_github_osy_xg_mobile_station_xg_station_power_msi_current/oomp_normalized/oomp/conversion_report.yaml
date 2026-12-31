@@ -1,0 +1,83 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 783e74cbed542f196e818a799347d24d0b0712ea0c5138ea8a5bb8d2abe07af0
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-sisx9p89\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 13497950b66a474dc6b0323f85f8511aa2f2be1ae9d4a6e86336e2971e57c92c
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-sisx9p89\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 77d28b426b0eb3d98a8358ba1dc45b44b280ecdea7832104db01c2ad15f800b8
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-sisx9p89\oomp_project_input\data\kicad_file.kicad_pro
+  sym-lib-table:
+    sha256: b944401667fdbf5a9adff0a7447c1cd7a0150ece5a392b40c8eba4d9deda86cf
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-sisx9p89\oomp_project_input\data\sym-lib-table
+  fp-lib-table:
+    sha256: 3ed1f78aa23f777e8a41d6c2651a8f9b05e275e1cbb0bee62238f0fa4bbd0ee2
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-sisx9p89\oomp_project_input\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: f9e9e9fed9fc45f4b81557050adb240e7e30d7856db899163f7ddd43e94026a7
+  working.kicad_sch: d68850f3d7908660be1f9e2a84225821a3301e6d20e3e52388a629a7d475e3e8
+  working.kicad_pro: 77d28b426b0eb3d98a8358ba1dc45b44b280ecdea7832104db01c2ad15f800b8
+  sym-lib-table: 90f350dfdf8df66daf01b376070a2ee29921c4871b9e8c6b5670d693136146fe
+  fp-lib-table: 6102fda1a027896c2fcb7b7aa4e75bbeda4047ce4dbcdf6b189eda1c2c756c24
+summary:
+  footprints_converted: 0
+  footprints_skipped: 4
+  symbols_converted: 0
+  symbols_skipped: 4
+footprints:
+- reference: J2
+  source: XG_Mobile:2P_Slot_Power
+  status: skipped
+  reason: No approved OOMP match.
+- reference: Hole
+  source: MountingHole:MountingHole_2.2mm_M2
+  status: skipped
+  oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 2ee816eb-827a-4454-83e9-4c29a9e4f615
+- reference: Hole
+  source: MountingHole:MountingHole_2.2mm_M2
+  status: skipped
+  oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 2f958d01-163c-4980-84b8-fdca1cf80245
+- reference: J1
+  source: XG_Mobile:MSI_Charger
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - J1
+  source: Connector_Generic_Shielded:Conn_01x04_Shielded
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: XG_Mobile:+20V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: Connector_Generic:Conn_01x02
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 2
+  netlist_nets: 2
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

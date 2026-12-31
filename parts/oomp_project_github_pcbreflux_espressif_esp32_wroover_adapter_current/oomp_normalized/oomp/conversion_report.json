@@ -1,0 +1,230 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "13a06e02bd433e6092f56cc4ee1fafeb5219a39e6a3eb55568e4b03eeb821bc3",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-b7wtyof0\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "be3b8907fc2861af933ae0fcd34e405d4b79cee2340cf6a836cf878f8d7ce882",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-b7wtyof0\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "4467e8856ba62a1abb19be5ee5c5c4fa9474e3d6a8534d569059e5241003a882",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-b7wtyof0\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    },
+    "source_eagle.sch": {
+      "sha256": "8a454f19e20307855d09bc40cbd0ffe5296d0561110bd4f6071aa8a7ac1c4ce6",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-b7wtyof0\\oomp_project_input\\data\\source_eagle.sch"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "9e1047c5d80aedadde464d8d0be6bc01375a3def6119a338b995a2cc98ba4adf",
+    "working.kicad_sch": "aad26612d80f374027635b489e200027be7e0873c0c6562b38c5698091d66738",
+    "working.kicad_pro": "4467e8856ba62a1abb19be5ee5c5c4fa9474e3d6a8534d569059e5241003a882",
+    "sym-lib-table": "21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786",
+    "fp-lib-table": "01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 12,
+    "symbols_converted": 0,
+    "symbols_skipped": 12
+  },
+  "footprints": [
+    {
+      "reference": "R1",
+      "source": "w_smd_resistors:r_0603",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0603_100000_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "00000000-0000-0000-0000-00005a50c61d"
+    },
+    {
+      "reference": "SW1",
+      "source": "module:smd_push",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "SW2",
+      "source": "module:smd_push",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "U1",
+      "source": "module:ESP32-WROVER-short",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "REF**",
+      "source": "module:micro_bite",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "REF**",
+      "source": "module:micro_bite",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "J1",
+      "source": "Pin_Headers:Pin_Header_Straight_1x14_Pitch2.54mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "J2",
+      "source": "Pin_Headers:Pin_Header_Straight_1x14_Pitch2.54mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "G***",
+      "source": "w_logo:Logo_silk_CC-BY-NC-SA_5x2mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "G***",
+      "source": "w_logo:Logo_silk_OSHW_6x6mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "REF**",
+      "source": "module:pcbreflux_logo",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "REF***",
+      "source": "Symbols:KiCad-Logo_8mm_SilkScreen",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "U1"
+      ],
+      "source": "cache:ESP32-WROVER",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "R1"
+      ],
+      "source": "cache:R",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0603_100000_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "220e056c-1d83-5b11-b010-a5743d366dbe",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR01"
+      ],
+      "source": "cache:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR02"
+      ],
+      "source": "cache:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR03"
+      ],
+      "source": "cache:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "SW1"
+      ],
+      "source": "cache:SW_PUSH",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "SW2"
+      ],
+      "source": "cache:SW_PUSH",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J2"
+      ],
+      "source": "cache:CONN_01X14",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J1"
+      ],
+      "source": "cache:CONN_01X14",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR04"
+      ],
+      "source": "cache:+3.3V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#FLG01"
+      ],
+      "source": "cache:PWR_FLAG",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#FLG02"
+      ],
+      "source": "cache:PWR_FLAG",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 6,
+    "netlist_nets": 36,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}

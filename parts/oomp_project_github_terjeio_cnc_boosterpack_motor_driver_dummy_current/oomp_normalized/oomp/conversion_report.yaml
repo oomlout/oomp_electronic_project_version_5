@@ -1,0 +1,160 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 20ee4e82e9c7f2360c68c675565325349e67ade876908a134a91ed8698aad54c
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-kmmwn1qo\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 32d7f10a0bea13be420e98af0f5c83aaeb4d48e25d5e3baa7616d668891ab114
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-kmmwn1qo\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: d0eabd7c3dc6ef6d039451d38f210d56b9600a67f15847273f9189c9d0690db3
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-kmmwn1qo\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 68f1801a180aceb3a5db697dd7ed13251fb3c4b82c1f74b7eefaa8e77530a0b7
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-kmmwn1qo\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 9a576596195a056e27339bcb999b35fd892e925e6dd73cb12ed847f9dcf53172
+  working.kicad_sch: 0e7b113476fdaaac59c566a1190a42729dbab0cf107bab7ee1586a5629af8c18
+  working.kicad_pro: d0eabd7c3dc6ef6d039451d38f210d56b9600a67f15847273f9189c9d0690db3
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 9
+  symbols_converted: 0
+  symbols_skipped: 10
+footprints:
+- reference: Q1
+  source: Package_TO_SOT_SMD:SOT-23
+  status: skipped
+  reason: No approved OOMP match.
+- reference: Q2
+  source: Package_TO_SOT_SMD:SOT-23
+  status: skipped
+  reason: No approved OOMP match.
+- reference: Q3
+  source: Package_TO_SOT_SMD:SOT-23
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: Resistor_SMD:R_0805_2012Metric
+  status: skipped
+  oomp_id: electronic_resistor_0805_10000_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005ad64362
+- reference: R2
+  source: Resistor_SMD:R_0805_2012Metric
+  status: skipped
+  oomp_id: electronic_resistor_0805_10000_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005ad64373
+- reference: R3
+  source: Resistor_SMD:R_0805_2012Metric
+  status: skipped
+  oomp_id: electronic_resistor_0805_10000_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005ad64384
+- reference: R4
+  source: Resistor_SMD:R_0805_2012Metric
+  status: skipped
+  oomp_id: electronic_resistor_0805_0_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005ad64ad6
+- reference: P1
+  source: Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005ad642f6
+- reference: P2
+  source: Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005ad64312
+symbols:
+- references:
+  - Q3
+  source: cache:Transistor_FET_2N7002
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - Q2
+  source: cache:Transistor_FET_2N7002
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - Q1
+  source: cache:Transistor_FET_2N7002
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R3
+  source: cache:device_R
+  status: skipped
+  oomp_id: electronic_resistor_0805_10000_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 55d660af-1f72-5017-85dd-57eaf9f20e2c
+  file: kicad_file.kicad_sch
+- references:
+  - R2
+  source: cache:device_R
+  status: skipped
+  oomp_id: electronic_resistor_0805_10000_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 6faf0c1c-ec09-5867-97c7-fd7ecb4e3ebd
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: cache:device_R
+  status: skipped
+  oomp_id: electronic_resistor_0805_10000_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 44ac54e3-47c3-5e53-9eae-c9365074a766
+  file: kicad_file.kicad_sch
+- references:
+  - P2
+  source: cache:Connector_Generic_Conn_01x08
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 95a6c932-4b7e-56d8-a418-e7368a0e5123
+  file: kicad_file.kicad_sch
+- references:
+  - P1
+  source: cache:Connector_Generic_Conn_01x08
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 6548fde2-c7ca-519d-8d17-9cff569a8fac
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: cache:power1_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R4
+  source: cache:device_R
+  status: skipped
+  oomp_id: electronic_resistor_0805_0_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 80f0c186-92da-57a7-ae3a-c5041c7530f6
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 9
+  netlist_nets: 16
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly
