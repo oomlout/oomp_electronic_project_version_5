@@ -1,0 +1,99 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 7987f6403b398e9444926d56c993e8be841138ec93b19a37ee8058d540052091
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-0_icw3ou\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 10c6e8676c56619625987f632615f83dadbdfe6b1599aa419ccd7c5f87d98308
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-0_icw3ou\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 627e5d0afcdc9a43ff8616ba4e8be634291e922b9af7e9fcde928ee26cd98de2
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-0_icw3ou\oomp_project_input\data\kicad_file.kicad_pro
+  sym-lib-table:
+    sha256: 2a1efc4ebfe0099500e0b00444101581b26bc4a3352f24cb09381b9f12311701
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-0_icw3ou\oomp_project_input\data\sym-lib-table
+  fp-lib-table:
+    sha256: f7f4d47971c07d64a6cd39e7d9829c1d1f0f9306f7011fa9969fa385ce5d92e7
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-0_icw3ou\oomp_project_input\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: 09ee9e13eb34a607b85b259b33b17f94fa0b4303be1e765900d2723d6b6d4f3a
+  working.kicad_sch: 10c19914e94e98fe8febd1076cdfffcbb3b5ddb15162c3c7ad48d371b3323fa8
+  working.kicad_pro: 627e5d0afcdc9a43ff8616ba4e8be634291e922b9af7e9fcde928ee26cd98de2
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 024cec4475a4da36aa65dfe8ac16f25d783e7af8f22a450bd616f2ece883e5db
+summary:
+  footprints_converted: 0
+  footprints_skipped: 2
+  symbols_converted: 0
+  symbols_skipped: 9
+footprints:
+- reference: M1
+  source: OBDPower:OBDII_MIN
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: Connector_RJ:RJ45_Amphenol_RJHSE5380
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - '#PWR0106'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0102'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - M1
+  source: SparkFun-Connectors:OBDII
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0107'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0105'
+  source: power:+12V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0101'
+  source: power:+12V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector:RJ45
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0104'
+  source: power:+12V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0103'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 2
+  netlist_nets: 17
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

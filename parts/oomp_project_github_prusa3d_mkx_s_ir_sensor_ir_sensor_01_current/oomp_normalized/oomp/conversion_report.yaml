@@ -1,0 +1,124 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 9915939e797cc9ce679f6ff191bf7e0cc606cd299eef04d6f315130ce8e3209e
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-a9hyglju\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 90883a1a02758f7aa2543e5ef2f7032b44aa69049cba8f2a59ab28ba912ad436
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-a9hyglju\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: f46c79ec20fa3e9feb242b95a20033b0477befc5d3e1aa152791dfb536606029
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-a9hyglju\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 10029fc1ea1624d97cf7368138f9ba6c3125718e9965c3ee8c88ff5ff75428bb
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-a9hyglju\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: b69313c82bdc2ff5df1e4154a93bc69b4d731e24db9fe96a604c9f2c75c79c35
+  working.kicad_sch: c7978f1b28e13f1874f0aa0a0d3b952047710a15067fc2a4abbd31fa731788a5
+  working.kicad_pro: f46c79ec20fa3e9feb242b95a20033b0477befc5d3e1aa152791dfb536606029
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 9
+  symbols_converted: 0
+  symbols_skipped: 6
+footprints:
+- reference: R2
+  source: Resistors_SMD:R_0603
+  status: skipped
+  oomp_id: electronic_resistor_0603_10000_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005bdc171b
+- reference: R1
+  source: Resistors_SMD:R_0603
+  status: skipped
+  oomp_id: electronic_resistor_0603_330_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005bddd3b4
+- reference: REF**
+  source: Mounting_Holes:MountingHole_2.2mm_M2
+  status: skipped
+  oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005bddde11
+- reference: U1
+  source: ok1hra:IR-EE-SX1103
+  status: skipped
+  reason: No approved OOMP match.
+- reference: Q1
+  source: TO_SOT_Packages_SMD:SOT-23
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R3
+  source: Resistors_SMD:R_0603
+  status: skipped
+  oomp_id: electronic_resistor_0603_10000_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005be18b6c
+- reference: P1
+  source: Pin_Headers:Pin_Header_Angled_1x03
+  status: skipped
+  reason: No approved OOMP match.
+- reference: REF**
+  source: Fiducials:Fiducial_1mm_Dia_2.54mm_Outer_CopperTop
+  status: skipped
+  oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005c1ce60c
+- reference: REF**
+  source: Fiducials:Fiducial_1mm_Dia_2.54mm_Outer_CopperTop
+  status: skipped
+  oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005c1ce6b1
+symbols:
+- references:
+  - U1
+  source: cache:opto_LTV-817
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - P1
+  source: cache:conn_CONN_01X03
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: cache:device_R
+  status: skipped
+  oomp_id: electronic_resistor_0603_330_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: be6a8096-890d-5f2f-9f45-c2d1e2d9d656
+  file: kicad_file.kicad_sch
+- references:
+  - R2
+  source: cache:device_R
+  status: skipped
+  oomp_id: electronic_resistor_0603_10000_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 5a8f244d-293b-56ac-b1d7-37dde1a4a471
+  file: kicad_file.kicad_sch
+- references:
+  - R3
+  source: cache:device_R
+  status: skipped
+  oomp_id: electronic_resistor_0603_10000_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 2f00bbc2-a6b5-57d6-b78d-023f30f2711c
+  file: kicad_file.kicad_sch
+- references:
+  - Q1
+  source: cache:transistors_2N7002
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 6
+  netlist_nets: 5
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

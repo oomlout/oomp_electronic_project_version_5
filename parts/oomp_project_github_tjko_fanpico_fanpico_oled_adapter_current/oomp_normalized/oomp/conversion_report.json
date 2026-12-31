@@ -1,0 +1,100 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "76a6ad6c4da9593fa6271de724b0ee191be55b411ce8cd4e762bb1c69c735c07",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-bgcl6plk\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "48455ab06cfc0edb042b42e1f4db123cc437b4210842c178ac86529a730c8005",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-bgcl6plk\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "5b8fa37addecb9fa233d499e1eb7177b2532fd1eaba58038d3ec1d5926c41c34",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-bgcl6plk\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "353e18a2ae58b557e89a7fd55e2c72c12c426bc8bc29419a9f4e61096339b5fc",
+    "working.kicad_sch": "574bc4f202d7856df2d84f751178a27f44ba4d721c9fba85c767bbc1c293eed1",
+    "working.kicad_pro": "5b8fa37addecb9fa233d499e1eb7177b2532fd1eaba58038d3ec1d5926c41c34",
+    "sym-lib-table": "21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786",
+    "fp-lib-table": "01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 3,
+    "symbols_converted": 1,
+    "symbols_skipped": 3
+  },
+  "footprints": [
+    {
+      "reference": "J2",
+      "source": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "J1",
+      "source": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+      "status": "skipped",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_4_pin",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "0ef9d360-ca35-4ba8-97b4-783caabad596"
+    },
+    {
+      "reference": "J3",
+      "source": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "J2"
+      ],
+      "source": "Connector_Generic:Conn_01x04",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J1"
+      ],
+      "source": "Connector_Generic:Conn_01x04",
+      "status": "converted",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_4_pin",
+      "target": "OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_4_pin",
+      "linked_uuid": "8506e8bf-7714-498f-9a7d-dfbfea70201d",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J3"
+      ],
+      "source": "Connector_Generic:Conn_01x04",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#SYM2"
+      ],
+      "source": "Graphic:Logo_Open_Hardware_Small",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 3,
+    "netlist_nets": 4,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}

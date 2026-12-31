@@ -1,0 +1,189 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 494bc52457023c3fd2f2560052e3f3890886a8686ae3814f18dfd1f12853d577
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-qdve5t3p\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 6cd2ee1f6444f13828cf0bb850f8b2a66479620550b9af15dadcf1cd84d7f430
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-qdve5t3p\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: a7ee6ac2ec3318743b6f3f0bbab307944e9e71741953580d17d3c0c0195968cd
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-qdve5t3p\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 8e0ed2cdbd1f1b03682b6bfee31da99c8023935a32a369da7c814be379fb1531
+  working.kicad_sch: bca6194242e8011be7ee1cf0ef3677ebcc63d632f95ebff56cf710375d8bdfa6
+  working.kicad_pro: a7ee6ac2ec3318743b6f3f0bbab307944e9e71741953580d17d3c0c0195968cd
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 10
+  symbols_converted: 0
+  symbols_skipped: 18
+footprints:
+- reference: REF**
+  source: fab:Mounting_NEMA17
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 331de9b5-cf9e-44d5-bd0d-0eb6ffe688d3
+- reference: M1
+  source: fab:SeeedStudio_XIAO_RP2040_SMD
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: fab:R_1206
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J5
+  source: fab:PinHeader_2x04_P2.54mm_Vertical_pinch
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C2
+  source: fab:C_1206
+  status: skipped
+  oomp_id: electronic_capacitor_1206_100_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: aaf1533a-bf14-4065-8d2d-538229d4a019
+- reference: R2
+  source: fab:R_1206
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C1
+  source: fab:C_1206
+  status: skipped
+  oomp_id: electronic_capacitor_1206_100_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: beb283b5-43aa-4717-9ae8-331d17d6581d
+- reference: Ref**
+  source: fab:cba_logo
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U1
+  source: LSM6DSOX:PQFN50P250X300X86-14N
+  status: skipped
+  reason: No approved OOMP match.
+- reference: Ref**
+  source: fab:qr_programmer
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - C1
+  source: fab:C_1206
+  status: skipped
+  oomp_id: electronic_capacitor_1206_100_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 03afb348-7a4f-439c-bcd2-a90508b27c9e
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: LSM6DSOX:LSM6DSOX
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR08'
+  source: fab:PWR_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR06'
+  source: fab:PWR_3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R2
+  source: fab:R_1206
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J5
+  source: Connector_Generic:Conn_02x04_Odd_Even
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: fab:R_1206
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR013'
+  source: fab:PWR_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR011'
+  source: fab:PWR_3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: fab:PWR_3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR012'
+  source: fab:PWR_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - M1
+  source: fab:Module_XIAO-RP2040
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR07'
+  source: fab:PWR_5V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR03'
+  source: fab:PWR_3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR04'
+  source: fab:PWR_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR05'
+  source: fab:PWR_5V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: fab:PWR_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C2
+  source: fab:C_1206
+  status: skipped
+  oomp_id: electronic_capacitor_1206_100_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: ef521ffa-9821-46ef-8169-35df094ee328
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 7
+  netlist_nets: 26
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

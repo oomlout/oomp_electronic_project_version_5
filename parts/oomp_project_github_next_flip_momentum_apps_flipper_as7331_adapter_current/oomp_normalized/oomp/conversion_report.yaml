@@ -1,0 +1,76 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: e785d4ac97a0c4c93100e7141fd006a9691e07703093d24e15f8c68c9bce0e22
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-9g45qj7q\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 79978440e3f8fbd23a56c65121191c49f25e098999d710186c83a20bbb518a7b
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-9g45qj7q\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: b6d32be45c3c75da87d893fd51dc2b7ee2b4786209e9f8a6a2d6d90ebe82edc6
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-9g45qj7q\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 2c1f96e1a69cb31462fc95ebdebd61f4dba74ce63c823003e261ad8bfb74c7a3
+  working.kicad_sch: e610ab75005e4225330700385d926484a250d5a83d30b854f430e32f79ccea95
+  working.kicad_pro: b6d32be45c3c75da87d893fd51dc2b7ee2b4786209e9f8a6a2d6d90ebe82edc6
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 5
+  symbols_converted: 2
+  symbols_skipped: 1
+footprints:
+- reference: ''
+  source: LOGO
+  status: skipped
+  reason: No approved OOMP match.
+- reference: ''
+  source: LOGO
+  status: skipped
+  reason: No approved OOMP match.
+- reference: AS7331
+  source: Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: cc4bb014-ee7a-4dc3-97e6-4c7ed66126fe
+- reference: Flipper
+  source: Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - AS1
+  source: Connector_Generic:Conn_01x06
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - Flipper1
+  source: Connector_Generic:Conn_01x10
+  status: converted
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+  target: OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+  linked_uuid: 344973ec-ce9d-430d-9426-0923f56deeae
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector_Generic:Conn_01x10
+  status: converted
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+  target: OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+  linked_uuid: 80c79d57-c70c-4a81-8380-e28ab62acb8a
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 3
+  netlist_nets: 12
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

@@ -1,0 +1,160 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 768662aeb24842bf8cb25fa6e609ed3d7752f489873472e34e26699734c4c3af
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-oe_51wbu\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 2fd6c1131b1814ab3551a8f18d9b02199854feae6fb3924ebf30d03eb7a058c9
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-oe_51wbu\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: f3aee0b68d7c7b0a15a16714dd29df08d1636e99e5c9a0ea5525b4482b5d2865
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-oe_51wbu\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 42de0aa1f7e8f512a256401a9082e2a0acc063f9c7cd4dbb205eee687631a57e
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-oe_51wbu\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: bf76627edb84cac06223f4a69dd65b6676f41b7240f1cc1cd3712d2403b64706
+  working.kicad_sch: 3f54ddad7a189ea4b799ec31f537cf36d96a7b6389d1bec97f14133a2907c605
+  working.kicad_pro: f3aee0b68d7c7b0a15a16714dd29df08d1636e99e5c9a0ea5525b4482b5d2865
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 6
+  symbols_converted: 0
+  symbols_skipped: 17
+footprints:
+- reference: A1
+  source: Module:Pololu_Breakout-16_15.2x20.3mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C3
+  source: Capacitor_THT:CP_Radial_D12.5mm_P5.00mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: digikey-footprints:Barrel_Jack_5.5mmODx2.1mmID_PJ-202A
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: TerminalBlock:TerminalBlock_bornier-4_P5.08mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U1
+  source: blinds_motor_driver:LM2596_HW411
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U2
+  source: Module:WEMOS_D1_mini_light
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - J1
+  source: cache:Connector_Barrel_Jack
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: cache:power_+12V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - A1
+  source: cache:Driver_Motor_Pololu_Breakout_A4988
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR010'
+  source: cache:power_+12V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: cache:Connector_Screw_Terminal_01x04
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR09'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR08'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U2
+  source: cache:MCU_Module_WeMos_D1_mini
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR07'
+  source: cache:power_+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR04'
+  source: cache:power_+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR06'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C3
+  source: cache:Device_CP
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0101'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: cache:blinds_motor_driver_LM2596_HW411
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0102'
+  source: cache:power_+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0103'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 6
+  netlist_nets: 21
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

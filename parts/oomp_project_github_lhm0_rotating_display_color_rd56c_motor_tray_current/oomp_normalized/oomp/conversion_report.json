@@ -1,0 +1,81 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "bfeeaf98d3127685de1cf274838aafeedb0c1c968599167ea79d4c118999e0ed",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-ptpbdiak\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "34a9a22e6889ff6beb5bcb8493064e7dea04420aa5c6be381f09fc4e8e8c1de0",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-ptpbdiak\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "34698a155f6a3df1693194844e0532df0fcc594be61c926c93354d492c2a87db",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-ptpbdiak\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "1653bafe755f0b3c353b9c27fd0a959a8799ac43b7f0a0d5c10705048e864502",
+    "working.kicad_sch": "b3b46f9ba24b1425c070f439a53ed37548f46abda565b179ef105d81f4e05989",
+    "working.kicad_pro": "34698a155f6a3df1693194844e0532df0fcc594be61c926c93354d492c2a87db",
+    "sym-lib-table": "21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786",
+    "fp-lib-table": "01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 2,
+    "symbols_converted": 0,
+    "symbols_skipped": 3
+  },
+  "footprints": [
+    {
+      "reference": "M2",
+      "source": "my_footprints:motor",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "M1",
+      "source": "my_footprints:motor_tray",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "#PWR01"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "M1"
+      ],
+      "source": "Motor:Motor_DC",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "M2"
+      ],
+      "source": "Motor:Motor_DC",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 2,
+    "netlist_nets": 2,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}

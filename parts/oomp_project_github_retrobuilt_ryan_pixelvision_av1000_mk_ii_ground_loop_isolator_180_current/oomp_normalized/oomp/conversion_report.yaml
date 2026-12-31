@@ -1,0 +1,133 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: bd3207b721aa3be659824193b76032f8f3d268661194ad2732364109e36268dd
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-rxleo7v0\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 6476392ac48f0def8fb85f0c99ca8c2ceb8f34af7899393b7f13f6a710b54f63
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-rxleo7v0\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 283f3fa3ef93c1da02df0a67ea3fbee80cee5aadc688f04c6b9f688d9efab301
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-rxleo7v0\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: dc7499fbd2833beb14afaf19705670ecd055a7a23c807af389029fb43198fb29
+  working.kicad_sch: ece9d8e778512804a14c9e9ee7f4a655d9d89ce64354301e775c83e4291fb749
+  working.kicad_pro: 283f3fa3ef93c1da02df0a67ea3fbee80cee5aadc688f04c6b9f688d9efab301
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 9
+  symbols_converted: 0
+  symbols_skipped: 11
+footprints:
+- reference: H1
+  source: MountingHole:MountingHole_2.7mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: H2
+  source: MountingHole:MountingHole_2.7mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: Ground Loop Isolator for Audio 90deg:AUDIO-JACK
+  status: skipped
+  reason: No approved OOMP match.
+- reference: TR3
+  source: Ground Loop Isolator for Audio 90deg:42TC
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: Ground Loop Isolator for Audio 90deg:AUDIO-JACK
+  status: skipped
+  reason: No approved OOMP match.
+- reference: TR1
+  source: Ground Loop Isolator for Audio 90deg:42TC
+  status: skipped
+  reason: No approved OOMP match.
+- reference: JP1
+  source: Ryan Custom:SolderJumper-2_P2.7mm_Open_Pad2x1.5mm FAT
+  status: skipped
+  reason: No approved OOMP match.
+- reference: JP2
+  source: Ryan Custom:SolderJumper-2_P2.7mm_Open_Pad2x1.5mm FAT
+  status: skipped
+  reason: No approved OOMP match.
+- reference: JP3
+  source: Ryan Custom:SolderJumper-2_P2.7mm_Open_Pad2x1.5mm FAT
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - J2
+  source: Ground Loop Isolator for Audio 90deg-eagle-import:AUDIO_JACK_3.5MM_PTH
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H2
+  source: Mechanical:MountingHole
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - JP2
+  source: Jumper:SolderJumper_2_Open
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - TR3
+  source: Ground Loop Isolator for Audio 90deg-eagle-import:42T?C
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - JP3
+  source: Jumper:SolderJumper_2_Open
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H1
+  source: Mechanical:MountingHole
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - JP1
+  source: Jumper:SolderJumper_2_Open
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - TR1
+  source: Ground Loop Isolator for Audio 90deg-eagle-import:42T?C
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Ground Loop Isolator for Audio 90deg-eagle-import:AUDIO_JACK_3.5MM_PTH
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR1'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR2'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 9
+  netlist_nets: 14
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

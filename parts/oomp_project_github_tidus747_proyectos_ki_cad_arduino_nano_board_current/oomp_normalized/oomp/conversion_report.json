@@ -1,0 +1,166 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "e8fb79b9fc0d952fa2e2e8798f62175fdf07c360e4a9b3bfe74e975cd601b8c4",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-1z6m8ayv\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "b994f6af5c5f564e5d002f833ab07b5be3db6edc3051113579c6e98244988487",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-1z6m8ayv\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "a32da2a835cd08717ea0d84476e893f863b95864a9efc752e54e3bab6dc9bf57",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-1z6m8ayv\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    },
+    "source_eagle.sch": {
+      "sha256": "8fdce7762a036cd869567e535e1736cce63269c2d25a43b7783a795e1409fad1",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-1z6m8ayv\\oomp_project_input\\data\\source_eagle.sch"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "b3ccc1901458e1021b241eef17e83ae8e4d6acb0b49a90aab0d00bbefa3d6ee8",
+    "working.kicad_sch": "178557fac3a76f411fa72ba961c5abd52cf207290a0b722c75b5b4e35728c02c",
+    "working.kicad_pro": "a32da2a835cd08717ea0d84476e893f863b95864a9efc752e54e3bab6dc9bf57",
+    "sym-lib-table": "21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786",
+    "fp-lib-table": "01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 6,
+    "symbols_converted": 0,
+    "symbols_skipped": 8
+  },
+  "footprints": [
+    {
+      "reference": "A1",
+      "source": "Module:Arduino_Nano_WithMountingHoles",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "J1",
+      "source": "Connector_PinHeader_2.54mm:PinHeader_1x15_P2.54mm_Vertical",
+      "status": "skipped",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_15_pin",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "00000000-0000-0000-0000-00005b8bcc7d"
+    },
+    {
+      "reference": "J2",
+      "source": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+      "status": "skipped",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_4_pin",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "00000000-0000-0000-0000-00005b8bcc95"
+    },
+    {
+      "reference": "J3",
+      "source": "Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical",
+      "status": "skipped",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_10_pin",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "00000000-0000-0000-0000-00005b8bccb3"
+    },
+    {
+      "reference": "REF**",
+      "source": "Symbol:KiCad-Logo2_12mm_SilkScreen",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "REF**",
+      "source": "Symbol:OSHW-Logo2_14.6x12mm_SilkScreen",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "A1"
+      ],
+      "source": "cache:MCU_Module{colon}Arduino_Nano_v3.x",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J1"
+      ],
+      "source": "cache:Connector{colon}Conn_01x15_Male",
+      "status": "skipped",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_15_pin",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "9ee9cad6-9c61-534c-91a2-beb13d45ff55",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0101"
+      ],
+      "source": "cache:power{colon}GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0102"
+      ],
+      "source": "cache:power{colon}GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J2"
+      ],
+      "source": "cache:Connector{colon}Conn_01x04_Male",
+      "status": "skipped",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_4_pin",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "6d9f2ad7-3da7-5f7b-8777-82513ce609a4",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0103"
+      ],
+      "source": "cache:power{colon}GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J3"
+      ],
+      "source": "cache:Connector{colon}Conn_01x10_Male",
+      "status": "skipped",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_10_pin",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "50436d59-9f79-5ec9-a505-3bfe20c81fe6",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0104"
+      ],
+      "source": "cache:power{colon}GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 4,
+    "netlist_nets": 29,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}

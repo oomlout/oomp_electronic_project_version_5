@@ -1,0 +1,101 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 879ae1001921c918b900e6628d7ecd3e3f0ed1cc91440f9ff6db7e15129c4797
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-jb7wotgj\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 74d30bfbd81343afab4be46dd79a2916b987bdb972ed119959c744cb5779702a
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-jb7wotgj\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: e82382adac9f906e99881fb41405df22553e9df99b8872e91195a949039761c9
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-jb7wotgj\oomp_project_input\data\kicad_file.kicad_pro
+  sym-lib-table:
+    sha256: fe8275024fbe54628a2d3e8420b06e53aba22788a357c19df66869bb68f4221b
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-jb7wotgj\oomp_project_input\data\sym-lib-table
+  fp-lib-table:
+    sha256: a3690e1e3d15498ac1e00fd925a1e52107a72dac1a7dc45e71a74aefbf157666
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-jb7wotgj\oomp_project_input\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: dbe8a0465100c86966813c9654ea3ee19e6ee23c48b8d94a3f2eeb9797a3d669
+  working.kicad_sch: c6674b995343b7743c735ed0410d0297ba406fdd65fd4c03185de16725d9bb5a
+  working.kicad_pro: e82382adac9f906e99881fb41405df22553e9df99b8872e91195a949039761c9
+  sym-lib-table: 6d11219969b6858e2d48552b4f666517df7e6ad26eafcb3293ec93286f10c433
+  fp-lib-table: 92a2ff3e06cdb36cb3c5f4a2882d1105fc5d2c1e83d3b80993024827469913bc
+summary:
+  footprints_converted: 0
+  footprints_skipped: 4
+  symbols_converted: 0
+  symbols_skipped: 8
+footprints:
+- reference: J1
+  source: Package_DIP:DIP-20_W7.62mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: JP1
+  source: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: JP2
+  source: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U2
+  source: Package_DIP:DIP-28_W15.24mm_Socket
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - JP1
+  source: Jumper:Jumper_3_Open
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: Connector_Generic:Conn_02x10_Counter_Clockwise
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U2
+  source: Memory_EEPROM_Winbond:W27E257
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector_Generic:Conn_02x10_Counter_Clockwise
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - JP3
+  source: Jumper:Jumper_3_Open
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: Memory_EPROM:2764
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - JP2
+  source: Jumper:Jumper_3_Open
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - JP4
+  source: Jumper:Jumper_3_Open
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 8
+  netlist_nets: 24
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

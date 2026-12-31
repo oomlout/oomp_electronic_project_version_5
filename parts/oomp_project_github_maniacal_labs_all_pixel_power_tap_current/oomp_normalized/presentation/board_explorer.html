@@ -1,0 +1,1867 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Project maniacal_labs/AllPixel PowerTap current board explorer</title>
+<style id="oomp-board-style">
+:root {
+  --page: #f3f1e9;
+  --panel: #ffffff;
+  --ink: #171717;
+  --muted: #686868;
+  --line: #c9c5ba;
+  --accent: #ff5c35;
+  --accent-soft: #ffe4db;
+  --board: #f8f8f5;
+  --copper: #7a8790;
+  --net: #d9480f;
+  --selected-pin: #007d8a;
+  --copper-front: #d9480f;
+  --copper-back: #2563eb;
+  --copper-inner-1: #9333ea;
+  --copper-inner-2: #16803c;
+  --copper-multilayer: #674b26;
+  /* Quieter cousins of the layer colours: the unselected copper keeps just
+     enough hue to read its layer while the components stay legible. */
+  --copper-front-muted: #c9988a;
+  --copper-back-muted: #8298cc;
+  --copper-inner-1-muted: #b58fcf;
+  --copper-inner-2-muted: #6da385;
+  --copper-multilayer-muted: #96876f;
+  --shadow: 0 18px 50px rgba(20, 20, 20, .14);
+  --radius: 18px;
+  --selection-status-height: 180px;
+  --font: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --header-bg: #171717;
+  --header-fg: #ffffff;
+  --header-muted: #cfcfcf;
+  --header-line: #555555;
+  --float-bg: rgba(255, 255, 255, .97);
+  --toolbar-bg: rgba(255, 255, 255, .94);
+  --sch-page: #ffffff;
+  --sch-ink: #171717;
+  --sch-muted: #686868;
+  --sch-note: #8a7f6a;
+  --sch-body: #f0ede4;
+  --brd-page: var(--board);
+  --brd-board-fill: #ffffff;
+  --brd-board-outline: #1f1f1f;
+  --brd-component-fill: #ffffff;
+  --brd-component-outline: #1f1f1f;
+  --brd-text: #171717;
+  --brd-plate: #ffffff;
+  --brd-plate-text: #171717;
+  --brd-pad-fill: #ffffff;
+  --brd-pad-outline: #1f1f1f;
+}
+html[data-theme="dark"] {
+  --page: #14161a;
+  --panel: #1d2127;
+  --ink: #e8e6e1;
+  --muted: #9aa0a6;
+  --line: #33383f;
+  --accent: #ff6b47;
+  --accent-soft: #3c2a23;
+  --board: #0f1114;
+  --copper: #93a1ad;
+  --net: #ff7a45;
+  --selected-pin: #3fb7c9;
+  --copper-front-muted: #a9776a;
+  --copper-back-muted: #6f87b0;
+  --copper-inner-1-muted: #9a7fb3;
+  --copper-inner-2-muted: #61917a;
+  --copper-multilayer-muted: #8d8168;
+  --shadow: 0 18px 50px rgba(0, 0, 0, .55);
+  --header-bg: #0b0c0f;
+  --header-muted: #8f959d;
+  --header-line: #3a3f46;
+  --float-bg: rgba(34, 38, 44, .97);
+  --toolbar-bg: rgba(23, 26, 30, .94);
+  --sch-page: #1d2127;
+  --sch-ink: #e8e6e1;
+  --sch-muted: #9aa0a6;
+  --sch-note: #b3a58f;
+  --sch-body: #2c313a;
+  --brd-page: var(--board);
+  --brd-board-fill: #1d2127;
+  --brd-board-outline: #9aa0a6;
+  --brd-component-fill: #262b33;
+  --brd-component-outline: #b8bdc4;
+  --brd-text: #e8e6e1;
+  --brd-plate: #2c313a;
+  --brd-plate-text: #e8e6e1;
+  --brd-pad-fill: #1d2127;
+  --brd-pad-outline: #b8bdc4;
+}
+html[data-theme="rainbow"] {
+  --page: #fdf7ee;
+  --ink: #2b2118;
+  --muted: #857767;
+  --line: #ecdcc3;
+  --accent: #ff5c35;
+  --accent-soft: #ffe8cc;
+  --board: #fbf5ea;
+  --copper: #9d4edd;
+  --net: #d946ef;
+  --selected-pin: #06b6d4;
+  --copper-front: #ff5c35;
+  --copper-back: #00b4d8;
+  --copper-inner-1: #70e000;
+  --copper-inner-2: #9d4edd;
+  --copper-multilayer: #ffb703;
+  --copper-front-muted: #d5a08d;
+  --copper-back-muted: #83c4d1;
+  --copper-inner-1-muted: #a9c470;
+  --copper-inner-2-muted: #bb8ed2;
+  --copper-multilayer-muted: #d3b268;
+  --sch-page: #fffbf2;
+  --sch-ink: #6d28d9;
+  --sch-muted: #c2410c;
+  --sch-note: #0f766e;
+  --sch-body: #ede9fe;
+  --brd-page: var(--board);
+  --brd-board-fill: #fff8ec;
+  --brd-board-outline: #6d28d9;
+  --brd-component-fill: #fdf4ff;
+  --brd-component-outline: #9333ea;
+  --brd-text: #7e22ce;
+  --brd-plate: #fce7f3;
+  --brd-plate-text: #be185d;
+  --brd-pad-fill: #fef08a;
+  --brd-pad-outline: #ca8a04;
+  --rainbow: linear-gradient(90deg, #ff5c35, #ffb703, #70e000, #00b4d8, #9d4edd);
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; width: 100%; height: 100%; background: var(--page); color: var(--ink); font-family: var(--font); }
+body { display: grid; grid-template-rows: auto minmax(0, 1fr); overflow: hidden; }
+header { display: flex; align-items: center; gap: 18px; padding: 16px 22px; background: var(--header-bg); color: var(--header-fg); }
+header h1 { margin: 0; font-size: clamp(18px, 2.1vw, 30px); letter-spacing: -.03em; }
+header p { margin: 2px 0 0; color: var(--header-muted); font-size: 13px; }
+.badge { margin-left: auto; border: 1px solid var(--header-line); border-radius: 999px; padding: 7px 11px; font-size: 12px; white-space: nowrap; }
+.github-link { display: inline-flex; align-items: center; justify-content: center; width: 34px; height: 34px; border: 1px solid var(--header-line); border-radius: 999px; color: var(--header-fg); flex: none; }
+.github-link:hover { border-color: var(--header-fg); background: rgba(255, 255, 255, .12); }
+.github-link svg { fill: currentColor; }
+.theme-select { display: inline-flex; align-items: center; gap: 7px; margin-left: auto; font-size: 12px; color: var(--header-muted); white-space: nowrap; }
+.theme-select select { width: auto; padding: 7px 9px; border: 1px solid var(--header-line); border-radius: 999px; background: transparent; color: var(--header-fg); font: inherit; font-size: 12px; cursor: pointer; }
+.theme-select select option { color: var(--ink); background: var(--panel); }
+.badge ~ .theme-select { margin-left: 0; }
+.project-card { padding: 12px 14px; border-bottom: 1px solid var(--line); font-size: 12px; }
+.project-card-title { font-weight: 650; font-size: 13px; letter-spacing: -.01em; }
+.project-card-meta { color: var(--muted); margin-top: 3px; overflow-wrap: anywhere; }
+.project-card-link { display: inline-block; margin-top: 7px; color: var(--accent); text-decoration: none; font-weight: 600; }
+.project-card-link:hover { text-decoration: underline; }
+.popup-overlay { position: fixed; inset: 0; z-index: 60; display: grid; place-items: center; padding: 20px; background: rgba(23, 23, 23, .45); }
+.popup-overlay[hidden] { display: none; }
+.popup-card { width: min(440px, 100%); display: grid; gap: 8px; padding: 16px 18px; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); }
+.popup-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 13px; }
+.popup-close { width: auto; padding: 0 6px; border: none; background: none; font-size: 20px; line-height: 1; cursor: pointer; color: var(--muted); }
+.popup-close:hover { color: var(--ink); }
+.popup-row { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding: 9px 11px; border: 1px solid var(--line); border-radius: 10px; color: inherit; text-decoration: none; font-size: 12px; }
+.popup-row:hover { border-color: var(--accent); background: var(--accent-soft); }
+.popup-name { min-width: 0; overflow-wrap: anywhere; font-weight: 600; }
+.popup-number { flex: none; font-family: ui-monospace, "Cascadia Mono", Consolas, monospace; color: var(--muted); }
+.layout { height: 100%; min-height: 0; display: grid; grid-template-columns: minmax(190px, 260px) minmax(0, 1fr) minmax(260px, 360px); gap: 14px; padding: 14px; overflow: hidden; }
+.panel { min-width: 0; min-height: 0; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; box-shadow: 0 4px 18px rgba(0,0,0,.05); }
+.list-panel { display: grid; grid-template-rows: auto auto minmax(0, 1fr); min-width: 0; }
+.search-wrap { padding: 14px; border-bottom: 1px solid var(--line); }
+input { width: 100%; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: var(--board); color: var(--ink); font: inherit; }
+.part-list { min-width: 0; overflow: auto; padding: 7px; }
+.part-row { position: relative; min-width: 0; }
+.category-group { border-bottom: 1px solid var(--line); padding-bottom: 5px; }
+.category-group > summary { display: flex; align-items: center; gap: 7px; padding: 10px 3px; cursor: pointer; font-size: 12px; font-weight: 750; }
+.category-group > summary::before { content: '▸'; }
+.category-group[open] > summary::before { content: '▾'; }
+.category-group > summary span { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.category-group > summary small { color: var(--muted); font-weight: 400; }
+.category-select, .part-select { width: 14px; height: 14px; margin: 0; padding: 0; flex: 0 0 auto; cursor: pointer; accent-color: var(--accent); }
+.part-select { position: absolute; left: 5px; top: 12px; }
+.part-row > .part-button { padding-left: 25px; }
+.part-button.selected { background: var(--accent-soft); }
+.selection-status-header { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.selection-status-header button { border: 0; background: transparent; color: var(--ink); text-decoration: underline; cursor: pointer; font: inherit; font-size: 11px; }
+.match-rows { display: flex; flex-wrap: wrap; gap: 3px 12px; margin-top: 4px; }
+.match-rows span { font-size: 11px; color: var(--muted); }
+.match-rows b { color: var(--ink); font-weight: 650; }
+.net-results { display: flex; flex-direction: column; gap: 2px; padding: 2px 3px 6px; }
+.net-results .net-link { display: flex; justify-content: space-between; gap: 8px; padding: 6px 8px; border: 0; border-radius: 8px; background: transparent; text-align: left; cursor: pointer; font-size: 12px; }
+.net-results .net-link:hover { background: var(--accent-soft); }
+.net-results .net-link small { color: var(--muted); font-size: 10px; }
+.part-button { width: 100%; min-width: 0; display: grid; grid-template-columns: 50px minmax(0, 1fr); gap: 3px 8px; padding: 9px 32px 9px 9px; border: 0; border-radius: 10px; background: transparent; color: inherit; text-align: left; cursor: pointer; }
+.part-button:hover, .part-button.active { background: var(--accent-soft); }
+.part-button.active:not(.selected) { background: transparent; box-shadow: inset 0 0 0 1px var(--line); }
+.part-button strong { font-size: 13px; }
+.part-button span { overflow: hidden; color: var(--muted); font-size: 11px; text-overflow: ellipsis; white-space: nowrap; }
+.part-button .oomp-id { grid-column: 1 / -1; overflow-wrap: anywhere; text-overflow: clip; white-space: normal; }
+.part-link { position: absolute; top: 8px; right: 7px; display: grid; width: 24px; height: 24px; place-items: center; border-radius: 7px; color: var(--ink); text-decoration: none; }
+.part-link:hover { background: var(--ink); color: white; }
+.board-panel { position: relative; display: grid; place-items: center; overflow: auto; padding: 18px; background: var(--board); }
+.board-toolbar { position: absolute; z-index: 10; top: 12px; left: 12px; right: 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 5px; padding: 5px; border: 1px solid var(--line); border-radius: 12px; background: var(--toolbar-bg); color: var(--ink); box-shadow: 0 4px 14px rgba(0,0,0,.08); }
+.side-button { padding: 7px 11px; border: 0; border-radius: 8px; background: transparent; color: var(--muted); font: inherit; font-size: 12px; font-weight: 750; cursor: pointer; }
+.side-button:hover, .side-button.active { background: var(--ink); color: var(--panel); }
+.zoom-divider { width: 1px; margin: 4px 2px; background: var(--line); }
+.zoom-button { width: 31px; padding: 7px 0; border: 0; border-radius: 8px; background: transparent; color: var(--ink); font: inherit; font-weight: 850; cursor: pointer; }
+.zoom-button:hover { background: var(--accent-soft); }
+.zoom-label { min-width: 43px; align-self: center; color: var(--muted); font-size: 11px; text-align: center; }
+.zoom-reset { width: auto; min-width: 47px; padding-inline: 7px; font-size: 11px; }
+.board-stage { width: 100%; height: 100%; min-width: 0; min-height: 0; display: grid; place-items: center; cursor: grab; touch-action: none; user-select: none; }
+.board-stage.is-panning { cursor: grabbing; }
+.board-stage.split { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); place-items: stretch; gap: 8px; position: relative; }
+.board-stage.split::after { content: ''; position: absolute; left: 50%; top: 6px; bottom: 6px; width: 1px; background: var(--line); transform: translateX(-0.5px); pointer-events: none; }
+.board-stage.split .board-view:not([hidden]), .board-stage.split .schematic-view:not([hidden]) { width: auto; }
+.board-view { width: 100%; height: 100%; min-width: 0; min-height: 0; }
+/* Per-part artwork keeps its print palette as baked presentation attributes
+   (#FFFFFF fills, #000000 strokes); the rules below re-ink the strokes, the
+   pin-one markers and the pads with the page theme.  White body fills stay
+   governed by the transparent-geometry rule further down. */
+.board-component [fill="#000000"] { fill: var(--brd-component-outline); }
+.board-component [stroke="#000000"] { stroke: var(--brd-component-outline); }
+.board-component .pad { fill: var(--brd-pad-fill); stroke: var(--brd-pad-outline); }
+.board-view[hidden], .schematic-view[hidden] { display: none; }
+.board-view > svg, .schematic-view > svg { display: block; width: 100%; height: 100%; max-width: 100%; max-height: 100%; margin: auto; filter: drop-shadow(0 9px 13px rgba(0,0,0,.12)); }
+.schematic-view { width: 100%; height: 100%; min-width: 0; min-height: 0; overflow: hidden; border-radius: 8px; }
+/* Schematic symbols reuse the component hover/select machinery.  They stay
+   black whether selected or not — selection is shown only by the accent
+   rectangle drawn around them, exactly like the board view. */
+.schematic-view .sch-symbol { cursor: pointer; outline: none; transition: opacity .13s ease; }
+.schematic-view .sch-wire.on-net { stroke: var(--net); }
+.schematic-view .sch-wire-hit.on-net { stroke: var(--net); stroke-opacity: .25; }
+.schematic-view .sch-junction.on-net { fill: var(--net); }
+.schematic-view.has-net .sch-wire:not(.on-net), .schematic-view.has-net .sch-wire-hit:not(.on-net) { opacity: .18; }
+.schematic-view .sch-global.on-net .sch-label-pill { fill: var(--net); fill-opacity: 1; }
+.schematic-view .sch-global.on-net .sch-label-pill-text { fill: #ffffff; }
+.schematic-view .sch-label-tag.on-net .sch-label-pill { fill: var(--net); stroke: var(--net); fill-opacity: 1; }
+.schematic-view .sch-label-tag.on-net .sch-label-pill-text { fill: #ffffff; }
+.schematic-view .sch-label.on-net { fill: var(--net); font-weight: 700; }
+.board-stage .board-component { cursor: pointer; outline: none; transition: opacity .13s ease; shape-rendering: geometricPrecision; }
+.board-stage .board-component > .component { fill: none; }
+/* Only the explorer makes white assembly geometry transparent. Labels and
+   black outlines stay above the actual pad/track shapes; source SVGs stay white.
+   The part artwork carries class="pad" primitives: they stay solid white
+   (with their black outline) so pins remain readable over routed copper;
+   every other white-filled artwork shape stays transparent as before. */
+.board-stage .board-component :is(rect, path, polygon, circle, ellipse):is([fill="#FFFFFF"], [fill="#ffffff"], [fill="#fff"], [fill="white"]):not(.pad) { fill: none; }
+/* Never stroke an ancestor of the pin labels: SVG text inherits that stroke,
+   which can be several times wider than the letters at physical board scale. */
+.board-stage .board-component text { stroke: none; }
+.board-stage.has-selection .board-component:not(.is-active) { opacity: .55; }
+.component-highlights { pointer-events: none; }
+.selection-box, .hover-box { fill: none; stroke: var(--accent); stroke-width: 1.2; stroke-linejoin: round; stroke-linecap: round; shape-rendering: geometricPrecision; vector-effect: non-scaling-stroke; pointer-events: none; }
+.selection-box { stroke-width: 2.8; }
+.hover-box { stroke-width: 1.6; opacity: .65; }
+.board-stage .indicator { pointer-events: none; }
+.detail { display: grid; grid-template-rows: minmax(0, 1fr) var(--selection-status-height); gap: 14px; padding: 18px; }
+.part-detail-scroll { min-width: 0; min-height: 0; overflow: auto; overflow-wrap: anywhere; scrollbar-gutter: stable; }
+.selection-status { min-width: 0; min-height: 0; display: grid; grid-template-rows: auto minmax(0, 1fr); gap: 8px; padding: 12px; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+.eyebrow { color: var(--accent); font-size: 11px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+.detail h2 { margin: 5px 0 0; font-size: 30px; letter-spacing: -.04em; }
+.value { margin: 4px 0 18px; color: var(--muted); }
+.facts { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 7px 10px; margin: 0 0 18px; font-size: 13px; }
+.facts dt { color: var(--muted); }
+.facts dd { margin: 0; overflow-wrap: anywhere; }
+.pinout { height: 240px; display: grid; place-items: center; margin: 12px 0; padding: 10px; border: 1px solid var(--line); border-radius: 14px; background: white; overflow: hidden; touch-action: none; cursor: grab; }
+.pinout.is-panning { cursor: grabbing; }
+.pinout svg { width: 100%; height: 100%; max-height: none; }
+.pinout.sch-preview { background: var(--sch-page); }
+.pin-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+.pin-table th, .pin-table td { padding: 6px; border-bottom: 1px solid var(--line); text-align: left; }
+.pin-table { table-layout: fixed; overflow-wrap: anywhere; }
+.pin-table th:first-child { width: 45px; }
+.pin-menu { margin: 0 7px 9px; font-size: 12px; }
+.pin-menu summary { cursor: pointer; padding: 5px; color: var(--muted); }
+.pin-menu-body { max-height: 260px; overflow: auto; }
+.pin-button, .net-link { font: inherit; text-align: left; cursor: pointer; border: 0; border-radius: 5px; color: inherit; background: transparent; overflow-wrap: anywhere; }
+.pin-button { display: block; width: 100%; padding: 6px; border-left: 3px solid transparent; }
+.pin-button small { display: block; color: var(--muted); overflow-wrap: anywhere; }
+.pin-button:hover, .net-link:hover { background: var(--accent-soft); }
+.pin-button.on-net, .net-link.on-net { background: var(--accent-soft); }
+.pin-button.selected-pin { border-left-color: var(--selected-pin); color: var(--selected-pin); font-weight: 750; }
+.net-link { color: var(--net); padding: 3px; text-decoration: underline; }
+.board-toolbar select { width: 100%; min-width: 0; max-width: 100%; padding: 6px; border: 1px solid var(--line); border-radius: 6px; background: white; font: inherit; }
+.net-status { min-width: 0; min-height: 0; overflow: auto; overflow-wrap: anywhere; font-size: 12px; line-height: 1.5; scrollbar-gutter: stable; }
+.net-status button { font-size: 11px; }
+.board-toolbar select { width: auto; max-width: 155px; font-size: 11px; }
+.board-toolbar label { font-size: 11px; white-space: nowrap; }
+.board-toolbar input { width: auto; }
+.net-selection-controls { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; max-width: 100%; }
+.copper-feature { color: var(--layer-color, var(--copper)); cursor: pointer; shape-rendering: geometricPrecision; }
+.copper-segment, .copper-arc, .copper-via { fill: none; stroke: currentColor; stroke-linecap: round; stroke-linejoin: round; }
+.copper-pad, .copper-zone { fill: currentColor; stroke: none; }
+.copper-base .copper-feature { opacity: .48; }
+.copper-base .copper-zone { opacity: .10; pointer-events: none; }
+.copper-base .copper-pad { opacity: .28; }
+.copper-feature.layer-hidden, .copper-feature.fill-hidden { display: none; }
+.board-stage.hide-traces .copper-base { display: none; }
+.board-stage.has-net .copper-base .copper-feature { opacity: .18; }
+.board-stage.has-net .board-component { opacity: .25; }
+.board-stage.has-net .board-component.on-net { opacity: 1; }
+.board-stage.has-net .board-component.is-active { opacity: 1; }
+.copper-overlay .copper-feature { color: var(--layer-color, var(--net)); opacity: 1; }
+.copper-overlay .copper-zone { opacity: .18; pointer-events: none; }
+/* Use the exact native circle/rounded-rectangle/custom pad boundary. The old
+   pixel-width white border caused jagged seams, especially on custom pads. */
+.copper-overlay .copper-pad .pad-anchor { stroke: none; }
+.copper-overlay .selected-pin { color: var(--selected-pin); }
+.net-note { font-size: 11px; color: var(--muted); }
+.layer-legend { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 11px; margin-top: 6px; }
+.layer-key { display: inline-flex; align-items: center; gap: 4px; }
+.layer-swatch { width: 10px; height: 10px; border-radius: 50%; background: var(--layer-color); }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0; }
+.actions a { display: inline-block; padding: 9px 12px; border-radius: 10px; background: var(--ink); color: var(--panel); text-decoration: none; font-size: 12px; }
+.actions a.secondary, .actions button.secondary { border: 0; cursor: pointer; font: inherit; background: var(--accent-soft); color: var(--ink); }
+.actions a.secondary, .actions button.secondary { padding: 9px 12px; border-radius: 10px; font-size: 12px; }
+.empty { color: var(--muted); line-height: 1.55; }
+.hover-card { position: fixed; z-index: 20; display: none; width: 245px; padding: 11px 13px; border: 1px solid var(--line); border-radius: 12px; background: var(--float-bg); box-shadow: var(--shadow); pointer-events: none; }
+.hover-card.visible { display: block; }
+.hover-card strong { display: block; }
+.hover-card span { display: block; margin-top: 3px; color: var(--muted); font-size: 12px; }
+@media (max-width: 920px) { html, body { height: auto; min-height: 100%; } body { overflow: auto; } .layout { height: auto; overflow: visible; grid-template-columns: 190px minmax(0, 1fr); grid-template-rows: minmax(560px, 75vh) auto; } .detail.panel { grid-column: 1 / -1; height: min(680px, 80vh); min-height: 360px; } }
+@media (max-width: 640px) { body { display: block; } header { flex-wrap: wrap; } .layout { display: block; } .panel { margin-bottom: 12px; } .list-panel { height: 520px; } .board-panel { height: 70vh; min-height: 400px; } }
+html[data-theme="rainbow"] header { background: var(--rainbow); }
+html[data-theme="rainbow"] .panel { border: 1px solid transparent; background: linear-gradient(var(--panel), var(--panel)) padding-box, var(--rainbow) border-box; }
+html[data-theme="rainbow"] .actions a { background: linear-gradient(135deg, #ff5c35, #ff8a00); }
+html[data-theme="rainbow"] .actions a.secondary, html[data-theme="rainbow"] .actions button.secondary { background: var(--accent-soft); color: var(--ink); }
+html[data-theme="rainbow"] .category-group > summary::before { color: #ff5c35; }
+html[data-theme="rainbow"] .layer-swatch { box-shadow: 0 0 0 1px rgba(0, 0, 0, .18); }
+html[data-theme="rainbow"] .board-view > svg, html[data-theme="rainbow"] .schematic-view > svg { filter: drop-shadow(0 9px 13px rgba(157, 78, 221, .22)); }
+html[data-theme="rainbow"] .eyebrow { color: #9d4edd; }
+html[data-theme="rainbow"] .side-button:hover, html[data-theme="rainbow"] .side-button.active { background: var(--accent); }
+html[data-theme="rainbow"] .zoom-button:hover { color: #9d4edd; }
+html[data-theme="rainbow"] .schematic-view .sch-pin { stroke: #9333ea; }
+</style>
+<script>
+// Apply the saved theme before first paint so switching pages never flashes.
+(function () {
+  var theme = 'light';
+  try { theme = localStorage.getItem('oomp-board-theme') || 'light'; } catch (error) {}
+  if (['light', 'dark', 'rainbow'].indexOf(theme) < 0) theme = 'light';
+  document.documentElement.dataset.theme = theme;
+})();
+</script>
+</head>
+<body>
+<header><div><h1>Project maniacal_labs/AllPixel PowerTap current</h1><p>Offline OOMP board explorer · components, pins &amp; routed nets</p></div><div class="badge">2 items · 4 nets</div>
+  <label class="theme-select">Theme
+    <select id="theme-select" aria-label="Colour theme">
+      <option value="light">Light</option>
+      <option value="dark">Dark</option>
+      <option value="rainbow">Rainbow</option>
+    </select>
+  </label>
+  <a class="github-link" href="https://github.com/ManiacalLabs/AllPixel/blob/20bef16a42ae6cde7445153fe22a3c419e95f3a8/PCB/AllPixel/PowerTap.kicad_pcb" target="_blank" rel="noopener" aria-label="Open the project repository on GitHub" title="https://github.com/ManiacalLabs/AllPixel/blob/20bef16a42ae6cde7445153fe22a3c419e95f3a8/PCB/AllPixel/PowerTap.kicad_pcb"><svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg></a></header>
+<main class="layout">
+  <section class="panel list-panel">
+    <div class="project-card"><div class="project-card-title">Project maniacal_labs/AllPixel PowerTap current</div><div class="project-card-meta">maniacal_labs/AllPixel · current · 2 items · 4 nets</div><a class="project-card-link" href="https://github.com/ManiacalLabs/AllPixel/blob/20bef16a42ae6cde7445153fe22a3c419e95f3a8/PCB/AllPixel/PowerTap.kicad_pcb" target="_blank" rel="noopener">View project on GitHub ↗</a></div>
+    <div class="search-wrap"><input id="search" type="search" placeholder="Filter components, pins or nets…" aria-label="Filter components and nets"><div id="layer-legend" class="layer-legend" aria-label="Highlighted copper layer colours"></div></div>
+    <div id="part-list" class="part-list"></div>
+  </section>
+  <section class="panel board-panel">
+    <div class="board-toolbar" aria-label="Board view">
+      <button class="side-button view-button active" type="button" data-view="board">Board</button>
+      <button class="side-button view-button" type="button" data-view="schematic">Schematic</button>
+      <button class="side-button view-button" type="button" data-view="split">Split</button>
+      <span class="zoom-divider"></span>
+      <button class="side-button active" type="button" data-side="front">Top · 2</button>
+      <button class="side-button" type="button" data-side="back">Bottom · 0</button>
+      <span class="zoom-divider"></span>
+      <button id="zoom-out" class="zoom-button" type="button" aria-label="Zoom out">−</button>
+      <button id="zoom-fit" class="zoom-label side-button" type="button" aria-label="Fit board"><span id="zoom-label">100%</span></button>
+      <button id="zoom-in" class="zoom-button" type="button" aria-label="Zoom in">+</button>
+      <button id="zoom-reset" class="zoom-button zoom-reset" type="button" aria-label="Reset board zoom to 100%">100%</button>
+      <span class="zoom-divider"></span>
+      <select id="copper-layer" aria-label="Copper layers"><option value="side">Visible side copper</option><option value="all" selected>All copper layers</option><option value="F.Cu">F.Cu</option><option value="B.Cu">B.Cu</option></select>
+      <label><input id="show-traces" type="checkbox" checked> Traces</label>
+      <label><input id="show-fills" type="checkbox" checked> Fills</label>
+      <span class="net-selection-controls">
+        <label><input id="zoom-to-net" type="checkbox"> Zoom to net</label>
+        <label><input id="highlight-selected-nets" type="checkbox"> Highlight all selected nets</label>
+      </span>
+    </div>
+    <div id="board-stage" class="board-stage">
+      <div class="board-view" data-side="front"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="87.0000 44.0000 35.0000 35.0000">
+<defs>
+<style>
+.page { fill: var(--brd-page, #FFFFFF); }
+.board { fill: var(--brd-board-fill, #FFFFFF); stroke: var(--brd-board-outline, #000000); stroke-width: 0.35; }
+.edge-cut { fill: none; stroke: var(--brd-board-outline, #000000); stroke-width: 0.25; }
+.component { fill: var(--brd-component-fill, #FFFFFF); stroke: var(--brd-component-outline, #000000); stroke-width: 0.18; }
+.mechanical-pad { fill: var(--brd-page, #FFFFFF); stroke: var(--brd-component-outline, #000000); stroke-width: 0.18; }
+.mounting-hole { fill: var(--brd-page, #FFFFFF); stroke: var(--brd-component-outline, #000000); stroke-width: 0.22; }
+.reference { fill: var(--brd-text, #000000); font-family: Arial, sans-serif; font-size: 0.72px; text-anchor: middle; paint-order: stroke; stroke: var(--brd-plate, #FFFFFF); stroke-width: 0.35px; }
+.indicator-plate { fill: var(--brd-plate, #FFFFFF); fill-opacity: .55; }
+.indicator-text { fill: var(--brd-plate-text, #000000); }
+</style>
+</defs>
+<rect class="page" x="87.0000" y="44.0000" width="35.0000" height="35.0000" />
+<rect class="board" x="93.0000" y="50.0000" width="23.0000" height="23.0000" rx="1.0" />
+<polyline class="edge-cut" points="93.0000,55.5000 93.0000,59.5000" />
+<polyline class="edge-cut" points="93.0000,59.5000 93.0000,71.5000" />
+<polyline class="edge-cut" points="110.5000,50.0000 98.5000,50.0000" />
+<polyline class="edge-cut" points="114.5000,73.0000 94.5000,73.0000" />
+<polyline class="edge-cut" points="116.0000,55.5000 116.0000,59.5000" />
+<polyline class="edge-cut" points="116.0000,59.5000 116.0000,71.5000" />
+<polyline class="edge-cut" points="93.0000,55.5000 93.0471,54.7821 93.1874,54.0765 93.4187,53.3952 93.7369,52.7500 94.1366,52.1518 94.6109,51.6109 95.1518,51.1366 95.7500,50.7369 96.3952,50.4187 97.0765,50.1874 97.7821,50.0471 98.5000,50.0000" />
+<polyline class="edge-cut" points="94.5000,73.0000 94.3042,72.9872 94.1118,72.9489 93.9260,72.8858 93.7500,72.7990 93.5869,72.6900 93.4393,72.5607 93.3100,72.4131 93.2010,72.2500 93.1142,72.0740 93.0511,71.8882 93.0128,71.6958 93.0000,71.5000" />
+<polyline class="edge-cut" points="110.5000,50.0000 111.2179,50.0471 111.9235,50.1874 112.6048,50.4187 113.2500,50.7369 113.8482,51.1366 114.3891,51.6109 114.8634,52.1518 115.2631,52.7500 115.5813,53.3952 115.8126,54.0765 115.9529,54.7821 116.0000,55.5000" />
+<polyline class="edge-cut" points="116.0000,71.5000 115.9872,71.6958 115.9489,71.8882 115.8858,72.0740 115.7990,72.2500 115.6900,72.4131 115.5607,72.5607 115.4131,72.6900 115.2500,72.7990 115.0740,72.8858 114.8882,72.9489 114.6958,72.9872 114.5000,73.0000" />
+<polyline class="edge-cut" points="96.5000,61.7500 96.4489,62.1382 96.2990,62.5000 96.0607,62.8107 95.7500,63.0490 95.3882,63.1989 95.0000,63.2500 94.6118,63.1989 94.2500,63.0490 93.9393,62.8107 93.7010,62.5000 93.5511,62.1382 93.5000,61.7500 93.5511,61.3618 93.7010,61.0000 93.9393,60.6893 94.2500,60.4510 94.6118,60.3011 95.0000,60.2500 95.3882,60.3011 95.7500,60.4510 96.0607,60.6893 96.2990,61.0000 96.4489,61.3618 96.5000,61.7500" />
+<polyline class="edge-cut" points="115.5000,61.7500 115.4489,62.1382 115.2990,62.5000 115.0607,62.8107 114.7500,63.0490 114.3882,63.1989 114.0000,63.2500 113.6118,63.1989 113.2500,63.0490 112.9393,62.8107 112.7010,62.5000 112.5511,62.1382 112.5000,61.7500 112.5511,61.3618 112.7010,61.0000 112.9393,60.6893 113.2500,60.4510 113.6118,60.3011 114.0000,60.2500 114.3882,60.3011 114.7500,60.4510 115.0607,60.6893 115.2990,61.0000 115.4489,61.3618 115.5000,61.7500" />
+<g class="copper-base" transform=""><g class="copper-feature copper-zone" data-net-id="net_0_3" data-layers="F.Cu" data-reference="" data-pin=""><title>VSTRIP</title><polygon points="110.454645,50.585462 112.356096,50.965409 112.401860,50.984412 113.950676,52.021253 113.985562,52.056138 114.757627,53.209435 114.768622,53.229589 115.106730,54.009839 115.114738,54.035450 115.414538,55.535799 115.417000,55.560684 115.417000,59.988264 115.407333,60.036865 115.379803,60.078067 115.338601,60.105597 115.290000,60.115264 115.241399,60.105597 115.219535,60.093922 114.907906,59.886092 114.677323,59.790817 114.122913,59.680035 113.873396,59.680252 113.324003,59.790032 113.093586,59.885709 112.623228,60.199399 112.446943,60.375990 112.140923,60.834850 112.140865,60.834937 112.140768,60.835080 112.140769,60.835081 112.136092,60.842093 112.040816,61.072677 111.930532,61.624597 111.930642,61.749889 111.930642,61.750111 111.930532,61.875401 112.040817,62.427323 112.136092,62.657906 112.446943,63.124009 112.623225,63.300597 113.093590,63.614292 113.324003,63.709967 113.873396,63.819747 114.122908,63.819964 114.677327,63.709180 114.907906,63.613907 115.219535,63.406077 115.265332,63.387154 115.314885,63.387197 115.360649,63.406200 115.395658,63.441270 115.414581,63.487067 115.417000,63.511735 115.417000,71.432363 115.414538,71.457248 115.341930,71.820614 115.323050,71.866194 115.153610,72.120260 115.118602,72.155330 115.118417,72.155453 114.868624,72.322044 114.823044,72.340924 114.454644,72.414538 114.429759,72.417000 109.119900,72.417000 109.071299,72.407333 109.030097,72.379803 109.002567,72.338601 108.992900,72.290000 109.002567,72.241399 109.030097,72.200197 109.030176,72.200119 109.349669,71.881182 109.570548,71.349249 109.571050,70.773277 109.351101,70.240959 109.091777,69.981182 109.064283,69.939956 109.054658,69.891347 109.064368,69.842755 109.091934,69.801577 109.133160,69.774083 109.196040,69.748101 109.603669,69.341182 109.824548,68.809249 109.825050,68.233277 109.605101,67.700959 109.198183,67.293330 109.132526,67.266067 109.091349,67.238501 109.063855,67.197275 109.054230,67.148666 109.063940,67.100073 109.091506,67.058896 109.349669,66.801182 109.570548,66.269249 109.571050,65.693277 109.351101,65.160959 108.938738,64.747875 108.910119,64.728716 108.882626,64.687490 108.873002,64.638994 108.873002,64.534858 108.882627,64.486359 108.885103,64.480365 108.885013,64.121269 108.800644,64.036900 107.953356,64.036900 107.868986,64.121269 107.868908,64.433559 107.859228,64.482157 107.831688,64.523352 107.790479,64.550872 107.790406,64.550902 107.760959,64.563068 107.760960,64.563069 107.303958,64.751899 106.896330,65.158816 106.851531,65.266704 106.823965,65.307881 106.782739,65.335375 106.734241,65.345000 102.012084,65.345000 101.963483,65.335333 101.922281,65.307803 101.894751,65.266601 101.894709,65.266498 101.851101,65.160959 101.591777,64.901182 101.564283,64.859956 101.554658,64.811347 101.564368,64.762755 101.591934,64.721577 101.633160,64.694083 101.696040,64.668101 102.103669,64.261182 102.324548,63.729249 102.324718,63.534542 106.903073,63.534542 106.971314,63.877611 107.052965,63.919889 107.532855,63.440000 109.221145,63.440000 109.701034,63.919889 109.778358,63.879851 109.850926,63.345457 109.782685,63.002388 109.701034,62.960110 109.221145,63.440000 107.532855,63.440000 107.052965,62.960110 106.975641,63.000148 106.903073,63.534542 102.324718,63.534542 102.325050,63.153277 102.105101,62.620959 101.884160,62.399632 107.868896,62.399632 107.868986,62.758730 107.953356,62.843100 108.800644,62.843100 108.885013,62.758730 108.885103,62.399633 108.826290,62.257293 108.816665,62.208684 108.826375,62.160092 108.853863,62.118992 108.856889,62.115965 108.816851,62.038641 108.533621,62.000179 108.526316,62.001633 108.487569,61.993926 108.475487,61.992285 108.377001,61.992200 108.274559,61.992289 108.227788,62.001633 108.179179,61.992006 108.172955,61.987854 107.939388,62.034314 107.897110,62.115965 107.900137,62.118992 107.927667,62.160194 107.937334,62.208795 107.927709,62.257293 107.868896,62.399632 101.884160,62.399632 101.698182,62.213330 101.296907,62.046705 101.255729,62.019139 101.228235,61.977913 101.218610,61.929304 101.228320,61.880712 101.255886,61.839534 101.297010,61.812082 101.359666,61.786129 101.553486,61.564287 100.250000,60.260801 98.946513,61.564287 99.132479,61.777139 100.025202,61.975418 100.070551,61.995393 100.104803,62.031202 100.122745,62.077393 100.121645,62.126933 100.101670,62.172282 100.065861,62.206534 100.060586,62.209275 99.650330,62.618817 99.429451,63.150750 99.428949,63.726722 99.648898,64.259040 99.908222,64.518817 99.935716,64.560043 99.945341,64.608652 99.935631,64.657244 99.908065,64.698422 99.866841,64.725915 99.803959,64.751897 99.396330,65.158817 99.175451,65.690750 99.174949,66.266722 99.394898,66.799040 99.801816,67.206669 99.867472,67.233932 99.908650,67.261498 99.936144,67.302723 99.945769,67.351333 99.936059,67.399925 99.908493,67.441103 99.650330,67.698816 99.429451,68.230750 99.428949,68.806722 99.648898,69.339040 99.908222,69.598817 99.935716,69.640043 99.945341,69.688652 99.935631,69.737244 99.908065,69.778422 99.866841,69.805915 99.803959,69.831897 99.396330,70.238817 99.175451,70.770750 99.174949,71.346722 99.394898,71.879041 99.715573,72.200276 99.743067,72.241502 99.752692,72.290111 99.742982,72.338703 99.715416,72.379881 99.674190,72.407375 99.625692,72.417000 94.567636,72.417000 94.542751,72.414538 94.369480,72.379915 94.323715,72.360912 94.291952,72.330480 93.607587,71.397254 93.586642,71.352345 93.583000,71.322151 93.583000,63.511121 93.592667,63.462520 93.620197,63.421318 93.661399,63.393788 93.710000,63.384121 93.758601,63.393788 93.780465,63.405463 94.093590,63.614292 94.324003,63.709967 94.873396,63.819747 95.122908,63.819964 95.677327,63.709180 95.907906,63.613907 96.374009,63.303056 96.550595,63.126776 96.864293,62.656406 96.959967,62.425996 97.069967,61.875506 97.069858,61.750111 97.069858,61.749889 97.069967,61.624493 96.959967,61.074003 96.864292,60.843590 96.550597,60.373225 96.374009,60.196943 95.907906,59.886092 95.677323,59.790817 95.122913,59.680035 94.873396,59.680252 94.324003,59.790032 94.093586,59.885709 93.780465,60.094536 93.734668,60.113459 93.685115,60.113416 93.639351,60.094413 93.604342,60.059343 93.585419,60.013546 93.583000,59.988878 93.583000,58.439754 93.592667,58.391153 93.620197,58.349951 93.661399,58.322421 93.710000,58.312754 93.758601,58.322421 93.799803,58.349951 93.799881,58.350030 93.986679,58.537154 94.999991,58.957920 96.097193,58.958876 97.111239,58.539882 97.394450,58.257165 97.435675,58.229671 97.484285,58.220046 97.532877,58.229756 97.574055,58.257322 97.601549,58.298547 97.611174,58.347157 97.608153,58.374582 97.438662,59.137697 97.630728,60.229455 97.664010,60.309806 97.885852,60.503626 99.189338,59.200140 101.310661,59.200140 102.614147,60.503626 102.826999,60.317660 103.061337,59.262582 102.975442,58.774329 109.091890,58.774329 109.092088,59.001492 109.169589,59.188134 109.312617,59.330913 109.499432,59.408103 109.838630,59.408013 109.923000,59.323644 111.077000,59.323644 111.161369,59.408013 111.500567,59.408103 111.687382,59.330913 111.830410,59.188134 111.907911,59.001492 111.908110,58.774329 111.908034,58.661390 111.823644,58.577000 111.077000,58.577000 111.077000,59.323644 109.923000,59.323644 109.923000,58.577000 109.176356,58.577000 109.091965,58.661390 109.091890,58.774329 102.975442,58.774329 102.869271,58.170824 102.835989,58.090473 102.614147,57.896653 101.310661,59.200140 99.189338,59.200140 99.233840,59.155638 99.237469,59.137396 99.264999,59.096194 100.146054,58.215139 100.187256,58.187609 100.205498,58.183980 101.163612,57.225866 109.091890,57.225866 109.091965,57.338609 109.176356,57.423000 109.923000,57.423000 109.923000,56.676356 111.077000,56.676356 111.077000,57.423000 111.823644,57.423000 111.908034,57.338609 111.908110,57.225866 111.907911,56.998507 111.830410,56.811865 111.687382,56.669086 111.500567,56.591896 111.161369,56.591986 111.077000,56.676356 109.923000,56.676356 109.838630,56.591986 109.499432,56.591896 109.312617,56.669086 109.169589,56.811865 109.092088,56.998507 109.091890,57.225866 101.163612,57.225866 101.553486,56.835992 101.367520,56.623140 100.312442,56.388802 99.220684,56.580868 99.140332,56.614150 98.868397,56.925400 98.829140,56.955639 98.781300,56.968553 98.732159,56.962177 98.689199,56.937480 98.682955,56.931644 98.612318,56.861007 98.467467,57.005858 98.426266,57.033388 98.377665,57.043055 98.329064,57.033388 98.287862,57.005857 98.260332,56.964656 98.250665,56.916055 98.260332,56.867454 98.260375,56.867351 98.308520,56.751406 98.309476,55.654206 98.205270,55.402007 98.195645,55.353398 98.205355,55.304806 98.232921,55.263628 98.274147,55.236134 98.322756,55.226509 98.371348,55.236219 98.412526,55.263785 98.685679,55.537414 99.698991,55.958180 100.796193,55.959136 101.810239,55.540142 102.586754,54.764980 103.007520,53.751668 103.007932,53.278840 109.091757,53.278840 109.305659,53.796525 109.701391,54.192948 110.218701,54.407755 110.778840,54.408242 111.296525,54.194340 111.692948,53.798608 111.907755,53.281298 111.908242,52.721159 111.694340,52.203474 111.298608,51.807051 110.781298,51.592244 110.221159,51.591757 109.703474,51.805659 109.307051,52.201391 109.092244,52.718701 109.091757,53.278840 103.007932,53.278840 103.008476,52.654466 102.589482,51.640420 101.814320,50.863905 101.726142,50.827290 101.684964,50.799724 101.657470,50.758498 101.647845,50.709889 101.657555,50.661297 101.685121,50.620119 101.726347,50.592625 101.774845,50.583000 110.429760,50.583000" fill-rule="evenodd"/></g>
+<g class="copper-feature copper-zone" data-net-id="net_0_0" data-layers="B.Cu" data-reference="" data-pin=""><title>GND</title><polygon points="98.937002,50.592667 98.978204,50.620197 99.005734,50.661399 99.015401,50.710000 99.005734,50.758601 98.984041,50.793559 98.946513,50.836512 100.250000,52.139999 100.675794,51.714205 110.030207,51.714205 110.500000,52.183998 110.969792,51.714205 110.932794,51.639157 110.415972,51.566154 110.069189,51.635133 110.030207,51.714205 100.675794,51.714205 101.553486,50.836512 101.515959,50.793559 101.491262,50.750599 101.484886,50.701458 101.497800,50.653617 101.528039,50.614361 101.570999,50.589664 101.611598,50.583000 110.429760,50.583000 110.454645,50.585462 112.356096,50.965409 112.401860,50.984412 113.950676,52.021253 113.985562,52.056139 114.757627,53.209437 114.768622,53.229590 115.106730,54.009838 115.114738,54.035449 115.414538,55.535799 115.417000,55.560684 115.417000,59.988264 115.407333,60.036865 115.379803,60.078067 115.338601,60.105597 115.290000,60.115264 115.241399,60.105597 115.219535,60.093922 114.907906,59.886092 114.677323,59.790817 114.122913,59.680035 113.873396,59.680252 113.324003,59.790032 113.093586,59.885709 112.623228,60.199399 112.446943,60.375990 112.168274,60.793837 112.168275,60.793838 112.140769,60.835082 112.140768,60.835081 112.136092,60.842093 112.040816,61.072677 111.930532,61.624597 111.930642,61.749889 111.930642,61.750111 111.930532,61.875401 112.040817,62.427323 112.136092,62.657906 112.446943,63.124009 112.623225,63.300597 113.093590,63.614292 113.324003,63.709967 113.873396,63.819747 114.122908,63.819964 114.677327,63.709180 114.907906,63.613907 115.219535,63.406077 115.265332,63.387154 115.314885,63.387197 115.360649,63.406200 115.395658,63.441270 115.414581,63.487067 115.417000,63.511735 115.417000,71.432363 115.414538,71.457248 115.341930,71.820614 115.323050,71.866194 115.153610,72.120260 115.118602,72.155330 115.118417,72.155453 114.868624,72.322044 114.823044,72.340924 114.454644,72.414538 114.429759,72.417000 108.688461,72.417000 108.639860,72.407333 108.598658,72.379803 108.123000,71.904145 107.647342,72.379803 107.606140,72.407333 107.557539,72.417000 101.188461,72.417000 101.139860,72.407333 101.098658,72.379803 100.623000,71.904145 100.147342,72.379803 100.106140,72.407333 100.057539,72.417000 94.567636,72.417000 94.542751,72.414538 94.369480,72.379915 94.323715,72.360912 94.291952,72.330480 93.607587,71.397254 93.586642,71.352345 93.583000,71.322151 93.583000,71.154542 99.149073,71.154542 99.217314,71.497611 99.298965,71.539889 99.778855,71.060000 101.467145,71.060000 101.947034,71.539889 102.024358,71.499851 102.071249,71.154542 106.649073,71.154542 106.717314,71.497611 106.798965,71.539889 107.278855,71.060000 108.967145,71.060000 109.447034,71.539889 109.524358,71.499851 109.596926,70.965457 109.528685,70.622388 109.447034,70.580110 108.967145,71.060000 107.278855,71.060000 106.798965,70.580110 106.721641,70.620148 106.649073,71.154542 102.071249,71.154542 102.096926,70.965457 102.028685,70.622388 101.947034,70.580110 101.467145,71.060000 99.778855,71.060000 99.298965,70.580110 99.221641,70.620148 99.149073,71.154542 93.583000,71.154542 93.583000,63.511121 93.592667,63.462520 93.620197,63.421318 93.661399,63.393788 93.710000,63.384121 93.758601,63.393788 93.780465,63.405463 94.093590,63.614292 94.324003,63.709967 94.873396,63.819747 95.122908,63.819964 95.677327,63.709180 95.907906,63.613907 96.374009,63.303056 96.550595,63.126776 96.864293,62.656406 96.959967,62.425996 97.069967,61.875506 97.069858,61.750111 97.069858,61.749889 97.069967,61.624493 96.959967,61.074003 96.864292,60.843590 96.550597,60.373225 96.374009,60.196943 95.907906,59.886092 95.677323,59.790817 95.122913,59.680035 94.873396,59.680252 94.324003,59.790032 94.093586,59.885709 93.780465,60.094536 93.734668,60.113459 93.685115,60.113416 93.639351,60.094413 93.604342,60.059343 93.585419,60.013546 93.583000,59.988878 93.583000,58.515819 93.592667,58.467218 93.620197,58.426016 93.661399,58.398486 93.710000,58.388819 93.758601,58.398486 93.799803,58.426016 93.913319,58.539532 93.983955,58.468896 94.025157,58.441365 94.073758,58.431698 94.122358,58.441365 94.163560,58.468895 94.169397,58.475139 94.433479,58.777399 95.488557,59.011737 96.580315,58.819671 96.660666,58.786389 96.932602,58.475139 96.971858,58.444900 97.019699,58.431986 97.068840,58.438362 97.111800,58.463059 97.118044,58.468895 97.188681,58.539532 97.333531,58.394682 97.374733,58.367151 97.423334,58.357484 97.471935,58.367151 97.513136,58.394681 97.540667,58.435883 97.550334,58.484484 97.540667,58.533085 97.540624,58.533187 97.492479,58.649131 97.491523,59.746333 97.910517,60.760379 98.685679,61.536894 99.698991,61.957660 100.032739,61.957951 100.081331,61.967661 100.122509,61.995227 100.150003,62.036453 100.159628,62.085062 100.149918,62.133654 100.122352,62.174832 100.081127,62.202326 100.057958,62.211899 99.650330,62.618817 99.429451,63.150750 99.428949,63.726722 99.648898,64.259040 99.908222,64.518817 99.935716,64.560043 99.945341,64.608652 99.935631,64.657244 99.908065,64.698422 99.866841,64.725915 99.803959,64.751897 99.396330,65.158817 99.175451,65.690750 99.174949,66.266722 99.394898,66.799040 99.801816,67.206669 99.867472,67.233932 99.908650,67.261498 99.936144,67.302723 99.945769,67.351333 99.936059,67.399925 99.908493,67.441103 99.650330,67.698816 99.429451,68.230750 99.428949,68.806722 99.648898,69.339040 100.055816,69.746669 100.200122,69.806590 100.241222,69.834077 100.623000,70.215855 100.833816,70.005039 100.875018,69.977508 100.923619,69.967841 100.923730,69.967841 101.163722,69.968050 101.696040,69.748101 102.103669,69.341182 102.324548,68.809249 102.325050,68.233277 102.105101,67.700959 101.698183,67.293330 101.632526,67.266067 101.591349,67.238501 101.563855,67.197275 101.554230,67.148666 101.563940,67.100073 101.591506,67.058896 101.849669,66.801182 102.070548,66.269249 102.070550,66.266722 106.674949,66.266722 106.894898,66.799040 107.301816,67.206669 107.367472,67.233932 107.408650,67.261498 107.436144,67.302723 107.445769,67.351333 107.436059,67.399925 107.408493,67.441103 107.150330,67.698816 106.929451,68.230750 106.928949,68.806722 107.148898,69.339040 107.555816,69.746669 107.700122,69.806590 107.741222,69.834077 108.123000,70.215855 108.333816,70.005039 108.375018,69.977508 108.423619,69.967841 108.423730,69.967841 108.663722,69.968050 109.196040,69.748101 109.603669,69.341182 109.824548,68.809249 109.825050,68.233277 109.605101,67.700959 109.198183,67.293330 109.132526,67.266067 109.091349,67.238501 109.063855,67.197275 109.054230,67.148666 109.063940,67.100073 109.091506,67.058896 109.349669,66.801182 109.570548,66.269249 109.571050,65.693277 109.351101,65.160959 109.091777,64.901182 109.064283,64.859956 109.054658,64.811347 109.064368,64.762755 109.091934,64.721577 109.133160,64.694083 109.196040,64.668101 109.603669,64.261182 109.824548,63.729249 109.825050,63.153277 109.605101,62.620959 109.198182,62.213330 108.666249,61.992451 108.090277,61.991949 107.557959,62.211898 107.150330,62.618817 106.929451,63.150750 106.928949,63.726722 107.148898,64.259040 107.408222,64.518817 107.435716,64.560043 107.445341,64.608652 107.435631,64.657244 107.408065,64.698422 107.366841,64.725915 107.303959,64.751897 106.896330,65.158817 106.675451,65.690750 106.674949,66.266722 102.070550,66.266722 102.071050,65.693277 101.851101,65.160959 101.591777,64.901182 101.564283,64.859956 101.554658,64.811347 101.564368,64.762755 101.591934,64.721577 101.633160,64.694083 101.696040,64.668101 102.103669,64.261182 102.324548,63.729249 102.325050,63.153277 102.105101,62.620959 101.698182,62.213330 101.223999,62.016431 101.182821,61.988865 101.155327,61.947639 101.145702,61.899030 101.155412,61.850438 101.182978,61.809260 101.224204,61.781766 101.810240,61.539622 102.586754,60.764460 103.007520,59.751148 103.008476,58.653946 102.589482,57.639900 102.176169,57.225866 109.091890,57.225866 109.091890,59.000551 109.169086,59.187382 109.311865,59.330410 109.498507,59.407911 109.725866,59.408110 111.500551,59.408110 111.687382,59.330913 111.830410,59.188134 111.907911,59.001492 111.908110,58.774134 111.908110,56.999448 111.830913,56.812617 111.688134,56.669589 111.501492,56.592088 111.274134,56.591890 109.499449,56.591890 109.312617,56.669086 109.169589,56.811865 109.092088,56.998507 109.091890,57.225866 102.176169,57.225866 101.814320,56.863385 100.801008,56.442619 99.703806,56.441663 98.689759,56.860657 98.406549,57.143374 98.365323,57.170868 98.316714,57.180493 98.268122,57.170783 98.226944,57.143217 98.199450,57.101991 98.189825,57.053382 98.192846,57.025957 98.362337,56.262842 98.224356,55.478518 98.225456,55.428978 98.245431,55.383629 98.281240,55.349377 98.327431,55.331435 98.376971,55.332535 98.422320,55.352510 98.439238,55.366711 98.612319,55.539792 98.682955,55.469156 98.724157,55.441625 98.772758,55.431958 98.821358,55.441625 98.862560,55.469155 98.868397,55.475399 99.132479,55.777659 100.187557,56.011997 101.279315,55.819931 101.359666,55.786649 101.553486,55.564807 100.205496,54.216817 100.187252,54.213188 100.146054,54.185660 99.264999,53.304605 99.237469,53.263403 99.233840,53.245161 99.189339,53.200660 101.310661,53.200660 102.614147,54.504146 102.826999,54.318180 102.834192,54.285794 110.030207,54.285794 110.067205,54.360842 110.584027,54.433845 110.930810,54.364866 110.969792,54.285794 110.500000,53.816002 110.030207,54.285794 102.834192,54.285794 103.061337,53.263102 103.029833,53.084027 109.066154,53.084027 109.135133,53.430810 109.214205,53.469792 109.683998,53.000000 111.316002,53.000000 111.785794,53.469792 111.860842,53.432794 111.933845,52.915972 111.864866,52.569189 111.785794,52.530207 111.316002,53.000000 109.683998,53.000000 109.214205,52.530207 109.139157,52.567205 109.066154,53.084027 103.029833,53.084027 102.869271,52.171344 102.835989,52.090993 102.614147,51.897173 101.310661,53.200660 99.189339,53.200660 97.885852,51.897173 97.673000,52.083139 97.438662,53.138217 97.576643,53.922541 97.575543,53.972081 97.555568,54.017430 97.519759,54.051682 97.473568,54.069624 97.424028,54.068524 97.378679,54.048549 97.361761,54.034348 97.188680,53.861267 97.118043,53.931904 97.076841,53.959434 97.028241,53.969101 96.979640,53.959434 96.938438,53.931903 96.932602,53.925660 96.668520,53.623400 95.613442,53.389062 94.521684,53.581128 94.441332,53.614410 94.169397,53.925660 94.130140,53.955899 94.082300,53.968813 94.033159,53.962437 93.990199,53.937740 93.983953,53.931901 93.968582,53.916529 93.941053,53.875326 93.931387,53.826725 93.933849,53.801844 93.965409,53.643903 93.984412,53.598139 95.021253,52.049323 95.056138,52.014437 96.597404,50.982649 96.643169,50.963646 98.535799,50.585462 98.560684,50.583000 98.888401,50.583000" fill-rule="evenodd"/></g>
+<g class="copper-feature copper-zone" data-net-id="net_0_0" data-layers="B.Cu" data-reference="" data-pin=""><title>GND</title><polygon points="95.613739,55.187868 95.654941,55.215396 95.654945,55.215399 96.536000,56.096454 96.563530,56.137656 96.573197,56.186257 96.570383,56.200399 96.573197,56.214542 96.563530,56.263143 96.536000,56.304345 95.654945,57.185400 95.613743,57.212930 95.565142,57.222597 95.550998,57.219783 95.536853,57.222597 95.488252,57.212928 95.447054,57.185400 94.565999,56.304345 94.538469,56.263143 94.528802,56.214542 94.531615,56.200399 94.528802,56.186257 94.538469,56.137656 94.565999,56.096454 95.447054,55.215399 95.488256,55.187869 95.536857,55.178202 95.550998,55.181014 95.565138,55.178202" fill-rule="evenodd"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_0" data-layers="B.Cu" data-reference="" data-pin=""><title>GND</title><path d="M 97.25026 56.2004 L 100.25 53.20066" stroke-width="2.0"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_0" data-layers="B.Cu" data-reference="" data-pin=""><title>GND</title><path d="M 95.5 58.7 L 95.449 58.751" stroke-width="2.0"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_0" data-layers="B.Cu" data-reference="" data-pin=""><title>GND</title><path d="M 95.551 56.2004 L 95.5 58.7" stroke-width="2.0"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_0" data-layers="B.Cu" data-reference="" data-pin=""><title>GND</title><path d="M 95.551 56.2004 L 97.25026 56.2004" stroke-width="2.0"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_1" data-layers="F.Cu" data-reference="" data-pin=""><title>N-000004</title><path d="M 100.623 65.98 L 108.123 65.98" stroke-width="0.254"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_2" data-layers="F.Cu" data-reference="" data-pin=""><title>N-000005</title><path d="M 100.877 68.52 L 108.377 68.52" stroke-width="0.254"/></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_3" data-layers="F.Cu B.Cu" data-reference="CON1" data-pin="1"><title>CON1 · 1 · VSTRIP</title><g transform="translate(100.25 59.20014) rotate(-270.0)"><circle class="pad-anchor" r="2.25"/><rect class="pad-drill" x="-1.49987" y="-1.49987" width="2.99974" height="2.99974" rx="1.49987" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_0" data-layers="F.Cu B.Cu" data-reference="CON1" data-pin="2"><title>CON1 · 2 · GND</title><g transform="translate(100.25 53.20066) rotate(-270.0)"><circle class="pad-anchor" r="2.25"/><rect class="pad-drill" x="-1.49987" y="-1.49987" width="2.99974" height="2.99974" rx="1.49987" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_0" data-layers="F.Cu B.Cu" data-reference="CON1" data-pin="3"><title>CON1 · 3 · GND</title><g transform="translate(95.551 56.2004) rotate(-270.0)"><circle class="pad-anchor" r="2.25"/><rect class="pad-drill" x="-1.49987" y="-1.49987" width="2.99974" height="2.99974" rx="1.49987" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_3" data-layers="F.Cu B.Cu" data-reference="C1" data-pin="1"><title>C1 · 1 · VSTRIP</title><g transform="translate(110.5 58.0) rotate(0)"><rect class="pad-anchor" x="-0.9" y="-0.9" width="1.8" height="1.8" rx="0"/><rect class="pad-drill" x="-0.4" y="-0.4" width="0.8" height="0.8" rx="0.4" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_0" data-layers="F.Cu B.Cu" data-reference="C1" data-pin="2"><title>C1 · 2 · GND</title><g transform="translate(110.5 53.0) rotate(0)"><circle class="pad-anchor" r="0.9"/><rect class="pad-drill" x="-0.4" y="-0.4" width="0.8" height="0.8" rx="0.4" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_3" data-layers="F.Cu B.Cu" data-reference="JP2" data-pin="1"><title>JP2 · 1 · VSTRIP</title><g transform="translate(108.377 63.44) rotate(-270.0)"><rect class="pad-anchor" x="-0.0005" y="-0.0005" width="0.001" height="0.001" rx="0"/><rect class="pad-drill" x="-0.508" y="-0.508" width="1.016" height="1.016" rx="0.508" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_3" data-layers="F.Cu B.Cu" data-reference="JP2" data-pin="1"><title>JP2 · 1 · VSTRIP</title><g transform="translate(108.377 63.44) rotate(-270.0)"><circle class="pad-anchor" r="0.9398"/><rect class="pad-drill" x="-0.508" y="-0.508" width="1.016" height="1.016" rx="0.508" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_1" data-layers="F.Cu B.Cu" data-reference="JP2" data-pin="2"><title>JP2 · 2 · N-000004</title><g transform="translate(108.123 65.98) rotate(-270.0)"><circle class="pad-anchor" r="0.9398"/><rect class="pad-drill" x="-0.508" y="-0.508" width="1.016" height="1.016" rx="0.508" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_2" data-layers="F.Cu B.Cu" data-reference="JP2" data-pin="3"><title>JP2 · 3 · N-000005</title><g transform="translate(108.377 68.52) rotate(-270.0)"><circle class="pad-anchor" r="0.9398"/><rect class="pad-drill" x="-0.508" y="-0.508" width="1.016" height="1.016" rx="0.508" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_0" data-layers="F.Cu B.Cu" data-reference="JP2" data-pin="4"><title>JP2 · 4 · GND</title><g transform="translate(108.123 71.06) rotate(-270.0)"><circle class="pad-anchor" r="0.9398"/><rect class="pad-drill" x="-0.508" y="-0.508" width="1.016" height="1.016" rx="0.508" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="" data-layers="F.Cu B.Cu" data-reference="JP1" data-pin="1"><title>JP1 · 1</title><g transform="translate(100.877 63.44) rotate(-270.0)"><rect class="pad-anchor" x="-0.0005" y="-0.0005" width="0.001" height="0.001" rx="0"/><rect class="pad-drill" x="-0.508" y="-0.508" width="1.016" height="1.016" rx="0.508" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="" data-layers="F.Cu B.Cu" data-reference="JP1" data-pin="1"><title>JP1 · 1</title><g transform="translate(100.877 63.44) rotate(-270.0)"><circle class="pad-anchor" r="0.9398"/><rect class="pad-drill" x="-0.508" y="-0.508" width="1.016" height="1.016" rx="0.508" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_1" data-layers="F.Cu B.Cu" data-reference="JP1" data-pin="2"><title>JP1 · 2 · N-000004</title><g transform="translate(100.623 65.98) rotate(-270.0)"><circle class="pad-anchor" r="0.9398"/><rect class="pad-drill" x="-0.508" y="-0.508" width="1.016" height="1.016" rx="0.508" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_2" data-layers="F.Cu B.Cu" data-reference="JP1" data-pin="3"><title>JP1 · 3 · N-000005</title><g transform="translate(100.877 68.52) rotate(-270.0)"><circle class="pad-anchor" r="0.9398"/><rect class="pad-drill" x="-0.508" y="-0.508" width="1.016" height="1.016" rx="0.508" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_0" data-layers="F.Cu B.Cu" data-reference="JP1" data-pin="4"><title>JP1 · 4 · GND</title><g transform="translate(100.623 71.06) rotate(-270.0)"><circle class="pad-anchor" r="0.9398"/><rect class="pad-drill" x="-0.508" y="-0.508" width="1.016" height="1.016" rx="0.508" style="fill: white; stroke: none"/></g></g></g><g class="copper-overlay" transform=""></g><g class="component-highlights" pointer-events="none"></g><g class="board-component" data-reference="CON1" data-oomp-id="" tabindex="0" transform="translate(100.2500 53.0000) rotate(90.0000)">
+<rect class="component" x="-2.8911" y="-4.6914" width="11.3413" height="11.6404" rx="0.2" />
+</g>
+<g class="board-component" data-reference="C1" data-oomp-id="" tabindex="0" transform="translate(110.5000 55.5000) rotate(0.0000)">
+<rect class="component" x="-5.4542" y="-5.4542" width="10.9084" height="10.9084" rx="0.2" />
+</g>
+<g class="indicator" transform="translate(99.1212 55.7795)"><rect class="indicator-plate" x="-1.8167" y="-0.8948" width="3.6334" height="1.5031" rx="0.0864" stroke="none" /><text class="indicator-text" x="0" y="-0.2756" font-family="Arial, sans-serif" font-size="0.7200" font-weight="bold" text-anchor="middle">CON1</text><text class="indicator-text" x="0" y="0.4176" font-family="Arial, sans-serif" font-size="0.4752" text-anchor="middle">BARREL_JACK</text></g>
+<g class="indicator" transform="translate(110.5000 55.5000)"><rect class="indicator-plate" x="-0.6912" y="-0.8948" width="1.3824" height="1.5031" rx="0.0864" stroke="none" /><text class="indicator-text" x="0" y="-0.2756" font-family="Arial, sans-serif" font-size="0.7200" font-weight="bold" text-anchor="middle">C1</text><text class="indicator-text" x="0" y="0.4176" font-family="Arial, sans-serif" font-size="0.4752" text-anchor="middle">CP1</text></g>
+</svg>
+</div>
+      <div class="board-view" data-side="back" hidden><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="87.0000 44.0000 35.0000 35.0000">
+<defs>
+<style>
+.page { fill: var(--brd-page, #FFFFFF); }
+.board { fill: var(--brd-board-fill, #FFFFFF); stroke: var(--brd-board-outline, #000000); stroke-width: 0.35; }
+.edge-cut { fill: none; stroke: var(--brd-board-outline, #000000); stroke-width: 0.25; }
+.component { fill: var(--brd-component-fill, #FFFFFF); stroke: var(--brd-component-outline, #000000); stroke-width: 0.18; }
+.mechanical-pad { fill: var(--brd-page, #FFFFFF); stroke: var(--brd-component-outline, #000000); stroke-width: 0.18; }
+.mounting-hole { fill: var(--brd-page, #FFFFFF); stroke: var(--brd-component-outline, #000000); stroke-width: 0.22; }
+.reference { fill: var(--brd-text, #000000); font-family: Arial, sans-serif; font-size: 0.72px; text-anchor: middle; paint-order: stroke; stroke: var(--brd-plate, #FFFFFF); stroke-width: 0.35px; }
+.indicator-plate { fill: var(--brd-plate, #FFFFFF); fill-opacity: .55; }
+.indicator-text { fill: var(--brd-plate-text, #000000); }
+</style>
+</defs>
+<rect class="page" x="87.0000" y="44.0000" width="35.0000" height="35.0000" />
+<rect class="board" x="93.0000" y="50.0000" width="23.0000" height="23.0000" rx="1.0" />
+<polyline class="edge-cut" points="116.0000,55.5000 116.0000,59.5000" />
+<polyline class="edge-cut" points="116.0000,59.5000 116.0000,71.5000" />
+<polyline class="edge-cut" points="98.5000,50.0000 110.5000,50.0000" />
+<polyline class="edge-cut" points="94.5000,73.0000 114.5000,73.0000" />
+<polyline class="edge-cut" points="93.0000,55.5000 93.0000,59.5000" />
+<polyline class="edge-cut" points="93.0000,59.5000 93.0000,71.5000" />
+<polyline class="edge-cut" points="116.0000,55.5000 115.9529,54.7821 115.8126,54.0765 115.5813,53.3952 115.2631,52.7500 114.8634,52.1518 114.3891,51.6109 113.8482,51.1366 113.2500,50.7369 112.6048,50.4187 111.9235,50.1874 111.2179,50.0471 110.5000,50.0000" />
+<polyline class="edge-cut" points="114.5000,73.0000 114.6958,72.9872 114.8882,72.9489 115.0740,72.8858 115.2500,72.7990 115.4131,72.6900 115.5607,72.5607 115.6900,72.4131 115.7990,72.2500 115.8858,72.0740 115.9489,71.8882 115.9872,71.6958 116.0000,71.5000" />
+<polyline class="edge-cut" points="98.5000,50.0000 97.7821,50.0471 97.0765,50.1874 96.3952,50.4187 95.7500,50.7369 95.1518,51.1366 94.6109,51.6109 94.1366,52.1518 93.7369,52.7500 93.4187,53.3952 93.1874,54.0765 93.0471,54.7821 93.0000,55.5000" />
+<polyline class="edge-cut" points="93.0000,71.5000 93.0128,71.6958 93.0511,71.8882 93.1142,72.0740 93.2010,72.2500 93.3100,72.4131 93.4393,72.5607 93.5869,72.6900 93.7500,72.7990 93.9260,72.8858 94.1118,72.9489 94.3042,72.9872 94.5000,73.0000" />
+<polyline class="edge-cut" points="112.5000,61.7500 112.5511,62.1382 112.7010,62.5000 112.9393,62.8107 113.2500,63.0490 113.6118,63.1989 114.0000,63.2500 114.3882,63.1989 114.7500,63.0490 115.0607,62.8107 115.2990,62.5000 115.4489,62.1382 115.5000,61.7500 115.4489,61.3618 115.2990,61.0000 115.0607,60.6893 114.7500,60.4510 114.3882,60.3011 114.0000,60.2500 113.6118,60.3011 113.2500,60.4510 112.9393,60.6893 112.7010,61.0000 112.5511,61.3618 112.5000,61.7500" />
+<polyline class="edge-cut" points="93.5000,61.7500 93.5511,62.1382 93.7010,62.5000 93.9393,62.8107 94.2500,63.0490 94.6118,63.1989 95.0000,63.2500 95.3882,63.1989 95.7500,63.0490 96.0607,62.8107 96.2990,62.5000 96.4489,62.1382 96.5000,61.7500 96.4489,61.3618 96.2990,61.0000 96.0607,60.6893 95.7500,60.4510 95.3882,60.3011 95.0000,60.2500 94.6118,60.3011 94.2500,60.4510 93.9393,60.6893 93.7010,61.0000 93.5511,61.3618 93.5000,61.7500" />
+<g class="copper-base" transform="translate(209.000000 0) scale(-1 1)"><g class="copper-feature copper-zone" data-net-id="net_0_3" data-layers="F.Cu" data-reference="" data-pin=""><title>VSTRIP</title><polygon points="110.454645,50.585462 112.356096,50.965409 112.401860,50.984412 113.950676,52.021253 113.985562,52.056138 114.757627,53.209435 114.768622,53.229589 115.106730,54.009839 115.114738,54.035450 115.414538,55.535799 115.417000,55.560684 115.417000,59.988264 115.407333,60.036865 115.379803,60.078067 115.338601,60.105597 115.290000,60.115264 115.241399,60.105597 115.219535,60.093922 114.907906,59.886092 114.677323,59.790817 114.122913,59.680035 113.873396,59.680252 113.324003,59.790032 113.093586,59.885709 112.623228,60.199399 112.446943,60.375990 112.140923,60.834850 112.140865,60.834937 112.140768,60.835080 112.140769,60.835081 112.136092,60.842093 112.040816,61.072677 111.930532,61.624597 111.930642,61.749889 111.930642,61.750111 111.930532,61.875401 112.040817,62.427323 112.136092,62.657906 112.446943,63.124009 112.623225,63.300597 113.093590,63.614292 113.324003,63.709967 113.873396,63.819747 114.122908,63.819964 114.677327,63.709180 114.907906,63.613907 115.219535,63.406077 115.265332,63.387154 115.314885,63.387197 115.360649,63.406200 115.395658,63.441270 115.414581,63.487067 115.417000,63.511735 115.417000,71.432363 115.414538,71.457248 115.341930,71.820614 115.323050,71.866194 115.153610,72.120260 115.118602,72.155330 115.118417,72.155453 114.868624,72.322044 114.823044,72.340924 114.454644,72.414538 114.429759,72.417000 109.119900,72.417000 109.071299,72.407333 109.030097,72.379803 109.002567,72.338601 108.992900,72.290000 109.002567,72.241399 109.030097,72.200197 109.030176,72.200119 109.349669,71.881182 109.570548,71.349249 109.571050,70.773277 109.351101,70.240959 109.091777,69.981182 109.064283,69.939956 109.054658,69.891347 109.064368,69.842755 109.091934,69.801577 109.133160,69.774083 109.196040,69.748101 109.603669,69.341182 109.824548,68.809249 109.825050,68.233277 109.605101,67.700959 109.198183,67.293330 109.132526,67.266067 109.091349,67.238501 109.063855,67.197275 109.054230,67.148666 109.063940,67.100073 109.091506,67.058896 109.349669,66.801182 109.570548,66.269249 109.571050,65.693277 109.351101,65.160959 108.938738,64.747875 108.910119,64.728716 108.882626,64.687490 108.873002,64.638994 108.873002,64.534858 108.882627,64.486359 108.885103,64.480365 108.885013,64.121269 108.800644,64.036900 107.953356,64.036900 107.868986,64.121269 107.868908,64.433559 107.859228,64.482157 107.831688,64.523352 107.790479,64.550872 107.790406,64.550902 107.760959,64.563068 107.760960,64.563069 107.303958,64.751899 106.896330,65.158816 106.851531,65.266704 106.823965,65.307881 106.782739,65.335375 106.734241,65.345000 102.012084,65.345000 101.963483,65.335333 101.922281,65.307803 101.894751,65.266601 101.894709,65.266498 101.851101,65.160959 101.591777,64.901182 101.564283,64.859956 101.554658,64.811347 101.564368,64.762755 101.591934,64.721577 101.633160,64.694083 101.696040,64.668101 102.103669,64.261182 102.324548,63.729249 102.324718,63.534542 106.903073,63.534542 106.971314,63.877611 107.052965,63.919889 107.532855,63.440000 109.221145,63.440000 109.701034,63.919889 109.778358,63.879851 109.850926,63.345457 109.782685,63.002388 109.701034,62.960110 109.221145,63.440000 107.532855,63.440000 107.052965,62.960110 106.975641,63.000148 106.903073,63.534542 102.324718,63.534542 102.325050,63.153277 102.105101,62.620959 101.884160,62.399632 107.868896,62.399632 107.868986,62.758730 107.953356,62.843100 108.800644,62.843100 108.885013,62.758730 108.885103,62.399633 108.826290,62.257293 108.816665,62.208684 108.826375,62.160092 108.853863,62.118992 108.856889,62.115965 108.816851,62.038641 108.533621,62.000179 108.526316,62.001633 108.487569,61.993926 108.475487,61.992285 108.377001,61.992200 108.274559,61.992289 108.227788,62.001633 108.179179,61.992006 108.172955,61.987854 107.939388,62.034314 107.897110,62.115965 107.900137,62.118992 107.927667,62.160194 107.937334,62.208795 107.927709,62.257293 107.868896,62.399632 101.884160,62.399632 101.698182,62.213330 101.296907,62.046705 101.255729,62.019139 101.228235,61.977913 101.218610,61.929304 101.228320,61.880712 101.255886,61.839534 101.297010,61.812082 101.359666,61.786129 101.553486,61.564287 100.250000,60.260801 98.946513,61.564287 99.132479,61.777139 100.025202,61.975418 100.070551,61.995393 100.104803,62.031202 100.122745,62.077393 100.121645,62.126933 100.101670,62.172282 100.065861,62.206534 100.060586,62.209275 99.650330,62.618817 99.429451,63.150750 99.428949,63.726722 99.648898,64.259040 99.908222,64.518817 99.935716,64.560043 99.945341,64.608652 99.935631,64.657244 99.908065,64.698422 99.866841,64.725915 99.803959,64.751897 99.396330,65.158817 99.175451,65.690750 99.174949,66.266722 99.394898,66.799040 99.801816,67.206669 99.867472,67.233932 99.908650,67.261498 99.936144,67.302723 99.945769,67.351333 99.936059,67.399925 99.908493,67.441103 99.650330,67.698816 99.429451,68.230750 99.428949,68.806722 99.648898,69.339040 99.908222,69.598817 99.935716,69.640043 99.945341,69.688652 99.935631,69.737244 99.908065,69.778422 99.866841,69.805915 99.803959,69.831897 99.396330,70.238817 99.175451,70.770750 99.174949,71.346722 99.394898,71.879041 99.715573,72.200276 99.743067,72.241502 99.752692,72.290111 99.742982,72.338703 99.715416,72.379881 99.674190,72.407375 99.625692,72.417000 94.567636,72.417000 94.542751,72.414538 94.369480,72.379915 94.323715,72.360912 94.291952,72.330480 93.607587,71.397254 93.586642,71.352345 93.583000,71.322151 93.583000,63.511121 93.592667,63.462520 93.620197,63.421318 93.661399,63.393788 93.710000,63.384121 93.758601,63.393788 93.780465,63.405463 94.093590,63.614292 94.324003,63.709967 94.873396,63.819747 95.122908,63.819964 95.677327,63.709180 95.907906,63.613907 96.374009,63.303056 96.550595,63.126776 96.864293,62.656406 96.959967,62.425996 97.069967,61.875506 97.069858,61.750111 97.069858,61.749889 97.069967,61.624493 96.959967,61.074003 96.864292,60.843590 96.550597,60.373225 96.374009,60.196943 95.907906,59.886092 95.677323,59.790817 95.122913,59.680035 94.873396,59.680252 94.324003,59.790032 94.093586,59.885709 93.780465,60.094536 93.734668,60.113459 93.685115,60.113416 93.639351,60.094413 93.604342,60.059343 93.585419,60.013546 93.583000,59.988878 93.583000,58.439754 93.592667,58.391153 93.620197,58.349951 93.661399,58.322421 93.710000,58.312754 93.758601,58.322421 93.799803,58.349951 93.799881,58.350030 93.986679,58.537154 94.999991,58.957920 96.097193,58.958876 97.111239,58.539882 97.394450,58.257165 97.435675,58.229671 97.484285,58.220046 97.532877,58.229756 97.574055,58.257322 97.601549,58.298547 97.611174,58.347157 97.608153,58.374582 97.438662,59.137697 97.630728,60.229455 97.664010,60.309806 97.885852,60.503626 99.189338,59.200140 101.310661,59.200140 102.614147,60.503626 102.826999,60.317660 103.061337,59.262582 102.975442,58.774329 109.091890,58.774329 109.092088,59.001492 109.169589,59.188134 109.312617,59.330913 109.499432,59.408103 109.838630,59.408013 109.923000,59.323644 111.077000,59.323644 111.161369,59.408013 111.500567,59.408103 111.687382,59.330913 111.830410,59.188134 111.907911,59.001492 111.908110,58.774329 111.908034,58.661390 111.823644,58.577000 111.077000,58.577000 111.077000,59.323644 109.923000,59.323644 109.923000,58.577000 109.176356,58.577000 109.091965,58.661390 109.091890,58.774329 102.975442,58.774329 102.869271,58.170824 102.835989,58.090473 102.614147,57.896653 101.310661,59.200140 99.189338,59.200140 99.233840,59.155638 99.237469,59.137396 99.264999,59.096194 100.146054,58.215139 100.187256,58.187609 100.205498,58.183980 101.163612,57.225866 109.091890,57.225866 109.091965,57.338609 109.176356,57.423000 109.923000,57.423000 109.923000,56.676356 111.077000,56.676356 111.077000,57.423000 111.823644,57.423000 111.908034,57.338609 111.908110,57.225866 111.907911,56.998507 111.830410,56.811865 111.687382,56.669086 111.500567,56.591896 111.161369,56.591986 111.077000,56.676356 109.923000,56.676356 109.838630,56.591986 109.499432,56.591896 109.312617,56.669086 109.169589,56.811865 109.092088,56.998507 109.091890,57.225866 101.163612,57.225866 101.553486,56.835992 101.367520,56.623140 100.312442,56.388802 99.220684,56.580868 99.140332,56.614150 98.868397,56.925400 98.829140,56.955639 98.781300,56.968553 98.732159,56.962177 98.689199,56.937480 98.682955,56.931644 98.612318,56.861007 98.467467,57.005858 98.426266,57.033388 98.377665,57.043055 98.329064,57.033388 98.287862,57.005857 98.260332,56.964656 98.250665,56.916055 98.260332,56.867454 98.260375,56.867351 98.308520,56.751406 98.309476,55.654206 98.205270,55.402007 98.195645,55.353398 98.205355,55.304806 98.232921,55.263628 98.274147,55.236134 98.322756,55.226509 98.371348,55.236219 98.412526,55.263785 98.685679,55.537414 99.698991,55.958180 100.796193,55.959136 101.810239,55.540142 102.586754,54.764980 103.007520,53.751668 103.007932,53.278840 109.091757,53.278840 109.305659,53.796525 109.701391,54.192948 110.218701,54.407755 110.778840,54.408242 111.296525,54.194340 111.692948,53.798608 111.907755,53.281298 111.908242,52.721159 111.694340,52.203474 111.298608,51.807051 110.781298,51.592244 110.221159,51.591757 109.703474,51.805659 109.307051,52.201391 109.092244,52.718701 109.091757,53.278840 103.007932,53.278840 103.008476,52.654466 102.589482,51.640420 101.814320,50.863905 101.726142,50.827290 101.684964,50.799724 101.657470,50.758498 101.647845,50.709889 101.657555,50.661297 101.685121,50.620119 101.726347,50.592625 101.774845,50.583000 110.429760,50.583000" fill-rule="evenodd"/></g>
+<g class="copper-feature copper-zone" data-net-id="net_0_0" data-layers="B.Cu" data-reference="" data-pin=""><title>GND</title><polygon points="98.937002,50.592667 98.978204,50.620197 99.005734,50.661399 99.015401,50.710000 99.005734,50.758601 98.984041,50.793559 98.946513,50.836512 100.250000,52.139999 100.675794,51.714205 110.030207,51.714205 110.500000,52.183998 110.969792,51.714205 110.932794,51.639157 110.415972,51.566154 110.069189,51.635133 110.030207,51.714205 100.675794,51.714205 101.553486,50.836512 101.515959,50.793559 101.491262,50.750599 101.484886,50.701458 101.497800,50.653617 101.528039,50.614361 101.570999,50.589664 101.611598,50.583000 110.429760,50.583000 110.454645,50.585462 112.356096,50.965409 112.401860,50.984412 113.950676,52.021253 113.985562,52.056139 114.757627,53.209437 114.768622,53.229590 115.106730,54.009838 115.114738,54.035449 115.414538,55.535799 115.417000,55.560684 115.417000,59.988264 115.407333,60.036865 115.379803,60.078067 115.338601,60.105597 115.290000,60.115264 115.241399,60.105597 115.219535,60.093922 114.907906,59.886092 114.677323,59.790817 114.122913,59.680035 113.873396,59.680252 113.324003,59.790032 113.093586,59.885709 112.623228,60.199399 112.446943,60.375990 112.168274,60.793837 112.168275,60.793838 112.140769,60.835082 112.140768,60.835081 112.136092,60.842093 112.040816,61.072677 111.930532,61.624597 111.930642,61.749889 111.930642,61.750111 111.930532,61.875401 112.040817,62.427323 112.136092,62.657906 112.446943,63.124009 112.623225,63.300597 113.093590,63.614292 113.324003,63.709967 113.873396,63.819747 114.122908,63.819964 114.677327,63.709180 114.907906,63.613907 115.219535,63.406077 115.265332,63.387154 115.314885,63.387197 115.360649,63.406200 115.395658,63.441270 115.414581,63.487067 115.417000,63.511735 115.417000,71.432363 115.414538,71.457248 115.341930,71.820614 115.323050,71.866194 115.153610,72.120260 115.118602,72.155330 115.118417,72.155453 114.868624,72.322044 114.823044,72.340924 114.454644,72.414538 114.429759,72.417000 108.688461,72.417000 108.639860,72.407333 108.598658,72.379803 108.123000,71.904145 107.647342,72.379803 107.606140,72.407333 107.557539,72.417000 101.188461,72.417000 101.139860,72.407333 101.098658,72.379803 100.623000,71.904145 100.147342,72.379803 100.106140,72.407333 100.057539,72.417000 94.567636,72.417000 94.542751,72.414538 94.369480,72.379915 94.323715,72.360912 94.291952,72.330480 93.607587,71.397254 93.586642,71.352345 93.583000,71.322151 93.583000,71.154542 99.149073,71.154542 99.217314,71.497611 99.298965,71.539889 99.778855,71.060000 101.467145,71.060000 101.947034,71.539889 102.024358,71.499851 102.071249,71.154542 106.649073,71.154542 106.717314,71.497611 106.798965,71.539889 107.278855,71.060000 108.967145,71.060000 109.447034,71.539889 109.524358,71.499851 109.596926,70.965457 109.528685,70.622388 109.447034,70.580110 108.967145,71.060000 107.278855,71.060000 106.798965,70.580110 106.721641,70.620148 106.649073,71.154542 102.071249,71.154542 102.096926,70.965457 102.028685,70.622388 101.947034,70.580110 101.467145,71.060000 99.778855,71.060000 99.298965,70.580110 99.221641,70.620148 99.149073,71.154542 93.583000,71.154542 93.583000,63.511121 93.592667,63.462520 93.620197,63.421318 93.661399,63.393788 93.710000,63.384121 93.758601,63.393788 93.780465,63.405463 94.093590,63.614292 94.324003,63.709967 94.873396,63.819747 95.122908,63.819964 95.677327,63.709180 95.907906,63.613907 96.374009,63.303056 96.550595,63.126776 96.864293,62.656406 96.959967,62.425996 97.069967,61.875506 97.069858,61.750111 97.069858,61.749889 97.069967,61.624493 96.959967,61.074003 96.864292,60.843590 96.550597,60.373225 96.374009,60.196943 95.907906,59.886092 95.677323,59.790817 95.122913,59.680035 94.873396,59.680252 94.324003,59.790032 94.093586,59.885709 93.780465,60.094536 93.734668,60.113459 93.685115,60.113416 93.639351,60.094413 93.604342,60.059343 93.585419,60.013546 93.583000,59.988878 93.583000,58.515819 93.592667,58.467218 93.620197,58.426016 93.661399,58.398486 93.710000,58.388819 93.758601,58.398486 93.799803,58.426016 93.913319,58.539532 93.983955,58.468896 94.025157,58.441365 94.073758,58.431698 94.122358,58.441365 94.163560,58.468895 94.169397,58.475139 94.433479,58.777399 95.488557,59.011737 96.580315,58.819671 96.660666,58.786389 96.932602,58.475139 96.971858,58.444900 97.019699,58.431986 97.068840,58.438362 97.111800,58.463059 97.118044,58.468895 97.188681,58.539532 97.333531,58.394682 97.374733,58.367151 97.423334,58.357484 97.471935,58.367151 97.513136,58.394681 97.540667,58.435883 97.550334,58.484484 97.540667,58.533085 97.540624,58.533187 97.492479,58.649131 97.491523,59.746333 97.910517,60.760379 98.685679,61.536894 99.698991,61.957660 100.032739,61.957951 100.081331,61.967661 100.122509,61.995227 100.150003,62.036453 100.159628,62.085062 100.149918,62.133654 100.122352,62.174832 100.081127,62.202326 100.057958,62.211899 99.650330,62.618817 99.429451,63.150750 99.428949,63.726722 99.648898,64.259040 99.908222,64.518817 99.935716,64.560043 99.945341,64.608652 99.935631,64.657244 99.908065,64.698422 99.866841,64.725915 99.803959,64.751897 99.396330,65.158817 99.175451,65.690750 99.174949,66.266722 99.394898,66.799040 99.801816,67.206669 99.867472,67.233932 99.908650,67.261498 99.936144,67.302723 99.945769,67.351333 99.936059,67.399925 99.908493,67.441103 99.650330,67.698816 99.429451,68.230750 99.428949,68.806722 99.648898,69.339040 100.055816,69.746669 100.200122,69.806590 100.241222,69.834077 100.623000,70.215855 100.833816,70.005039 100.875018,69.977508 100.923619,69.967841 100.923730,69.967841 101.163722,69.968050 101.696040,69.748101 102.103669,69.341182 102.324548,68.809249 102.325050,68.233277 102.105101,67.700959 101.698183,67.293330 101.632526,67.266067 101.591349,67.238501 101.563855,67.197275 101.554230,67.148666 101.563940,67.100073 101.591506,67.058896 101.849669,66.801182 102.070548,66.269249 102.070550,66.266722 106.674949,66.266722 106.894898,66.799040 107.301816,67.206669 107.367472,67.233932 107.408650,67.261498 107.436144,67.302723 107.445769,67.351333 107.436059,67.399925 107.408493,67.441103 107.150330,67.698816 106.929451,68.230750 106.928949,68.806722 107.148898,69.339040 107.555816,69.746669 107.700122,69.806590 107.741222,69.834077 108.123000,70.215855 108.333816,70.005039 108.375018,69.977508 108.423619,69.967841 108.423730,69.967841 108.663722,69.968050 109.196040,69.748101 109.603669,69.341182 109.824548,68.809249 109.825050,68.233277 109.605101,67.700959 109.198183,67.293330 109.132526,67.266067 109.091349,67.238501 109.063855,67.197275 109.054230,67.148666 109.063940,67.100073 109.091506,67.058896 109.349669,66.801182 109.570548,66.269249 109.571050,65.693277 109.351101,65.160959 109.091777,64.901182 109.064283,64.859956 109.054658,64.811347 109.064368,64.762755 109.091934,64.721577 109.133160,64.694083 109.196040,64.668101 109.603669,64.261182 109.824548,63.729249 109.825050,63.153277 109.605101,62.620959 109.198182,62.213330 108.666249,61.992451 108.090277,61.991949 107.557959,62.211898 107.150330,62.618817 106.929451,63.150750 106.928949,63.726722 107.148898,64.259040 107.408222,64.518817 107.435716,64.560043 107.445341,64.608652 107.435631,64.657244 107.408065,64.698422 107.366841,64.725915 107.303959,64.751897 106.896330,65.158817 106.675451,65.690750 106.674949,66.266722 102.070550,66.266722 102.071050,65.693277 101.851101,65.160959 101.591777,64.901182 101.564283,64.859956 101.554658,64.811347 101.564368,64.762755 101.591934,64.721577 101.633160,64.694083 101.696040,64.668101 102.103669,64.261182 102.324548,63.729249 102.325050,63.153277 102.105101,62.620959 101.698182,62.213330 101.223999,62.016431 101.182821,61.988865 101.155327,61.947639 101.145702,61.899030 101.155412,61.850438 101.182978,61.809260 101.224204,61.781766 101.810240,61.539622 102.586754,60.764460 103.007520,59.751148 103.008476,58.653946 102.589482,57.639900 102.176169,57.225866 109.091890,57.225866 109.091890,59.000551 109.169086,59.187382 109.311865,59.330410 109.498507,59.407911 109.725866,59.408110 111.500551,59.408110 111.687382,59.330913 111.830410,59.188134 111.907911,59.001492 111.908110,58.774134 111.908110,56.999448 111.830913,56.812617 111.688134,56.669589 111.501492,56.592088 111.274134,56.591890 109.499449,56.591890 109.312617,56.669086 109.169589,56.811865 109.092088,56.998507 109.091890,57.225866 102.176169,57.225866 101.814320,56.863385 100.801008,56.442619 99.703806,56.441663 98.689759,56.860657 98.406549,57.143374 98.365323,57.170868 98.316714,57.180493 98.268122,57.170783 98.226944,57.143217 98.199450,57.101991 98.189825,57.053382 98.192846,57.025957 98.362337,56.262842 98.224356,55.478518 98.225456,55.428978 98.245431,55.383629 98.281240,55.349377 98.327431,55.331435 98.376971,55.332535 98.422320,55.352510 98.439238,55.366711 98.612319,55.539792 98.682955,55.469156 98.724157,55.441625 98.772758,55.431958 98.821358,55.441625 98.862560,55.469155 98.868397,55.475399 99.132479,55.777659 100.187557,56.011997 101.279315,55.819931 101.359666,55.786649 101.553486,55.564807 100.205496,54.216817 100.187252,54.213188 100.146054,54.185660 99.264999,53.304605 99.237469,53.263403 99.233840,53.245161 99.189339,53.200660 101.310661,53.200660 102.614147,54.504146 102.826999,54.318180 102.834192,54.285794 110.030207,54.285794 110.067205,54.360842 110.584027,54.433845 110.930810,54.364866 110.969792,54.285794 110.500000,53.816002 110.030207,54.285794 102.834192,54.285794 103.061337,53.263102 103.029833,53.084027 109.066154,53.084027 109.135133,53.430810 109.214205,53.469792 109.683998,53.000000 111.316002,53.000000 111.785794,53.469792 111.860842,53.432794 111.933845,52.915972 111.864866,52.569189 111.785794,52.530207 111.316002,53.000000 109.683998,53.000000 109.214205,52.530207 109.139157,52.567205 109.066154,53.084027 103.029833,53.084027 102.869271,52.171344 102.835989,52.090993 102.614147,51.897173 101.310661,53.200660 99.189339,53.200660 97.885852,51.897173 97.673000,52.083139 97.438662,53.138217 97.576643,53.922541 97.575543,53.972081 97.555568,54.017430 97.519759,54.051682 97.473568,54.069624 97.424028,54.068524 97.378679,54.048549 97.361761,54.034348 97.188680,53.861267 97.118043,53.931904 97.076841,53.959434 97.028241,53.969101 96.979640,53.959434 96.938438,53.931903 96.932602,53.925660 96.668520,53.623400 95.613442,53.389062 94.521684,53.581128 94.441332,53.614410 94.169397,53.925660 94.130140,53.955899 94.082300,53.968813 94.033159,53.962437 93.990199,53.937740 93.983953,53.931901 93.968582,53.916529 93.941053,53.875326 93.931387,53.826725 93.933849,53.801844 93.965409,53.643903 93.984412,53.598139 95.021253,52.049323 95.056138,52.014437 96.597404,50.982649 96.643169,50.963646 98.535799,50.585462 98.560684,50.583000 98.888401,50.583000" fill-rule="evenodd"/></g>
+<g class="copper-feature copper-zone" data-net-id="net_0_0" data-layers="B.Cu" data-reference="" data-pin=""><title>GND</title><polygon points="95.613739,55.187868 95.654941,55.215396 95.654945,55.215399 96.536000,56.096454 96.563530,56.137656 96.573197,56.186257 96.570383,56.200399 96.573197,56.214542 96.563530,56.263143 96.536000,56.304345 95.654945,57.185400 95.613743,57.212930 95.565142,57.222597 95.550998,57.219783 95.536853,57.222597 95.488252,57.212928 95.447054,57.185400 94.565999,56.304345 94.538469,56.263143 94.528802,56.214542 94.531615,56.200399 94.528802,56.186257 94.538469,56.137656 94.565999,56.096454 95.447054,55.215399 95.488256,55.187869 95.536857,55.178202 95.550998,55.181014 95.565138,55.178202" fill-rule="evenodd"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_0" data-layers="B.Cu" data-reference="" data-pin=""><title>GND</title><path d="M 97.25026 56.2004 L 100.25 53.20066" stroke-width="2.0"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_0" data-layers="B.Cu" data-reference="" data-pin=""><title>GND</title><path d="M 95.5 58.7 L 95.449 58.751" stroke-width="2.0"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_0" data-layers="B.Cu" data-reference="" data-pin=""><title>GND</title><path d="M 95.551 56.2004 L 95.5 58.7" stroke-width="2.0"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_0" data-layers="B.Cu" data-reference="" data-pin=""><title>GND</title><path d="M 95.551 56.2004 L 97.25026 56.2004" stroke-width="2.0"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_1" data-layers="F.Cu" data-reference="" data-pin=""><title>N-000004</title><path d="M 100.623 65.98 L 108.123 65.98" stroke-width="0.254"/></g>
+<g class="copper-feature copper-segment" data-net-id="net_0_2" data-layers="F.Cu" data-reference="" data-pin=""><title>N-000005</title><path d="M 100.877 68.52 L 108.377 68.52" stroke-width="0.254"/></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_3" data-layers="F.Cu B.Cu" data-reference="CON1" data-pin="1"><title>CON1 · 1 · VSTRIP</title><g transform="translate(100.25 59.20014) rotate(-270.0)"><circle class="pad-anchor" r="2.25"/><rect class="pad-drill" x="-1.49987" y="-1.49987" width="2.99974" height="2.99974" rx="1.49987" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_0" data-layers="F.Cu B.Cu" data-reference="CON1" data-pin="2"><title>CON1 · 2 · GND</title><g transform="translate(100.25 53.20066) rotate(-270.0)"><circle class="pad-anchor" r="2.25"/><rect class="pad-drill" x="-1.49987" y="-1.49987" width="2.99974" height="2.99974" rx="1.49987" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_0" data-layers="F.Cu B.Cu" data-reference="CON1" data-pin="3"><title>CON1 · 3 · GND</title><g transform="translate(95.551 56.2004) rotate(-270.0)"><circle class="pad-anchor" r="2.25"/><rect class="pad-drill" x="-1.49987" y="-1.49987" width="2.99974" height="2.99974" rx="1.49987" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_3" data-layers="F.Cu B.Cu" data-reference="C1" data-pin="1"><title>C1 · 1 · VSTRIP</title><g transform="translate(110.5 58.0) rotate(0)"><rect class="pad-anchor" x="-0.9" y="-0.9" width="1.8" height="1.8" rx="0"/><rect class="pad-drill" x="-0.4" y="-0.4" width="0.8" height="0.8" rx="0.4" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_0" data-layers="F.Cu B.Cu" data-reference="C1" data-pin="2"><title>C1 · 2 · GND</title><g transform="translate(110.5 53.0) rotate(0)"><circle class="pad-anchor" r="0.9"/><rect class="pad-drill" x="-0.4" y="-0.4" width="0.8" height="0.8" rx="0.4" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_3" data-layers="F.Cu B.Cu" data-reference="JP2" data-pin="1"><title>JP2 · 1 · VSTRIP</title><g transform="translate(108.377 63.44) rotate(-270.0)"><rect class="pad-anchor" x="-0.0005" y="-0.0005" width="0.001" height="0.001" rx="0"/><rect class="pad-drill" x="-0.508" y="-0.508" width="1.016" height="1.016" rx="0.508" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_3" data-layers="F.Cu B.Cu" data-reference="JP2" data-pin="1"><title>JP2 · 1 · VSTRIP</title><g transform="translate(108.377 63.44) rotate(-270.0)"><circle class="pad-anchor" r="0.9398"/><rect class="pad-drill" x="-0.508" y="-0.508" width="1.016" height="1.016" rx="0.508" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_1" data-layers="F.Cu B.Cu" data-reference="JP2" data-pin="2"><title>JP2 · 2 · N-000004</title><g transform="translate(108.123 65.98) rotate(-270.0)"><circle class="pad-anchor" r="0.9398"/><rect class="pad-drill" x="-0.508" y="-0.508" width="1.016" height="1.016" rx="0.508" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_2" data-layers="F.Cu B.Cu" data-reference="JP2" data-pin="3"><title>JP2 · 3 · N-000005</title><g transform="translate(108.377 68.52) rotate(-270.0)"><circle class="pad-anchor" r="0.9398"/><rect class="pad-drill" x="-0.508" y="-0.508" width="1.016" height="1.016" rx="0.508" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_0" data-layers="F.Cu B.Cu" data-reference="JP2" data-pin="4"><title>JP2 · 4 · GND</title><g transform="translate(108.123 71.06) rotate(-270.0)"><circle class="pad-anchor" r="0.9398"/><rect class="pad-drill" x="-0.508" y="-0.508" width="1.016" height="1.016" rx="0.508" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="" data-layers="F.Cu B.Cu" data-reference="JP1" data-pin="1"><title>JP1 · 1</title><g transform="translate(100.877 63.44) rotate(-270.0)"><rect class="pad-anchor" x="-0.0005" y="-0.0005" width="0.001" height="0.001" rx="0"/><rect class="pad-drill" x="-0.508" y="-0.508" width="1.016" height="1.016" rx="0.508" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="" data-layers="F.Cu B.Cu" data-reference="JP1" data-pin="1"><title>JP1 · 1</title><g transform="translate(100.877 63.44) rotate(-270.0)"><circle class="pad-anchor" r="0.9398"/><rect class="pad-drill" x="-0.508" y="-0.508" width="1.016" height="1.016" rx="0.508" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_1" data-layers="F.Cu B.Cu" data-reference="JP1" data-pin="2"><title>JP1 · 2 · N-000004</title><g transform="translate(100.623 65.98) rotate(-270.0)"><circle class="pad-anchor" r="0.9398"/><rect class="pad-drill" x="-0.508" y="-0.508" width="1.016" height="1.016" rx="0.508" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_2" data-layers="F.Cu B.Cu" data-reference="JP1" data-pin="3"><title>JP1 · 3 · N-000005</title><g transform="translate(100.877 68.52) rotate(-270.0)"><circle class="pad-anchor" r="0.9398"/><rect class="pad-drill" x="-0.508" y="-0.508" width="1.016" height="1.016" rx="0.508" style="fill: white; stroke: none"/></g></g>
+<g class="copper-feature copper-pad" data-net-id="net_0_0" data-layers="F.Cu B.Cu" data-reference="JP1" data-pin="4"><title>JP1 · 4 · GND</title><g transform="translate(100.623 71.06) rotate(-270.0)"><circle class="pad-anchor" r="0.9398"/><rect class="pad-drill" x="-0.508" y="-0.508" width="1.016" height="1.016" rx="0.508" style="fill: white; stroke: none"/></g></g></g><g class="copper-overlay" transform="translate(209.000000 0) scale(-1 1)"></g><g class="component-highlights" pointer-events="none"></g></svg>
+</div>
+      <div id="schematic-view" class="schematic-view" hidden data-side="schematic"><svg xmlns="http://www.w3.org/2000/svg" viewBox="29.2900 48.6194 42.8300 40.7726">
+<style>.sch-page { fill: var(--sch-page, #ffffff); }.sch-wire { fill: none; stroke: var(--net-color, var(--sch-ink, #171717)); stroke-linecap: round; }.sch-wire-hit { stroke: #000000; stroke-opacity: 0; stroke-width: 1.0; pointer-events: stroke; cursor: pointer; }.sch-pin-hit { fill: none; stroke: #000000; stroke-opacity: 0; stroke-width: 0.9; pointer-events: stroke; cursor: pointer; }.sch-junction { fill: var(--sch-ink, #171717); stroke: none; }.sch-no-connect { stroke: var(--sch-note, #b0543f); fill: none; stroke-width: 0.25; stroke-linecap: round; }.sch-pin { fill: none; stroke: var(--sch-ink, #171717); stroke-width: 0.3048; stroke-linecap: round; }.sch-pin-number { fill: var(--sch-ink, #171717); }.sch-pin-name { fill: var(--sch-ink, #171717); font-weight: 700; }.sch-ref { fill: var(--sch-ink, #171717); font-weight: 800; }.sch-value { fill: var(--sch-ink, #171717); }.sch-label { fill: var(--net-color, var(--sch-ink, #171717)); }.sch-label-pill { fill: var(--accent-soft, #ffe4db); fill-opacity: .55; stroke: var(--accent, #ff5c35); stroke-width: 0.2; }.sch-label-pill-text { fill: var(--accent, #ff5c35); font-weight: 600; }.sch-note { fill: none; stroke: var(--sch-note, #8a7f6a); }.sch-note-text { fill: var(--sch-note, #8a7f6a); }.sch-sheet-box { fill: var(--sch-page, #ffffff); stroke: var(--sch-ink, #171717); stroke-width: 0.254; }.sch-sheet-text { fill: var(--sch-ink, #171717); }.sch-missing { fill: none; stroke: var(--sch-note, #b0543f); stroke-width: 0.2; stroke-dasharray: 0.8 0.5; }.sch-filled-body { fill: var(--sch-body, #f0ede4); stroke: var(--sch-ink, #171717); }.sch-filled-page { fill: var(--sch-page, #ffffff); stroke: var(--sch-ink, #171717); }.sch-graphic { fill: none; stroke: var(--sch-ink, #171717); }.sch-ref, .sch-value, .sch-pin-number, .sch-pin-name, .sch-label, .sch-label-pill-text, .sch-note-text, .sch-sheet-text { font-family: 'Segoe UI', Arial, sans-serif; }</style>
+<rect class="sch-page" x="29.2900" y="48.6194" width="42.8300" height="40.7726" />
+<g class="sch-page" data-page="kicad_file.kicad_sch" transform="translate(0.0000 0.0000)">
+<path class="sch-wire" data-net="VSTRIP" data-run="kicad_file.kicad_sch:53.3400,62.2300" stroke-width="0.3000" d="M53.3400 62.2300 L54.6100 62.2300" />
+<path class="sch-wire sch-wire-hit" data-net="VSTRIP" data-run="kicad_file.kicad_sch:53.3400,62.2300" d="M53.3400 62.2300 L54.6100 62.2300" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:53.3400,57.1500" stroke-width="0.3000" d="M53.3400 57.1500 L54.6100 57.1500" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:53.3400,57.1500" d="M53.3400 57.1500 L54.6100 57.1500" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:53.3400,57.1500" stroke-width="0.3000" d="M54.6100 57.1500 L54.6100 59.6900" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:53.3400,57.1500" d="M54.6100 57.1500 L54.6100 59.6900" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:34.2900,67.3100" stroke-width="0.3000" d="M34.2900 67.3100 L38.1000 67.3100" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:34.2900,67.3100" d="M34.2900 67.3100 L38.1000 67.3100" />
+<path class="sch-wire" data-net="VSTRIP" data-run="kicad_file.kicad_sch:34.2900,57.1500" stroke-width="0.3000" d="M34.2900 57.1500 L38.1000 57.1500" />
+<path class="sch-wire sch-wire-hit" data-net="VSTRIP" data-run="kicad_file.kicad_sch:34.2900,57.1500" d="M34.2900 57.1500 L38.1000 57.1500" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:45.7200,85.0900" stroke-width="0.3000" d="M45.7200 85.0900 L52.0700 85.0900" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:45.7200,85.0900" d="M45.7200 85.0900 L52.0700 85.0900" />
+<path class="sch-wire" data-run="kicad_file.kicad_sch:45.7200,82.5500" stroke-width="0.3000" d="M45.7200 82.5500 L52.0700 82.5500" />
+<path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:45.7200,82.5500" d="M45.7200 82.5500 L52.0700 82.5500" />
+<path class="sch-wire" data-run="kicad_file.kicad_sch:45.7200,80.0100" stroke-width="0.3000" d="M45.7200 80.0100 L52.0700 80.0100" />
+<path class="sch-wire sch-wire-hit" data-run="kicad_file.kicad_sch:45.7200,80.0100" d="M45.7200 80.0100 L52.0700 80.0100" />
+<path class="sch-wire" data-net="VSTRIP" data-run="kicad_file.kicad_sch:52.0700,76.2000" stroke-width="0.3000" d="M52.0700 76.2000 L52.0700 77.4700" />
+<path class="sch-wire sch-wire-hit" data-net="VSTRIP" data-run="kicad_file.kicad_sch:52.0700,76.2000" d="M52.0700 76.2000 L52.0700 77.4700" />
+<path class="sch-wire" data-net="GND" data-run="kicad_file.kicad_sch:45.7200,85.0900" stroke-width="0.3000" d="M52.0700 85.0900 L52.0700 86.3600" />
+<path class="sch-wire sch-wire-hit" data-net="GND" data-run="kicad_file.kicad_sch:45.7200,85.0900" d="M52.0700 85.0900 L52.0700 86.3600" />
+<path class="sch-no-connect" d="M45.1200 76.8700 L46.3200 78.0700 M45.1200 78.0700 L46.3200 76.8700" />
+<g class="sch-symbol" data-reference="JP2" data-value="OUTPUT" tabindex="0"
+ data-bounds="55.5300,74.5800,7.0500,13.4000"
+>
+<g transform="translate(57.1500 80.0100) rotate(-180.0000)">
+<path class="sch-graphic" stroke-width="0.3000" d="M-5.0800 -7.6200 L-5.0800 5.0800" />
+<path class="sch-graphic" stroke-width="0.3000" d="M-5.0800 -7.6200 L1.2700 -7.6200" />
+<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 -5.0800 L0.0000 -5.0800" />
+<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 -2.5400 L0.0000 -2.5400" />
+<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 -0.0000 L0.0000 -0.0000" />
+<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 2.5400 L0.0000 2.5400" />
+<path class="sch-graphic" stroke-width="0.3000" d="M1.2700 5.0800 L-5.0800 5.0800" />
+<path class="sch-graphic" stroke-width="0.3000" d="M1.2700 5.0800 L1.2700 -7.6200" />
+<line class="sch-pin" x1="5.0800" y1="2.5400" x2="0.0000" y2="2.5400" />
+<line class="sch-pin" x1="5.0800" y1="-0.0000" x2="0.0000" y2="-0.0000" />
+<line class="sch-pin" x1="5.0800" y1="-2.5400" x2="0.0000" y2="-2.5400" />
+<line class="sch-pin" x1="5.0800" y1="-5.0800" x2="0.0000" y2="-5.0800" />
+</g>
+<line class="sch-pin-hit" data-reference="JP2" data-pin="1" data-net="VSTRIP" data-run="kicad_file.kicad_sch:52.0700,76.2000" x1="52.0700" y1="77.4700" x2="57.1500" y2="77.4700" />
+<line class="sch-pin-hit" data-reference="JP2" data-pin="2" data-run="kicad_file.kicad_sch:45.7200,80.0100" x1="52.0700" y1="80.0100" x2="57.1500" y2="80.0100" />
+<line class="sch-pin-hit" data-reference="JP2" data-pin="3" data-run="kicad_file.kicad_sch:45.7200,82.5500" x1="52.0700" y1="82.5500" x2="57.1500" y2="82.5500" />
+<line class="sch-pin-hit" data-reference="JP2" data-pin="4" data-net="GND" data-run="kicad_file.kicad_sch:45.7200,85.0900" x1="52.0700" y1="85.0900" x2="57.1500" y2="85.0900" />
+<text class="sch-ref" x="59.0550" y="89.2000" font-size="2.5400" text-anchor="middle" dominant-baseline="central" transform="rotate(180.0000 59.0550 89.2000)">JP2</text>
+<text class="sch-value" x="59.0550" y="91.9615" font-size="1.5119" text-anchor="middle" dominant-baseline="central" transform="rotate(180.0000 59.0550 91.9615)">OUTPUT</text>
+</g>
+<g class="sch-symbol" data-reference="CON1" data-value="BARREL_JACK" tabindex="0"
+ data-bounds="59.3400,56.8000,12.1300,7.0500"
+>
+<g transform="translate(62.2300 59.6900) rotate(-180.0000)">
+<path class="sch-graphic" stroke-width="0.3000" d="M-8.8900 -2.5400 A1.2286 1.2286 0 1 0 -7.6200 -3.8100" />
+<path class="sch-graphic" stroke-width="0.3000" d="M-7.6200 -1.2700 L0.0000 -1.2700" />
+<path class="sch-graphic" stroke-width="0.3000" d="M-7.6200 -1.2700 A1.2886 1.2886 0 1 0 -8.8900 -2.5400" />
+<path class="sch-graphic" stroke-width="0.3000" d="M0.0000 -3.8100 L-7.6200 -3.8100" />
+<rect class="sch-graphic" stroke-width="0.3000" x="0.0000" y="-3.8100" width="2.5400" height="2.5400" />
+<path class="sch-graphic" stroke-width="0.3000" d="M2.5400 -0.0000 L-1.2700 -0.0000 L-1.2700 2.5400" />
+<path class="sch-graphic" stroke-width="0.3000" d="M2.5400 2.5400 L-3.8100 2.5400 L-5.0800 1.2700 L-6.3500 2.5400 L-8.8900 2.5400" />
+<line class="sch-pin" x1="7.6200" y1="-2.5400" x2="2.5400" y2="-2.5400" />
+<line class="sch-pin" x1="7.6200" y1="2.5400" x2="2.5400" y2="2.5400" />
+<line class="sch-pin" x1="7.6200" y1="-0.0000" x2="2.5400" y2="-0.0000" />
+</g>
+<line class="sch-pin-hit" data-reference="CON1" data-pin="1" data-net="VSTRIP" data-run="kicad_file.kicad_sch:53.3400,62.2300" x1="54.6100" y1="62.2300" x2="59.6900" y2="62.2300" />
+<text class="sch-pin-number" x="56.1340" y="63.0800" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
+<text class="sch-pin-name" x="60.3650" y="62.2300" font-size="1.5000" text-anchor="start" dominant-baseline="central">~</text>
+<line class="sch-pin-hit" data-reference="CON1" data-pin="2" data-net="GND" data-run="kicad_file.kicad_sch:53.3400,57.1500" x1="54.6100" y1="57.1500" x2="59.6900" y2="57.1500" />
+<text class="sch-pin-number" x="56.1340" y="58.0000" font-size="1.4000" text-anchor="middle" dominant-baseline="central">2</text>
+<text class="sch-pin-name" x="60.3650" y="57.1500" font-size="1.5000" text-anchor="start" dominant-baseline="central">~</text>
+<line class="sch-pin-hit" data-reference="CON1" data-pin="3" data-net="GND" data-run="kicad_file.kicad_sch:53.3400,57.1500" x1="54.6100" y1="59.6900" x2="59.6900" y2="59.6900" />
+<text class="sch-pin-number" x="56.1340" y="60.5400" font-size="1.4000" text-anchor="middle" dominant-baseline="central">3</text>
+<text class="sch-pin-name" x="60.3650" y="59.6900" font-size="1.5000" text-anchor="start" dominant-baseline="central">~</text>
+<text class="sch-ref" x="65.4050" y="65.6000" font-size="3.6000" text-anchor="middle" dominant-baseline="central" transform="rotate(180.0000 65.4050 65.6000)">CON1</text>
+<text class="sch-value" x="65.4050" y="68.9197" font-size="1.4844" text-anchor="middle" dominant-baseline="central" transform="rotate(180.0000 65.4050 68.9197)">JACK</text>
+<text class="sch-value" x="65.4050" y="71.2576" font-size="1.4844" text-anchor="middle" dominant-baseline="central" transform="rotate(180.0000 65.4050 71.2576)">BARREL_</text>
+</g>
+<g class="sch-symbol" data-reference="C1" data-value="CP1" tabindex="0"
+ data-bounds="35.2100,60.6100,5.7800,3.2400"
+>
+<g transform="translate(38.1000 62.2300)">
+<text class="sch-value" x="36.8300" y="59.6900" font-size="2.0320" text-anchor="middle" dominant-baseline="central">+</text>
+<path class="sch-graphic" stroke-width="0.3000" d="M-2.5400 -1.2700 L2.5400 -1.2700 L1.2700 -1.2700 L1.2700 -1.2700" />
+<path class="sch-graphic" stroke-width="0.3000" d="M-2.5400 1.2700 A4.5788 4.5788 0 1 0 2.5400 1.2700" />
+<line class="sch-pin" x1="0.0000" y1="-5.0800" x2="-0.0000" y2="-1.2700" />
+<line class="sch-pin" x1="0.0000" y1="5.0800" x2="0.0000" y2="0.5080" />
+</g>
+<line class="sch-pin-hit" data-reference="C1" data-pin="1" data-net="VSTRIP" data-run="kicad_file.kicad_sch:34.2900,57.1500" x1="38.1000" y1="57.1500" x2="38.1000" y2="60.9600" />
+<text class="sch-pin-number" x="37.2500" y="58.2930" font-size="1.4000" text-anchor="middle" dominant-baseline="central">1</text>
+<text class="sch-pin-name" x="39.0000" y="59.8170" font-size="1.4000" text-anchor="middle" dominant-baseline="central">~</text>
+<line class="sch-pin-hit" data-reference="C1" data-pin="2" data-net="GND" data-run="kicad_file.kicad_sch:34.2900,67.3100" x1="38.1000" y1="67.3100" x2="38.1000" y2="62.7380" />
+<text class="sch-pin-number" x="38.9500" y="65.9384" font-size="1.4000" text-anchor="middle" dominant-baseline="central">2</text>
+<text class="sch-pin-name" x="37.2000" y="64.1096" font-size="1.4000" text-anchor="middle" dominant-baseline="central">~</text>
+<text class="sch-ref" x="38.1000" y="59.5600" font-size="2.2000" text-anchor="middle" dominant-baseline="central">C1</text>
+<text class="sch-value" x="38.1000" y="56.9060" font-size="1.6000" text-anchor="middle" dominant-baseline="central">CP1</text>
+</g>
+<g class="sch-symbol" data-reference="JP1" data-value="INPUT" tabindex="0"
+ data-bounds="35.2100,74.5800,7.0500,13.4000"
+>
+<g transform="translate(40.6400 80.0100) scale(1.0000 -1.0000)">
+<path class="sch-graphic" stroke-width="0.3000" d="M-5.0800 -7.6200 L-5.0800 5.0800" />
+<path class="sch-graphic" stroke-width="0.3000" d="M-5.0800 -7.6200 L1.2700 -7.6200" />
+<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 -5.0800 L0.0000 -5.0800" />
+<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 -2.5400 L0.0000 -2.5400" />
+<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 -0.0000 L0.0000 -0.0000" />
+<path class="sch-graphic" stroke-width="0.3000" d="M-1.2700 2.5400 L0.0000 2.5400" />
+<path class="sch-graphic" stroke-width="0.3000" d="M1.2700 5.0800 L-5.0800 5.0800" />
+<path class="sch-graphic" stroke-width="0.3000" d="M1.2700 5.0800 L1.2700 -7.6200" />
+<line class="sch-pin" x1="5.0800" y1="2.5400" x2="0.0000" y2="2.5400" />
+<line class="sch-pin" x1="5.0800" y1="-0.0000" x2="0.0000" y2="-0.0000" />
+<line class="sch-pin" x1="5.0800" y1="-2.5400" x2="0.0000" y2="-2.5400" />
+<line class="sch-pin" x1="5.0800" y1="-5.0800" x2="0.0000" y2="-5.0800" />
+</g>
+<line class="sch-pin-hit" data-reference="JP1" data-pin="1" data-run="kicad_file.kicad_sch:45.7200,77.4700" x1="45.7200" y1="77.4700" x2="40.6400" y2="77.4700" />
+<line class="sch-pin-hit" data-reference="JP1" data-pin="2" data-run="kicad_file.kicad_sch:45.7200,80.0100" x1="45.7200" y1="80.0100" x2="40.6400" y2="80.0100" />
+<line class="sch-pin-hit" data-reference="JP1" data-pin="3" data-run="kicad_file.kicad_sch:45.7200,82.5500" x1="45.7200" y1="82.5500" x2="40.6400" y2="82.5500" />
+<line class="sch-pin-hit" data-reference="JP1" data-pin="4" data-net="GND" data-run="kicad_file.kicad_sch:45.7200,85.0900" x1="45.7200" y1="85.0900" x2="40.6400" y2="85.0900" />
+<text class="sch-ref" x="38.7350" y="89.2000" font-size="2.5400" text-anchor="middle" dominant-baseline="central">JP1</text>
+<text class="sch-value" x="38.7350" y="92.2016" font-size="1.7780" text-anchor="middle" dominant-baseline="central">INPUT</text>
+</g>
+<g class="sch-global" data-net="VSTRIP" data-run="kicad_file.kicad_sch:53.3400,62.2300">
+<path class="sch-label-pill" d="M53.3400 60.6150 L61.8060 60.6150 L63.0980 62.2300 L61.8060 63.8450 L53.3400 63.8450 Z" />
+<text class="sch-label-pill-text" x="54.3600" y="62.2300" font-size="1.7000" text-anchor="start" dominant-baseline="central">VSTRIP</text>
+</g>
+<g class="sch-global" data-net="GND" data-run="kicad_file.kicad_sch:53.3400,57.1500">
+<path class="sch-label-pill" d="M53.3400 55.5350 L58.5930 55.5350 L59.8850 57.1500 L58.5930 58.7650 L53.3400 58.7650 Z" />
+<text class="sch-label-pill-text" x="54.3600" y="57.1500" font-size="1.7000" text-anchor="start" dominant-baseline="central">GND</text>
+</g>
+<g class="sch-global" data-net="VSTRIP" data-run="kicad_file.kicad_sch:34.2900,57.1500">
+<path class="sch-label-pill" d="M34.2900 55.5350 L42.7560 55.5350 L44.0480 57.1500 L42.7560 58.7650 L34.2900 58.7650 Z" />
+<text class="sch-label-pill-text" x="35.3100" y="57.1500" font-size="1.7000" text-anchor="start" dominant-baseline="central">VSTRIP</text>
+</g>
+<g class="sch-global" data-net="GND" data-run="kicad_file.kicad_sch:34.2900,67.3100">
+<path class="sch-label-pill" d="M34.2900 65.6950 L39.5430 65.6950 L40.8350 67.3100 L39.5430 68.9250 L34.2900 68.9250 Z" />
+<text class="sch-label-pill-text" x="35.3100" y="67.3100" font-size="1.7000" text-anchor="start" dominant-baseline="central">GND</text>
+</g>
+<g class="sch-global" data-net="VSTRIP" data-run="kicad_file.kicad_sch:52.0700,76.2000" transform="rotate(-90.0000 52.0700 76.2000)">
+<path class="sch-label-pill" d="M52.0700 74.5850 L60.5360 74.5850 L61.8280 76.2000 L60.5360 77.8150 L52.0700 77.8150 Z" />
+<text class="sch-label-pill-text" x="53.0900" y="76.2000" font-size="1.7000" text-anchor="start" dominant-baseline="central">VSTRIP</text>
+</g>
+<g class="sch-global" data-net="GND" data-run="kicad_file.kicad_sch:45.7200,85.0900" transform="rotate(-270.0000 52.0700 86.3600)">
+<path class="sch-label-pill" d="M52.0700 84.7450 L57.3230 84.7450 L58.6150 86.3600 L57.3230 87.9750 L52.0700 87.9750 Z" />
+<text class="sch-label-pill-text" x="53.0900" y="86.3600" font-size="1.7000" text-anchor="start" dominant-baseline="central">GND</text>
+</g>
+</g>
+</svg>
+</div>
+    </div>
+  </section>
+  <aside class="panel detail">
+    <div class="part-detail-scroll"><div id="detail"><p class="empty">Choose a component to inspect its placement, OOMP match and pins.</p></div></div>
+    <section class="selection-status" aria-labelledby="selection-status-title">
+      <div class="selection-status-header"><div id="selection-status-title" class="eyebrow">Selection status</div><button id="clear-selection" type="button">Clear</button></div>
+      <div id="net-status" class="net-status" role="status" aria-live="polite"></div>
+    </section>
+  </aside>
+</main>
+<div id="hover-card" class="hover-card" role="status"></div>
+<div id="lcsc-popup" class="popup-overlay" hidden></div>
+<script id="component-data" type="application/json">[{"reference": "C1", "category": "capacitor", "category_name": "Capacitor", "category_source": "unmatched_kicad_hint", "value": "CP1", "footprint": "ML_CAP_DOUBLESIDED", "side": "front", "position": {"x": 110.5, "y": 55.5, "rotation": 0.0, "rotation_kicad": 0.0, "units": "mm"}, "source_file": "data/kicad_file.kicad_pcb", "oomp_id": "", "match_status": "unmatched", "confidence": 0.0, "part_url": "", "lcsc_part_number": "", "lcsc_url": "", "lcsc_options": [], "lcsc_search": "CP1", "supplier": "", "pads": [{"number": "1", "name": "VSTRIP", "net": "VSTRIP", "type": "thru_hole", "net_id": "net_0_3"}, {"number": "2", "name": "GND", "net": "GND", "type": "thru_hole", "net_id": "net_0_0"}], "pinout_svg": "", "symbol_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"33.0600 53.1960 6.2103 11.6140\">\n<style>.sch-page { fill: var(--sch-page, #ffffff); }.sch-wire { fill: none; stroke: var(--net-color, var(--sch-ink, #171717)); stroke-linecap: round; }.sch-wire-hit { stroke: #000000; stroke-opacity: 0; stroke-width: 1.0; pointer-events: stroke; cursor: pointer; }.sch-pin-hit { fill: none; stroke: #000000; stroke-opacity: 0; stroke-width: 0.9; pointer-events: stroke; cursor: pointer; }.sch-junction { fill: var(--sch-ink, #171717); stroke: none; }.sch-no-connect { stroke: var(--sch-note, #b0543f); fill: none; stroke-width: 0.25; stroke-linecap: round; }.sch-pin { fill: none; stroke: var(--sch-ink, #171717); stroke-width: 0.3048; stroke-linecap: round; }.sch-pin-number { fill: var(--sch-ink, #171717); }.sch-pin-name { fill: var(--sch-ink, #171717); font-weight: 700; }.sch-ref { fill: var(--sch-ink, #171717); font-weight: 800; }.sch-value { fill: var(--sch-ink, #171717); }.sch-label { fill: var(--net-color, var(--sch-ink, #171717)); }.sch-label-pill { fill: var(--accent-soft, #ffe4db); fill-opacity: .55; stroke: var(--accent, #ff5c35); stroke-width: 0.2; }.sch-label-pill-text { fill: var(--accent, #ff5c35); font-weight: 600; }.sch-note { fill: none; stroke: var(--sch-note, #8a7f6a); }.sch-note-text { fill: var(--sch-note, #8a7f6a); }.sch-sheet-box { fill: var(--sch-page, #ffffff); stroke: var(--sch-ink, #171717); stroke-width: 0.254; }.sch-sheet-text { fill: var(--sch-ink, #171717); }.sch-missing { fill: none; stroke: var(--sch-note, #b0543f); stroke-width: 0.2; stroke-dasharray: 0.8 0.5; }.sch-filled-body { fill: var(--sch-body, #f0ede4); stroke: var(--sch-ink, #171717); }.sch-filled-page { fill: var(--sch-page, #ffffff); stroke: var(--sch-ink, #171717); }.sch-graphic { fill: none; stroke: var(--sch-ink, #171717); }.sch-ref, .sch-value, .sch-pin-number, .sch-pin-name, .sch-label, .sch-label-pill-text, .sch-note-text, .sch-sheet-text { font-family: 'Segoe UI', Arial, sans-serif; }<\/style>\n<g class=\"sch-symbol\" data-reference=\"C1\" data-value=\"CP1\" tabindex=\"0\"\n data-bounds=\"35.2100,60.6100,5.7800,3.2400\"\n>\n<g transform=\"translate(38.1000 62.2300)\">\n<text class=\"sch-value\" x=\"36.8300\" y=\"59.6900\" font-size=\"2.0320\" text-anchor=\"middle\" dominant-baseline=\"central\">+<\/text>\n<path class=\"sch-graphic\" stroke-width=\"0.3000\" d=\"M-2.5400 -1.2700 L2.5400 -1.2700 L1.2700 -1.2700 L1.2700 -1.2700\" />\n<path class=\"sch-graphic\" stroke-width=\"0.3000\" d=\"M-2.5400 1.2700 A4.5788 4.5788 0 1 0 2.5400 1.2700\" />\n<line class=\"sch-pin\" x1=\"0.0000\" y1=\"-5.0800\" x2=\"-0.0000\" y2=\"-1.2700\" />\n<line class=\"sch-pin\" x1=\"0.0000\" y1=\"5.0800\" x2=\"0.0000\" y2=\"0.5080\" />\n<\/g>\n<line class=\"sch-pin-hit\" data-reference=\"C1\" data-pin=\"1\" data-net=\"VSTRIP\" data-run=\"kicad_file.kicad_sch:34.2900,57.1500\" x1=\"38.1000\" y1=\"57.1500\" x2=\"38.1000\" y2=\"60.9600\" />\n<text class=\"sch-pin-number\" x=\"37.2500\" y=\"58.2930\" font-size=\"1.4000\" text-anchor=\"middle\" dominant-baseline=\"central\">1<\/text>\n<text class=\"sch-pin-name\" x=\"39.0000\" y=\"59.8170\" font-size=\"1.4000\" text-anchor=\"middle\" dominant-baseline=\"central\">~<\/text>\n<line class=\"sch-pin-hit\" data-reference=\"C1\" data-pin=\"2\" data-net=\"GND\" data-run=\"kicad_file.kicad_sch:34.2900,67.3100\" x1=\"38.1000\" y1=\"67.3100\" x2=\"38.1000\" y2=\"62.7380\" />\n<text class=\"sch-pin-number\" x=\"38.9500\" y=\"65.9384\" font-size=\"1.4000\" text-anchor=\"middle\" dominant-baseline=\"central\">2<\/text>\n<text class=\"sch-pin-name\" x=\"37.2000\" y=\"64.1096\" font-size=\"1.4000\" text-anchor=\"middle\" dominant-baseline=\"central\">~<\/text>\n<text class=\"sch-ref\" x=\"38.1000\" y=\"59.5600\" font-size=\"2.2000\" text-anchor=\"middle\" dominant-baseline=\"central\">C1<\/text>\n<text class=\"sch-value\" x=\"38.1000\" y=\"56.9060\" font-size=\"1.6000\" text-anchor=\"middle\" dominant-baseline=\"central\">CP1<\/text>\n<\/g>\n<\/svg>\n"}, {"reference": "CON1", "category": "connector", "category_name": "Connector", "category_source": "unmatched_kicad_hint", "value": "BARREL_JACK", "footprint": "ML_BARREL_JACK_ROUND_PADS_SHORT", "side": "front", "position": {"x": 100.25, "y": 53.0, "rotation": 90.0, "rotation_kicad": -90.0, "units": "mm"}, "source_file": "data/kicad_file.kicad_pcb", "oomp_id": "", "match_status": "unmatched", "confidence": 0.0, "part_url": "", "lcsc_part_number": "", "lcsc_url": "", "lcsc_options": [], "lcsc_search": "BARREL_JACK", "supplier": "", "pads": [{"number": "1", "name": "VSTRIP", "net": "VSTRIP", "type": "thru_hole", "net_id": "net_0_3"}, {"number": "2", "name": "GND", "net": "GND", "type": "thru_hole", "net_id": "net_0_0"}, {"number": "3", "name": "GND", "net": "GND", "type": "thru_hole", "net_id": "net_0_0"}], "pinout_svg": "", "symbol_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"52.1100 51.1194 16.5100 19.6182\">\n<style>.sch-page { fill: var(--sch-page, #ffffff); }.sch-wire { fill: none; stroke: var(--net-color, var(--sch-ink, #171717)); stroke-linecap: round; }.sch-wire-hit { stroke: #000000; stroke-opacity: 0; stroke-width: 1.0; pointer-events: stroke; cursor: pointer; }.sch-pin-hit { fill: none; stroke: #000000; stroke-opacity: 0; stroke-width: 0.9; pointer-events: stroke; cursor: pointer; }.sch-junction { fill: var(--sch-ink, #171717); stroke: none; }.sch-no-connect { stroke: var(--sch-note, #b0543f); fill: none; stroke-width: 0.25; stroke-linecap: round; }.sch-pin { fill: none; stroke: var(--sch-ink, #171717); stroke-width: 0.3048; stroke-linecap: round; }.sch-pin-number { fill: var(--sch-ink, #171717); }.sch-pin-name { fill: var(--sch-ink, #171717); font-weight: 700; }.sch-ref { fill: var(--sch-ink, #171717); font-weight: 800; }.sch-value { fill: var(--sch-ink, #171717); }.sch-label { fill: var(--net-color, var(--sch-ink, #171717)); }.sch-label-pill { fill: var(--accent-soft, #ffe4db); fill-opacity: .55; stroke: var(--accent, #ff5c35); stroke-width: 0.2; }.sch-label-pill-text { fill: var(--accent, #ff5c35); font-weight: 600; }.sch-note { fill: none; stroke: var(--sch-note, #8a7f6a); }.sch-note-text { fill: var(--sch-note, #8a7f6a); }.sch-sheet-box { fill: var(--sch-page, #ffffff); stroke: var(--sch-ink, #171717); stroke-width: 0.254; }.sch-sheet-text { fill: var(--sch-ink, #171717); }.sch-missing { fill: none; stroke: var(--sch-note, #b0543f); stroke-width: 0.2; stroke-dasharray: 0.8 0.5; }.sch-filled-body { fill: var(--sch-body, #f0ede4); stroke: var(--sch-ink, #171717); }.sch-filled-page { fill: var(--sch-page, #ffffff); stroke: var(--sch-ink, #171717); }.sch-graphic { fill: none; stroke: var(--sch-ink, #171717); }.sch-ref, .sch-value, .sch-pin-number, .sch-pin-name, .sch-label, .sch-label-pill-text, .sch-note-text, .sch-sheet-text { font-family: 'Segoe UI', Arial, sans-serif; }<\/style>\n<g class=\"sch-symbol\" data-reference=\"CON1\" data-value=\"BARREL_JACK\" tabindex=\"0\"\n data-bounds=\"59.3400,56.8000,12.1300,7.0500\"\n>\n<g transform=\"translate(62.2300 59.6900) rotate(-180.0000)\">\n<path class=\"sch-graphic\" stroke-width=\"0.3000\" d=\"M-8.8900 -2.5400 A1.2286 1.2286 0 1 0 -7.6200 -3.8100\" />\n<path class=\"sch-graphic\" stroke-width=\"0.3000\" d=\"M-7.6200 -1.2700 L0.0000 -1.2700\" />\n<path class=\"sch-graphic\" stroke-width=\"0.3000\" d=\"M-7.6200 -1.2700 A1.2886 1.2886 0 1 0 -8.8900 -2.5400\" />\n<path class=\"sch-graphic\" stroke-width=\"0.3000\" d=\"M0.0000 -3.8100 L-7.6200 -3.8100\" />\n<rect class=\"sch-graphic\" stroke-width=\"0.3000\" x=\"0.0000\" y=\"-3.8100\" width=\"2.5400\" height=\"2.5400\" />\n<path class=\"sch-graphic\" stroke-width=\"0.3000\" d=\"M2.5400 -0.0000 L-1.2700 -0.0000 L-1.2700 2.5400\" />\n<path class=\"sch-graphic\" stroke-width=\"0.3000\" d=\"M2.5400 2.5400 L-3.8100 2.5400 L-5.0800 1.2700 L-6.3500 2.5400 L-8.8900 2.5400\" />\n<line class=\"sch-pin\" x1=\"7.6200\" y1=\"-2.5400\" x2=\"2.5400\" y2=\"-2.5400\" />\n<line class=\"sch-pin\" x1=\"7.6200\" y1=\"2.5400\" x2=\"2.5400\" y2=\"2.5400\" />\n<line class=\"sch-pin\" x1=\"7.6200\" y1=\"-0.0000\" x2=\"2.5400\" y2=\"-0.0000\" />\n<\/g>\n<line class=\"sch-pin-hit\" data-reference=\"CON1\" data-pin=\"1\" data-net=\"VSTRIP\" data-run=\"kicad_file.kicad_sch:53.3400,62.2300\" x1=\"54.6100\" y1=\"62.2300\" x2=\"59.6900\" y2=\"62.2300\" />\n<text class=\"sch-pin-number\" x=\"56.1340\" y=\"63.0800\" font-size=\"1.4000\" text-anchor=\"middle\" dominant-baseline=\"central\">1<\/text>\n<text class=\"sch-pin-name\" x=\"60.3650\" y=\"62.2300\" font-size=\"1.5000\" text-anchor=\"start\" dominant-baseline=\"central\">~<\/text>\n<line class=\"sch-pin-hit\" data-reference=\"CON1\" data-pin=\"2\" data-net=\"GND\" data-run=\"kicad_file.kicad_sch:53.3400,57.1500\" x1=\"54.6100\" y1=\"57.1500\" x2=\"59.6900\" y2=\"57.1500\" />\n<text class=\"sch-pin-number\" x=\"56.1340\" y=\"58.0000\" font-size=\"1.4000\" text-anchor=\"middle\" dominant-baseline=\"central\">2<\/text>\n<text class=\"sch-pin-name\" x=\"60.3650\" y=\"57.1500\" font-size=\"1.5000\" text-anchor=\"start\" dominant-baseline=\"central\">~<\/text>\n<line class=\"sch-pin-hit\" data-reference=\"CON1\" data-pin=\"3\" data-net=\"GND\" data-run=\"kicad_file.kicad_sch:53.3400,57.1500\" x1=\"54.6100\" y1=\"59.6900\" x2=\"59.6900\" y2=\"59.6900\" />\n<text class=\"sch-pin-number\" x=\"56.1340\" y=\"60.5400\" font-size=\"1.4000\" text-anchor=\"middle\" dominant-baseline=\"central\">3<\/text>\n<text class=\"sch-pin-name\" x=\"60.3650\" y=\"59.6900\" font-size=\"1.5000\" text-anchor=\"start\" dominant-baseline=\"central\">~<\/text>\n<text class=\"sch-ref\" x=\"65.4050\" y=\"65.6000\" font-size=\"3.6000\" text-anchor=\"middle\" dominant-baseline=\"central\" transform=\"rotate(180.0000 65.4050 65.6000)\">CON1<\/text>\n<text class=\"sch-value\" x=\"65.4050\" y=\"68.9197\" font-size=\"1.4844\" text-anchor=\"middle\" dominant-baseline=\"central\" transform=\"rotate(180.0000 65.4050 68.9197)\">JACK<\/text>\n<text class=\"sch-value\" x=\"65.4050\" y=\"71.2576\" font-size=\"1.4844\" text-anchor=\"middle\" dominant-baseline=\"central\" transform=\"rotate(180.0000 65.4050 71.2576)\">BARREL_<\/text>\n<\/g>\n<\/svg>\n"}]</script>
+<script id="copper-data" type="application/json">{"nets": [{"id": "net_0_0", "name": "GND", "source_file": "data/kicad_file.kicad_pcb", "pins": [{"reference": "CON1", "number": "2", "layers": ["F.Cu", "B.Cu"]}, {"reference": "CON1", "number": "3", "layers": ["F.Cu", "B.Cu"]}, {"reference": "C1", "number": "2", "layers": ["F.Cu", "B.Cu"]}, {"reference": "JP2", "number": "4", "layers": ["F.Cu", "B.Cu"]}, {"reference": "JP1", "number": "4", "layers": ["F.Cu", "B.Cu"]}], "track_count": 4, "via_count": 0, "fill_count": 2, "layers": ["B.Cu", "F.Cu"]}, {"id": "net_0_1", "name": "N-000004", "source_file": "data/kicad_file.kicad_pcb", "pins": [{"reference": "JP2", "number": "2", "layers": ["F.Cu", "B.Cu"]}, {"reference": "JP1", "number": "2", "layers": ["F.Cu", "B.Cu"]}], "track_count": 1, "via_count": 0, "fill_count": 0, "layers": ["F.Cu", "B.Cu"]}, {"id": "net_0_2", "name": "N-000005", "source_file": "data/kicad_file.kicad_pcb", "pins": [{"reference": "JP2", "number": "3", "layers": ["F.Cu", "B.Cu"]}, {"reference": "JP1", "number": "3", "layers": ["F.Cu", "B.Cu"]}], "track_count": 1, "via_count": 0, "fill_count": 0, "layers": ["F.Cu", "B.Cu"]}, {"id": "net_0_3", "name": "VSTRIP", "source_file": "data/kicad_file.kicad_pcb", "pins": [{"reference": "CON1", "number": "1", "layers": ["F.Cu", "B.Cu"]}, {"reference": "C1", "number": "1", "layers": ["F.Cu", "B.Cu"]}, {"reference": "JP2", "number": "1", "layers": ["F.Cu", "B.Cu"]}], "track_count": 0, "via_count": 0, "fill_count": 1, "layers": ["F.Cu", "B.Cu"]}], "layers": ["F.Cu", "B.Cu"], "warnings": []}</script>
+<script>
+const components = JSON.parse(document.getElementById('component-data').textContent);
+const copper = JSON.parse(document.getElementById('copper-data').textContent);
+const byNet = new Map(copper.nets.map(net => [net.id, net]));
+const byReference = new Map(components.map(component => [component.reference, component]));
+const list = document.getElementById('part-list');
+const detail = document.getElementById('detail');
+const search = document.getElementById('search');
+const stage = document.getElementById('board-stage');
+const hoverCard = document.getElementById('hover-card');
+let activeReference = '';
+let activeSide = 'front';
+let zoomScale = 1;
+let mousePan = null;
+let touchPan = null;
+let suppressBoardClick = false;
+const activePointers = new Map();
+let activeNet = '';
+let activePin = null;
+const selectedReferences = new Set();
+const selectedPins = [];
+const collapsedCategories = new Set(components.map(component => component.category));
+const highlightSelectedNets = document.getElementById('highlight-selected-nets');
+const expandedReferences = new Set();
+const layerSelect = document.getElementById('copper-layer');
+const baseFeatures = [...document.querySelectorAll('.copper-base .copper-feature')];
+const boardViewports = new Map();
+document.querySelectorAll('.board-view > svg').forEach(svg => {
+  const originalText = svg.getAttribute('viewBox');
+  const original = originalText.split(/\s+/).map(Number);
+  boardViewports.set(svg, {original, originalText, target: [...original], box: [...original], scale: 1});
+});
+const schematicView = document.getElementById('schematic-view');
+const schematicSvg = schematicView ? schematicView.querySelector('svg') : null;
+if (schematicSvg) {
+  const originalText = schematicSvg.getAttribute('viewBox');
+  const original = originalText.split(/\s+/).map(Number);
+  boardViewports.set(schematicSvg, {original, originalText, target: [...original], box: [...original], scale: 1});
+}
+// Schematic wires and labels are tagged with plain net names; the copper data
+// keys its nets by id, so keep the bridge handy in both directions.  KiCad
+// prefixes hierarchical net names with their sheet path ("/PB5") while the
+// sheet labels carry the bare name, so index that spelling too.
+const netIdByName = new Map();
+copper.nets.forEach(net => {
+  if (!netIdByName.has(net.name)) netIdByName.set(net.name, net.id);
+  const bare = net.name.split('/').pop();
+  if (bare && bare !== net.name && !netIdByName.has(bare)) netIdByName.set(bare, net.id);
+});
+// Unlabelled sheet runs only carry a run id; their copper net is recovered
+// through any pin sitting on the run (the part's PCB pad knows its net).
+const padNetByPin = new Map();
+components.forEach(component => {
+  for (const pad of component.pads) {
+    if (pad.net) padNetByPin.set(`${component.reference}.${pad.number}`, pad.net);
+  }
+});
+const runNetByName = new Map();
+if (schematicSvg) {
+  schematicSvg.querySelectorAll('.sch-pin-hit[data-run]').forEach(element => {
+    const padNet = padNetByPin.get(`${element.dataset.reference}.${element.dataset.pin}`);
+    if (padNet && !runNetByName.has(element.dataset.run)) runNetByName.set(element.dataset.run, padNet);
+  });
+}
+const schematicNetElements = schematicSvg ? [...schematicSvg.querySelectorAll('[data-net], [data-run]')] : [];
+const schematicSymbols = schematicSvg ? [...schematicSvg.querySelectorAll('.sch-symbol')] : [];
+let manualSchematicRun = '';
+// Explicit editable colours for the common stack; additional internal layers
+// get evenly spaced hues without changing the familiar front/back colours.
+const layerColors = {'F.Cu': 'var(--copper-front)', 'B.Cu': 'var(--copper-back)',
+  'In1.Cu': 'var(--copper-inner-1)', 'In2.Cu': 'var(--copper-inner-2)'};
+// The unselected copper reads a step quieter than the highlighted overlay,
+// keeping each layer's hue while letting the components come forward.
+const layerColorsMuted = {'F.Cu': 'var(--copper-front-muted)', 'B.Cu': 'var(--copper-back-muted)',
+  'In1.Cu': 'var(--copper-inner-1-muted)', 'In2.Cu': 'var(--copper-inner-2-muted)'};
+copper.layers.forEach((layer, index) => {
+  if (!layerColors[layer]) layerColors[layer] = `hsl(${(index * 137.5) % 360} 65% 38%)`;
+  if (!layerColorsMuted[layer]) layerColorsMuted[layer] = `hsl(${(index * 137.5) % 360} 30% 55%)`;
+});
+
+function layerColor(element, muted = false) {
+  const layers = element.dataset.layers.split(' ');
+  const palette = muted ? layerColorsMuted : layerColors;
+  const requested = layerSelect.value === 'side' ? (activeSide === 'back' ? 'B.Cu' : 'F.Cu') : layerSelect.value;
+  if (requested !== 'all' && layers.includes(requested)) return palette[requested];
+  return layers.length === 1 ? palette[layers[0]] : (muted ? 'var(--copper-multilayer-muted)' : 'var(--copper-multilayer)');
+}
+
+function renderLayerLegend() {
+  const legend = document.getElementById('layer-legend');
+  legend.replaceChildren();
+  const items = copper.layers.map(layer => [layer, layerColors[layer]]);
+  items.push(['Via / through-hole', 'var(--copper-multilayer)']);
+  items.push(['Selected pin', 'var(--selected-pin)']);
+  for (const [label, color] of items) {
+    const key = document.createElement('span');
+    key.className = 'layer-key';
+    key.style.setProperty('--layer-color', color);
+    const swatch = document.createElement('span');
+    swatch.className = 'layer-swatch';
+    key.append(swatch, document.createTextNode(label));
+    legend.appendChild(key);
+  }
+}
+
+function escapeHtml(value) {
+  return String(value ?? '').replace(/[&<>'"]/g, character => ({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[character]));
+}
+
+function additiveClick(event) {
+  return event.ctrlKey || event.metaKey;
+}
+
+function selectedPinIndex(reference, number, netId) {
+  for (let index = 0; index < selectedPins.length; index++) {
+    const pin = selectedPins[index];
+    if (pin.reference === reference && pin.number === number && pin.net_id === (netId || '')) return index;
+  }
+  return -1;
+}
+
+function syncActivePin() {
+  activePin = selectedPins.length ? selectedPins[selectedPins.length - 1] : null;
+  activeNet = selectedPins.length === 1 ? selectedPins[0].net_id : '';
+}
+
+function toggleCategory(category) {
+  const members = components.filter(component => component.category === category);
+  const deselect = members.every(component => selectedReferences.has(component.reference));
+  for (const component of members) {
+    if (deselect) selectedReferences.delete(component.reference);
+    else selectedReferences.add(component.reference);
+  }
+  selectionChanged(true);
+}
+
+function toggleComponent(reference) {
+  if (selectedReferences.has(reference)) selectedReferences.delete(reference);
+  else selectedReferences.add(reference);
+  activeReference = reference;
+  selectionChanged(true);
+}
+
+function renderList(filterText = '') {
+  const filter = filterText.trim().toLowerCase();
+  const scrollTop = list.scrollTop;
+  list.innerHTML = '';
+  // Net names are searchable in the main box; matching nets lead the results
+  // so a typed name can be followed straight from the list.
+  if (filter) {
+    const matchingNets = copper.nets.filter(net => net.name.toLowerCase().includes(filter));
+    if (matchingNets.length) {
+      const group = document.createElement('details');
+      group.className = 'category-group net-group';
+      group.open = true;
+      const heading = document.createElement('summary');
+      const title = document.createElement('span');
+      title.textContent = 'Nets';
+      const count = document.createElement('small');
+      count.textContent = `${matchingNets.length}`;
+      heading.append(title, count);
+      group.appendChild(heading);
+      const body = document.createElement('div');
+      body.className = 'net-results';
+      for (const net of matchingNets) {
+        const netButton = document.createElement('button');
+        netButton.type = 'button';
+        netButton.className = 'net-link' + (net.id === activeNet ? ' on-net' : '');
+        netButton.dataset.netId = net.id;
+        netButton.innerHTML = `${escapeHtml(net.name)}<small>${net.pins.length} pins · ${net.track_count} traces</small>`;
+        netButton.addEventListener('click', () => toggleNet(net.id));
+        body.appendChild(netButton);
+      }
+      group.appendChild(body);
+      list.appendChild(group);
+    }
+  }
+  const groups = new Map();
+  const visible = components.filter(component => {
+    const haystack = [component.reference, component.value, component.category, component.category_name, component.oomp_id, component.footprint, ...component.pads.map(pin => `${pin.number} ${pin.name} ${pin.net}`)].join(' ').toLowerCase();
+    return component.side === activeSide && haystack.includes(filter);
+  });
+  for (const component of visible) {
+    if (!groups.has(component.category)) groups.set(component.category, []);
+    groups.get(component.category).push(component);
+  }
+  for (const [category, members] of [...groups].sort((a, b) => a[0].localeCompare(b[0]))) {
+    const allMembers = components.filter(component => component.category === category);
+    const selectedCount = allMembers.filter(component => selectedReferences.has(component.reference)).length;
+    const group = document.createElement('details');
+    group.className = 'category-group';
+    group.dataset.category = category;
+    group.open = !!filter || !collapsedCategories.has(category);
+    const heading = document.createElement('summary');
+    heading.title = 'Click to expand; Ctrl-click to select or deselect this category';
+    heading.addEventListener('click', event => {
+      if (!additiveClick(event)) return;
+      event.preventDefault();
+      toggleCategory(category);
+    });
+    const select = document.createElement('input');
+    select.type = 'checkbox';
+    select.className = 'category-select';
+    select.dataset.category = category;
+    select.checked = selectedCount === allMembers.length;
+    select.indeterminate = selectedCount > 0 && selectedCount < allMembers.length;
+    select.setAttribute('aria-label', `Select all ${members[0].category_name} components on both sides`);
+    select.addEventListener('click', event => event.stopPropagation());
+    select.addEventListener('change', () => {
+      for (const component of allMembers) {
+        if (select.checked) selectedReferences.add(component.reference);
+        else selectedReferences.delete(component.reference);
+      }
+      selectionChanged(true);
+    });
+    heading.appendChild(select);
+    const title = document.createElement('span');
+    title.textContent = members[0].category_name;
+    heading.appendChild(title);
+    const count = document.createElement('small');
+    count.textContent = `${selectedCount}/${allMembers.length}`;
+    count.title = `${selectedCount} selected of ${allMembers.length} on both sides; ${members.length} visible`;
+    heading.appendChild(count);
+    group.appendChild(heading);
+    group.addEventListener('toggle', () => {
+      if (filter) return;
+      if (group.open) collapsedCategories.delete(category);
+      else collapsedCategories.add(category);
+    });
+    for (const component of members) {
+    const row = document.createElement('div');
+    row.className = 'part-row';
+    const selectPart = document.createElement('input');
+    selectPart.type = 'checkbox';
+    selectPart.className = 'part-select';
+    selectPart.dataset.reference = component.reference;
+    selectPart.checked = selectedReferences.has(component.reference);
+    selectPart.setAttribute('aria-label', `Select ${component.reference}`);
+    selectPart.addEventListener('change', () => {
+      if (selectPart.checked) selectedReferences.add(component.reference);
+      else selectedReferences.delete(component.reference);
+      selectionChanged(true);
+    });
+    row.appendChild(selectPart);
+    const button = document.createElement('button');
+    button.className = 'part-button' + (component.reference === activeReference ? ' active' : '') + (selectedReferences.has(component.reference) ? ' selected' : '');
+    button.dataset.reference = component.reference;
+    button.innerHTML = `<strong>${escapeHtml(component.reference)}</strong><span>${escapeHtml(component.value || 'unlabelled')}</span><span class="oomp-id">${escapeHtml(component.oomp_id || 'unmatched')}</span>`;
+    button.setAttribute('aria-pressed', selectedReferences.has(component.reference));
+    button.addEventListener('click', event => {
+      if (additiveClick(event)) toggleComponent(component.reference);
+      else selectComponent(component.reference);
+    });
+    row.appendChild(button);
+    if (component.part_url) {
+      const link = document.createElement('a');
+      link.className = 'part-link';
+      link.href = component.part_url;
+      link.target = '_blank';
+      link.rel = 'noopener';
+      link.title = `Open ${component.oomp_id}`;
+      link.textContent = '↗';
+      row.appendChild(link);
+    }
+    const menu = document.createElement('details');
+    menu.className = 'pin-menu';
+    menu.open = expandedReferences.has(component.reference);
+    const summary = document.createElement('summary');
+    summary.textContent = `Pins · ${component.pads.length}`;
+    summary.title = 'Click to expand; Ctrl-click to select or deselect all pins';
+    summary.addEventListener('click', event => {
+      if (!additiveClick(event)) return;
+      event.preventDefault();
+      toggleComponentPins(component.reference);
+    });
+    menu.appendChild(summary);
+    const body = document.createElement('div');
+    body.className = 'pin-menu-body';
+    component.pads.forEach(pin => {
+      const pinButton = document.createElement('button');
+      pinButton.type = 'button';
+      pinButton.className = pinClass(component, pin);
+      pinButton.dataset.pin = pin.number;
+      pinButton.dataset.reference = component.reference;
+      pinButton.innerHTML = `${escapeHtml(pin.number || 'Pad')} · ${escapeHtml(pin.name || 'unnamed')}<small>${escapeHtml(pin.net || 'No assigned net')}</small>`;
+      pinButton.setAttribute('aria-pressed', selectedPinIndex(component.reference, pin.number, pin.net_id) >= 0);
+      pinButton.addEventListener('click', event => selectPin(component.reference, pin.number, pin.net_id, additiveClick(event)));
+      body.appendChild(pinButton);
+    });
+    menu.appendChild(body);
+    menu.addEventListener('toggle', () => {
+      if (menu.open) expandedReferences.add(component.reference);
+      else expandedReferences.delete(component.reference);
+    });
+    row.appendChild(menu);
+    group.appendChild(row);
+    }
+    list.appendChild(group);
+  }
+  list.scrollTop = scrollTop;
+}
+
+function highlightedNetIds() {
+  const ids = new Set();
+  if (highlightSelectedNets.checked) {
+    for (const reference of selectedReferences) {
+      for (const pin of byReference.get(reference).pads) {
+        if (pin.net_id && byNet.has(pin.net_id)) ids.add(pin.net_id);
+      }
+    }
+  } else if (byNet.has(activeNet)) ids.add(activeNet);
+  for (const pin of selectedPins) {
+    if (byNet.has(pin.net_id)) ids.add(pin.net_id);
+  }
+  return ids;
+}
+
+function renderInitialDetail() {
+  detail.innerHTML = '<p class="empty">Choose a component to inspect its placement, OOMP match and pins.</p>';
+}
+
+function refreshDetail() {
+  const component = byReference.get(activeReference);
+  if (component) renderDetail(component);
+  else renderInitialDetail();
+}
+
+function selectionChanged(preservePins = false) {
+  if (!preservePins) {
+    selectedPins.length = 0;
+    activeNet = '';
+    activePin = null;
+  }
+  updateSelectionBoxes();
+  updateNetHighlight();
+  renderList(search.value);
+  refreshDetail();
+}
+
+function pinClass(component, pin) {
+  const selected = selectedPinIndex(component.reference, pin.number, pin.net_id) >= 0;
+  return 'pin-button' + (highlightedNetIds().has(pin.net_id) ? ' on-net' : '') + (selected ? ' selected-pin' : '');
+}
+
+function pinRows(component) {
+  if (!component.pads.length) return '<p class="empty">No PCB pads were extracted for this item.</p>';
+  return `<table class="pin-table"><thead><tr><th>Pin</th><th>Name</th><th>Net</th></tr></thead><tbody>${component.pads.map((pin, index) => `<tr><td><button class="${pinClass(component, pin)}" data-pin-index="${index}">${escapeHtml(pin.number || 'Pad')}</button></td><td>${escapeHtml(pin.name || '—')}</td><td>${pin.net_id ? `<button class="net-link${activeNet === pin.net_id ? ' on-net' : ''}" data-net-id="${escapeHtml(pin.net_id)}">${escapeHtml(pin.net)}</button>` : 'No net'}</td></tr>`).join('')}</tbody></table>`;
+}
+
+function renderDetail(component) {
+  const position = component.position || {};
+  const match = component.oomp_id ? 'Matched OOMP part' : 'Needs OOMP match';
+  const lcscAction = component.lcsc_options && component.lcsc_options.length > 1
+    ? `<button class="secondary lcsc-link" type="button" data-reference="${escapeHtml(component.reference)}" title="Choose between ${component.lcsc_options.length} LCSC options">LCSC options (${component.lcsc_options.length})</button>`
+    : component.lcsc_url ? `<a class="secondary lcsc-link" href="${escapeHtml(component.lcsc_url)}" target="_blank" rel="noopener noreferrer" title="${escapeHtml(component.lcsc_part_number)}">Open LCSC</a>` : '';
+  const lcscSearch = component.lcsc_search || '';
+  const searchAction = lcscSearch
+    ? `<a class="secondary" href="https://www.lcsc.com/search?q=${encodeURIComponent(lcscSearch)}" target="_blank" rel="noopener noreferrer" title="LCSC search: ${escapeHtml(lcscSearch)}">Search LCSC</a>` : '';
+  const actions = [
+    component.part_url ? `<a href="${escapeHtml(component.part_url)}" target="_blank" rel="noopener">Open OOMP part</a>` : '',
+    lcscAction,
+    searchAction,
+    component.supplier ? `<a class="secondary" href="${escapeHtml(component.supplier)}" target="_blank" rel="noopener">Supplier source</a>` : ''
+  ].join('');
+  detail.innerHTML = `
+    <div class="eyebrow">${escapeHtml(match)}</div>
+    <h2>${escapeHtml(component.reference)}</h2>
+    <div class="value">${escapeHtml(component.value || 'No value')}</div>
+    <dl class="facts">
+      <dt>OOMP</dt><dd>${escapeHtml(component.oomp_id || 'unmatched')}</dd>
+      <dt>Category</dt><dd>${escapeHtml(component.category_name)}${component.category_source === 'unmatched_kicad_hint' ? ' (KiCad hint)' : ''}</dd>
+      <dt>Footprint</dt><dd>${escapeHtml(component.footprint || '—')}</dd>
+      <dt>LCSC search</dt><dd>${escapeHtml(lcscSearch || '—')}</dd>
+      <dt>Side</dt><dd>${escapeHtml(component.side || '—')}</dd>
+      <dt>Position</dt><dd>${escapeHtml(position.x ?? '—')}, ${escapeHtml(position.y ?? '—')} mm</dd>
+      <dt>Rotation</dt><dd>${escapeHtml(position.rotation_kicad ?? position.rotation ?? '—')}°</dd>
+    </dl>
+    <div class="actions">${actions}</div>
+    ${component.symbol_svg ? `<div class="eyebrow">Schematic symbol</div><div class="pinout sch-preview">${component.symbol_svg}</div>` : ''}
+    <div class="eyebrow">Pinout</div>
+    ${component.pinout_svg ? `<div class="pinout">${component.pinout_svg}</div>` : ''}
+    ${pinRows(component)}`;
+}
+
+const lcscPopup = document.getElementById('lcsc-popup');
+
+function openLcscPopup(component) {
+  const rows = (component.lcsc_options || []).map(option =>
+    `<a class="popup-row" href="${escapeHtml(option.url)}" target="_blank" rel="noopener noreferrer">` +
+    `<span class="popup-name">${escapeHtml(option.product_name || 'LCSC option')}</span>` +
+    `<span class="popup-number">${escapeHtml(option.part_number)}</span></a>`).join('');
+  lcscPopup.innerHTML = `<div class="popup-card" role="dialog" aria-label="LCSC options">` +
+    `<div class="popup-head"><strong>LCSC options · ${escapeHtml(component.reference)}</strong>` +
+    `<button class="popup-close" type="button" aria-label="Close">&times;</button></div>${rows}</div>`;
+  lcscPopup.hidden = false;
+}
+
+function closeLcscPopup() {
+  lcscPopup.hidden = true;
+}
+
+lcscPopup.addEventListener('click', event => {
+  if (event.target === lcscPopup || event.target.closest('.popup-close')) closeLcscPopup();
+});
+
+detail.addEventListener('click', event => {
+  const button = event.target.closest('button.lcsc-link');
+  if (!button) return;
+  const component = byReference.get(button.dataset.reference);
+  if (component && (component.lcsc_options || []).length > 1) openLcscPopup(component);
+});
+
+function selectComponent(reference, preserveNet = false, expandCategory = true) {
+  const component = byReference.get(reference);
+  if (!component) return;
+  // Selection never flips the board view; components on the hidden side stay
+  // reachable through the side buttons instead.
+  // Clicking a selected component (list button, board artwork or Enter)
+  // deselects it, keeping any other selections intact.
+  if (!preserveNet && selectedReferences.has(reference)) {
+    selectedReferences.delete(reference);
+    if (activeReference === reference) activeReference = [...selectedReferences][0] || '';
+    selectionChanged();
+    return;
+  }
+  activeReference = reference;
+  if (expandCategory) collapsedCategories.delete(component.category);
+  if (!selectedReferences.has(reference)) {
+    selectedReferences.clear();
+    selectedReferences.add(reference);
+  }
+  if (!preserveNet) { activeNet = ''; activePin = null; selectedPins.length = 0; }
+  updateSelectionBoxes();
+  renderDetail(component);
+  renderList(search.value);
+  updateNetHighlight();
+}
+
+function selectPin(reference, number, netId, additive = false) {
+  // Clicking a pin that is already selected deselects it again, whichever
+  // surface the click came from; its part stays populated in the detail pane.
+  const index = selectedPinIndex(reference, number, netId);
+  if (index >= 0) {
+    selectedPins.splice(index, 1);
+    syncActivePin();
+    selectionChanged(true);
+    return;
+  }
+  if (!additive) {
+    highlightSelectedNets.checked = false;
+    selectedPins.length = 0;
+  }
+  selectedPins.push({reference, number, net_id: netId || ''});
+  syncActivePin();
+  expandedReferences.add(reference);
+  // A pin selection always populates its owning part in the detail pane.
+  const component = byReference.get(reference);
+  if (component) {
+    activeReference = reference;
+    collapsedCategories.delete(component.category);
+    // Additive clicks only borrow the detail pane; the component selection
+    // itself is untouched so grouped selections survive.
+    if (!additive && !selectedReferences.has(reference)) {
+      selectedReferences.clear();
+      selectedReferences.add(reference);
+    }
+  }
+  selectionChanged(true);
+}
+
+function toggleComponentPins(reference) {
+  const component = byReference.get(reference);
+  const deselect = component.pads.every(pin => selectedPinIndex(reference, pin.number, pin.net_id) >= 0);
+  for (const pin of component.pads) {
+    const index = selectedPinIndex(reference, pin.number, pin.net_id);
+    if (deselect && index >= 0) selectedPins.splice(index, 1);
+    else if (!deselect && index < 0) selectedPins.push({reference, number: pin.number, net_id: pin.net_id || ''});
+  }
+  syncActivePin();
+  activeReference = reference;
+  selectionChanged(true);
+}
+
+function toggleNet(netId) {
+  selectNet(activeNet === netId ? '' : netId);
+}
+
+function selectNet(netId) {
+  highlightSelectedNets.checked = false;
+  manualSchematicRun = '';
+  activeNet = byNet.has(netId) ? netId : '';
+  activePin = null;
+  selectedPins.length = 0;
+  if (activeNet) {
+    // Following copper keeps the selected part when it sits on that net and
+    // otherwise shows one of the parts the copper connects to.
+    const net = byNet.get(activeNet);
+    const current = byReference.get(activeReference);
+    const connected = current && net.pins.some(pin => pin.reference === current.reference);
+    if (!connected) {
+      // Prefer a part on the shown side so the detail pane follows copper to a
+      // part that is actually visible; the board view itself never flips.
+      const pins = net.pins.filter(pin => byReference.has(pin.reference));
+      const candidate = pins.find(pin => byReference.get(pin.reference).side === activeSide) || pins[0];
+      if (candidate) {
+        const component = byReference.get(candidate.reference);
+        activeReference = candidate.reference;
+        selectedReferences.clear();
+        selectedReferences.add(candidate.reference);
+        collapsedCategories.delete(component.category);
+      }
+    }
+  }
+  updateSelectionBoxes();
+  updateNetHighlight();
+  renderList(search.value);
+  refreshDetail();
+}
+
+function matchingSummary() {
+  // The catch-all "other" bucket says nothing about matching progress, so the
+  // summary counts real component categories only.
+  const counted = components.filter(component => component.category !== 'other');
+  const categories = new Map();
+  for (const component of counted) {
+    if (!categories.has(component.category_name)) categories.set(component.category_name, {total: 0, matched: 0});
+    const entry = categories.get(component.category_name);
+    entry.total += 1;
+    if (component.oomp_id) entry.matched += 1;
+  }
+  const rows = [...categories.entries()].sort((a, b) => b[1].total - a[1].total || a[0].localeCompare(b[0]));
+  const total = counted.length;
+  const matched = counted.filter(component => component.oomp_id).length;
+  const percent = total ? Math.round((matched / total) * 100) : 0;
+  return `<strong>OOMP matching</strong> ${matched}/${total} matched · ${percent}%<div class="match-rows">${rows.map(([name, entry]) => `<span>${escapeHtml(name)} <b>${entry.matched}/${entry.total}</b></span>`).join('')}</div><span class="net-note">Filter and click a component to inspect it; search a net name to follow its copper.</span>`;
+}
+
+function featureVisible(element) {
+  const layer = layerSelect.value;
+  const selectedLayer = layer === 'side' ? (activeSide === 'back' ? 'B.Cu' : 'F.Cu') : layer;
+  return layer === 'all' || element.dataset.layers.split(' ').includes(selectedLayer);
+}
+
+function updateNetHighlight() {
+  const net = byNet.get(activeNet);
+  const netIds = highlightedNetIds();
+  const connectedReferences = new Set();
+  for (const id of netIds) {
+    for (const pin of byNet.get(id).pins) connectedReferences.add(pin.reference);
+  }
+  const fills = document.getElementById('show-fills').checked;
+  stage.classList.toggle('has-net', netIds.size > 0);
+  stage.classList.toggle('hide-traces', !document.getElementById('show-traces').checked);
+  baseFeatures.forEach(element => {
+    element.classList.toggle('layer-hidden', !featureVisible(element));
+    element.classList.toggle('fill-hidden', element.classList.contains('copper-zone') && !fills);
+    // Unselected copper keeps a quiet version of its own layer colour so what
+    // remains visible still reads as that layer without shouting over the
+    // highlighted net or the component artwork.
+    element.style.setProperty('--layer-color', layerColor(element, true));
+  });
+  document.querySelectorAll('.copper-overlay').forEach(overlay => {
+    overlay.replaceChildren();
+    const base = overlay.closest('svg').querySelector('.copper-base');
+    base.querySelectorAll('.copper-feature').forEach(element => {
+      const selectedPin = element.classList.contains('copper-pad') && selectedPinIndex(element.dataset.reference, element.dataset.pin, element.dataset.netId) >= 0;
+      if (!netIds.has(element.dataset.netId) && !selectedPin) return;
+      const clone = element.cloneNode(true);
+      clone.style.setProperty('--layer-color', layerColor(element));
+      clone.classList.toggle('selected-pin', !!selectedPin);
+      overlay.appendChild(clone);
+    });
+  });
+  document.querySelectorAll('.board-component').forEach(element => {
+    element.classList.toggle('on-net', connectedReferences.has(element.dataset.reference));
+  });
+  // The sheet mirrors the copper: same net names light the wires, labels and
+  // symbols; unlabelled runs join through the copper net their pins share.
+  if (schematicSvg) {
+    const netNames = new Set([...netIds].map(id => byNet.get(id).name));
+    schematicNetElements.forEach(element => {
+      const name = element.dataset.net || runNetByName.get(element.dataset.run) || '';
+      // Sheet labels use bare net names while copper keys hierarchical ones
+      // ("/PB5"), so resolve through the alias map before comparing.
+      const elementNetId = name ? netIdByName.get(name) : '';
+      element.classList.toggle('on-net', !!elementNetId && netIds.has(elementNetId));
+    });
+    if (manualSchematicRun) {
+      schematicNetElements.forEach(element => {
+        if (element.dataset.run === manualSchematicRun) element.classList.add('on-net');
+      });
+    }
+    schematicSymbols.forEach(element => {
+      element.classList.toggle('on-net', connectedReferences.has(element.dataset.reference));
+    });
+    schematicView.classList.toggle('has-net', netIds.size > 0 || !!manualSchematicRun);
+  }
+  const status = document.getElementById('net-status');
+  if (highlightSelectedNets.checked || selectedPins.length > 1) {
+    const selectionLabel = highlightSelectedNets.checked ? `${selectedReferences.size} components · ${selectedPins.length} pins` : `${selectedPins.length} selected pins`;
+    status.innerHTML = `<strong>${selectionLabel} · ${netIds.size} nets</strong><br><span class="net-note">All connected pins and copper on the shown layers. Click a net below to follow it alone.</span><div>${[...netIds].map(id => `<button class="net-link" data-net-id="${escapeHtml(id)}">${escapeHtml(byNet.get(id).name)}</button>`).join(' ')}</div>`;
+  } else if (net) {
+    const visiblePins = net.pins.filter(pin => layerSelect.value === 'all' || pin.layers.includes(layerSelect.value === 'side' ? (activeSide === 'back' ? 'B.Cu' : 'F.Cu') : layerSelect.value));
+    status.innerHTML = `<strong>${escapeHtml(net.name)}</strong><br>${net.track_count} traces · ${net.via_count} vias · ${net.fill_count} saved fills<br>${visiblePins.length} / ${net.pins.length} pins on shown layers<br><span class="net-note">${escapeHtml(net.layers.join(' · '))}</span><div>${net.pins.map(pin => byReference.has(pin.reference) ? `<button class="net-link" data-reference="${escapeHtml(pin.reference)}" data-pin="${escapeHtml(pin.number)}">${escapeHtml(pin.reference)}.${escapeHtml(pin.number || 'pad')}</button>` : `<span>${escapeHtml(pin.reference)}.${escapeHtml(pin.number)} (not in BOM) </span>`).join('')}</div>`;
+  } else if (activePin) {
+    status.textContent = `${activePin.reference}.${activePin.number}: no assigned net; only this pin is highlighted.`;
+  } else if (activeReference && byReference.has(activeReference)) {
+    const component = byReference.get(activeReference);
+    status.innerHTML = `<strong>${escapeHtml(component.reference)}</strong> selected · ${escapeHtml(component.oomp_id || 'no OOMP match yet')}<br><span class="net-note">Expand Pins or click a net name to follow its copper. Click the component again to deselect it.</span>`;
+  } else {
+    status.innerHTML = matchingSummary();
+  }
+  if (document.getElementById('zoom-to-net').checked) fitSelectionViews();
+}
+
+function updateSelectionBoxes() {
+  document.querySelectorAll('.component-highlights').forEach(layer => layer.replaceChildren());
+  stage.classList.toggle('has-selection', selectedReferences.size > 0);
+  if (schematicSvg) {
+    schematicView.classList.toggle('has-selection', selectedReferences.size > 0);
+    schematicSymbols.forEach(element => {
+      element.classList.toggle('is-active', selectedReferences.has(element.dataset.reference));
+    });
+  }
+  // Symbols get the same accent rectangle treatment as board parts: the sheet
+  // drawing itself never changes colour, selected or not.
+  if (schematicSvg && !schematicView.hidden) {
+    let symbolLayer = schematicSvg.querySelector('.component-highlights');
+    if (!symbolLayer) {
+      symbolLayer = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+      symbolLayer.setAttribute('class', 'component-highlights');
+      schematicSvg.appendChild(symbolLayer);
+    }
+    schematicSymbols.forEach(element => {
+      const selected = selectedReferences.has(element.dataset.reference);
+      if (!selected && !element.matches(':hover') && !element.matches(':focus')) return;
+      // The generator records the tight body rectangle; the group's own bbox
+      // would stretch over pin stubs and the label block.
+      const boundsData = (element.dataset.bounds || '').split(',').map(Number);
+      let bx, by, bw, bh;
+      if (boundsData.length === 4 && boundsData.every(value => Number.isFinite(value))) {
+        [bx, by, bw, bh] = boundsData;
+      } else {
+        const bounds = element.getBBox();
+        if (!(bounds.width > 0) && !(bounds.height > 0)) return;
+        bx = bounds.x; by = bounds.y; bw = bounds.width; bh = bounds.height;
+      }
+      const box = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+      box.setAttribute('class', selected ? 'selection-box' : 'hover-box');
+      box.dataset.reference = element.dataset.reference;
+      box.setAttribute('x', bx);
+      box.setAttribute('y', by);
+      box.setAttribute('width', bw);
+      box.setAttribute('height', bh);
+      box.setAttribute('rx', '0.3');
+      symbolLayer.appendChild(box);
+    });
+  }
+  document.querySelectorAll('.board-component').forEach(element => {
+    const selected = selectedReferences.has(element.dataset.reference);
+    element.classList.toggle('is-active', selected);
+    if (!selected && !element.matches(':hover') && !element.matches(':focus')) return;
+    const layer = element.closest('.board-view').querySelector('.component-highlights');
+    if (!layer) return;
+    const bounds = element.getBBox();
+    const pad = Math.max(0.7, Math.min(bounds.width, bounds.height) * 0.18);
+    const boxWidth = Math.max(bounds.width + pad * 2, 2.4);
+    const boxHeight = Math.max(bounds.height + pad * 2, 2.4);
+    const box = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+    box.setAttribute('class', selected ? 'selection-box' : 'hover-box');
+    box.dataset.reference = element.dataset.reference;
+    // The generator emits each component and this underlay in board coordinates.
+    // Copy its placement, including the bottom-side position and rotation.
+    box.setAttribute('transform', element.getAttribute('transform') || '');
+    box.setAttribute('x', bounds.x + bounds.width / 2 - boxWidth / 2);
+    box.setAttribute('y', bounds.y + bounds.height / 2 - boxHeight / 2);
+    box.setAttribute('width', boxWidth);
+    box.setAttribute('height', boxHeight);
+    box.setAttribute('rx', '0.15');
+    layer.appendChild(box);
+  });
+}
+
+function activeBoardSvg(clientX = null, clientY = null) {
+  // In split view the pointer decides which half zooms and pans: wheel or
+  // drag over the board moves the board, over the sheet moves the sheet.
+  if (clientX !== null && stage.classList.contains('split')) {
+    for (const view of document.querySelectorAll('.board-view:not([hidden]), .schematic-view:not([hidden])')) {
+      const rect = view.getBoundingClientRect();
+      if (clientX >= rect.left && clientX <= rect.right && clientY >= rect.top && clientY <= rect.bottom) {
+        return view.querySelector('svg');
+      }
+    }
+  }
+  return document.querySelector('.board-view:not([hidden]) > svg, .schematic-view:not([hidden]) > svg');
+}
+
+let activeView = 'board';
+
+function setView(view) {
+  // The schematic needs no side flipping, so side buttons are board-only:
+  // pressing one while the sheet is shown returns to the board drawing.
+  activeView = ['board', 'schematic', 'split'].includes(view) && schematicView ? view : 'board';
+  stage.classList.toggle('split', activeView === 'split');
+  document.querySelectorAll('.board-view').forEach(viewElement => {
+    viewElement.hidden = activeView === 'schematic' || (activeView === 'split' && viewElement.dataset.side !== activeSide);
+  });
+  if (schematicView) schematicView.hidden = activeView === 'board';
+  document.querySelectorAll('.view-button').forEach(button => button.classList.toggle('active', button.dataset.view === activeView));
+  const viewport = boardViewports.get(activeBoardSvg());
+  zoomScale = viewport ? viewport.scale || 1 : 1;
+  updateZoomLabel();
+}
+
+function applyViewport(svg, viewport) {
+  // Restoring the fit view reuses the source viewBox text so regeneration
+  // stays byte-identical; Number formatting would drop trailing zeros.
+  const isOriginal = viewport.box.every((value, index) => value === viewport.original[index]);
+  svg.setAttribute('viewBox', isOriginal ? viewport.originalText : viewport.box.join(' '));
+}
+
+function updateZoomLabel() {
+  document.getElementById('zoom-label').textContent = `${Math.round(zoomScale * 100)}%`;
+}
+
+function clientPointInSvg(svg, clientX, clientY) {
+  const matrix = svg.getScreenCTM();
+  if (!matrix) return null;
+  return new DOMPoint(clientX, clientY).matrixTransform(matrix.inverse());
+}
+
+function setZoom(nextZoom, clientX = null, clientY = null) {
+  const svg = activeBoardSvg(clientX, clientY);
+  if (!svg) return;
+  const viewport = boardViewports.get(svg);
+  // Zooming out past the fit view is allowed (down to 15%) so a sheet or
+  // board that opens tightly framed can be pulled back for context.
+  const next = Math.max(0.15, Math.min(12, nextZoom));
+  const previous = viewport.scale || 1;
+  if (Math.abs(next - previous) < 0.0001) return;
+  let anchor = null;
+  if (Number.isFinite(clientX) && Number.isFinite(clientY)) {
+    anchor = clientPointInSvg(svg, clientX, clientY);
+  }
+  const [x, y, width, height] = viewport.box;
+  if (!anchor) anchor = new DOMPoint(x + width / 2, y + height / 2);
+  const ratio = previous / next;
+  viewport.box = [
+    anchor.x - (anchor.x - x) * ratio,
+    anchor.y - (anchor.y - y) * ratio,
+    width * ratio,
+    height * ratio,
+  ];
+  viewport.scale = next;
+  zoomScale = next;
+  applyViewport(svg, viewport);
+  updateZoomLabel();
+}
+
+function fitBoard() {
+  boardViewports.forEach((viewport, svg) => {
+    viewport.target = [...viewport.original];
+    viewport.box = [...viewport.original];
+    viewport.scale = 1;
+    applyViewport(svg, viewport);
+  });
+  zoomScale = 1;
+  updateZoomLabel();
+}
+
+function panActiveBoard(fromX, fromY, toX, toY) {
+  const svg = activeBoardSvg(fromX, fromY);
+  if (!svg) return;
+  const start = clientPointInSvg(svg, fromX, fromY);
+  const end = clientPointInSvg(svg, toX, toY);
+  if (!start || !end) return;
+  const viewport = boardViewports.get(svg);
+  viewport.box[0] -= end.x - start.x;
+  viewport.box[1] -= end.y - start.y;
+  applyViewport(svg, viewport);
+}
+
+function touchCentroid() {
+  const points = [...activePointers.values()];
+  if (points.length < 2) return null;
+  return {
+    x: (points[0].x + points[1].x) / 2,
+    y: (points[0].y + points[1].y) / 2,
+  };
+}
+
+function visibleExplorerSvgs() {
+  return [...document.querySelectorAll('.board-view:not([hidden]) > svg, .schematic-view:not([hidden]) > svg')];
+}
+
+function fitSelectionViews() {
+  // With a net active the view frames the highlighted copper (board) or the
+  // lit wires and labels (sheet).  With only components selected — and "zoom
+  // to net" ticked — it frames the selected parts in both windows instead.
+  const componentOnly = highlightedNetIds().size === 0 && selectedReferences.size > 0;
+  if (!highlightedNetIds().size && !componentOnly) { fitBoard(); return; }
+  let fittedAny = false;
+  for (const svg of visibleExplorerSvgs()) {
+    const view = svg.closest('.board-view, .schematic-view');
+    const isSchematic = view.classList.contains('schematic-view');
+    let elements;
+    if (componentOnly) {
+      elements = isSchematic
+        ? svg.querySelectorAll('.sch-symbol.is-active')
+        : svg.querySelectorAll('.board-component.is-active');
+    } else if (isSchematic) {
+      elements = svg.querySelectorAll('.sch-wire.on-net, .sch-label-tag.on-net, .sch-global.on-net, .sch-junction.on-net, .sch-symbol.on-net');
+    } else {
+      elements = svg.querySelectorAll('.copper-overlay .copper-feature:not(.layer-hidden):not(.fill-hidden), .board-component.on-net');
+    }
+    let minX = Infinity, minY = Infinity, maxX = -Infinity, maxY = -Infinity;
+    for (const element of elements) {
+      const box = element.getBBox();
+      if (!(box.width > 0) && !(box.height > 0)) continue;
+      // Convert through the SVG matrices so the bottom reflection is included,
+      // but current screen size and zoom never contaminate PCB millimetres.
+      const matrix = svg.getCTM().inverse().multiply(element.getCTM());
+      const corners = [[box.x, box.y], [box.x + box.width, box.y],
+        [box.x, box.y + box.height], [box.x + box.width, box.y + box.height]];
+      for (const [x, y] of corners) {
+        const p = new DOMPoint(x, y).matrixTransform(matrix);
+        minX = Math.min(minX, p.x); minY = Math.min(minY, p.y);
+        maxX = Math.max(maxX, p.x); maxY = Math.max(maxY, p.y);
+      }
+    }
+    if (!Number.isFinite(minX)) continue;
+    // Frame the selection generously: roughly a third of the selection again
+    // on every side, so the zoom keeps some context around what is lit.
+    const pad = Math.max(1.5, Math.max(maxX - minX, maxY - minY) * .3);
+    const viewport = boardViewports.get(svg);
+    viewport.target = [minX - pad, minY - pad, maxX - minX + pad * 2, maxY - minY + pad * 2];
+    viewport.box = [...viewport.target];
+    // Keep the zoom percentage honest: it reads against the original fit view.
+    viewport.scale = Math.max(0.0001, viewport.original[2] / viewport.box[2]);
+    applyViewport(svg, viewport);
+    fittedAny = true;
+  }
+  if (!fittedAny) { fitBoard(); return; }
+  const viewport = boardViewports.get(activeBoardSvg());
+  zoomScale = viewport ? Math.min(12, viewport.scale || 1) : 1;
+  updateZoomLabel();
+}
+
+function setSide(side) {
+  // Side flipping only makes sense on the board drawing; leaving the sheet.
+  if (activeView === 'schematic') setView('board');
+  activeSide = side === 'back' ? 'back' : 'front';
+  document.querySelectorAll('.board-view').forEach(view => { view.hidden = view.dataset.side !== activeSide; });
+  if (schematicView) schematicView.hidden = activeView !== 'split';
+  document.querySelectorAll('.side-button[data-side]').forEach(button => button.classList.toggle('active', button.dataset.side === activeSide));
+  const viewport = boardViewports.get(activeBoardSvg());
+  zoomScale = viewport ? viewport.scale || 1 : 1;
+  updateZoomLabel();
+  renderList(search.value);
+  updateNetHighlight();
+}
+
+function showHover(event, reference) {
+  const component = byReference.get(reference);
+  if (!component) return;
+  hoverCard.innerHTML = `<strong>${escapeHtml(component.reference)} · ${escapeHtml(component.value || 'unlabelled')}</strong><span>${escapeHtml(component.oomp_id || 'Unmatched — click for extracted pins')}</span>`;
+  hoverCard.classList.add('visible');
+  moveHover(event);
+}
+
+function moveHover(event) {
+  if (mousePan) return;
+  const gap = 15;
+  const width = 245;
+  let x = event.clientX + gap;
+  let y = event.clientY + gap;
+  if (x + width > window.innerWidth) x = event.clientX - width - gap;
+  if (y + 90 > window.innerHeight) y = event.clientY - 100;
+  hoverCard.style.left = `${Math.max(8, x)}px`;
+  hoverCard.style.top = `${Math.max(8, y)}px`;
+}
+
+stage.addEventListener('wheel', event => {
+  event.preventDefault();
+  const deltaUnit = event.deltaMode === 1 ? 16 : (event.deltaMode === 2 ? stage.clientHeight : 1);
+  const exponent = Math.max(-1, Math.min(1, -event.deltaY * deltaUnit * 0.0015));
+  setZoom(zoomScale * Math.exp(exponent), event.clientX, event.clientY);
+}, {passive: false});
+
+stage.addEventListener('pointerdown', event => {
+  if (event.pointerType === 'touch') {
+    activePointers.set(event.pointerId, {x: event.clientX, y: event.clientY});
+    if (activePointers.size === 2) {
+      touchPan = {last: touchCentroid(), moved: false};
+      stage.classList.add('is-panning');
+      hoverCard.classList.remove('visible');
+      // Capture only once a two-finger pan really starts; capturing every
+      // touch would retarget the tap's click to the stage and break selection.
+      for (const pointerId of activePointers.keys()) {
+        try { stage.setPointerCapture(pointerId); } catch (error) {}
+      }
+    }
+    return;
+  }
+  if (event.button !== 0) return;
+  // Deliberately no pointer capture for the mouse: capturing here retargets
+  // the compat mouseup/click to the stage, so component artwork and copper
+  // features would never receive clicks. Window listeners track the drag.
+  mousePan = {pointerId: event.pointerId, lastX: event.clientX, lastY: event.clientY, distance: 0};
+  hoverCard.classList.remove('visible');
+});
+
+window.addEventListener('pointermove', event => {
+  if (event.pointerType === 'touch') {
+    if (!activePointers.has(event.pointerId)) return;
+    activePointers.set(event.pointerId, {x: event.clientX, y: event.clientY});
+    if (!touchPan || activePointers.size !== 2) return;
+    const next = touchCentroid();
+    const distance = Math.hypot(next.x - touchPan.last.x, next.y - touchPan.last.y);
+    if (distance > 0) {
+      panActiveBoard(touchPan.last.x, touchPan.last.y, next.x, next.y);
+      touchPan.last = next;
+      touchPan.moved = touchPan.moved || distance > 1;
+    }
+    event.preventDefault();
+    return;
+  }
+  if (!mousePan || mousePan.pointerId !== event.pointerId) return;
+  const delta = Math.hypot(event.clientX - mousePan.lastX, event.clientY - mousePan.lastY);
+  if (delta > 0) {
+    if (mousePan.distance === 0) stage.classList.add('is-panning');
+    panActiveBoard(mousePan.lastX, mousePan.lastY, event.clientX, event.clientY);
+    mousePan.lastX = event.clientX;
+    mousePan.lastY = event.clientY;
+    mousePan.distance += delta;
+  }
+  event.preventDefault();
+});
+
+function finishPointerPan(event) {
+  if (event.pointerType === 'touch') {
+    activePointers.delete(event.pointerId);
+    if (touchPan && touchPan.moved) suppressBoardClick = true;
+    if (activePointers.size < 2) {
+      touchPan = null;
+      stage.classList.remove('is-panning');
+    }
+  } else if (mousePan && mousePan.pointerId === event.pointerId) {
+    if (mousePan.distance > 3) suppressBoardClick = true;
+    mousePan = null;
+    stage.classList.remove('is-panning');
+  }
+  if (stage.hasPointerCapture(event.pointerId)) stage.releasePointerCapture(event.pointerId);
+  if (suppressBoardClick) setTimeout(() => { suppressBoardClick = false; }, 0);
+}
+
+window.addEventListener('pointerup', finishPointerPan);
+window.addEventListener('pointercancel', finishPointerPan);
+stage.addEventListener('click', event => {
+  if (!suppressBoardClick) return;
+  event.preventDefault();
+  event.stopImmediatePropagation();
+  suppressBoardClick = false;
+}, true);
+
+document.querySelectorAll('.board-component').forEach(element => {
+  const reference = element.dataset.reference;
+  element.addEventListener('mouseenter', event => { showHover(event, reference); updateSelectionBoxes(); });
+  element.addEventListener('mousemove', moveHover);
+  element.addEventListener('mouseleave', () => { hoverCard.classList.remove('visible'); updateSelectionBoxes(); });
+  element.addEventListener('focus', updateSelectionBoxes);
+  element.addEventListener('blur', updateSelectionBoxes);
+  element.addEventListener('click', event => {
+    if (additiveClick(event)) toggleComponent(reference);
+    else selectComponent(reference);
+  });
+  element.addEventListener('keydown', event => {
+    if (event.key !== 'Enter' && event.key !== ' ') return;
+    event.preventDefault();
+    if (additiveClick(event)) toggleComponent(reference);
+    else selectComponent(reference);
+  });
+});
+search.addEventListener('input', () => renderList(search.value));
+detail.addEventListener('click', event => {
+  const pinButton = event.target.closest('[data-pin-index]');
+  const netButton = event.target.closest('.net-link[data-net-id]');
+  if (pinButton) {
+    const component = byReference.get(activeReference);
+    const pin = component.pads[Number(pinButton.dataset.pinIndex)];
+    selectPin(component.reference, pin.number, pin.net_id, additiveClick(event));
+  } else if (netButton) toggleNet(netButton.dataset.netId);
+});
+// The detail pane's preview boxes (pinout artwork and schematic symbol) are
+// wheel-zoomable and draggable, anchored at the pointer. State lives per
+// rendered box and resets naturally when a new part re-renders the pane.
+// Zooming moves the viewBox instead of CSS-transforming the element, so the
+// browser re-rasterises the vectors at every scale and stays crisp.
+const previewZooms = new WeakMap();
+
+function previewState(container) {
+  const svg = container.querySelector('svg');
+  if (!svg) return null;
+  let state = previewZooms.get(container);
+  if (!state) {
+    let original = (svg.getAttribute('viewBox') || '').split(/[\s,]+/).map(Number);
+    if (original.length !== 4 || original.some(value => !Number.isFinite(value))) {
+      // Fall back to the mm width/height, which SVG user units match.
+      const width = parseFloat(svg.getAttribute('width')) || 10;
+      const height = parseFloat(svg.getAttribute('height')) || 10;
+      original = [0, 0, width, height];
+    }
+    state = {box: [...original], original};
+    previewZooms.set(container, state);
+  }
+  return state;
+}
+
+function applyPreviewBox(container) {
+  const svg = container.querySelector('svg');
+  const state = previewZooms.get(container);
+  if (!svg || !state) return;
+  svg.setAttribute('viewBox', state.box.map(value => value.toFixed(4)).join(' '));
+}
+
+function previewScaleAtPointer(container, event) {
+  const svg = container.querySelector('svg');
+  const matrix = svg.getScreenCTM();
+  if (!matrix) return null;
+  return new DOMPoint(event.clientX, event.clientY).matrixTransform(matrix.inverse());
+}
+
+detail.addEventListener('wheel', event => {
+  const container = event.target.closest('.pinout');
+  if (!container || !container.querySelector('svg')) return;
+  event.preventDefault();
+  const state = previewState(container);
+  if (!state) return;
+  const anchor = previewScaleAtPointer(container, event);
+  if (!anchor) return;
+  const deltaUnit = event.deltaMode === 1 ? 16 : 1;
+  const factor = Math.exp(Math.max(-1, Math.min(1, -event.deltaY * deltaUnit * 0.0016)));
+  const current = state.original[2] / state.box[2];
+  const next = Math.max(0.35, Math.min(24, current * factor));
+  const ratio = current / next;
+  const [x, y, width, height] = state.box;
+  state.box = [
+    anchor.x - (anchor.x - x) * ratio,
+    anchor.y - (anchor.y - y) * ratio,
+    width * ratio,
+    height * ratio,
+  ];
+  applyPreviewBox(container);
+}, {passive: false});
+
+let previewPan = null;
+
+detail.addEventListener('pointerdown', event => {
+  const container = event.target.closest('.pinout');
+  if (!container || !container.querySelector('svg')) return;
+  previewPan = {container, last: {x: event.clientX, y: event.clientY}};
+  container.classList.add('is-panning');
+});
+
+window.addEventListener('pointermove', event => {
+  if (!previewPan) return;
+  const state = previewState(previewPan.container);
+  if (state) {
+    const point = previewScaleAtPointer(previewPan.container, event);
+    const svg = previewPan.container.querySelector('svg');
+    if (point && svg && svg.getScreenCTM()) {
+      const previous = new DOMPoint(previewPan.last.x, previewPan.last.y).matrixTransform(svg.getScreenCTM().inverse());
+      state.box[0] += previous.x - point.x;
+      state.box[1] += previous.y - point.y;
+      applyPreviewBox(previewPan.container);
+    }
+  }
+  previewPan.last = {x: event.clientX, y: event.clientY};
+  event.preventDefault();
+});
+
+window.addEventListener('pointerup', () => {
+  if (!previewPan) return;
+  previewPan.container.classList.remove('is-panning');
+  previewPan = null;
+});
+stage.addEventListener('click', event => {
+  const feature = event.target.closest('.copper-feature');
+  if (!feature) return;
+  if (feature.classList.contains('copper-pad') && byReference.has(feature.dataset.reference)) {
+    selectPin(feature.dataset.reference, feature.dataset.pin, feature.dataset.netId, additiveClick(event));
+  } else selectNet(feature.dataset.netId);
+});
+document.getElementById('net-status').addEventListener('click', event => {
+  const netButton = event.target.closest('button[data-net-id]');
+  if (netButton) { toggleNet(netButton.dataset.netId); return; }
+  const button = event.target.closest('button[data-reference]');
+  if (!button) return;
+  // Resolve the pad's real net instead of assuming the currently shown one.
+  const component = byReference.get(button.dataset.reference);
+  const pad = component && component.pads.find(pin => String(pin.number) === button.dataset.pin);
+  selectPin(button.dataset.reference, button.dataset.pin, pad ? pad.net_id : activeNet, additiveClick(event));
+});
+document.getElementById('clear-selection').addEventListener('click', () => {
+  selectedReferences.clear();
+  activeReference = '';
+  selectionChanged();
+});
+highlightSelectedNets.addEventListener('change', () => selectionChanged(true));
+document.addEventListener('keydown', event => {
+  if (event.key !== 'Escape') return;
+  // Escape closes the LCSC options popup first; only then does it clear the
+  // pin/net selection.
+  if (!lcscPopup.hidden) {
+    closeLcscPopup();
+    return;
+  }
+  selectNet('');
+});
+for (const id of ['copper-layer', 'show-traces', 'show-fills']) {
+  document.getElementById(id).addEventListener('change', updateNetHighlight);
+}
+document.getElementById('zoom-to-net').addEventListener('change', event => {
+  if (event.target.checked) fitSelectionViews();
+  else fitBoard();
+});
+document.querySelectorAll('.side-button[data-side]').forEach(button => button.addEventListener('click', () => setSide(button.dataset.side)));
+document.querySelectorAll('.view-button').forEach(button => button.addEventListener('click', () => setView(button.dataset.view)));
+// Sheet symbols mirror the board artwork: same hover card, same selection
+// rules, so either drawing drives the same component state.
+schematicSymbols.forEach(element => {
+  const reference = element.dataset.reference;
+  element.addEventListener('mouseenter', event => showHover(event, reference));
+  element.addEventListener('mousemove', moveHover);
+  element.addEventListener('mouseleave', () => hoverCard.classList.remove('visible'));
+  element.addEventListener('click', event => {
+    if (additiveClick(event)) toggleComponent(reference);
+    else selectComponent(reference);
+  });
+  element.addEventListener('keydown', event => {
+    if (event.key !== 'Enter' && event.key !== ' ') return;
+    event.preventDefault();
+    if (additiveClick(event)) toggleComponent(reference);
+    else selectComponent(reference);
+  });
+});
+if (schematicSvg) {
+  schematicSvg.addEventListener('click', event => {
+    const netElement = event.target.closest('[data-net], [data-run]');
+    if (!netElement) return;
+    // Named runs map straight to their copper net; unlabelled runs borrow the
+    // net their pins carry on the PCB.  Runs with neither highlight alone.
+    const name = netElement.dataset.net || runNetByName.get(netElement.dataset.run) || '';
+    const netId = netIdByName.get(name);
+    if (netId) {
+      manualSchematicRun = '';
+      toggleNet(netId);
+    } else if (netElement.dataset.run) {
+      manualSchematicRun = manualSchematicRun === netElement.dataset.run ? '' : netElement.dataset.run;
+      updateNetHighlight();
+    }
+  });
+  // Clicking a pin selects that pin together with the net the sheet says it
+  // belongs to; the click must not also select the owning symbol.
+  schematicSvg.querySelectorAll('.sch-pin-hit').forEach(element => {
+    element.addEventListener('click', event => {
+      event.stopPropagation();
+      const pinName = `${element.dataset.reference}.${element.dataset.pin}`;
+      const name = padNetByPin.get(pinName) || element.dataset.net || runNetByName.get(element.dataset.run) || '';
+      const netId = netIdByName.get(name);
+      if (netId) manualSchematicRun = '';
+      selectPin(element.dataset.reference, element.dataset.pin, netId || '', additiveClick(event));
+    });
+  });
+}
+document.getElementById('zoom-in').addEventListener('click', () => setZoom(zoomScale + 0.25));
+document.getElementById('zoom-out').addEventListener('click', () => setZoom(zoomScale - 0.25));
+document.getElementById('zoom-fit').addEventListener('click', fitBoard);
+document.getElementById('zoom-reset').addEventListener('click', fitBoard);
+const themeSelect = document.getElementById('theme-select');
+themeSelect.value = document.documentElement.dataset.theme || 'light';
+// Rainbow mode gives every schematic net its own vivid hue so the sheet reads
+// like wiring loom art; the other themes fall back to the single ink colour.
+function schematicNetColor(name) {
+  const text = String(name || '');
+  let hash = 0;
+  for (let index = 0; index < text.length; index++) hash = (hash * 31 + text.charCodeAt(index)) >>> 0;
+  return `hsl(${hash % 360} 80% 38%)`;
+}
+function applyNetColors() {
+  if (!schematicSvg) return;
+  const rainbow = themeSelect.value === 'rainbow';
+  schematicSvg.querySelectorAll('.sch-wire[data-net], .sch-label[data-net]').forEach(element => {
+    if (rainbow) element.style.setProperty('--net-color', schematicNetColor(element.dataset.net));
+    else element.style.removeProperty('--net-color');
+  });
+}
+themeSelect.addEventListener('change', () => {
+  const theme = ['light', 'dark', 'rainbow'].includes(themeSelect.value) ? themeSelect.value : 'light';
+  document.documentElement.dataset.theme = theme;
+  try { localStorage.setItem('oomp-board-theme', theme); } catch (error) {}
+  applyNetColors();
+});
+applyNetColors();
+renderLayerLegend();
+setZoom(1);
+// Starting unselected also means setSide's first render opens with the OOMP
+// matching summary in the status box and the empty prompt in the detail pane.
+setSide('front', false);
+</script>
+</body>
+</html>

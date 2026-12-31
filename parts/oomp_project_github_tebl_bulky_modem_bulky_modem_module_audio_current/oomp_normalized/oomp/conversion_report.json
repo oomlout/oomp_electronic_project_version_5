@@ -1,0 +1,209 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "4b59a327fd3a22c90e467c1e877ccd5c81cd16b0ca9124af08c4d03339856c62",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-egw84c8p\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "a2da9faa9f5f95eae812c143ccc0f79698195bcd03918e25c9c3f3433acd347d",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-egw84c8p\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "cd971499ef904bcae739673502bf181083bed7de52936279d884d40bbadb1703",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-egw84c8p\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "187d17525d225e75d588681e2f5013ed3f5b0a4c887b64151cc601e59aa921a5",
+    "working.kicad_sch": "05e938e74265c666adcdeb284b101cba74d23b955a967fbe7a57466d33864270",
+    "working.kicad_pro": "cd971499ef904bcae739673502bf181083bed7de52936279d884d40bbadb1703",
+    "sym-lib-table": "21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786",
+    "fp-lib-table": "01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 7,
+    "symbols_converted": 1,
+    "symbols_skipped": 12
+  },
+  "footprints": [
+    {
+      "reference": "A1",
+      "source": "DFPlayer_Mini:DFPlayer_Mini",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "A2",
+      "source": "BulkyModem:AudioModule_Connector",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "M1",
+      "source": "mounting:M3_pin",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "J1",
+      "source": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_4_pin",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "0fa8286b-64b0-46a6-8692-22a2854cd6b6"
+    },
+    {
+      "reference": "BZ1",
+      "source": "small_buzzer:Buzzer_12x9.5RM7.6",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "D1",
+      "source": "Diode_THT:D_DO-41_SOD81_P10.16mm_Horizontal",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R1",
+      "source": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_0_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "6d4ac90b-3cdb-42f4-8fed-e0c6bfe988a1"
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "J1"
+      ],
+      "source": "Connector_Generic:Conn_01x04",
+      "status": "converted",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_4_pin",
+      "target": "OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_4_pin",
+      "linked_uuid": "156d9ccf-4f77-470b-a6a6-fd9d90dbc243",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR04"
+      ],
+      "source": "power:VCC",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "R1"
+      ],
+      "source": "Device:R",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_0_ohm",
+      "reason": "OOMP canonical symbol differs in graphics, pins or units.",
+      "linked_uuid": "28468698-ee42-42c0-8253-21b506e99c54",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "A2"
+      ],
+      "source": "BulkyModem:AudioModule_Panel",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR02"
+      ],
+      "source": "power:VCC",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR01"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "M1"
+      ],
+      "source": "Mounting:Mounting_Pin",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR03"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "BZ1"
+      ],
+      "source": "Device:Buzzer",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR05"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "D1"
+      ],
+      "source": "Diode:1N4001",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#FLG01"
+      ],
+      "source": "power:PWR_FLAG",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "A1"
+      ],
+      "source": "DFPlayer_Mini:DFPlayer_Mini",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 7,
+    "netlist_nets": 21,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}

@@ -1,0 +1,165 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 7aeaebf635b5bce56e493034aef9982691889ee650d84202c9e8f280f80e3257
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-9xzea2s_\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 3aec3b69677316a4413a37788ca53f696ba6be7f2ec5899ee48a92e1e75297d4
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-9xzea2s_\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: a32da2a835cd08717ea0d84476e893f863b95864a9efc752e54e3bab6dc9bf57
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-9xzea2s_\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 533d821ab878ab46d3083f381580be50c5abfbca4f778a2e15087021485b1fec
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-9xzea2s_\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: b3b0dba34011dc36be3a3d396f9571a96ff22ec9be0fe26a889052580d77b20f
+  working.kicad_sch: 48bb90e7786c7d29791e64a119a59627df884e69c7c318d5135fab52adfc915a
+  working.kicad_pro: a32da2a835cd08717ea0d84476e893f863b95864a9efc752e54e3bab6dc9bf57
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 10
+  symbols_converted: 0
+  symbols_skipped: 11
+footprints:
+- reference: C1
+  source: Capacitor_SMD:C_0402_1005Metric
+  status: skipped
+  oomp_id: electronic_capacitor_0402_1_micro_farad
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-000063cfec58
+- reference: C2
+  source: Capacitor_SMD:C_0402_1005Metric
+  status: skipped
+  oomp_id: electronic_capacitor_0402_100_nano_farad
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-000063cfec69
+- reference: D1
+  source: My-library:BH1750FVI
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: My-library:ConnMini
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: My-library:ConnMini
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J3
+  source: My-library:ConnMini
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J4
+  source: My-library:ConnMini
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: Resistor_SMD:R_0402_1005Metric
+  status: skipped
+  oomp_id: electronic_resistor_0402_5100_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-000063cfec99
+- reference: R2
+  source: Resistor_SMD:R_0402_1005Metric
+  status: skipped
+  oomp_id: electronic_resistor_0402_5100_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-000063cfecaa
+- reference: R3
+  source: Resistor_SMD:R_0402_1005Metric
+  status: skipped
+  oomp_id: electronic_resistor_0402_1000_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-000063cfecbb
+symbols:
+- references:
+  - J2
+  source: cache:My_Library_Conn
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: cache:Device_R
+  status: skipped
+  oomp_id: electronic_resistor_0402_5100_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 795e6875-5373-55ce-8bbf-72b3afaed5a0
+  file: kicad_file.kicad_sch
+- references:
+  - C2
+  source: cache:Device_C
+  status: skipped
+  oomp_id: electronic_capacitor_0402_100_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 0a986708-d8b3-50a3-b994-c05865fe8e1c
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - D1
+  source: cache:My_Library_BH1750FVI
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: cache:Device_C
+  status: skipped
+  oomp_id: electronic_capacitor_0402_1_micro_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: fe7680ab-9504-59ef-aedb-117033672984
+  file: kicad_file.kicad_sch
+- references:
+  - R2
+  source: cache:Device_R
+  status: skipped
+  oomp_id: electronic_resistor_0402_5100_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 69d550e9-c651-5576-a022-f506f3592382
+  file: kicad_file.kicad_sch
+- references:
+  - J3
+  source: cache:My_Library_Conn
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J4
+  source: cache:My_Library_Conn
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: cache:My_Library_Conn
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R3
+  source: cache:Device_R
+  status: skipped
+  oomp_id: electronic_resistor_0402_1000_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: ff7371d7-7322-5b9e-a207-4635fb3a97fc
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 10
+  netlist_nets: 5
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

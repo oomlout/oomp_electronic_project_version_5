@@ -1,0 +1,158 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: e14262f075da938c751061d6ca283fd5a967f0ec7645362213701870b6fc4d62
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-q5q32ezs\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: f688b5df861318cfc65a1d7abb4e552eefba9a43c57077fa5581e590c0765bac
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-q5q32ezs\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: e5207c9081bc1be27f1346acb604702ae14c0bd51010b8536c4a8336ac69d7ac
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-q5q32ezs\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: e060ada3cd3203e86268ed006134732ed3536d6bc6f4d1c5dd49fcb1820fb37e
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-q5q32ezs\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 6190cd0720a0735eafac9e351b535f306557bfc4b23f353e5f038640001dcab4
+  working.kicad_sch: a4613c39588d66a13c90f330ad08866f5f9c6e8a66ce3f532aa315293d74b1b6
+  working.kicad_pro: e5207c9081bc1be27f1346acb604702ae14c0bd51010b8536c4a8336ac69d7ac
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 6
+  symbols_converted: 0
+  symbols_skipped: 15
+footprints:
+- reference: J1
+  source: Connector_PCBEdge:BUS_PCIexpress_x8
+  status: skipped
+  reason: No approved OOMP match.
+- reference: H1
+  source: MountingHole:MountingHole_3.2mm_M3_Pad
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005f5c249c
+- reference: H2
+  source: MountingHole:MountingHole_3.2mm_M3_Pad
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005f5c3528
+- reference: J2
+  source: KCORES-FlexibleLOM-Adapter:BUS_PCIexpress_x8_Straddle_Mount_Modify
+  status: skipped
+  reason: No approved OOMP match.
+- reference: LOGO1
+  source: Symbol:OSHW-Logo2_14.6x12mm_SilkScreen
+  status: skipped
+  reason: No approved OOMP match.
+- reference: G***
+  source: KCORES-FlexibleLOM-Adapter:KCORES_8.3mm
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - J2
+  source: cache:FLR2PCIe_PCIe_x8
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0101'
+  source: cache:power_+12V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0102'
+  source: cache:power_+12V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0103'
+  source: cache:power_+3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0104'
+  source: cache:power_+3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: cache:FLR2PCIe_PCIe_x8
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0105'
+  source: cache:power_+12V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0106'
+  source: cache:power_+12V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0107'
+  source: cache:power_+3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0108'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0109'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - LOGO1
+  source: cache:Graphic_Logo_Open_Hardware_Large
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H2
+  source: cache:Mechanical_MountingHole_Pad
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 5fd73f90-a32a-5401-af06-c5b424cbfcd9
+  file: kicad_file.kicad_sch
+- references:
+  - H1
+  source: cache:Mechanical_MountingHole_Pad
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 038984f1-cc33-5f26-a0ce-be436f8419a8
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0110'
+  source: cache:power_+3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 5
+  netlist_nets: 67
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly
