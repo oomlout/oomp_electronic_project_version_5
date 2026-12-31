@@ -1,0 +1,161 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: a26a76e628856090279d403188027a9ac39c7b639bb26a48736c38350eb7f158
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-hjnbi11x\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 6d7bdb54672033b25a021fa4421ff6e6dd93bf14c4cff0c34b6f7238f4d89c6d
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-hjnbi11x\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: d8a14ea0e6bad228a521916bb7541ec4f2f23a63c7a2863ec812b620416f92b2
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-hjnbi11x\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.brd:
+    sha256: 0880188f265ee11ae5e0b18e2f3b55d00e9cafb73226357fed8623f193be51ba
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-hjnbi11x\oomp_project_input\data\source_eagle.brd
+  source_eagle.sch:
+    sha256: 5e41a64a4e279207d8fb5686b28e3f26fcfd7cf09dba4f904f3cc96ea11c2f65
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-hjnbi11x\oomp_project_input\data\source_eagle.sch
+  sym-lib-table:
+    sha256: 64fb876909fead6ca84e7668f6503dc8d722719f85eb874c353f51d76298a707
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-hjnbi11x\oomp_project_input\data\sym-lib-table
+  fp-lib-table:
+    sha256: 75ed56e69cc038af44b0007ff7b853adefba9fdbb00aab67d2637f470cf78561
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-hjnbi11x\oomp_project_input\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: 71c63c0ab62ac7256cf4ef5751e6ec28a2a0ee1458c0d40fa4f96a69c63ab036
+  working.kicad_sch: 5f96f900b6d6d20abbf7301df1439ca82d363fbb4435a2ec9c2a265f75fe51cb
+  working.kicad_pro: d8a14ea0e6bad228a521916bb7541ec4f2f23a63c7a2863ec812b620416f92b2
+  sym-lib-table: ec94af13c8525fdaaf240960dc16ea715a0c9f03682afa2a9faee17843759b08
+  fp-lib-table: f96b0f674c7ebaf430c0ad16505048a8308ab9fd5728ef0f4e7f92e27bfaa502
+summary:
+  footprints_converted: 0
+  footprints_skipped: 12
+  symbols_converted: 0
+  symbols_skipped: 10
+footprints:
+- reference: U1
+  source: working-import-fps:SO16
+  status: skipped
+  reason: No approved OOMP match.
+- reference: P1
+  source: working-import-fps:ROUND-MARK-1.0
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: working-import-fps:4P-2.0
+  status: skipped
+  reason: No approved OOMP match.
+- reference: P2
+  source: working-import-fps:ROUND-MARK-1.0
+  status: skipped
+  reason: No approved OOMP match.
+- reference: GAIN0
+  source: working-import-fps:3P-2CH-3.54X8.5
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: working-import-fps:R0805
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U$1
+  source: working-import-fps:2U-DIM-W_DRILL
+  status: skipped
+  oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: a1db9934-2894-42b6-ae6f-f7e47d064d5e
+- reference: C1
+  source: working-import-fps:C0805
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: a2a49147-1eb4-4371-8b2f-22ebd67288c7
+- reference: J2
+  source: working-import-fps:4P-65_35MIL
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R3
+  source: working-import-fps:R0805
+  status: skipped
+  oomp_id: electronic_resistor_0805_200_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: ffa60b4b-984d-4f31-9f23-dade283f3aa5
+- reference: U$3
+  source: working-import-fps:TWIGLOGO
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U$4
+  source: working-import-fps:OSHW_FILLX200_NOTEXT
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - J2
+  source: working-eagle-import:HEADER-4P-60/35MIL
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: working-eagle-import:TWIG-4P-2.0-2.0
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - P1
+  source: working-eagle-import:PAD-MARK
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - GAIN0
+  source: working-eagle-import:SWITCH-2H-3P'--'
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: working-eagle-import:C-0805
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 86c8e35b-6030-4d00-bfa9-b0bd45d532a5
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: working-eagle-import:R-0805
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R3
+  source: working-eagle-import:R-0805
+  status: skipped
+  oomp_id: electronic_resistor_0805_200_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: bee40f39-feef-4af5-a896-153f3524592f
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: working-eagle-import:INA125U
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - P2
+  source: working-eagle-import:PAD-MARK
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#U$2'
+  source: working-eagle-import:SEEEDSTUDIO_SCH_FRAME
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 9
+  netlist_nets: 14
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

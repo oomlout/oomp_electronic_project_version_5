@@ -1,0 +1,121 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: ce5a6fddc5407a134f6e44b9e6e5b59e896fa8042ef642b09f2b036d2008155e
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-8owc_gsu\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 127623def6f5c882418ef633c472e8a0e6e9b8efccee9152f975d4f9c948bb37
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-8owc_gsu\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: f820ad3dc76e4c3c91d02925a9421ec6cb0ca7278eb49cf0169cf36c471e58b2
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-8owc_gsu\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.brd:
+    sha256: 5888019d02645a5f97060d15d4e4b53a50354bc676be0933a94b582fde7547ac
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-8owc_gsu\oomp_project_input\data\source_eagle.brd
+  source_eagle.sch:
+    sha256: 10415cc2fac3292b47790533abe4f9c9a6fe53ed989b3dd2fef2785e8f4b48aa
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-8owc_gsu\oomp_project_input\data\source_eagle.sch
+  sym-lib-table:
+    sha256: 64fb876909fead6ca84e7668f6503dc8d722719f85eb874c353f51d76298a707
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-8owc_gsu\oomp_project_input\data\sym-lib-table
+  fp-lib-table:
+    sha256: 75ed56e69cc038af44b0007ff7b853adefba9fdbb00aab67d2637f470cf78561
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-8owc_gsu\oomp_project_input\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: 286858b072fefe9118dc603ae4ae0bd588262c677d9de359854404e7cb339568
+  working.kicad_sch: 20a4715ae024cca261ee87d7695f08f4c4f3d7ba1ce38af8b70f00b68354a52a
+  working.kicad_pro: f820ad3dc76e4c3c91d02925a9421ec6cb0ca7278eb49cf0169cf36c471e58b2
+  sym-lib-table: ec94af13c8525fdaaf240960dc16ea715a0c9f03682afa2a9faee17843759b08
+  fp-lib-table: f96b0f674c7ebaf430c0ad16505048a8308ab9fd5728ef0f4e7f92e27bfaa502
+summary:
+  footprints_converted: 0
+  footprints_skipped: 8
+  symbols_converted: 0
+  symbols_skipped: 6
+footprints:
+- reference: R1
+  source: working-import-fps:0603
+  status: skipped
+  oomp_id: electronic_resistor_0603_1000_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 12d88dfa-7041-4aa0-93a7-286a6acdbf14
+- reference: D1
+  source: working-import-fps:LED-2P-2.54-6MM
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: working-import-fps:2.0_1X4
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R3
+  source: working-import-fps:0603
+  status: skipped
+  oomp_id: electronic_resistor_0603_220_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 5ff041fd-b88f-4a91-9832-29d0cd99cd43
+- reference: R2
+  source: working-import-fps:3P-SQUA-7X6.8
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U$2
+  source: working-import-fps:1U-DIM-W_-DRILL
+  status: skipped
+  oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 93fa5abb-7c64-4f6e-a20d-a3856ec5e1d3
+- reference: U$3
+  source: working-import-fps:OSHW_FILLX200_NOTEXT
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U$4
+  source: working-import-fps:TWIGLOGO
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - R2
+  source: working-eagle-import:R-POTENTIOMETER'3362'
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - D1
+  source: working-eagle-import:LED-6MM
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R3
+  source: working-eagle-import:005-R0603
+  status: skipped
+  oomp_id: electronic_resistor_0603_220_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: c0396214-2512-4ead-933c-5c4c3b1a4e02
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: working-eagle-import:TWIG_2.0
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#U$1'
+  source: working-eagle-import:SEEEDSTUDIO_SCH_FRAME
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: working-eagle-import:005-R0603
+  status: skipped
+  oomp_id: electronic_resistor_0603_1000_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: ef90a38b-b15e-4318-8db4-41a00e77214a
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 5
+  netlist_nets: 7
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly
