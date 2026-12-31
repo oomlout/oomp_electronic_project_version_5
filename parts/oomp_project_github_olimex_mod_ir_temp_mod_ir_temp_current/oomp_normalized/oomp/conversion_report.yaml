@@ -1,0 +1,150 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 5b6286a480f9afabd0638fb55922233dc8ff73d22b8f9d13d918885f62e3c1df
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-u7actoku\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: d7c5382404ad9713be0f1f65d59648f3f2c926a80a6fdbcc401e6826f76bdcc5
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-u7actoku\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: a32da2a835cd08717ea0d84476e893f863b95864a9efc752e54e3bab6dc9bf57
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-u7actoku\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: c4802b156ef99a08c6077985316c63d7150af672a7b4d54068e68564f9063d91
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-u7actoku\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 1f11f40e89e90534da1ddc6e81b8462f3e6a592437f020733caa72907b7fd312
+  working.kicad_sch: 305b66f653b1c298b446f3d9a85849c392803473e6e251b089046fc13b6d83c4
+  working.kicad_pro: a32da2a835cd08717ea0d84476e893f863b95864a9efc752e54e3bab6dc9bf57
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 11
+  symbols_converted: 0
+  symbols_skipped: 10
+footprints:
+- reference: C1
+  source: OLIMEX_RLC-FP:C_0603_5MIL_DWS
+  status: skipped
+  oomp_id: electronic_capacitor_0603_1_micro_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005874bffb
+- reference: P1
+  source: OLIMEX_Connectors-FP:UEXTM-SMD
+  status: skipped
+  reason: No approved OOMP match.
+- reference: P2
+  source: OLIMEX_Connectors-FP:SIP4_SMD
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: OLIMEX_RLC-FP:R_0603_5MIL_DWS
+  status: skipped
+  oomp_id: electronic_resistor_0603_10000_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005874c017
+- reference: R2
+  source: OLIMEX_RLC-FP:R_0603_5MIL_DWS
+  status: skipped
+  oomp_id: electronic_resistor_0603_10000_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005874c01d
+- reference: ''
+  source: OLIMEX_Other-FP:Fiducial1x3_transp
+  status: skipped
+  reason: No approved OOMP match.
+- reference: ''
+  source: OLIMEX_Other-FP:Fiducial1x3_transp
+  status: skipped
+  reason: No approved OOMP match.
+- reference: ''
+  source: OLIMEX_Other-FP:Fiducial1x3_transp
+  status: skipped
+  reason: No approved OOMP match.
+- reference: ''
+  source: OLIMEX_LOGOs-FP:LOGO_PBFREE
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U1
+  source: OLIMEX_IC-FP:MLX90614
+  status: skipped
+  reason: No approved OOMP match.
+- reference: ''
+  source: OLIMEX_LOGOs-FP:OLIMEX_LOGO_TB
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - P1
+  source: cache:MOD-IR-TEMP_RevA-rescue_CONN_02X05
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: cache:MOD-IR-TEMP_RevA-rescue_MLX90614
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR1'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: cache:MOD-IR-TEMP_RevA-rescue_C_Small
+  status: skipped
+  oomp_id: electronic_capacitor_0603_1_micro_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 649a0dc9-4910-5677-bb09-ae784bae23dc
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: cache:MOD-IR-TEMP_RevA-rescue_R
+  status: skipped
+  oomp_id: electronic_resistor_0603_10000_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 4ed71f97-f052-556a-a781-cff88c5499ce
+  file: kicad_file.kicad_sch
+- references:
+  - R2
+  source: cache:MOD-IR-TEMP_RevA-rescue_R
+  status: skipped
+  oomp_id: electronic_resistor_0603_10000_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 79ff2e2c-1ee2-5b8f-abed-96ae212b27e7
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR3'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR2'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - P2
+  source: cache:MOD-IR-TEMP_RevA-rescue_CONN_01X04
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR4'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 6
+  netlist_nets: 10
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

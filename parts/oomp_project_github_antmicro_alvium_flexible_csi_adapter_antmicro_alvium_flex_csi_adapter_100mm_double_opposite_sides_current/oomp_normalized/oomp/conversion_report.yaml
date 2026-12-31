@@ -1,0 +1,94 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: b93754b6886afc06f2972ac797de1bc1176e8381394aed07590ca9d1d18e5429
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-doj3rvcr\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: a29b69554ba2637fafb5ed992a8cc349ab96ac8c84148a408bd6ef64e01a1be5
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-doj3rvcr\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 28f6e86017b0e147826ee23a87fd649c564774b150a99768b4468f8135bf2070
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-doj3rvcr\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 40087515cdc357813608e9fb24be5f9596efa49ab875871b85d1d93bd70831b6
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-doj3rvcr\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 54ea28b45b1599138559a91f50c063178f6a7da031e1fc891cab55441f2da8b5
+  working.kicad_sch: 5beeddb71739b1316fc405fac64092ec131738a00865dde05471c13b409aa5b4
+  working.kicad_pro: 28f6e86017b0e147826ee23a87fd649c564774b150a99768b4468f8135bf2070
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 6
+  symbols_converted: 0
+  symbols_skipped: 6
+footprints:
+- reference: J2
+  source: antmicro-alvium-flex-csi-adapter-footprints:WE_687622100002_FLEX
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: antmicro-alvium-flex-csi-adapter-footprints:WE_687622100002_FLEX
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J3
+  source: antmicro-alvium-flex-csi-adapter-footprints:WE_687650100002_FLEX
+  status: skipped
+  reason: No approved OOMP match.
+- reference: N1
+  source: antmicro-alvium-flex-csi-adapter-footprints:oshw-logo
+  status: skipped
+  reason: No approved OOMP match.
+- reference: Q1
+  source: antmicro-alvium-flex-csi-adapter-footprints:SC70-3
+  status: skipped
+  reason: No approved OOMP match.
+- reference: Q2
+  source: antmicro-alvium-flex-csi-adapter-footprints:SC70-3
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - J3
+  source: cache:antmicro-alvium-flex-csi-adapter_WE_687650100002_FLEX
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: cache:antmicro-alvium-flex-csi-adapter_WE_687622100002_FLEX
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: cache:antmicro-alvium-flex-csi-adapter_WE_687622100002_FLEX
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - N1
+  source: cache:antmicro-alvium-flex-csi-adapter_oshw_logo
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - Q1
+  source: cache:antmicro-alvium-flex-csi-adapter_BSS138APW
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - Q2
+  source: cache:antmicro-alvium-flex-csi-adapter_BSS138APW
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 6
+  netlist_nets: 47
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

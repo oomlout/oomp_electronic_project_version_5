@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="107.0000 103.0000 22.0000 22.0000">
+<defs>
+<style>
+.page { fill: var(--brd-page, #FFFFFF); }
+.board { fill: var(--brd-board-fill, #FFFFFF); stroke: var(--brd-board-outline, #000000); stroke-width: 0.35; }
+.edge-cut { fill: none; stroke: var(--brd-board-outline, #000000); stroke-width: 0.25; }
+.component { fill: var(--brd-component-fill, #FFFFFF); stroke: var(--brd-component-outline, #000000); stroke-width: 0.18; }
+.mechanical-pad { fill: var(--brd-page, #FFFFFF); stroke: var(--brd-component-outline, #000000); stroke-width: 0.18; }
+.mounting-hole { fill: var(--brd-page, #FFFFFF); stroke: var(--brd-component-outline, #000000); stroke-width: 0.22; }
+.reference { fill: var(--brd-text, #000000); font-family: Arial, sans-serif; font-size: 0.72px; text-anchor: middle; paint-order: stroke; stroke: var(--brd-plate, #FFFFFF); stroke-width: 0.35px; }
+.indicator-plate { fill: var(--brd-plate, #FFFFFF); fill-opacity: .55; }
+.indicator-text { fill: var(--brd-plate-text, #000000); }
+</style>
+</defs>
+<rect class="page" x="107.0000" y="103.0000" width="22.0000" height="22.0000" />
+<rect class="board" x="113.0000" y="109.0000" width="10.0000" height="10.0000" rx="1.0" />
+<polyline class="edge-cut" points="123.0000,114.0000 122.8296,115.2941 122.3301,116.5000 121.5355,117.5355 120.5000,118.3301 119.2941,118.8296 118.0000,119.0000 116.7059,118.8296 115.5000,118.3301 114.4645,117.5355 113.6699,116.5000 113.1704,115.2941 113.0000,114.0000 113.1704,112.7059 113.6699,111.5000 114.4645,110.4645 115.5000,109.6699 116.7059,109.1704 118.0000,109.0000 119.2941,109.1704 120.5000,109.6699 121.5355,110.4645 122.3301,111.5000 122.8296,112.7059 123.0000,114.0000" />
+<g class="board-component" data-reference="LED1" data-oomp-id="" tabindex="0" transform="translate(118.0000 114.0000) rotate(0.0000)">
+<rect class="component" x="-3.2000" y="-2.5600" width="6.4000" height="5.1200" rx="0.2" />
+</g>
+<g class="board-component" data-reference="C1" data-oomp-id="electronic_capacitor_0603_100_nano_farad" tabindex="0" transform="translate(116.3500 110.6000) rotate(0.0000)">
+<g transform="translate(0.0000 0.0000) rotate(0)"><svg x="-0.8000" y="-0.4000" width="1.6000" height="0.8000" viewBox="0 0 1.6000 0.8000" preserveAspectRatio="xMidYMid meet"><rect x="0.0000" y="0.0000" width="1.6000" height="0.8000"  fill="none" stroke="none" />
+  <rect x="0.0000" y="0.0000" width="1.6000" height="0.8000" rx="0.1200" ry="0.1200"  fill="#FFFFFF" stroke="#000000" stroke-width="0.0716" />
+  <rect x="-0.0000" y="0.0000" width="0.2880" height="0.8000"  fill="#FFFFFF" stroke="#000000" stroke-width="0.0537" class="pad" />
+  <rect x="1.3120" y="0.0000" width="0.2880" height="0.8000"  fill="#FFFFFF" stroke="#000000" stroke-width="0.0537" class="pad" />
+  <text x="0.8000" y="0.4000" font-family="sans-serif" font-size="0.2000" text-anchor="middle" dominant-baseline="middle" fill="#000000">104</text>
+  <text x="0.1440" y="0.4000" font-family="Arial, sans-serif" font-size="0.2016" text-anchor="middle" dominant-baseline="middle" fill="#000000" transform="rotate(-90.000,0.1440,0.4000)">1</text>
+  <text x="1.4560" y="0.4000" font-family="Arial, sans-serif" font-size="0.2016" text-anchor="middle" dominant-baseline="middle" fill="#000000" transform="rotate(-90.000,1.4560,0.4000)">2</text></svg></g>
+</g>
+<g class="indicator" transform="translate(118.0000 114.0000)"><rect class="indicator-plate" x="-1.2384" y="-0.8948" width="2.4768" height="1.5031" rx="0.0864" stroke="none" /><text class="indicator-text" x="0" y="-0.2756" font-family="Arial, sans-serif" font-size="0.7200" font-weight="bold" text-anchor="middle">LED1</text><text class="indicator-text" x="0" y="0.4176" font-family="Arial, sans-serif" font-size="0.4752" text-anchor="middle">WS2812B</text></g>
+<g class="indicator" transform="translate(116.3500 110.6000)"><rect class="indicator-plate" x="-0.2611" y="-0.3267" width="0.5222" height="0.5510" rx="0.0326" stroke="none" /><text class="indicator-text" x="0" y="-0.0928" font-family="Arial, sans-serif" font-size="0.2720" font-weight="bold" text-anchor="middle">C1</text><text class="indicator-text" x="0" y="0.1578" font-family="Arial, sans-serif" font-size="0.1600" text-anchor="middle">100n</text></g>
+</svg>
