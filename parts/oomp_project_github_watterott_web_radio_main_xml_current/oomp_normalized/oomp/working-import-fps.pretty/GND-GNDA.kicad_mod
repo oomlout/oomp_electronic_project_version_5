@@ -1,0 +1,101 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "GND-GNDA"
+		(layer "F.Cu")
+		(descr "Ground CONNECTOR display layer 53 (54) to make copper (ROUTE) from GND to GNDA\n\nSelect also layer 53 (54) in CAM-Job!")
+		(property "Reference" "REF**"
+			(at 0 0 0)
+			(layer "F.SilkS")
+			(uuid "cd073479-a1c0-4c39-83ca-f68bf5313684")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "e7f1e889-3c09-40fc-b8ca-1a5db9558b95")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dd5b8f38-3517-4315-a937-74dc6dd0f0b8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0ef4fea4-9437-4259-9b46-571e0c0608f1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(pad "GND" smd rect
+			(at -1.27 0)
+			(size 1.27 1.27)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "35a3df98-46f8-482f-98f1-40d28e4d1433")
+		)
+		(pad "GNDA" smd rect
+			(at 1.27 0)
+			(size 1.27 1.27)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "9d7632dc-6cb6-4718-9da9-439cba5a4552")
+		)
+		(zone
+			(layer "F.Cu")
+			(uuid "ff01a71d-2817-48fe-b0f4-44e22ebce946")
+			(hatch edge 0.5)
+			(connect_pads
+				(clearance 0)
+			)
+			(min_thickness 0.25)
+			(keepout
+				(tracks not_allowed)
+				(vias not_allowed)
+				(pads not_allowed)
+				(copperpour not_allowed)
+				(footprints allowed)
+			)
+			(placement
+				(enabled no)
+				(sheetname "")
+			)
+			(fill
+				(thermal_gap 0.5)
+				(thermal_bridge_width 0.5)
+				(island_removal_mode 0)
+			)
+			(polygon
+				(pts
+					(xy -0.6 0.625) (xy 0.6 0.625) (xy 0.6 -0.625) (xy -0.6 -0.625)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+)
