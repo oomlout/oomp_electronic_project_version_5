@@ -1,0 +1,90 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 85673b579f2cfb721bcca3ce0bfe2574b742340b4b5e9137982ee2efb2b5f246
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-goyhczg0\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 85bc0b8b56a0f22af441600bbf351e567a103bf7484c43a4a529d90b7721c4e7
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-goyhczg0\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 0a1f89c61be4a26ee6f56d52661de4f1d986d05db225b3edc83b1df02ecb558c
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-goyhczg0\oomp_project_input\data\kicad_file.kicad_pro
+  fp-lib-table:
+    sha256: 3f608c106ba127a4b9a86c89f70902267e953fcdebd00648d3c1d253192df14b
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-goyhczg0\oomp_project_input\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: 291f3ed0144abb69ab67d4c0319115c4169778fb1a135b1b8885b1536700076e
+  working.kicad_sch: 2a6682a7186bc039bc785ce6a4617e92d67d08c38df9fbcf878e6f5a4752f15f
+  working.kicad_pro: 0a1f89c61be4a26ee6f56d52661de4f1d986d05db225b3edc83b1df02ecb558c
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 31d15fcfbd2d55dec092f04e2862401ae2e0d4c0dbe3348eebdf0ba4a59a90f8
+summary:
+  footprints_converted: 0
+  footprints_skipped: 5
+  symbols_converted: 0
+  symbols_skipped: 6
+footprints:
+- reference: SW1
+  source: Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB
+  status: skipped
+  reason: No approved OOMP match.
+- reference: SW2
+  source: Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB
+  status: skipped
+  reason: No approved OOMP match.
+- reference: SW3
+  source: Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB
+  status: skipped
+  reason: No approved OOMP match.
+- reference: REF**
+  source: hackclub-logo:Untitled
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U1
+  source: footprints:XIAO-Generic-Hybrid-14P-2.54-21X17.8MM
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - SW3
+  source: Switch:SW_Push
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - SW1
+  source: Switch:SW_Push
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - SW2
+  source: Switch:SW_Push
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: XIAO_RP2040:MOUDLE-SEEEDUINO-XIAO
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 4
+  netlist_nets: 14
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

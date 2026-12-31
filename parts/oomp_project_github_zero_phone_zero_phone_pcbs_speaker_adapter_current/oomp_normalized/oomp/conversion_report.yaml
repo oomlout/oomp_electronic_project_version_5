@@ -1,0 +1,94 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: eccbb0857f0fed1c57543f8405add0e7ea456ba0807078c9b330c89ef9b7f717
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-qk1364io\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 94f2d83ec66e6690a263c61000f5a2a44f02b5c6dce1d303a0239799311587df
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-qk1364io\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: d0eabd7c3dc6ef6d039451d38f210d56b9600a67f15847273f9189c9d0690db3
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-qk1364io\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 8e39bfa1a18f12d776ddb769e1177624e23a3bb289057c0e9b495cb5e053317d
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-qk1364io\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 2ab56ccd880e69324a8bdca2ffdc4b91a4e769b924eba909597fcfb852005545
+  working.kicad_sch: 73ae96833350873ccf5d09671a7c8888fcaab3c619ec8a758089f730f4e5c29e
+  working.kicad_pro: d0eabd7c3dc6ef6d039451d38f210d56b9600a67f15847273f9189c9d0690db3
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 6
+  symbols_converted: 0
+  symbols_skipped: 6
+footprints:
+- reference: J3
+  source: Measurement_Points:Measurement_Point_Round-SMD-Pad_Small
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J4
+  source: Measurement_Points:Measurement_Point_Round-SMD-Pad_Small
+  status: skipped
+  reason: No approved OOMP match.
+- reference: TP1
+  source: Measurement_Points:Measurement_Point_Round-TH_Small
+  status: skipped
+  reason: No approved OOMP match.
+- reference: TP2
+  source: Measurement_Points:Measurement_Point_Round-TH_Small
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: Measurement_Points:Measurement_Point_Square-SMD-Pad_Small
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: Measurement_Points:Measurement_Point_Square-SMD-Pad_Small
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - J1
+  source: cache:speaker_adapter-rescue_TEST_1P
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: cache:speaker_adapter-rescue_TEST_1P
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J3
+  source: cache:speaker_adapter-rescue_TEST_1P
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J4
+  source: cache:speaker_adapter-rescue_TEST_1P
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - TP1
+  source: cache:speaker_adapter-rescue_TEST
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - TP2
+  source: cache:speaker_adapter-rescue_TEST
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 6
+  netlist_nets: 4
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly
