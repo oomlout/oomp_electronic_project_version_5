@@ -1,0 +1,72 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "102359c02c639654b28e72e437dddae820522db30c74f2d108b585c264832f25",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-mlhyzvko\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "c01bbb678154bef7685c6cbbcaf7a317826b97e31f864627e8c4f45a6bb121db",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-mlhyzvko\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "3ab702e03ad7a381d225eacf361e7a3a16f47dd4b382a7c2603b647cd5ee9bbe",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-mlhyzvko\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "5ef4b21b4048f6278a6c78217c97124420b4270ba439c3b4bb526ba38dc47071",
+    "working.kicad_sch": "b4a16422e423d4f2bc5fecb8e897f9fef9be2fc6c9999c13c3baf988727d0f04",
+    "working.kicad_pro": "3ab702e03ad7a381d225eacf361e7a3a16f47dd4b382a7c2603b647cd5ee9bbe",
+    "sym-lib-table": "21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786",
+    "fp-lib-table": "01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 2,
+    "symbols_converted": 0,
+    "symbols_skipped": 2
+  },
+  "footprints": [
+    {
+      "reference": "P1",
+      "source": "kicad-libraries:36-4910",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "G***",
+      "source": "kicad-libraries:PE_Logo",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "#PWR0101"
+      ],
+      "source": "tinkerforge:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "P1"
+      ],
+      "source": "tinkerforge:CONN_1",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 1,
+    "netlist_nets": 1,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}
