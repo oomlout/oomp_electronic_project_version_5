@@ -1,0 +1,119 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: c845cdc4e59fda1b6753e80cc14db7f3d531d774b2c16c47702e15e0826ca2bf
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-0b9640b5\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: b6365d2b54111946721e76cc53de007a14a4a023d100961db18abded8d4dcf8c
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-0b9640b5\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: f8ebc01f71556cfc93fb4298c8e8e58cfc402eb1eda422b4edb6501f97a709e1
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-0b9640b5\oomp_project_input\data\kicad_file.kicad_pro
+  fp-lib-table:
+    sha256: 48b79209cb22812951530e9571ad01e131e9c64c0729ce21a680161d8964c59f
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-0b9640b5\oomp_project_input\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: 760acdc04bb360149b5d2c2e1fdf3adc0f96d794516ecf4542727c222ff57aab
+  working.kicad_sch: d178543143049325c72e61f270ce44884d5f1ab5662087a357e11b33e1362e4a
+  working.kicad_pro: f8ebc01f71556cfc93fb4298c8e8e58cfc402eb1eda422b4edb6501f97a709e1
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: c7508e77b0eab53cc3db91c5ebcf2ec5f09b469d3721f6d380bd507f3db0c023
+summary:
+  footprints_converted: 0
+  footprints_skipped: 5
+  symbols_converted: 0
+  symbols_skipped: 10
+footprints:
+- reference: D2
+  source: Diode_SMD:D_Powermite_AK
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U1
+  source: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: G***
+  source: led:niu
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C1
+  source: Capacitor_SMD:C_0805_2012Metric
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: b2264e4b-7de7-4a08-b9e3-a0f46b6ec8b5
+- reference: SW1
+  source: Button_Switch_SMD:SW_SPST_TL3342
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - '#PWR06'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: Device:C_Small
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: Embedded symbol differs from the installed KiCad master.
+  linked_uuid: 3375a40b-9754-4949-9c88-68619e8fd091
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: MCU_Microchip_ATtiny:ATtiny13A-SS
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - SW1
+  source: Switch:SW_Push
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - D1
+  source: LED:WS2812B
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: power:+5V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR03'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR05'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - D2
+  source: Device:D_Schottky
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 5
+  netlist_nets: 10
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

@@ -1,0 +1,178 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: e82620c982f7eae7bd9fb72fdd485a05c6655be82a57eed85c150360cbb08689
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-rn3fx66_\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 2fc1af281aa9d16693d21e088cf5e987308b019a55947c80963e4e360952ee7a
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-rn3fx66_\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: ba1d0c8a1f4635d8b9e139d17eff990c0054c7ccbfb98672ee480e4d0c7f74ba
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-rn3fx66_\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 95a58c1d62fb3eb9466c14f9513a0fb2ba90a5d30c4282d874057623e14d8e2b
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-rn3fx66_\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 5e46f2b74796dec5a1be93730ce75c344e29432d51fa57be3584d497733553ad
+  working.kicad_sch: 33955a29cfd55be004d764a991f6bd994891c520b32ca145245242bd73b20693
+  working.kicad_pro: ba1d0c8a1f4635d8b9e139d17eff990c0054c7ccbfb98672ee480e4d0c7f74ba
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 9
+  symbols_converted: 0
+  symbols_skipped: 16
+footprints:
+- reference: C1
+  source: Capacitors_SMD:C_1206_HandSoldering
+  status: skipped
+  oomp_id: electronic_led_1206
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-0000594d7e56
+- reference: D1
+  source: LEDs:LED_D5.0mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: L1
+  source: Choke_Toroid_ThroughHole:Choke_Toroid_5x10mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: P1
+  source: elliot:ISP6-Inline-Reset
+  status: skipped
+  reason: No approved OOMP match.
+- reference: Q1
+  source: TO_SOT_Packages_SMD:SOT-23_Handsoldering
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: Resistors_SMD:R_1206_HandSoldering
+  status: skipped
+  oomp_id: electronic_led_1206
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-0000594ebf0a
+- reference: U1
+  source: Housings_DIP:DIP-8_W7.62mm_LongPads
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: Capacitors_SMD:C_1206_HandSoldering
+  status: skipped
+  oomp_id: electronic_led_1206
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-0000594ec6e9
+- reference: J2
+  source: Pin_Headers:Pin_Header_Straight_1x02_Pitch2.54mm
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - P1
+  source: cache:ISP_6_Reset
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: cache:ATTINY45-20PU
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: cache:VCC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: cache:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR03'
+  source: cache:VCC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR04'
+  source: cache:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: cache:C
+  status: skipped
+  oomp_id: electronic_led_1206
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 26113b73-ce29-529f-a388-986a58d24e51
+  file: kicad_file.kicad_sch
+- references:
+  - Q1
+  source: cache:Q_NMOS_GSD
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR05'
+  source: cache:VCC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - L1
+  source: cache:L
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR06'
+  source: cache:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - D1
+  source: cache:LED
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: cache:CONN_01X02
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: cache:R
+  status: skipped
+  oomp_id: electronic_led_1206
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 4d0989c5-8878-5f7d-8cb2-9e5cd0bd9cdf
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR07'
+  source: cache:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: cache:TEST_2P
+  status: skipped
+  oomp_id: electronic_led_1206
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 45b488d1-6180-558e-9e23-756b8e9dccf2
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 9
+  netlist_nets: 9
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

@@ -1,0 +1,178 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 91625ef6ee5455e8b7559d1cc16eac57643a32a356f645644cca87857abf89aa
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-6bs_2h25\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 200a78aa5c43df33e58eb55a2c8378f1216b88cb556c34b90449c346a0a2f4d8
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-6bs_2h25\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: a32da2a835cd08717ea0d84476e893f863b95864a9efc752e54e3bab6dc9bf57
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-6bs_2h25\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 367c5ff2d30f2547a25f77129c2ade1c003e7d362973b77d660644bd2d908600
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-6bs_2h25\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: acedb00ebbabd9d9f82a4840f23dc659f03d359d52759130bebbf31ce46c9fa7
+  working.kicad_sch: 2beeb46703fa227e8e0e3210dff351bea591f17ea002978f148e95f7a8e32a85
+  working.kicad_pro: a32da2a835cd08717ea0d84476e893f863b95864a9efc752e54e3bab6dc9bf57
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 7
+  symbols_converted: 0
+  symbols_skipped: 18
+footprints:
+- reference: J1
+  source: Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U2
+  source: McuOnEclipse:SWD_Pin_Header_Straight_2x05_Pitch1.27mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U1
+  source: McuOnEclipse:FT2232_Breakout_Pin_Header_Straight_2x19_Pitch2.54mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: H1
+  source: McuOnEclipse:QR_McuOnEclipse_Silkscreen_9x9mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: H2
+  source: McuOnEclipse:HSLU_Logo_Silkscreen
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: Resistors_SMD:R_0603
+  status: skipped
+  oomp_id: electronic_resistor_0603_4700_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005db5d634
+- reference: R2
+  source: Resistors_SMD:R_0603
+  status: skipped
+  oomp_id: electronic_resistor_0603_4700_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005db5d978
+symbols:
+- references:
+  - R1
+  source: cache:device_R_Small
+  status: skipped
+  oomp_id: electronic_resistor_0603_4700_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: c6313c95-669e-55b3-8db3-5d770ce641c4
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0101'
+  source: cache:power_+3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0102'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U2
+  source: cache:swd_jtag_10pin_SWD_JTAG_10pin
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#FLG0101'
+  source: cache:power_PWR_FLAG
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#FLG0102'
+  source: cache:power_PWR_FLAG
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0103'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0104'
+  source: cache:power_+3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR04'
+  source: cache:power_+3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R2
+  source: cache:device_R_Small
+  status: skipped
+  oomp_id: electronic_resistor_0603_4700_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 970ad5d2-93b7-5097-872d-75adb9f5b27c
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR05'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: cache:ft2232_breakout_FT2232_Breakout
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: cache:conn_Conn_01x03
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR03'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H1
+  source: cache:mechanical_MountingHole
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H2
+  source: cache:mechanical_MountingHole
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 7
+  netlist_nets: 40
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

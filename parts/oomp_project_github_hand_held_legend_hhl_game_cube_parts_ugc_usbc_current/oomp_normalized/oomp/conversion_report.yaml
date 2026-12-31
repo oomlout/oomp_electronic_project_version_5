@@ -1,0 +1,83 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: bd896d0cd4f7040f3ff5bc58a98b023e288d9a2ddf639acc7345cf938d0649f7
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-bqmsjy63\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: b5f09b31cf59b146dae65d2ee9ddbb9f5dbc7892707ec49c60c897ec9d81d6ea
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-bqmsjy63\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: d38eba8e5de87a39719899860777ac23bba21f0e91134277a20e0d406d158d85
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-bqmsjy63\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: c8577afe32cd85de073b1c01a19e2e03137273b98bd94614b2d4aa13082e7105
+  working.kicad_sch: 0ac9664e19a85e3ee8b8244bd4805e4fa5011f95fd75170a1916414294c315be
+  working.kicad_pro: d38eba8e5de87a39719899860777ac23bba21f0e91134277a20e0d406d158d85
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 3
+  symbols_converted: 0
+  symbols_skipped: 5
+footprints:
+- reference: R1
+  source: Resistor_SMD:R_0603_1608Metric
+  status: skipped
+  oomp_id: electronic_resistor_0603_5100_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 2c7c8ce7-bd7e-46b1-873c-7c76e3e2eb9e
+- reference: J1
+  source: hhl:CUI_UJ31-CH-G1-SMT-TR
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R2
+  source: Resistor_SMD:R_0603_1608Metric
+  status: skipped
+  oomp_id: electronic_resistor_0603_5100_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: bf72c478-8572-41b6-9f76-3572272f386c
+symbols:
+- references:
+  - R1
+  source: Device:R
+  status: skipped
+  oomp_id: electronic_resistor_0603_5100_ohm
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: 3b8331c6-3b94-4d54-9548-50ddad0036ab
+  file: kicad_file.kicad_sch
+- references:
+  - R2
+  source: Device:R
+  status: skipped
+  oomp_id: electronic_resistor_0603_5100_ohm
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: 8c043f96-d460-4bee-853f-d4c1bf66fb3d
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: hhl:UJ31-CH-G1-SMT-TR
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 3
+  netlist_nets: 12
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

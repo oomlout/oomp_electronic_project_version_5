@@ -1,0 +1,233 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "e280eb64ce8c66799536fad243d8b169e41758b6d63162e002f43fb25875b616",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-0ejpsrd4\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "4e6127c535b0f256a0fe32ab54f863ae4f8b4e1cd443c9aa413b60288e4238f4",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-0ejpsrd4\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "37e0073b15c24abe0f8d62c0ef38607125a3d04a59cb8c724bfe5b8b0251200e",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-0ejpsrd4\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "964d8c68fa4d0ae1ab6acaca16334e474b2af05d3a54cc0367cf73b8769ba5aa",
+    "working.kicad_sch": "3b519f82e73a05d19e95eda5591bd66029295b9610a9edd19487ed326fc5273b",
+    "working.kicad_pro": "37e0073b15c24abe0f8d62c0ef38607125a3d04a59cb8c724bfe5b8b0251200e",
+    "sym-lib-table": "21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786",
+    "fp-lib-table": "01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 8,
+    "symbols_converted": 0,
+    "symbols_skipped": 15
+  },
+  "footprints": [
+    {
+      "reference": "U1",
+      "source": "Package_DIP:DIP-40_W15.24mm_Socket",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "U2",
+      "source": "Package_DIP:DIP-40_W15.24mm_Socket",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C1",
+      "source": "Capacitor_THT:C_Disc_D7.5mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "U4",
+      "source": "Package_DIP:DIP-20_W7.62mm_Socket",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "U3",
+      "source": "Package_DIP:DIP-20_W7.62mm_Socket",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C2",
+      "source": "Capacitor_THT:C_Disc_D7.5mm_W2.5mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "J5",
+      "source": "Connector_PinHeader_2.54mm:PinHeader_1x20_P2.54mm_Vertical",
+      "status": "skipped",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_20_pin",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "7d4272c2-a7f6-47c0-99d2-b1cedb4f96b6"
+    },
+    {
+      "reference": "J6",
+      "source": "Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical",
+      "status": "skipped",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_8_pin",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "9f15000d-569b-476d-b429-f39fd95570fd"
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "#PWR03"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J6"
+      ],
+      "source": "Connector:Conn_01x08_Socket",
+      "status": "skipped",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_8_pin",
+      "reason": "OOMP canonical symbol differs in graphics, pins or units.",
+      "linked_uuid": "456a926b-6987-4188-a24c-e2f5694bddf7",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "U4"
+      ],
+      "source": "MCU_Microchip_ATtiny:ATtiny861-20P",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J5"
+      ],
+      "source": "Connector:Conn_01x20_Socket",
+      "status": "skipped",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_20_pin",
+      "reason": "OOMP canonical symbol differs in graphics, pins or units.",
+      "linked_uuid": "7c99818f-9ed3-45c6-a687-9a488618cd26",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "U3"
+      ],
+      "source": "MCU_Microchip_ATtiny:ATtiny2313-20P",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "C2"
+      ],
+      "source": "Device:C",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "U2"
+      ],
+      "source": "MCU_Microchip_ATmega:ATmega162-16P",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR02"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR09"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR04"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "U1"
+      ],
+      "source": "MCU_Microchip_ATmega:ATmega16A-P",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR05"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR01"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR08"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "C1"
+      ],
+      "source": "Device:C",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 8,
+    "netlist_nets": 66,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}

@@ -1,0 +1,181 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 661adb8f7dc76bfa55e1d4d7da3818bfea5d4e2c2a39ee3ec37b10018cb7c392
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-u52apexa\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 6cfc9109ba565f5f91d34ae48dbbe6c73e26ff8d992fff750b1283500dd2bbc1
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-u52apexa\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 15bc9b969288679223cc9b5f5301fe84928350eeba174a9225b725042d45af82
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-u52apexa\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 73fc4aaa6bae7808c81aad3a3750a5599119a93f17d4bf6ecc1b8d6e2f0afa58
+  working.kicad_sch: b6b1f6e8a3decd38edb13e033022eca77416dab578fce5d100b8bb2a72c1d200
+  working.kicad_pro: 15bc9b969288679223cc9b5f5301fe84928350eeba174a9225b725042d45af82
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 8
+  symbols_converted: 0
+  symbols_skipped: 18
+footprints:
+- reference: U1
+  source: mcu:rp2040-zero-smd
+  status: skipped
+  reason: No approved OOMP match.
+- reference: H2
+  source: MountingHole:MountingHole_3.2mm_M3
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 58dec7c8-7206-46cd-bcec-e652f97ba134
+- reference: H1
+  source: MountingHole:MountingHole_3.2mm_M3
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 8dd9a6f7-9b74-44d1-bf5c-f6807e7e12df
+- reference: J1
+  source: 254:MemoryCardConnector
+  status: skipped
+  reason: No approved OOMP match.
+- reference: '3'
+  source: easyeda2kicad:SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL-2
+  status: skipped
+  reason: No approved OOMP match.
+- reference: '1'
+  source: easyeda2kicad:SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL-2
+  status: skipped
+  reason: No approved OOMP match.
+- reference: '2'
+  source: easyeda2kicad:SW-SMD_4P-L5.1-W5.1-P3.70-LS6.5-TL-2
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: 254:MicroSD_SPI_small
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - SW2
+  source: easyeda2kicad:TS-1187A-B-A-B
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H2
+  source: Mechanical:MountingHole
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
+  reason: Embedded symbol differs from the installed KiCad master.
+  linked_uuid: 16dc6dec-5c9b-401c-832a-590772958a60
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0102'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0104'
+  source: power:+5V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: Connector:Conn_01x06_Female
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0103'
+  source: power:+5V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR03'
+  source: power:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0105'
+  source: power:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector:Conn_01x08_Male
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: power:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: mcu:rp2040-zero
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - SW3
+  source: easyeda2kicad:TS-1187A-B-A-B
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H1
+  source: Mechanical:MountingHole
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
+  reason: Embedded symbol differs from the installed KiCad master.
+  linked_uuid: a8e9dbbf-80a5-4b8f-b8f0-39afb4851567
+  file: kicad_file.kicad_sch
+- references:
+  - SW1
+  source: easyeda2kicad:TS-1187A-B-A-B
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0106'
+  source: power:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0101'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR04'
+  source: power:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 8
+  netlist_nets: 24
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

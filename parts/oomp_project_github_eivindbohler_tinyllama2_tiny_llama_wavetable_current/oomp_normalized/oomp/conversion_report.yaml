@@ -1,0 +1,259 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 037d821a5f196b29be115f6bd84cfa713756aa0ff980419521c4cb6a616cfef8
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-rf87bj0i\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 22acbc1cd228e6256e29297ed912a9f01e8c0a6729fb818807736fe150570aad
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-rf87bj0i\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 6fd968661132310f5b581f7e173f08f1f40897c87523a385aa2514fa0d421fad
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-rf87bj0i\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: fb9a3374436013dfb42e1ca86ef24e6c810adfc43240eea1570b963a827bd835
+  working.kicad_sch: 26c4c4983ac925d73692ecaefb1175b4260f7b894c0c724cae7458f5f4cd735b
+  working.kicad_pro: 6fd968661132310f5b581f7e173f08f1f40897c87523a385aa2514fa0d421fad
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 11
+  symbols_converted: 0
+  symbols_skipped: 29
+footprints:
+- reference: H2
+  source: llama_shared:H_440_HOLE
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J3
+  source: llama_shared:J_CONN_WAVETABLE
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J6
+  source: llama_shared:P_CONN_01X06_SMD
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C1
+  source: Capacitor_SMD:C_0603_1608Metric
+  status: skipped
+  oomp_id: electronic_capacitor_0603_10_micro_farad
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 609931bf-d8bf-4355-857c-85ec4489f81a
+- reference: R1
+  source: Resistor_SMD:R_0603_1608Metric
+  status: skipped
+  oomp_id: electronic_resistor_0603_10000_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 92bd086b-711c-42db-9785-6ea1a633fc7e
+- reference: J5
+  source: llama_shared:P_CONN_01X03_SMD
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: llama_shared:J_CONN_RPI_SMD
+  status: skipped
+  reason: No approved OOMP match.
+- reference: H1
+  source: llama_shared:H_440_HOLE
+  status: skipped
+  reason: No approved OOMP match.
+- reference: SW1
+  source: llama_shared:SW_1MS1T2B4M6QES
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J4
+  source: llama_shared:P_CONN_02X03_SMD
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: llama_shared:J_CONN_RPI_MIRRORED_SMD
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - '#PWR08'
+  source: llama_shared:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR012'
+  source: llama_shared:VCC_WT
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR016'
+  source: llama_shared:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR019'
+  source: llama_shared:VCC_PI
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - SW1
+  source: Switch:SW_SPDT
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: llama_shared:C
+  status: skipped
+  oomp_id: electronic_capacitor_0603_10_micro_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 11e9e667-e912-423b-b231-39571fdf6cab
+  file: kicad_file.kicad_sch
+- references:
+  - H2
+  source: llama_shared:H_HOLE
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J4
+  source: llama_shared:P_CONN_02X03
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H1
+  source: llama_shared:H_HOLE
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: llama_shared:R
+  status: skipped
+  oomp_id: electronic_resistor_0603_10000_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 3185f9dd-3616-439b-9ab0-9799fc8401b0
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR04'
+  source: llama_shared:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: llama_shared:J_PI_ZERO_MIRRORED
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR07'
+  source: llama_shared:AGND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR05'
+  source: llama_shared:VCC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR013'
+  source: llama_shared:VCC_WT
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR015'
+  source: llama_shared:AGND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J3
+  source: llama_shared:J_WAVETABLE
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR020'
+  source: llama_shared:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: llama_shared:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR011'
+  source: llama_shared:VCC_PI
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR06'
+  source: llama_shared:VCC_PI
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR09'
+  source: llama_shared:VCC_WT
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J6
+  source: llama_shared:P_CONN_01x06
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: llama_shared:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: llama_shared:J_PI_ZERO
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J5
+  source: llama_shared:P_CONN_01X03
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR014'
+  source: llama_shared:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR03'
+  source: llama_shared:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR010'
+  source: llama_shared:VCC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 11
+  netlist_nets: 73
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

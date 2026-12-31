@@ -1,0 +1,53 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: d3574824b814f411d323a9f0a543ec4afe1798b62134a8d08cf11ae84258c354
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-627jf1tm\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 0d65bdb8233ef88ec15fdb2a0534b1b279c27ebd61aba24b22edb3cb7db91573
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-627jf1tm\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: d8f52f106a2dfb714498d55dd2167a186d8c502eebf170dab351dac20c11118b
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-627jf1tm\oomp_project_input\data\kicad_file.kicad_pro
+  sym-lib-table:
+    sha256: 2a1efc4ebfe0099500e0b00444101581b26bc4a3352f24cb09381b9f12311701
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-627jf1tm\oomp_project_input\data\sym-lib-table
+output_sha256:
+  working.kicad_pcb: 574780e1c163a3898276b42d06f35b129083ae2ef8860f511681fe6acde36a86
+  working.kicad_sch: 27aad638e9c311e8255bdf0a4eaf10c228402841e50376c272a4c3c6992d4f44
+  working.kicad_pro: d8f52f106a2dfb714498d55dd2167a186d8c502eebf170dab351dac20c11118b
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 2
+  symbols_converted: 0
+  symbols_skipped: 1
+footprints:
+- reference: U1
+  source: Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm
+  status: skipped
+  oomp_id: electronic_ic_microcontroller_dual_core_arm_cortex_m0_plus_qfn_56_7_mm_x_7_mm_raspberry_pi_rp2040
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 8a487618-a598-4ec1-8036-72121f636476
+- reference: REF**
+  source: waveshare:waveshare-rp2040-zero
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - U1
+  source: MCU_RaspberryPi:RP2040
+  status: skipped
+  oomp_id: electronic_ic_microcontroller_dual_core_arm_cortex_m0_plus_qfn_56_7_mm_x_7_mm_raspberry_pi_rp2040
+  reason: Embedded symbol differs from the installed KiCad master.
+  linked_uuid: 381c83a6-84ee-4af2-bc3c-046ea75fdf0e
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 1
+  netlist_nets: 51
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

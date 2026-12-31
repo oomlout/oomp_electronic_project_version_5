@@ -1,0 +1,98 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 699fc3d002cb6ddd9e3099d97b25f8cf183ffbc3c161ef6f050ed63810f67453
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-i1xio_j6\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 2d83529512dabd7c9e376422e37e4268a8520b1702665031d0d8d60228937624
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-i1xio_j6\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 6b2929872a35403266610d680cbed36a6ebabb6cc1600f55276b437b83aab198
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-i1xio_j6\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 76bcc93f3f79b42cf3a6a1ec623fdad01fb4d7845c898bf090c6439152c545e5
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-i1xio_j6\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: d465a03be53fd210b8355e7f6aae324b01da0ee63b03699a21bc95d388774566
+  working.kicad_sch: 88aeb176080b4098f8470b6fe61fc2d8f44beabf545bda85be09076fb75bdaa5
+  working.kicad_pro: 6b2929872a35403266610d680cbed36a6ebabb6cc1600f55276b437b83aab198
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 5
+  symbols_converted: 0
+  symbols_skipped: 4
+footprints:
+- reference: ''
+  source: RPi:RPi_Hat_Mounting_Hole
+  status: skipped
+  reason: No approved OOMP match.
+- reference: Input_1
+  source: Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005e706e69
+- reference: Outputs_1
+  source: Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005e706e83
+- reference: Power_1
+  source: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005e706e9b
+- reference: Embedded_1
+  source: Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005e870ecb
+symbols:
+- references:
+  - Power_1
+  source: cache:Connector_Generic_Conn_01x04
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 67c63586-efc7-5e14-8701-e92e6a11a58d
+  file: kicad_file.kicad_sch
+- references:
+  - Input_1
+  source: cache:Connector_Generic_Conn_01x06
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 40b69da3-c66c-526b-891b-fb5abee8c12e
+  file: kicad_file.kicad_sch
+- references:
+  - Outputs_1
+  source: cache:Connector_Generic_Conn_01x06
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: c616308f-d743-59bd-9a7f-c4d9c5c6f68b
+  file: kicad_file.kicad_sch
+- references:
+  - Embedded_1
+  source: cache:Connector_Generic_Conn_02x03_Odd_Even
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 7a4be5b4-f874-57c6-a53c-94187538b0e6
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 4
+  netlist_nets: 20
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

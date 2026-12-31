@@ -1,0 +1,129 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 26f39924be67e9305bbc049e068ad82b6db527b0fc3bcdbfcd785879447fa0cc
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-ljdom0q1\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 5ff93e97c5dc901d0cdb8336ce5a6fecf26e1102df29f328a46945f5ed06745a
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-ljdom0q1\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: cd6f508aca70bcd4343fe2bcb04207ddb9e3701e2d39027ff1af29c4a8be2a03
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-ljdom0q1\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 98da97b38d42ed9998c57ef088ab1ad9502010b984f915b5977dd5e65a38ad56
+  working.kicad_sch: 06787c7a2f0e72b62adc1812f4ac7e20d4d48e27012a01f2a1107b5b1d09fad3
+  working.kicad_pro: cd6f508aca70bcd4343fe2bcb04207ddb9e3701e2d39027ff1af29c4a8be2a03
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 5
+  symbols_converted: 0
+  symbols_skipped: 13
+footprints:
+- reference: J1
+  source: Connector_Wire:SolderWire-0.75sqmm_1x02_P4.8mm_D1.25mm_OD2.3mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: BRD1
+  source: Alexander Footprint Library:Board_65-40
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U1
+  source: Alexander Footprint Library:RP2040-Zero-constellation
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: Alexanddr Footprints Library:Conn_I2C
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U2
+  source: Package_TO_SOT_SMD:TO-252-2
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - '#PWR03'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR05'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR04'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR08'
+  source: power:+5V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR07'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: Alexander_Library_Symbols:Conn_I2C_01x04
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: power:+5V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U2
+  source: Regulator_Linear:LM78M05_TO252
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR06'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - BRD1
+  source: Alexander Symbol Library:Board-65-40
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: Alexander_Library_Symbols:rp2040w-zero
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector:Conn_01x02_Socket
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 5
+  netlist_nets: 24
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

@@ -1,0 +1,170 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 02c0a6a4567f9f33f923f13a3f94bd48b4770c517e58468a8fb689d2e0b5a857
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-50xcazpg\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: a8f194526ed44d976c4f678251a1a711c3bcfac02634c053cd2a5ac0a228052d
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-50xcazpg\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 9bb55bbd3b5b31d5dc6dd87c50543f8b0059f8be11fe21e5eb11d60c5457c392
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-50xcazpg\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: ef1fa704a354fb0219d056a344e5f82f237a09e4dfa58661908ddb3346738149
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-50xcazpg\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: ac3a8d48370a835c201e0c7b8cbd05413d93f0e8a49d541891fb123e6ec140b6
+  working.kicad_sch: 9d1c4e032a0b2a0f238dfde21c890b93dfecba5971d110c9e2b010f287ce4624
+  working.kicad_pro: 9bb55bbd3b5b31d5dc6dd87c50543f8b0059f8be11fe21e5eb11d60c5457c392
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 11
+  symbols_converted: 0
+  symbols_skipped: 13
+footprints:
+- reference: J1
+  source: TerminalBlock:TerminalBlock_Altech_AK300-2_P5.00mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: Connector_Coaxial_extra:BNC_Amphenol_B6252HB-NPP3G-50_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J4
+  source: TerminalBlock:TerminalBlock_Altech_AK300-2_P5.00mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: Q1
+  source: Package_TO_SOT_SMD:TDSON-8-1
+  status: skipped
+  reason: No approved OOMP match.
+- reference: Q2
+  source: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+  status: skipped
+  oomp_id: electronic_resistor_quarter_watt_through_hole_220_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005c7a3850
+- reference: R2
+  source: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+  status: skipped
+  oomp_id: electronic_resistor_quarter_watt_through_hole_220_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005c7a3867
+- reference: R3
+  source: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+  status: skipped
+  oomp_id: electronic_resistor_quarter_watt_through_hole_1000_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005c7a387e
+- reference: R4
+  source: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+- reference: RV2
+  source: Potentiometer_THT:Potentiometer_ACP_CA14-H5_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+- reference: REF**
+  source: MountingHole:MountingHole_3.2mm_M3_DIN965
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005c85b2f5
+symbols:
+- references:
+  - R4
+  source: cache:Device_R
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - RV2
+  source: cache:Device_R_POT
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J4
+  source: cache:Connector_Screw_Terminal_01x02
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - Q2
+  source: cache:Transistor_FET_IRF7404
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - Q1
+  source: cache:Transistor_FET_CSD17577Q5A
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: cache:Device_R
+  status: skipped
+  oomp_id: electronic_resistor_quarter_watt_through_hole_220_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: daeb648d-fadb-54c5-bfca-132c0d9ccff3
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR03'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR04'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R3
+  source: cache:Device_R
+  status: skipped
+  oomp_id: electronic_resistor_quarter_watt_through_hole_1000_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 4c638262-b41b-56fd-83bf-5aff8c903caf
+  file: kicad_file.kicad_sch
+- references:
+  - R2
+  source: cache:Device_R
+  status: skipped
+  oomp_id: electronic_resistor_quarter_watt_through_hole_220_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 79e37206-25c9-58b2-bfa8-f13d597b8199
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR05'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: cache:Connector_Conn_Coaxial
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: cache:Connector_Screw_Terminal_01x02
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 10
+  netlist_nets: 8
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

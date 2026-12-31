@@ -1,0 +1,67 @@
+{
+  "meta": {
+    "filename": "working.kicad_pro",
+    "version": 1
+  },
+  "board": {
+    "design_settings": {
+      "rules": {}
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.2,
+        "track_width": 0.25,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1
+      },
+      {
+        "name": "thick",
+        "clearance": 0.3,
+        "track_width": 0.75,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "thick",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "thick",
+        "pattern": "Net-(J1-Pad1)"
+      },
+      {
+        "netclass": "thick",
+        "pattern": "Net-(J2-Pad1)"
+      },
+      {
+        "netclass": "thick",
+        "pattern": "Net-(J4-Pad1)"
+      },
+      {
+        "netclass": "thick",
+        "pattern": "Net-(Q1-Pad5)"
+      },
+      {
+        "netclass": "thick",
+        "pattern": "Net-(Q2-Pad5)"
+      },
+      {
+        "netclass": "thick",
+        "pattern": "Net-(R4-Pad1)"
+      },
+      {
+        "netclass": "thick",
+        "pattern": "Net-(RV2-Pad1)"
+      }
+    ]
+  }
+}
