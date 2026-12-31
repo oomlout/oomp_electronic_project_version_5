@@ -1,0 +1,184 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: d93de4d08598da30fcedf997fbbcbee8e9b5f4b65c0a8411647f0fbefa1fc086
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-17lo6uny\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 0b8c61469ca7ddd1a455658212f2038fb316a5492f357c8c2bf62c976b15ffde
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-17lo6uny\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: ac0318b0200d0d08d8b1e1998366fc0e5250bea35d8296e8f470e4d7b429450d
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-17lo6uny\oomp_project_input\data\kicad_file.kicad_pro
+  sym-lib-table:
+    sha256: c4d8ed355262cfac83ec78a2ed95b5bf1d811a38c811e17139a8d834c50d9e35
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-17lo6uny\oomp_project_input\data\sym-lib-table
+output_sha256:
+  working.kicad_pcb: 56af2ca4ee5c7a0c1a7e06254a15257ea6a77570854726998c5dd9df8562788c
+  working.kicad_sch: 45d2f255255ec904cf7387adc52ab05bd57e23a197d62b0c77c36c3b5fbc832c
+  working.kicad_pro: ac0318b0200d0d08d8b1e1998366fc0e5250bea35d8296e8f470e4d7b429450d
+  sym-lib-table: 93494477224d289fee057b1263e3ac86ac5f81d29b03e3b447ceeab666b19789
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 13
+  symbols_converted: 0
+  symbols_skipped: 13
+footprints:
+- reference: C1
+  source: OLIMEX_RLC-FP:C_0603_5MIL_DWS
+  status: skipped
+  oomp_id: electronic_capacitor_0603_100_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005874bffb
+- reference: P1
+  source: OLIMEX_Connectors-FP:GBH-254-SMT-10_Smaller
+  status: skipped
+  reason: No approved OOMP match.
+- reference: P2
+  source: OLIMEX_Connectors-FP:SIP4_SMD
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: OLIMEX_RLC-FP:R_0603_5MIL_DWS
+  status: skipped
+  oomp_id: electronic_resistor_0603_4700_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005874c017
+- reference: R2
+  source: OLIMEX_RLC-FP:R_0603_5MIL_DWS
+  status: skipped
+  oomp_id: electronic_resistor_0603_4700_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005874c01d
+- reference: ''
+  source: OLIMEX_Other-FP:Fiducial1x3_transp
+  status: skipped
+  reason: No approved OOMP match.
+- reference: ''
+  source: OLIMEX_Other-FP:Fiducial1x3_transp
+  status: skipped
+  reason: No approved OOMP match.
+- reference: ''
+  source: OLIMEX_Other-FP:Fiducial1x3_transp
+  status: skipped
+  reason: No approved OOMP match.
+- reference: ''
+  source: OLIMEX_LOGOs-FP:LOGO_PBFREE
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C2
+  source: OLIMEX_RLC-FP:C_0603_5MIL_DWS
+  status: skipped
+  oomp_id: electronic_capacitor_0603_100_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-000059655e7e
+- reference: SJ1
+  source: OLIMEX_Jumpers-FP:SJ_2_SMALL_12_TIED
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U1
+  source: BME280
+  status: skipped
+  oomp_id: electronic_ic_sensor_humidity_pressure_temperature_lga_8_bosch_sensortec_bme280
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-000059655ea8
+- reference: ''
+  source: OLIMEX_LOGOs-FP:OLIMEX_LOGO_TB
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - '#PWR01'
+  source: OLIMEX_Power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: OLIMEX_RCL:C_Small
+  status: skipped
+  oomp_id: electronic_capacitor_0603_100_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 00000000-0000-0000-0000-00005874a903
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: OLIMEX_RCL:R
+  status: skipped
+  oomp_id: electronic_resistor_0603_4700_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 00000000-0000-0000-0000-00005874a929
+  file: kicad_file.kicad_sch
+- references:
+  - R2
+  source: OLIMEX_RCL:R
+  status: skipped
+  oomp_id: electronic_resistor_0603_4700_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 00000000-0000-0000-0000-00005874a969
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: OLIMEX_Power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR03'
+  source: OLIMEX_Power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR04'
+  source: OLIMEX_Power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: OLIMEX_IC:BME280
+  status: skipped
+  oomp_id: electronic_ic_sensor_humidity_pressure_temperature_lga_8_bosch_sensortec_bme280
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 00000000-0000-0000-0000-000059648e20
+  file: kicad_file.kicad_sch
+- references:
+  - SJ1
+  source: OLIMEX_Jumpers:SJ2W_Closed(1-2)
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C2
+  source: OLIMEX_RCL:C_Small
+  status: skipped
+  oomp_id: electronic_capacitor_0603_100_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 00000000-0000-0000-0000-00005964984b
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR05'
+  source: OLIMEX_Power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - P1
+  source: OLIMEX_Connectors:BH10S
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - P2
+  source: OLIMEX_Connectors:CON4
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 8
+  netlist_nets: 11
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly
