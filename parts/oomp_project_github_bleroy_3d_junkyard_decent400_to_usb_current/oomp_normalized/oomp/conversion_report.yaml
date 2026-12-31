@@ -1,0 +1,93 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 741581c8089767eeffdfa56d25a2550d134bf6d2a0994504afa29ef97bc0f623
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-1yw23s5x\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: c95b65d577221f15e0a0a985ad29f03cd4a97b889f37ff2ace273cc396c555d8
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-1yw23s5x\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 450a1eaf05fba69ecd3d6261964e206a18f39b441b437eda647c32dc465ecc63
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-1yw23s5x\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 7bfa3bf82605689732b6922f9bced0fab9ef557d756af3361ba6f0cd2e7370db
+  working.kicad_sch: bd7ffb7e0a9bf4550e10ffed9905cb16a3b81ce1427699c88349bf5245ee3e89
+  working.kicad_pro: 450a1eaf05fba69ecd3d6261964e206a18f39b441b437eda647c32dc465ecc63
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 7
+  symbols_converted: 1
+  symbols_skipped: 3
+footprints:
+- reference: J1
+  source: Connector_PinHeader_2.54mm:PinHeader_1x22_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_22_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 09d375d2-3288-48bd-a3ae-b04ec8379863
+- reference: U1
+  source: MCU_RaspberryPi_and_Boards:RPi_Pico_SMD_TH
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 50de229b-35bc-4b19-8c18-9f553315f562
+- reference: R1
+  source: Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P12.70mm_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+- reference: REF**
+  source: Symbol:OSHW-Logo2_7.3x6mm_SilkScreen
+  status: skipped
+  reason: No approved OOMP match.
+- reference: REF**
+  source: Symbol:KiCad-Logo2_5mm_SilkScreen
+  status: skipped
+  reason: No approved OOMP match.
+- reference: G***
+  source: LOGO
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - R1
+  source: Device:R
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: Rasppberry Pi:Pico
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector_Generic:Conn_01x22
+  status: converted
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_22_pin
+  target: OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_22_pin
+  linked_uuid: 6f711fb2-24b8-4314-a1d9-e382056831a2
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: Connector:Conn_01x02_Pin
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: e47b9da9-3ab6-43d7-b29d-f2c5ccf16e6a
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 4
+  netlist_nets: 37
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

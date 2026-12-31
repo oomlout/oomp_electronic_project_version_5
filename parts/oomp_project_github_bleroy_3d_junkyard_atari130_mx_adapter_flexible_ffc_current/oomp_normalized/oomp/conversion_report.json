@@ -1,0 +1,72 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "5be326824ad723967604819a5ad1e74ef9453e687a04252094b4aaf80c07e612",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-n2sku470\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "7b2aa93ce7372e1966d0e922577ec141d0b2edb7d8b7cf4f28ad2530e465c405",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-n2sku470\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "ff6ca8ef3c7d051fd26a245cfde5da7e3910b969dfd78a927e4edb39c9e6b75e",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-n2sku470\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "6dbebcbfe19306e3062ffc08ba7c3450995dd25ea9195ef8a0b4be924d40a38b",
+    "working.kicad_sch": "a787c1fb4597a8fa352c87002bf0ab2f46fd8d94e7650976c0ef84c355765848",
+    "working.kicad_pro": "ff6ca8ef3c7d051fd26a245cfde5da7e3910b969dfd78a927e4edb39c9e6b75e",
+    "sym-lib-table": "21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786",
+    "fp-lib-table": "01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 2,
+    "symbols_converted": 0,
+    "symbols_skipped": 2
+  },
+  "footprints": [
+    {
+      "reference": "J1",
+      "source": "Atari130MX:FPC 1x24 P2.54mm Edge",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "J2",
+      "source": "Atari130MX:FPC Molex 1x26 P1mm Edge",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "J2"
+      ],
+      "source": "Connector_Generic:Conn_01x26",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J1"
+      ],
+      "source": "Connector_Generic:Conn_01x24",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 2,
+    "netlist_nets": 24,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}

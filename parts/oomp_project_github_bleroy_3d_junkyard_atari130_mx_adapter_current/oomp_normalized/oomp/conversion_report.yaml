@@ -1,0 +1,89 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 432149c742fcf6067e1d03cd9f0ac99d3756fd5662772f381b3beeafbe943cda
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-9t51167f\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: aaa4a79f95e18ddb69c9c84f0173c8e405eeb7e54747c8a49b2dda3572e9b0b6
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-9t51167f\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 4bb4cb13b9f6fc0f07dd86613ae29163d10eb0c581df5dc96f7979c77a5ad233
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-9t51167f\oomp_project_input\data\kicad_file.kicad_pro
+  Atari130MX-adapter-FFC.kicad_sch:
+    sha256: ba8e0daef74583f43be1f653c7d92a33198e36a1163617a058f58c0ceb7d5a2d
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-9t51167f\oomp_project_input\data\kicad_file_sheets\Atari130MX-adapter-FFC.kicad_sch
+output_sha256:
+  working.kicad_pcb: a2651e95e61b61f621f73c2d0cecca146a34a2e3735a1ff89690f9a37983f688
+  working.kicad_sch: 2fdfac04d11dc968e60fb0286c6f0e8d2f784b66ceac04a57e3c70dbf214d4bf
+  working.kicad_pro: 4bb4cb13b9f6fc0f07dd86613ae29163d10eb0c581df5dc96f7979c77a5ad233
+  Atari130MX-adapter-FFC.kicad_sch: e4b8605cffb7b65b636a970027704ddf80158ac2eb814aceeb1109b99d4197d7
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 6
+  symbols_converted: 0
+  symbols_skipped: 5
+footprints:
+- reference: J8
+  source: Connector_FFC-FPC:Molex_200528-0260_1x26-1MP_P1.00mm_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J7
+  source: Atari130MX:1x24_P1.27mm_Edge_Back
+  status: skipped
+  reason: No approved OOMP match.
+- reference: JP1
+  source: Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: RV1
+  source: Atari130MX:Potentiometer_CUI-PTN06-D02CB20
+  status: skipped
+  reason: No approved OOMP match.
+- reference: REF**
+  source: Symbol:OSHW-Logo2_7.3x6mm_SilkScreen
+  status: skipped
+  reason: No approved OOMP match.
+- reference: G***
+  source: LOGO
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - RV1
+  source: Device:R_Potentiometer
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J8
+  source: Connector_Generic:Conn_01x26
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - JP1
+  source: Jumper:SolderJumper_2_Bridged
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0105'
+  source: power:GND2
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J7
+  source: Connector_Generic:Conn_01x24
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 4
+  netlist_nets: 27
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

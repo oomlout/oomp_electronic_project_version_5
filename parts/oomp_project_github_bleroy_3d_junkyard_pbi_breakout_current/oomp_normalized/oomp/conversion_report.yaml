@@ -1,0 +1,65 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 1d8a7cc0373a7316343a71a70742b8c4dd038375f0015f1b7f9bfef53e05fb2c
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-_ecstvrq\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: d1849b8a7aa0f83a8b971f01a0e2d8e136facdd9edc3a395f69a8cae65013393
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-_ecstvrq\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: ed0d4f786e2b27e9b8dab93410ecf9476a5cdd51eb3ec9e3ab8ac1256a82df60
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-_ecstvrq\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: eeae6d8950cfcf8a245f7e5d558c45f6a686b9d4a19d5ccc22d1052bbca49d68
+  working.kicad_sch: 5cbbf85558d4711738f556721ef16b1ce78c90bc96db4a9797bcc9a801deba93
+  working.kicad_pro: ed0d4f786e2b27e9b8dab93410ecf9476a5cdd51eb3ec9e3ab8ac1256a82df60
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 3
+  symbols_converted: 1
+  symbols_skipped: 2
+footprints:
+- reference: JP1
+  source: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: bullet-time:PBI Edge Connector
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J3
+  source: Connector_PinHeader_2.54mm:PinHeader_1x40_P2.54mm_Horizontal
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_40_pin
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: bf558dd4-8d3d-45ef-a498-4a11fb3f53f9
+symbols:
+- references:
+  - JP1
+  source: Jumper:Jumper_2_Open
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector_Generic:Conn_02x25_Odd_Even
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J3
+  source: Connector_Generic:Conn_01x40
+  status: converted
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_40_pin
+  target: OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_40_pin
+  linked_uuid: ec8ab13b-6cdc-4335-9b9a-223b9d0af31e
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 3
+  netlist_nets: 40
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly
