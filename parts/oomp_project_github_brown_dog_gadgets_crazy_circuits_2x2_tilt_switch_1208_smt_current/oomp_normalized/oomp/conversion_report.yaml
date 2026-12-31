@@ -1,0 +1,44 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: d8cc0e9000bccdcd8468768a8764f7cb76469c6e3ec197acf6fab6dbdcb184f1
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-n9j8ifhg\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: a562161f00fc3900e3705a065abd10781f3231c241b4df87d3b2431b8ec328ee
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-n9j8ifhg\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 9d7eb308c486f2e1b9fb8cdf629fc28ae75239b47d445082d529e2061d9c1500
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-n9j8ifhg\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 5fa48b30f8e407f862e4b0513140aad76e9f5c993c9209ca0c72ae71558a7c5e
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-n9j8ifhg\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 5af998cd772503feb55eb58bb2f0bf5115eb84dbed0327f0127925826b7bdc80
+  working.kicad_sch: ef428146829fc4e2f54ad3dab1fa49ec2bff7e0a2e3e6dc761e1481938c9079a
+  working.kicad_pro: 9d7eb308c486f2e1b9fb8cdf629fc28ae75239b47d445082d529e2061d9c1500
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 1
+  symbols_converted: 0
+  symbols_skipped: 1
+footprints:
+- reference: SW1
+  source: Crazy_Circuits:SWITCH-TILT-SMT-1208-2x2-CENTER
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - SW1
+  source: cache:crazy_circuits{colon}SW_TOGGLE
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 1
+  netlist_nets: 2
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

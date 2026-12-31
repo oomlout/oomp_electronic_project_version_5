@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-26.1000 -8.0000 70.2000 80.0000">
+<defs>
+<style>
+.page { fill: var(--brd-page, #FFFFFF); }
+.board { fill: var(--brd-board-fill, #FFFFFF); stroke: var(--brd-board-outline, #000000); stroke-width: 0.35; }
+.edge-cut { fill: none; stroke: var(--brd-board-outline, #000000); stroke-width: 0.25; }
+.mechanical-pad { fill: var(--brd-page, #FFFFFF); stroke: var(--brd-component-outline, #000000); stroke-width: 0.18; }
+.mounting-hole { fill: var(--brd-page, #FFFFFF); stroke: var(--brd-component-outline, #000000); stroke-width: 0.22; }
+.origin { fill: none; stroke: var(--brd-text, #000000); stroke-width: 0.18; }
+.leader { fill: none; stroke: var(--brd-text, #000000); stroke-width: 0.12; }
+.mechanical-text { fill: var(--brd-text, #000000); font-family: Arial, sans-serif; font-size: 1.0px; }
+</style>
+</defs>
+<rect class="page" x="-26.1000" y="-8.0000" width="70.2000" height="80.0000" />
+<rect class="board" x="0" y="0" width="18.0000" height="64.0000" rx="1.0" />
+<polyline class="edge-cut" points="0.0000,58.0000 0.0000,6.0000" />
+<polyline class="edge-cut" points="6.0000,0.0000 12.0000,0.0000" />
+<polyline class="edge-cut" points="12.0000,64.0000 6.0000,64.0000" />
+<polyline class="edge-cut" points="18.0000,6.0000 18.0000,58.0000" />
+<polyline class="edge-cut" points="0.0000,6.0000 0.0513,5.2168 0.2044,4.4471 0.4567,3.7039 0.8038,3.0000 1.2399,2.3474 1.7574,1.7574 2.3474,1.2399 3.0000,0.8038 3.7039,0.4567 4.4471,0.2044 5.2168,0.0513 6.0000,0.0000" />
+<polyline class="edge-cut" points="6.0000,64.0000 5.2168,63.9487 4.4471,63.7956 3.7039,63.5433 3.0000,63.1962 2.3474,62.7601 1.7574,62.2426 1.2399,61.6526 0.8038,61.0000 0.4567,60.2961 0.2044,59.5529 0.0513,58.7832 0.0000,58.0000" />
+<polyline class="edge-cut" points="12.0000,0.0000 12.7832,0.0513 13.5529,0.2044 14.2961,0.4567 15.0000,0.8038 15.6526,1.2399 16.2426,1.7574 16.7601,2.3474 17.1962,3.0000 17.5433,3.7039 17.7956,4.4471 17.9487,5.2168 18.0000,6.0000" />
+<polyline class="edge-cut" points="18.0000,58.0000 17.9487,58.7832 17.7956,59.5529 17.5433,60.2961 17.1962,61.0000 16.7601,61.6526 16.2426,62.2426 15.6526,62.7601 15.0000,63.1962 14.2961,63.5433 13.5529,63.7956 12.7832,63.9487 12.0000,64.0000" />
+<line class="origin" x1="-1.2000" y1="0" x2="5.0000" y2="0" />
+<line class="origin" x1="0" y1="-1.2000" x2="0" y2="5.0000" />
+<circle class="origin" cx="0" cy="0" r="0.55" />
+<text class="mechanical-text" x="0.8" y="-0.8">0,0</text>
+<text class="mechanical-text" x="5.4000" y="-0.55">+X</text>
+<text class="mechanical-text" x="0.4" y="5.8000">+Y</text>
+<circle class="mechanical-pad" cx="9.0000" cy="4.5000" r="2.8500" />
+<circle class="mounting-hole" cx="9.0000" cy="4.5000" r="1.6000" />
+<line class="leader" x1="9.0000" y1="4.5000" x2="-1.0000" y2="4.5000" />
+<text class="mechanical-text" x="-1.0000" y="4.5000" text-anchor="end"><tspan x="-1.0000" dy="0">MH1 REF**</tspan><tspan x="-1.0000" dy="1.3500">Mounting Hole 3.2 mm Round Plated</tspan><tspan x="-1.0000" dy="1.3500">x 9.000 y 4.500</tspan><tspan x="-1.0000" dy="1.3500">dia 3.2 mm PTH</tspan></text>
+</svg>

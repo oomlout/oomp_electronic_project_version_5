@@ -1,0 +1,71 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 62810689de0f50980554a6979e8a6aea5f44951b5c816cb87c48a21c7e903729
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-vw3m2rjz\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: f47855317cdb5384090c29886bf0053b0eb19142d8379f59c2ce730280b5455e
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-vw3m2rjz\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 0ab37d555af0ee4c78b8cf95d91b396ae61a239f25a6a79bde2edc5a06f41e68
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-vw3m2rjz\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 9b19856f2bee3c673d88daaeca87aea1e819edd0673ecefa50c155a2c9ee72af
+  working.kicad_sch: e1249655eedd8e27af0864c1f84b3567a72477de9b7868c06866ea6fee81d6c4
+  working.kicad_pro: 0ab37d555af0ee4c78b8cf95d91b396ae61a239f25a6a79bde2edc5a06f41e68
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 3
+  symbols_converted: 0
+  symbols_skipped: 3
+footprints:
+- reference: U1
+  source: Package_SO:TSSOP-28_4.4x9.7mm_P0.65mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: Connector_PinHeader_2.54mm:PinHeader_1x14_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_14_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 62dbcb9e-8db6-4df6-975a-b4c02bdf9b6c
+- reference: J1
+  source: Connector_PinHeader_2.54mm:PinHeader_1x14_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_14_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: dd45b8ce-8b1f-447f-bb35-9d0545bccf7b
+symbols:
+- references:
+  - J2
+  source: Connector:Conn_01x14_Pin
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_14_pin
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: 4e4d6996-80fb-4467-af88-db59ad9e660c
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector:Conn_01x14_Pin
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_14_pin
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: 641b6e65-e5df-4374-a926-75f5cbcb5975
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: Audio:PCM3060
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 3
+  netlist_nets: 28
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

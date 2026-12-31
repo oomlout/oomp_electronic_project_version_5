@@ -1,0 +1,118 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 766ddf8eb8e218287a88c5f29be442a422c73e94b93d1b9b3a98466478006342
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-oxmnmji9\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: ee0418fbcf07610886fda496eb80906ef1072891da41eec1c935fcea7842bf45
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-oxmnmji9\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: b507da461dff291b6b323982808e83ff98d44e9905b0f26374206440b6417f4a
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-oxmnmji9\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: bf0e5acc0d0fda95d169cf464c6b5ec07e4c4ed049b27c589fb5ce5253abd429
+  working.kicad_sch: 89e4632074ecf38c25e30e287c43750f65a22306744b056519e9d1c5822fb5d9
+  working.kicad_pro: b507da461dff291b6b323982808e83ff98d44e9905b0f26374206440b6417f4a
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 7
+  symbols_converted: 0
+  symbols_skipped: 9
+footprints:
+- reference: TP3
+  source: TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: TP4
+  source: TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: TP1
+  source: TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: TP2
+  source: TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C1
+  source: Capacitor_SMD:C_0603_1608Metric
+  status: skipped
+  oomp_id: electronic_capacitor_0603_100_nano_farad
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 7afd8c54-b5f9-4cfc-b3d2-adc1c330d86e
+- reference: TP5
+  source: TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U1
+  source: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - TP2
+  source: Connector:TestPoint_Small
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: power:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: Device:C_Small
+  status: skipped
+  oomp_id: electronic_capacitor_0603_100_nano_farad
+  reason: Embedded symbol differs from the installed KiCad master.
+  linked_uuid: 4f49a3f2-a40b-4f5c-b39f-0f20b8a679d5
+  file: kicad_file.kicad_sch
+- references:
+  - TP3
+  source: Connector:TestPoint_Small
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - TP5
+  source: Connector:TestPoint_Small
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - TP4
+  source: Connector:TestPoint_Small
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - TP1
+  source: Connector:TestPoint_Small
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: MagnTek:MT6701-CT
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 7
+  netlist_nets: 7
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

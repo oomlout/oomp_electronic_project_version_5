@@ -1,0 +1,103 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: d81d659e7e8c5f17e425d4984d19862ae077da9909bbfbb88d6cb7e0664ca3d1
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-_144pvkk\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 162b2b75c6cb173a3c3ba665e2010990f357dcfb07052cb4bd92047837dd6212
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-_144pvkk\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 03ca05d58e535ffc2751abe7afa2f1ca3d576186f9b01a2f237ce42eff22b5f5
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-_144pvkk\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 6817b8b9d303531afde7e6522be3173648da36a4cbbc16558eb47028ddd68806
+  working.kicad_sch: 45cc06e4c8d5c67d05321e2c1a280e758729ca907a8523655edbc773ffd9f33b
+  working.kicad_pro: 03ca05d58e535ffc2751abe7afa2f1ca3d576186f9b01a2f237ce42eff22b5f5
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 6
+  symbols_converted: 0
+  symbols_skipped: 8
+footprints:
+- reference: J1
+  source: BreadModular_AudioJacks:Jack_3.5mm_QingPu_WQP-PJ366ST_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: BreadModular_AudioJacks:Jack_3.5mm_QingPu_WQP-PJ366ST_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: JACK2
+  source: Connector_PinSocket_2.54mm:PinSocket_1x05_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: JACK1
+  source: Connector_PinSocket_2.54mm:PinSocket_1x05_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: V_SUPPLY1
+  source: BreadModular_MISC:Power_Connector
+  status: skipped
+  reason: No approved OOMP match.
+- reference: GND1
+  source: BreadModular_MISC:Power_Connector
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - V_SUPPLY1
+  source: Connector:Conn_01x05_Pin
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: power:+5V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR05'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: Connector_Audio:AudioJack3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - JACK2
+  source: Connector:Conn_01x05_Socket
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector_Audio:AudioJack3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - JACK1
+  source: Connector:Conn_01x05_Socket
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - GND1
+  source: Connector:Conn_01x05_Pin
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 6
+  netlist_nets: 12
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

@@ -1,0 +1,56 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 1b4bba58a38333ad281f6a1dbf48eed7d603c2ab68cd9bf1bf0bb82a32397edf
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-e4ip4mhb\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: d4fa8eeb2685285cfd2c9eabffb526a6508d36977a02cf8afa8a8d6602b1bc62
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-e4ip4mhb\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 9d7eb308c486f2e1b9fb8cdf629fc28ae75239b47d445082d529e2061d9c1500
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-e4ip4mhb\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 6cecede23929a249bfd41c5bdbcd7bce0b6ec06e6a083326bae56a77854856d5
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-e4ip4mhb\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 6c48eaa2c05fabf631498116a91320601692723bc2ef2a1d73747a163fee6ad4
+  working.kicad_sch: 83fa0e559756237f915fa3b1ce78701183f9d4737a309c0d22bd5177f71603c0
+  working.kicad_pro: 9d7eb308c486f2e1b9fb8cdf629fc28ae75239b47d445082d529e2061d9c1500
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 1
+  symbols_converted: 0
+  symbols_skipped: 3
+footprints:
+- reference: PAD1
+  source: Crazy_Circuits:TOUCH-SMT-2x2
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - PAD1
+  source: cache:crazy_circuits{colon}CapTouch_Pad
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: cache:crazy_circuits{colon}GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: cache:crazy_circuits{colon}VCC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 1
+  netlist_nets: 2
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

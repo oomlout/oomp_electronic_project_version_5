@@ -1,0 +1,61 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "b11b3decf0965ae133063844dccc390c129ff1d53dc214b16a7da99d1e6351c8",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-afb8s1il\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "f4355e8d833becc57fcfbde74a760f0ec6bb9c60858fab521014675d48300891",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-afb8s1il\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "9d7eb308c486f2e1b9fb8cdf629fc28ae75239b47d445082d529e2061d9c1500",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-afb8s1il\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    },
+    "source_eagle.sch": {
+      "sha256": "b192e92cca1aac85cc19d87aff6c452a692b9b2a3487c97e570490febb717af8",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-afb8s1il\\oomp_project_input\\data\\source_eagle.sch"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "c8e431e0ec7e7cae28b2af4e5f537d4776fe588fae949f307d6c8201fc08b691",
+    "working.kicad_sch": "0b84d83e860aee49ace806ff3dbefd90342e50a606060b02b62ace7e3183920c",
+    "working.kicad_pro": "9d7eb308c486f2e1b9fb8cdf629fc28ae75239b47d445082d529e2061d9c1500",
+    "sym-lib-table": "21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786",
+    "fp-lib-table": "01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 1,
+    "symbols_converted": 0,
+    "symbols_skipped": 1
+  },
+  "footprints": [
+    {
+      "reference": "U1",
+      "source": "Crazy_Circuits:DIP8-3x4-555Timer",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "U1"
+      ],
+      "source": "cache:crazy_circuits{colon}555TIMER",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 1,
+    "netlist_nets": 8,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}

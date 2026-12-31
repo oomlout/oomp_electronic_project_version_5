@@ -1,0 +1,130 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 78f23f94f142b965c28fc687a60a452e1eca242b8848ae71061a537954f0bfd0
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-dwg7vqm2\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 0f2f9d753dcc8c48366928400d7f550a3312f73eeda0b2eba75f28646669aa7e
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-dwg7vqm2\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 5db7c3c0594e9d030539da8c41cfdfd751dca4717d5ef563265cf2c942058f56
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-dwg7vqm2\oomp_project_input\data\kicad_file.kicad_pro
+  sym-lib-table:
+    sha256: ffbb7d9c9a5a12acc6e3317701fabea5d9a91bd276f344f0e3de7de2c7eef40f
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-dwg7vqm2\oomp_project_input\data\sym-lib-table
+  fp-lib-table:
+    sha256: 189f9b3b6d0086c6b5b8146f83121b1079c04a4da4ce4b0e48b3c845db53c6f0
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-dwg7vqm2\oomp_project_input\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: db7412d187f748804077e3534b21d9e66cd69df596be22822d63a04e819474c1
+  working.kicad_sch: c4c277561c086eede35dcb782b4635e8fe159b7736bd6a9a2323d360ff2980d1
+  working.kicad_pro: 5db7c3c0594e9d030539da8c41cfdfd751dca4717d5ef563265cf2c942058f56
+  sym-lib-table: 1429c837c62b43bb906cd48f71318849d59ae4f2ed93e72f8ee06b29dd0009d2
+  fp-lib-table: 0549c359ad7a332835ada6ca55a02889aa608e1da2e5c1c046bcd8cd05342ee4
+summary:
+  footprints_converted: 0
+  footprints_skipped: 4
+  symbols_converted: 1
+  symbols_skipped: 11
+footprints:
+- reference: J2
+  source: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J5
+  source: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 688803d7-a718-4919-9f64-d2cf733e8370
+- reference: J1
+  source: eDP_Connector:IPEX_20455-040E-76
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J4
+  source: HDMI_MALE_HORIZONTAL:HDMI-SMD_HYC109-HDMIA19-160
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - '#PWR01'
+  source: power:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J4
+  source: Connector:HDMI_A_1.4
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J5
+  source: Connector_Generic:Conn_01x04
+  status: converted
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+  target: OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+  linked_uuid: 60f70305-a112-4b8a-a37c-6d72e0bbcb2f
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR06'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: eDP_Connector:20455-040E-76
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR010'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: Connector_Generic:Conn_01x04
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR05'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR07'
+  source: power:+5V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR04'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR03'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: power:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 4
+  netlist_nets: 30
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

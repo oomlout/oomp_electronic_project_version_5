@@ -1,0 +1,56 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: ebacda490127acac10db88f9e656d18a295010963ef5ea31d701d4b2ed69f5b7
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-eh5sy6xu\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 4744fc7bc5fd84f26b22151885ff8e1116a047ad3258db91ef95baf59a5d8c67
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-eh5sy6xu\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 9d7eb308c486f2e1b9fb8cdf629fc28ae75239b47d445082d529e2061d9c1500
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-eh5sy6xu\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 85fd4fad2a5fd235b10868771a94996aae7e3cf8880cc2270ce1674aa535d8ce
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-eh5sy6xu\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 3d267bea3eadbdac173de6b9911523db83f9146e4a8dcbf2e8824c9da93b12a0
+  working.kicad_sch: fc6e932f2108f070864654dc18cd9594536d38435275c937c385a6f9afd028e7
+  working.kicad_pro: 9d7eb308c486f2e1b9fb8cdf629fc28ae75239b47d445082d529e2061d9c1500
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 1
+  symbols_converted: 0
+  symbols_skipped: 3
+footprints:
+- reference: LED1
+  source: Crazy_Circuits:LED-5MM-TH-2x2
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - LED1
+  source: cache:crazy_circuits{colon}LED
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: cache:crazy_circuits{colon}VCC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: cache:crazy_circuits{colon}GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 1
+  netlist_nets: 2
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

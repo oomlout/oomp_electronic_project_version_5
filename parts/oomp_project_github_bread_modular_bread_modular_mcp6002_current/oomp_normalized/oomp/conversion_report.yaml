@@ -1,0 +1,161 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: f885dbc5deae3e602c2330bcbbed2e6ded0f2267faf4570abd88dabbdb76e1a1
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-2h7exexn\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 17528db0193ab967aa940f59a0f53eb2f4664481d61ce1e45f8ea0b619b35fd2
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-2h7exexn\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 9aab372a3190a27b8bc87beed0129b469857a48cbd260751710878d2afdbdad5
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-2h7exexn\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 123a6f983f0a070dfbbb475e4d4f821a88e188dc2c600ff7cb008112fe8e24c9
+  working.kicad_sch: 8333d1f7b5c149ee77b65ff2e46e7e6d64afe73c6af9c9c7aac0a2dc2c0a2d80
+  working.kicad_pro: 9aab372a3190a27b8bc87beed0129b469857a48cbd260751710878d2afdbdad5
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 6
+  symbols_converted: 0
+  symbols_skipped: 16
+footprints:
+- reference: U1
+  source: Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: INPUT2
+  source: Connector_PinSocket_2.54mm:PinSocket_1x07_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U2
+  source: Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C1
+  source: Capacitor_SMD:C_0402_1005Metric
+  status: skipped
+  oomp_id: electronic_capacitor_0402_100_nano_farad
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 81fcfaf9-32df-43d2-9bb1-b9d1143f3265
+- reference: INPUT1
+  source: Connector_PinSocket_2.54mm:PinSocket_1x07_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C2
+  source: Capacitor_SMD:C_0402_1005Metric
+  status: skipped
+  oomp_id: electronic_capacitor_0402_100_nano_farad
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: d65f2da0-7db3-4e77-bcc9-afff79378c07
+symbols:
+- references:
+  - '#PWR03'
+  source: power:+5V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: Amplifier_Operational:MCP6002-xSN
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U2
+  source: Amplifier_Operational:MCP6002-xSN
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U2
+  source: Amplifier_Operational:MCP6002-xSN
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - INPUT2
+  source: Connector:Conn_01x07_Socket
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR06'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: Amplifier_Operational:MCP6002-xSN
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U2
+  source: Amplifier_Operational:MCP6002-xSN
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C2
+  source: Device:C
+  status: skipped
+  oomp_id: electronic_capacitor_0402_100_nano_farad
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: b426aea7-ff0b-4492-adde-141982730276
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: Amplifier_Operational:MCP6002-xSN
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR04'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - INPUT1
+  source: Connector:Conn_01x07_Socket
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: power:+5V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: Device:C
+  status: skipped
+  oomp_id: electronic_capacitor_0402_100_nano_farad
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: eaa1b0df-dc12-460f-90ff-ad3aed7f105d
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR05'
+  source: power:+5V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 6
+  netlist_nets: 14
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

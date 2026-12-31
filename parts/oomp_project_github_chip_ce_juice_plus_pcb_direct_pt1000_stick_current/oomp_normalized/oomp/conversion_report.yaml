@@ -1,0 +1,79 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: b0c6d1920d92e94f94e933c28158bec8da9abf4e2a13b74b69044dcffa157cd9
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-96i2gyqm\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: aa515c03807c6b1ea790c70103e31867032892b4d821f56ce023d76b0f212cb3
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-96i2gyqm\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: fd8d3fc98e5510610bfcadc9ba8ff88fb8b2182410b34a0c9c73af82c4bade5f
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-96i2gyqm\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: f025f72d019ac602975e635456ed88bbc3b9379b8d58ca3630bc39cbbd80103c
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-96i2gyqm\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 07910e2fb77f62c6d6543b87231fb38d3bb9137aa16d223ea08c092d4917b62b
+  working.kicad_sch: 5cb3819b401b71f5781977e4083f7d4173d8b9239c4fe5b88f92db4ec21dbb7d
+  working.kicad_pro: fd8d3fc98e5510610bfcadc9ba8ff88fb8b2182410b34a0c9c73af82c4bade5f
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 4
+  symbols_converted: 0
+  symbols_skipped: 4
+footprints:
+- reference: R1
+  source: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+  status: skipped
+  oomp_id: electronic_resistor_0805_1500_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-000063062f32
+- reference: U1
+  source: custom-footprints:BTT_OCTOPUS_WIFI_SLOT
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: Connector_JST:JST_XH_S2B-XH-A-1_1x02_P2.50mm_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: Connector_JST:JST_XH_S2B-XH-A-1_1x02_P2.50mm_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - U1
+  source: cache:custom-symbols_BTT_OCTOPUS_WIFI_SLOT
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: cache:Connector_Conn_01x02_Female
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: cache:Connector_Conn_01x02_Female
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: cache:Device_R_US
+  status: skipped
+  oomp_id: electronic_resistor_0805_1500_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 42f565e8-84e1-5c5f-a7dd-3e01b829d105
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 4
+  netlist_nets: 18
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

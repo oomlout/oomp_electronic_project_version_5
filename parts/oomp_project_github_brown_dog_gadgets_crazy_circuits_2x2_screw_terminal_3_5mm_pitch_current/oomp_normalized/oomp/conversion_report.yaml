@@ -1,0 +1,44 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 03881b6ae5cdb6f119f58715fb5b57ec42a07387a6c85739a848001642e10e23
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-7dei6ug8\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: bc0875af14fcf7f0bbd1435c219d967ca21556b0d907d00577675241cd8894a7
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-7dei6ug8\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 9d7eb308c486f2e1b9fb8cdf629fc28ae75239b47d445082d529e2061d9c1500
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-7dei6ug8\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: c795775bf5c93ddde85941aabfd5756d4840cd431cadef23e0f0eed492b669b6
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-7dei6ug8\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 6c370d70b2f52ff4b1643834f8f71f9db017c8dbe699acca7c92a32f639a42cd
+  working.kicad_sch: 3861abca755917f1647359f113e60c3865b51e7247834f5e44154f304248fbac
+  working.kicad_pro: 9d7eb308c486f2e1b9fb8cdf629fc28ae75239b47d445082d529e2061d9c1500
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 1
+  symbols_converted: 0
+  symbols_skipped: 1
+footprints:
+- reference: J1
+  source: Crazy_Circuits:SCREW-TERMINAL-3.5MM-TH-2x2
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - J1
+  source: cache:crazy_circuits{colon}Conn_2
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 1
+  netlist_nets: 2
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

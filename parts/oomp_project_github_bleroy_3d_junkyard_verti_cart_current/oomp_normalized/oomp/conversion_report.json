@@ -1,0 +1,76 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "0cb73b69b2477ea564fb9ae357f0e87c967b0754c68fb06bfef8eddef70f2225",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-qhbbq_a_\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "a178127ddc6d52ffd6b2923e44acfa558672e2df5ecccefb7153d07687d09633",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-qhbbq_a_\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "dc3123ba816d48923ba9fbccc6640d872aef26c6d87128e399d3fc5c01e5701f",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-qhbbq_a_\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    },
+    "sym-lib-table": {
+      "sha256": "8ac6950c9d152bc2fb2b64f4e745ee13e6babda0de619a566e6ad37b21b902e8",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-qhbbq_a_\\oomp_project_input\\data\\sym-lib-table"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "a2d3cfc3ddf2936eef5cf050c69a665aa8cf35e96f743c611509227a45e391bc",
+    "working.kicad_sch": "c6bc76423508fa42f56962d5bba2c5f97dfdd9f094bd92545a8cd9a33e7118e6",
+    "working.kicad_pro": "dc3123ba816d48923ba9fbccc6640d872aef26c6d87128e399d3fc5c01e5701f",
+    "sym-lib-table": "1b4935aa3e4d50efd55f3046c2aed1b411c50ebb68ce8cf92d3141866d7170d7",
+    "fp-lib-table": "01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 2,
+    "symbols_converted": 0,
+    "symbols_skipped": 2
+  },
+  "footprints": [
+    {
+      "reference": "J1",
+      "source": "Library:Atari Cartridge Edge Connector",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "J2",
+      "source": "Library:Atari_Cartridge_Connector",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "J2"
+      ],
+      "source": "Connector_Generic:Conn_02x15_Top_Bottom",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J1"
+      ],
+      "source": "Connector_Generic:Conn_02x15_Top_Bottom",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 2,
+    "netlist_nets": 30,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}

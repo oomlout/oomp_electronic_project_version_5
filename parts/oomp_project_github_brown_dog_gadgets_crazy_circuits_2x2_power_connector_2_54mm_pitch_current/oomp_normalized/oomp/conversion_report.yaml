@@ -1,0 +1,53 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: a03589e93f9ef69727111531957dc34770fa62d35bc3d01e78196b8d5941f4e2
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-xj7afsyg\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 1efb554478443ddf426b35cfb8ab947017d47a31ac5d422aa364f0d9bd667a95
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-xj7afsyg\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: eb521d668ed3132518582b3f47f93ee0ff0d371309f08b0222da63d88cd7a575
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-xj7afsyg\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 7c55f52963a3ab1b937b8942b275058853dfffba3b21c76f0277f7961a21a4c2
+  working.kicad_sch: 86f2e7db798c4b3aa53f45f6b858c3f1805d0d6be86f6a4b01b5a0c7e1bdb7ca
+  working.kicad_pro: eb521d668ed3132518582b3f47f93ee0ff0d371309f08b0222da63d88cd7a575
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 1
+  symbols_converted: 0
+  symbols_skipped: 3
+footprints:
+- reference: J1
+  source: Crazy_Circuits:POWER-2.54mm-th-2x2
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - '#PWR0102'
+  source: crazy_circuits:VCC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0101'
+  source: crazy_circuits:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: crazy_circuits:HEADER-MALE-2POS-TH-1x02-P0.1IN
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 1
+  netlist_nets: 2
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

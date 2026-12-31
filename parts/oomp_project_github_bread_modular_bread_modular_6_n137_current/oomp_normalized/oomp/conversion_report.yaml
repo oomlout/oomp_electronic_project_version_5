@@ -1,0 +1,64 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 318c7c34352f1b848dce8bc0e9101e4fc15acd6a09f93392c0cf8f70ab3bf651
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-33vxzxcq\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 60cf2b98e56d186723423678ddffb81147f8e562c612643a7007c61e64d2528e
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-33vxzxcq\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 0091302b50332e378e0b6be5864a8cd5fdb0d51de4c741dc37ac406abb010531
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-33vxzxcq\oomp_project_input\data\kicad_file.kicad_pro
+  sym-lib-table:
+    sha256: c44ffddc3ec4ffd651402d8ca8061bcb7c9d3c2e3613213b01785347e74dc259
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-33vxzxcq\oomp_project_input\data\sym-lib-table
+output_sha256:
+  working.kicad_pcb: cc7101cec755d9df009a2db3e969a25c6470866aa183941349f4eb6bd1dc7219
+  working.kicad_sch: 23e59037f352dc0c30c0a86438f132edc0907764b7e702f3cca8fe89ddc6e9c2
+  working.kicad_pro: 0091302b50332e378e0b6be5864a8cd5fdb0d51de4c741dc37ac406abb010531
+  sym-lib-table: c7dc26afcffcf8fb51007e34185508be82a5ed63fecdb9fcbbf1e8910dc23b08
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 3
+  symbols_converted: 0
+  symbols_skipped: 3
+footprints:
+- reference: U2
+  source: BreadModular_MISC:SOIC-8 2.54
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J4
+  source: Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J3
+  source: Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - J3
+  source: Connector:Conn_01x04_Pin
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U2
+  source: symbols:PT8211
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J4
+  source: Connector:Conn_01x04_Pin
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 3
+  netlist_nets: 8
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly
