@@ -1,0 +1,225 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: b6d7124a10fe617d244b60151cdda293d26edcbc22b9d70530d4c1b923cc1b8b
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-kdrc7n5_\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 50a6dfcf7e7437a50e34e01017e54b399a396921318728a724671426b4a8f36e
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-kdrc7n5_\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 085fec3c39826f5555fcdc63bff7458bb9f9fcece0d8208a98b6e024aa9ba05c
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-kdrc7n5_\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 31b04f15a14ed58a9a52d735a6af85d5911d6f671440fd5ead64ea38416ff053
+  working.kicad_sch: 1b91d685100c7f5dd56f7e3ccfb909a4602b3c9f29cb3e2700b410f7f9c2a029
+  working.kicad_pro: 085fec3c39826f5555fcdc63bff7458bb9f9fcece0d8208a98b6e024aa9ba05c
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 13
+  symbols_converted: 4
+  symbols_skipped: 17
+footprints:
+- reference: Q2
+  source: Package_TO_SOT_THT:TO-92_Inline_Horizontal1
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R3
+  source: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+  status: skipped
+  oomp_id: electronic_resistor_quarter_watt_through_hole_1000_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 49f75129-2c55-47ca-b8cb-f23da33c45d9
+- reference: D1
+  source: LED_THT:LED_D3.0mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R2
+  source: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+  status: skipped
+  oomp_id: electronic_resistor_quarter_watt_through_hole_1000_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 5d31022c-4d83-41dc-bede-a732c9e09e47
+- reference: C4
+  source: Capacitor_THT:CP_Radial_D5.0mm_P2.00mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C3
+  source: Capacitor_THT:CP_Radial_D5.0mm_P2.00mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+  status: skipped
+  oomp_id: electronic_resistor_quarter_watt_through_hole_330_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 88a34d59-6295-4a16-a133-017644e42e3f
+- reference: R4
+  source: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+  status: skipped
+  oomp_id: electronic_resistor_quarter_watt_through_hole_330_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: a4626924-41a6-41a1-9054-387507a47c24
+- reference: Q1
+  source: Package_TO_SOT_THT:TO-92_Inline_Horizontal1
+  status: skipped
+  reason: No approved OOMP match.
+- reference: D2
+  source: LED_THT:LED_D3.0mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: SW2
+  source: Kits:SW-SMD_3P-P1.50_L2.7-W6.6
+  status: skipped
+  reason: No approved OOMP match.
+- reference: kibuzzard-6AC559DE
+  source: kibuzzard-6AC559DE
+  status: skipped
+  reason: No approved OOMP match.
+- reference: BT1
+  source: bugbounty:BAT_BAT-HLD-001
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - '#PWR03'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR09'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - BT1
+  source: Device:Battery_Cell
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR05'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R4
+  source: Device:R_Small
+  status: converted
+  oomp_id: electronic_resistor_quarter_watt_through_hole_330_ohm
+  target: OOMP:electronic_resistor_quarter_watt_through_hole_330_ohm
+  linked_uuid: 3f74f0cf-2f2e-4a31-adb7-e76977dc23fe
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR011'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C3
+  source: Device:C_Polarized_Small_US
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - Q1
+  source: Transistor_BJT:BC547
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R3
+  source: Device:R_Small
+  status: converted
+  oomp_id: electronic_resistor_quarter_watt_through_hole_1000_ohm
+  target: OOMP:electronic_resistor_quarter_watt_through_hole_1000_ohm
+  linked_uuid: 72d48105-4878-4dc6-9b84-9e3571bb443d
+  file: kicad_file.kicad_sch
+- references:
+  - D1
+  source: Device:LED_Small
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C4
+  source: Device:C_Polarized_Small_US
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR04'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR010'
+  source: power:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - SW2
+  source: Switch:SW_DPDT_x2
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R2
+  source: Device:R_Small
+  status: converted
+  oomp_id: electronic_resistor_quarter_watt_through_hole_1000_ohm
+  target: OOMP:electronic_resistor_quarter_watt_through_hole_1000_ohm
+  linked_uuid: bbffc33c-ea8d-48a9-bab4-e9a3bd8a9adb
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR07'
+  source: power:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: Device:R_Small
+  status: converted
+  oomp_id: electronic_resistor_quarter_watt_through_hole_330_ohm
+  target: OOMP:electronic_resistor_quarter_watt_through_hole_330_ohm
+  linked_uuid: d48ff8ff-0686-48e9-b7a3-05e4382790ce
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR08'
+  source: power:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - Q2
+  source: Transistor_BJT:BC547
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - D2
+  source: Device:LED_Small
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR06'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 12
+  netlist_nets: 8
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly
