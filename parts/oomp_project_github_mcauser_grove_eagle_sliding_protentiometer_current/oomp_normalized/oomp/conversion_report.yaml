@@ -1,0 +1,153 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 310211a5d59991449280941788f2642f58055b77bb8d6450c0c971e677e50751
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-m2ngxdc6\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: a1629ccfa6d681babd84e4efb91b1457b40143575185d970da75e7f82f6309f5
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-m2ngxdc6\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 03f36f714e9f6704c8390dad4590c0c63ea50669fadbcca9cb4f4de91be6c0c1
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-m2ngxdc6\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.brd:
+    sha256: e36059504f891b9ed9ad0798d31bbaaf592e9807fff7183078a35b19d27d878f
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-m2ngxdc6\oomp_project_input\data\source_eagle.brd
+  source_eagle.sch:
+    sha256: 9431b62b72c1e275e7f637f5d53cd3862efb93404a49a17fee6b286ffb5a0157
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-m2ngxdc6\oomp_project_input\data\source_eagle.sch
+  sym-lib-table:
+    sha256: 64fb876909fead6ca84e7668f6503dc8d722719f85eb874c353f51d76298a707
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-m2ngxdc6\oomp_project_input\data\sym-lib-table
+  fp-lib-table:
+    sha256: 75ed56e69cc038af44b0007ff7b853adefba9fdbb00aab67d2637f470cf78561
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-m2ngxdc6\oomp_project_input\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: 8d5e9efb8cb274cff54509a9fdd271da3ae89e2cf446f74084d27c2281458a3b
+  working.kicad_sch: 7b7bc4f8c0e283841897a6ae1e80ad97cf8d811d9c8bf957d2c94daab7571dec
+  working.kicad_pro: 03f36f714e9f6704c8390dad4590c0c63ea50669fadbcca9cb4f4de91be6c0c1
+  sym-lib-table: ec94af13c8525fdaaf240960dc16ea715a0c9f03682afa2a9faee17843759b08
+  fp-lib-table: f96b0f674c7ebaf430c0ad16505048a8308ab9fd5728ef0f4e7f92e27bfaa502
+summary:
+  footprints_converted: 0
+  footprints_skipped: 9
+  symbols_converted: 0
+  symbols_skipped: 9
+footprints:
+- reference: C1
+  source: working-import-fps:0805
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 57b09560-4e9d-46d5-ab5b-8a18ec45d354
+- reference: R2
+  source: working-import-fps:0805
+  status: skipped
+  oomp_id: electronic_resistor_0805_1000_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 61360945-6ac1-4ab6-8e37-c396ee86e12f
+- reference: U1
+  source: working-import-fps:3U-DIM-W_-DRILL
+  status: skipped
+  oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 7df22b4c-8c87-486d-9523-845fdbc1c9fa
+- reference: LED0
+  source: working-import-fps:LED-0805
+  status: skipped
+  oomp_id: electronic_led_0805
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: a7cb8ad3-8864-4a7e-a779-fed2805fceef
+- reference: J1
+  source: working-import-fps:4P-2.0
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C2
+  source: working-import-fps:0805
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: d818b450-6185-4541-b2eb-3995908694ab
+- reference: R1
+  source: working-import-fps:3P-SQUA-45.6X10X5.8H
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U$1
+  source: working-import-fps:TWIGLOGO
+  status: skipped
+  reason: No approved OOMP match.
+- reference: LOGO1
+  source: working-import-fps:OSHW_FILLX200_NOTEXT
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - J1
+  source: working-eagle-import:TWIG-4P-2.0-2.0
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U$1
+  source: working-eagle-import:LOGO-TWIG
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C2
+  source: working-eagle-import:C-0805
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 1cb1985d-3924-4041-8d58-24a139929f50
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: working-eagle-import:TWIG'3U'
+  status: skipped
+  oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
+  reason: OOMP symbol master unavailable.
+  linked_uuid: 3c03fdd5-65e5-4566-a499-fb9c601dcd28
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: working-eagle-import:C-0805
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 554a8050-6da4-413b-b3e2-621f388eca45
+  file: kicad_file.kicad_sch
+- references:
+  - LED0
+  source: working-eagle-import:LED'0805'
+  status: skipped
+  oomp_id: electronic_led_0805
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 928aaa6d-3ed1-4855-9f7f-0e7374a97df3
+  file: kicad_file.kicad_sch
+- references:
+  - LOGO1
+  source: working-eagle-import:LOGO-OSHW-FILLX0200-NT
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R2
+  source: working-eagle-import:R-0805
+  status: skipped
+  oomp_id: electronic_resistor_0805_1000_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: ccab0504-ab46-494b-b8f4-5d3f64091e20
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: working-eagle-import:R-POTENTIOMETER
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 9
+  netlist_nets: 5
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

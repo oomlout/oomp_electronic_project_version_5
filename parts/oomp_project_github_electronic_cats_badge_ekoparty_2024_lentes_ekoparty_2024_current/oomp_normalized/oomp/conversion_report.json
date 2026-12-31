@@ -1,0 +1,79 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "4f6d94e1a4389daf79044246bedd105934aaaf8d6fc62eebfa725c9749c850f5",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-w0sthqgj\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "ec4a9f1282b4c5762f5acda21b3791d1dbbd4268f85d7b9fb5c18ab348605846",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-w0sthqgj\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "e621993724849fcb61ac204cdbec25de52ad10b7bcf0226e65856c34c1666449",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-w0sthqgj\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "dd718d95ca54c956abdefb32fdedb361058076bf5fc1f48600ede0d67cfba09b",
+    "working.kicad_sch": "94a53a0cb319febfdb27ca2571b1cbd7f703c444e8d5ac3c7b6afc1e4d02ac6b",
+    "working.kicad_pro": "e621993724849fcb61ac204cdbec25de52ad10b7bcf0226e65856c34c1666449",
+    "sym-lib-table": "21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786",
+    "fp-lib-table": "01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 4,
+    "symbols_converted": 1,
+    "symbols_skipped": 0
+  },
+  "footprints": [
+    {
+      "reference": "Ref**",
+      "source": "Eko2024:llama-2-flaca",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "Ref**",
+      "source": "Eko2024:llama intermedia_Contorno",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "G***",
+      "source": "LOGO",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "J2",
+      "source": "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical",
+      "status": "skipped",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "5526a360-9709-4302-bffd-7b5b970363d3"
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "J2"
+      ],
+      "source": "Connector_Generic:Conn_02x03_Odd_Even",
+      "status": "converted",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin",
+      "target": "OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin",
+      "linked_uuid": "2c379731-1493-4b79-994d-ee25ac462df9",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 1,
+    "netlist_nets": 6,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}

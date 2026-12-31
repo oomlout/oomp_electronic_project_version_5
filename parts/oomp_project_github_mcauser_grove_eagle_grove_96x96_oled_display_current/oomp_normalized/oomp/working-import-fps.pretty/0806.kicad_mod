@@ -1,0 +1,163 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "0806"
+		(layer "F.Cu")
+		(descr "datasheet:\nhttp://search.murata.co.jp/Ceramy/image/img/PDF/ENG/L0075S0103LQH2MC_02.pdf")
+		(property "Reference" "REF**"
+			(at -1.27 -1.27 0)
+			(layer "F.SilkS")
+			(uuid "5127047b-aec7-461d-b5ab-28e0d240eda8")
+			(effects
+				(font
+					(size 0.73152 0.73152)
+					(thickness 0.08128)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "0806"
+			(at -1.27 0.3175 0)
+			(layer "F.Fab")
+			(uuid "ca8756cb-d841-4add-86eb-fb7d251ef1c2")
+			(effects
+				(font
+					(size 0.73152 0.73152)
+					(thickness 0.08128)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5c777250-1d32-44fd-9fba-e355e622c041")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a365875d-26ef-4e6f-9673-89be97ae1c8d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.651 -1.016)
+			(end 1.651 -1.016)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a8e3533e-22a1-47dc-8413-767c54ca7358")
+		)
+		(fp_line
+			(start -1.651 1.016)
+			(end -1.651 -1.016)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a19ee7b4-c522-4bee-959c-ba09bc891501")
+		)
+		(fp_line
+			(start 1.651 -1.016)
+			(end 1.651 1.016)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "59b46b64-ad3f-49d5-9231-7cb6f2a62ab5")
+		)
+		(fp_line
+			(start 1.651 1.016)
+			(end -1.651 1.016)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4b959dac-7afe-4f78-8247-7a0a2eeb8bbe")
+		)
+		(fp_arc
+			(start 0.127 0)
+			(mid -0.127 -0.254)
+			(end 0.127 -0.508)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "94ebbb05-8030-4b6e-8a00-bf92b00fb58b")
+		)
+		(fp_arc
+			(start 0.127 0.508)
+			(mid -0.127 0.254)
+			(end 0.127 0)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "3ee01c60-8afc-4fda-bf2f-91820ff4d2b2")
+		)
+		(fp_poly
+			(pts
+				(xy -1.4605 0.762) (xy 1.4605 0.762) (xy 1.4605 -0.762) (xy -1.4605 -0.762)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.CrtYd")
+			(uuid "c3aa6c12-98c8-4f4b-97d9-f533feee6397")
+		)
+		(fp_text user "${REFERENCE}"
+			(at -1.27 0.635 0)
+			(layer "F.Mask")
+			(uuid "01e9958c-f8a7-4577-a0f3-cb6ae6a2ba7f")
+			(effects
+				(font
+					(size 0.5715 0.5715)
+					(thickness 0.0635)
+				)
+				(justify left bottom)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -0.889 0)
+			(size 1.016 1.524)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.125)
+			(solder_mask_margin 0.0508)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "8fc6dca4-d9bf-4ea2-b05b-3597aee6f543")
+		)
+		(pad "2" smd roundrect
+			(at 0.889 0)
+			(size 1.016 1.524)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.125)
+			(solder_mask_margin 0.0508)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "1ba4f831-bc82-4345-bca9-1299bd7bdd88")
+		)
+		(embedded_fonts no)
+	)
+)

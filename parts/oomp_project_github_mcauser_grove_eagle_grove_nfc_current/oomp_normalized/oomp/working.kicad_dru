@@ -1,0 +1,8 @@
+(version 2)
+(rule "class 1:1"
+  (condition "A.NetClass == 'GND' && B.NetClass == 'GND'")
+  (constraint clearance (min 0.1524mm)))
+
+(rule "class 3:3"
+  (condition "A.NetClass == 'usbvcc' && B.NetClass == 'usbvcc'")
+  (constraint clearance (min 0.2032mm)))

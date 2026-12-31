@@ -1,0 +1,163 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 036d4aad197db2d4934eb8900a616f17f8a2a797a27fe6f989e5a8c98b982320
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-tt_q2tys\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 3006151583a718055ebd2fd845a6350d021189160dc4572bbe13f13624a8141d
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-tt_q2tys\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 3d3e563b3c732e391590fe2887c3b9d0818503a6e4277498eff595a43c2fc26b
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-tt_q2tys\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.brd:
+    sha256: d74c250dc3e9bf6e94efa1784d9c72c9386104fe3194ecd0957047ae3b7502c0
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-tt_q2tys\oomp_project_input\data\source_eagle.brd
+  source_eagle.sch:
+    sha256: 144c33c91a98c3045799b70344e982746d8a0aea0ab09aa7630a6d8e508f1943
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-tt_q2tys\oomp_project_input\data\source_eagle.sch
+  sym-lib-table:
+    sha256: 64fb876909fead6ca84e7668f6503dc8d722719f85eb874c353f51d76298a707
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-tt_q2tys\oomp_project_input\data\sym-lib-table
+  fp-lib-table:
+    sha256: 75ed56e69cc038af44b0007ff7b853adefba9fdbb00aab67d2637f470cf78561
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-tt_q2tys\oomp_project_input\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: ac24036d8f4d7e6bfb52c0ea3f6c94e33fc18c263cb1f93e212474dc52196dae
+  working.kicad_sch: d6380ea87785beb8261bf12440fd7246daa0454e622255df73cd1deaed7e0c2c
+  working.kicad_pro: 3d3e563b3c732e391590fe2887c3b9d0818503a6e4277498eff595a43c2fc26b
+  sym-lib-table: ec94af13c8525fdaaf240960dc16ea715a0c9f03682afa2a9faee17843759b08
+  fp-lib-table: f96b0f674c7ebaf430c0ad16505048a8308ab9fd5728ef0f4e7f92e27bfaa502
+summary:
+  footprints_converted: 0
+  footprints_skipped: 11
+  symbols_converted: 0
+  symbols_skipped: 10
+footprints:
+- reference: R1
+  source: working-import-fps:0603
+  status: skipped
+  oomp_id: electronic_resistor_0603_4700_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 04364b4a-936e-4da7-b91b-331530960b08
+- reference: U1
+  source: working-import-fps:RELAY
+  status: skipped
+  reason: No approved OOMP match.
+- reference: TWIG1
+  source: working-import-fps:U2N
+  status: skipped
+  oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 5ac4746d-1d42-4bdb-9451-c020c995ed39
+- reference: J1
+  source: working-import-fps:CON2
+  status: skipped
+  reason: No approved OOMP match.
+- reference: DIODE0
+  source: working-import-fps:DIODE1206
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: working-import-fps:2.0_1X4
+  status: skipped
+  reason: No approved OOMP match.
+- reference: D3
+  source: working-import-fps:LED0805
+  status: skipped
+  oomp_id: electronic_led_0805_red
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: d0f79ace-9aa1-4498-878b-bd0061f1cc1b
+- reference: Q1
+  source: working-import-fps:SOT23
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R2
+  source: working-import-fps:0603
+  status: skipped
+  oomp_id: electronic_resistor_0603_1000_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: e4520a85-caa8-45bd-9c7e-0262d69405f5
+- reference: U$2
+  source: working-import-fps:OSHW_FILLX200_NOTEXT
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U$1
+  source: working-import-fps:TWIGLOGO_SMALL
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - U1
+  source: working-eagle-import:RELAY
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - Q1
+  source: working-eagle-import:NPN_9013
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: working-eagle-import:R0603
+  status: skipped
+  oomp_id: electronic_resistor_0603_4700_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 50eab9ea-b480-488a-b13a-25dcb391d6f0
+  file: kicad_file.kicad_sch
+- references:
+  - TWIG1
+  source: working-eagle-import:U2N
+  status: skipped
+  oomp_id: mechanical_mounting_hole_2_2_mm_round_unplated
+  reason: OOMP symbol master unavailable.
+  linked_uuid: 60508a5d-4791-4f4c-88df-f47eb03d901d
+  file: kicad_file.kicad_sch
+- references:
+  - U$1
+  source: working-eagle-import:TWIGLOGOTWIGLOGO_SMALL
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - D3
+  source: working-eagle-import:LED0805
+  status: skipped
+  oomp_id: electronic_led_0805_red
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: a78ecd5d-0906-4a62-8b03-98377f0b102b
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: working-eagle-import:TWIG_2.0
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: working-eagle-import:CON2
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R2
+  source: working-eagle-import:R0603
+  status: skipped
+  oomp_id: electronic_resistor_0603_1000_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: c54673a1-9b50-40c4-8739-c27b0eae1996
+  file: kicad_file.kicad_sch
+- references:
+  - DIODE0
+  source: working-eagle-import:DIODE1206
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 10
+  netlist_nets: 10
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

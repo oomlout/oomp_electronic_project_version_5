@@ -1,0 +1,105 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 15542cc9b0046880ea43fb5b50a9644558f7e7325159cf42e8c0b0a3ff9fa470
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-p7qrzt2f\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 194621098f0a2b442574f9669a4664c8281bc4f8413dd0be94d3f4bb930a6604
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-p7qrzt2f\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 3b53cd1f380419cbbbe7a0baf8a746b1db310bd68bcf70676dc9ee0b28dfd134
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-p7qrzt2f\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.brd:
+    sha256: c697f7a6fdc9d521aa89b1639afb8b01aa96e1ef2c20d7d7929bee8ecd476fa6
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-p7qrzt2f\oomp_project_input\data\source_eagle.brd
+  source_eagle.sch:
+    sha256: d966091cb35d745578e9376899742773e88b4591ab64401bc6e597ee0d9483ff
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-p7qrzt2f\oomp_project_input\data\source_eagle.sch
+  sym-lib-table:
+    sha256: 64fb876909fead6ca84e7668f6503dc8d722719f85eb874c353f51d76298a707
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-p7qrzt2f\oomp_project_input\data\sym-lib-table
+  fp-lib-table:
+    sha256: 75ed56e69cc038af44b0007ff7b853adefba9fdbb00aab67d2637f470cf78561
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-p7qrzt2f\oomp_project_input\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: 42a9b7cea975ce035e8d510b4bb0dab3661efe84c2a04f16d2428e003a826309
+  working.kicad_sch: 3f84958994c955f0b6da9b2c0b3ee96df8b8bcb7c62a91ea4584bb6554136ae8
+  working.kicad_pro: 3b53cd1f380419cbbbe7a0baf8a746b1db310bd68bcf70676dc9ee0b28dfd134
+  sym-lib-table: ec94af13c8525fdaaf240960dc16ea715a0c9f03682afa2a9faee17843759b08
+  fp-lib-table: f96b0f674c7ebaf430c0ad16505048a8308ab9fd5728ef0f4e7f92e27bfaa502
+summary:
+  footprints_converted: 0
+  footprints_skipped: 6
+  symbols_converted: 0
+  symbols_skipped: 5
+footprints:
+- reference: J2
+  source: working-import-fps:4P-2.0
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U1
+  source: working-import-fps:WIICHUCK
+  status: skipped
+  reason: No approved OOMP match.
+- reference: PWR0
+  source: working-import-fps:LED-0603
+  status: skipped
+  oomp_id: electronic_led_0603
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 4c8c072a-6ae8-4796-905d-1e0a12b19abd
+- reference: R1
+  source: working-import-fps:R0603
+  status: skipped
+  oomp_id: electronic_resistor_0603_1000_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 8139dc97-7757-42c1-ba0b-8dca7d3d018d
+- reference: U$6
+  source: working-import-fps:OSHW_FILLX150_NOTEXT
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U$5
+  source: working-import-fps:TWIGLOGO_SMALL
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - R1
+  source: working-eagle-import:R-0603
+  status: skipped
+  oomp_id: electronic_resistor_0603_1000_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 59bc40bd-d5c1-4718-8960-6baf597132cb
+  file: kicad_file.kicad_sch
+- references:
+  - '#U$1'
+  source: working-eagle-import:SEEEDSTUDIO_SCH_FRAME
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: working-eagle-import:WIICHUCK
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: working-eagle-import:TWIG-4P-2.0-2.0
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - PWR0
+  source: working-eagle-import:LED'0603'
+  status: skipped
+  oomp_id: electronic_led_0603
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: dd320668-6fa8-44a0-8da3-36971b7aace5
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 4
+  netlist_nets: 6
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

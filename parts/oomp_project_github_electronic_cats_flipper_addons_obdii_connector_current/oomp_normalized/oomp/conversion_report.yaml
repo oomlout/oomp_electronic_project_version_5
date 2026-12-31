@@ -1,0 +1,85 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 488425083d67824b40afe0ad46a82544132413e674f5599a9ad497370af6d135
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-9qe4ko5j\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 64db291011a0ea0750ef09c2bff74f635092f707449501342986be3d8caa2a7b
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-9qe4ko5j\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: a2c1f07b537b8ddc667be9d05243c93a80e284fdab0a6ead47cacbca99707e42
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-9qe4ko5j\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 0db514fd3e187a86026c75126aa1a2e16686f5fda620eb9ebee2e0ab83da6b42
+  working.kicad_sch: 77f64c2e14ff13aea86272a37c6ebe4caaa7a22c832ed302095b560301e707d5
+  working.kicad_pro: a2c1f07b537b8ddc667be9d05243c93a80e284fdab0a6ead47cacbca99707e42
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 9
+  symbols_converted: 0
+  symbols_skipped: 3
+footprints:
+- reference: J1
+  source: Case:OBD-II-Sparkfun v2.0
+  status: skipped
+  reason: No approved OOMP match.
+- reference: REF**
+  source: Symbol:OSHW-Logo2_7.3x6mm_SilkScreen
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: kibuzzard-66467618
+  source: kibuzzard-66467618
+  status: skipped
+  reason: No approved OOMP match.
+- reference: kibuzzard-66AA65D6
+  source: kibuzzard-66AA65D6
+  status: skipped
+  reason: No approved OOMP match.
+- reference: kibuzzard-66AA65F0
+  source: kibuzzard-66AA65F0
+  status: skipped
+  reason: No approved OOMP match.
+- reference: kibuzzard-6646749E
+  source: kibuzzard-6646749E
+  status: skipped
+  reason: No approved OOMP match.
+- reference: G***
+  source: Aesthetics:electronic_cats_logo_4x3
+  status: skipped
+  reason: No approved OOMP match.
+- reference: G***
+  source: Aesthetics:electronic_cats_logo_4x3
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - '#PWR01'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: Connector_Generic:Conn_01x02
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector_Generic:Conn_02x08_Counter_Clockwise
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 2
+  netlist_nets: 16
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly
