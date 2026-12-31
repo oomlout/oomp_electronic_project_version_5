@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/vul-os/sirboard.git
+upstream_commit: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_ref: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_design: Boards/Interface/SirUSB/FT230V2/FT230V2
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Interface/SirUSB/FT230V2/FT230V2.kicad_pcb
+  sha256: 694f05855bfed622c918bf025b5addbe33efeb674ae97101542410a50423c3d5
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Interface/SirUSB/FT230V2/FT230V2.sch
+  sha256: 66c1705e1eb06839d7549804593b6760e432cf0eb4f80fee5d17bb1487569316
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Interface/SirUSB/FT230V2/FT230V2.pro
+  sha256: 3a79540750a97b8e04dd735144e38d6a1d812d18a58e6c7881dfc62c5291e01c
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Interface/SirUSB/FT230V2/FT230V2-cache.lib
+  sha256: 220afca0e43b745bbd8fbe12ab55f353ab98576d36e0b4f513554f0177ddec76
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Interface/SirUSB/README.md
+  sha256: 65e4e2e18128a2e79bf19e0ddb4d57242b96dcdf6c3cd8977253fa44cf472add
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/README.md
+  sha256: f0eb2ee648e1b0fea2ce30bcec6e69e6304e52b4c245061c3c56df7ee219248e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

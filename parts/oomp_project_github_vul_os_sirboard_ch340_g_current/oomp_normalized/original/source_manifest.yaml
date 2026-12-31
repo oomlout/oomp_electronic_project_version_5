@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/vul-os/sirboard.git
+upstream_commit: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_ref: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_design: Boards/Interface/SirUSB/CH340G/CH340G
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Interface/SirUSB/CH340G/CH340G.kicad_pcb
+  sha256: 2b6a01e13198d2dba6e36b5aebf19763df96796e1758f189b75764f74bb69835
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Interface/SirUSB/CH340G/CH340G.sch
+  sha256: 999d4c83c7d1890144d817e20865562c8288f142583f090202cb62bb29d122d9
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Interface/SirUSB/CH340G/CH340G.pro
+  sha256: bd58f940ecdbe1bbdf8191a1562c18315b8b67610253069d1094275112dfea39
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Interface/SirUSB/CH340G/CH340G-cache.lib
+  sha256: 617f901fadfc8ccf4840845deb717140d5297895e96c9765d2403ebc13642928
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Interface/SirUSB/README.md
+  sha256: 65e4e2e18128a2e79bf19e0ddb4d57242b96dcdf6c3cd8977253fa44cf472add
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/README.md
+  sha256: f0eb2ee648e1b0fea2ce30bcec6e69e6304e52b4c245061c3c56df7ee219248e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

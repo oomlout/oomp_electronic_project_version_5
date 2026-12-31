@@ -1,6 +1,6 @@
 # Hardware/Kicad/archive/SparkFun_APDS-9960_RGB_and_Gesture_Sensor_2
 
-[Board explorer](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_sparkfun_apds_9960_rgb_and_gesture_sensor_spark_fun_apds_9960_rgb_and_gesture_sensor_2_current/board_explorer.html) · [OOBB holder catalogue](https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5)
+[Board explorer on GitHub](https://github.com/oomlout/oomp_electronic_project_version_5/blob/main/parts/oomp_project_github_sparkfun_apds_9960_rgb_and_gesture_sensor_spark_fun_apds_9960_rgb_and_gesture_sensor_2_current/oomp_normalized/presentation/board_explorer.html) · [OOBB holder catalogue](https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5)
 
 [![Studio render of the populated PCB](oomp_normalized/presentation/previews/pcb_studio.webp)](oomp_normalized/presentation/images/pcb_studio.png)
 

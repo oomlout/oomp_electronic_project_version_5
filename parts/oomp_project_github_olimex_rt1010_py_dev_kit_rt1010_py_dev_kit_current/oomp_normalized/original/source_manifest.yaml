@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/RT1010Py-DevKit.git
+upstream_commit: 8f1a2e51af194f04d1b3a6d645ce81747a937b6f
+upstream_ref: 8f1a2e51af194f04d1b3a6d645ce81747a937b6f
+upstream_design: HARDWARE/RT1010Py-DevKit-B/RT1010Py-DevKit_RevB
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/RT1010Py-DevKit/8f1a2e51af194f04d1b3a6d645ce81747a937b6f/HARDWARE/RT1010Py-DevKit-B/RT1010Py-DevKit_RevB.kicad_pcb
+  sha256: 379ba6472b748f958808ed70a7a78de0f3425ae07b47f6cb5a4f8421a77320f9
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/RT1010Py-DevKit/8f1a2e51af194f04d1b3a6d645ce81747a937b6f/HARDWARE/RT1010Py-DevKit-B/RT1010Py-DevKit_RevB.sch
+  sha256: baac114b879806287f7b09813c868dcc52f5a6b1fc2a954d77faab4356d37df0
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/RT1010Py-DevKit/8f1a2e51af194f04d1b3a6d645ce81747a937b6f/HARDWARE/RT1010Py-DevKit-B/RT1010Py-DevKit_RevB.pro
+  sha256: 5087fdfea701a11636b039af4cdc57335aa287a84bca94dd298f6a7e013b04bd
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/RT1010Py-DevKit/8f1a2e51af194f04d1b3a6d645ce81747a937b6f/HARDWARE/RT1010Py-DevKit-B/RT1010Py-DevKit_RevB-cache.lib
+  sha256: 8280dc99a3a95996837ce86eac98255a173fd954fe4fce9abf25e75e19ce6a01
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/RT1010Py-DevKit/8f1a2e51af194f04d1b3a6d645ce81747a937b6f/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/RT1010Py-DevKit/8f1a2e51af194f04d1b3a6d645ce81747a937b6f/README.md
+  sha256: ff5706c0800710e79c37aabdde44a7e4ff7b855b9afcaca007fd788e64d7f58a
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

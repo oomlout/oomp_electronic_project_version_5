@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/loxodes/vna.git
+upstream_commit: 35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c
+upstream_ref: 35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c
+upstream_design: breakouts/demod_breakout/demod_breakout
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/demod_breakout/demod_breakout.kicad_pcb
+  sha256: 5d4f5c11e25edd627b75eb43d7b98c15f5d31f2ab0b51679050ce35cb9101ae8
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/demod_breakout/demod_breakout.sch
+  sha256: cb8690b67b7d1696eadc8603df0bc643cc8770090cb37e540b99cad3fbf14af4
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/demod_breakout/demod_breakout.pro
+  sha256: c507ffebc5b0271d042849d9286c0f4c7917070529c40ac170c1e95f4edb00e9
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/demod_breakout/demod_breakout-cache.lib
+  sha256: ea68616244415c71908f929b69755b354eff66ced99e435552495439b6ed18d8
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/README.md
+  sha256: 136fc6b2c0a662266c322d067de86e8b41f5d522781daf4dae85ebd8e84c98d6
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

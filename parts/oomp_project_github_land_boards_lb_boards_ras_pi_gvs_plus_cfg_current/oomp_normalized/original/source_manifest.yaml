@@ -1,0 +1,22 @@
+format: kicad
+upstream_repository: https://github.com/land-boards/lb-boards.git
+upstream_commit: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_ref: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_design: Raspberry Pi Cards/RasPi-Plus-GVS-CFG/Rev X2/RasPi-GVS-Plus-CFG
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/RasPi-Plus-GVS-CFG/Rev%20X2/RasPi-GVS-Plus-CFG.kicad_pcb
+  sha256: 2a4a1ca13c401cd0157b2edbfdcbf84f11e20a005734eac62195d0e1d3de8ebd
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/RasPi-Plus-GVS-CFG/Rev%20X2/RasPi-GVS-Plus-CFG.sch
+  sha256: ec0a6bf17fda3bdb858f046cc3a7e4b15216f3364152cca723900c6408985349
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/RasPi-Plus-GVS-CFG/Rev%20X2/RasPi-GVS-Plus-CFG.pro
+  sha256: b636de474c131b744fa8316bb964723c88f3c0da8a6338716216d10fc6ca1661
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/RasPi-Plus-GVS-CFG/Rev%20X2/RasPi-GVS-Plus-CFG-cache.lib
+  sha256: 31e2e3ba564695a4d6d9d459d38d1851d356b2c6a44365f58f3e0be6688e9a92
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

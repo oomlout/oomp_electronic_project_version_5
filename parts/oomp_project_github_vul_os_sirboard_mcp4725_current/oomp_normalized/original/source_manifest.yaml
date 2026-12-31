@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/vul-os/sirboard.git
+upstream_commit: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_ref: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_design: Boards/Sensors/DigitalSensors/MCP4725/MCP4725
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/DigitalSensors/MCP4725/MCP4725.kicad_pcb
+  sha256: 70b0c25b9d58cc9a2c78fa1e15da8149108a4374567d68ce9c25f160a37954ad
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/DigitalSensors/MCP4725/MCP4725.sch
+  sha256: cca307ce13587bc3a4bb8e0e1c33f0d6c7795c7b155a8e98c891e10f9ed7fd73
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/DigitalSensors/MCP4725/MCP4725.pro
+  sha256: 322a95fa038a1ad891ac2bdc5d53eef35ca1335304c46733bac14a3dac1728e4
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/DigitalSensors/MCP4725/MCP4725-cache.lib
+  sha256: 4a2eaeef54ce985deccf7a82c5570a31d8255eadf4952ff6b33e55db8fd5d477
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Sensors/DigitalSensors/README.md
+  sha256: ec4a593c19b99634041246e1d309f025640d099d1b02b090ab149a23fa093542
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/README.md
+  sha256: f0eb2ee648e1b0fea2ce30bcec6e69e6304e52b4c245061c3c56df7ee219248e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/RobertPHeller/RPi-RRCircuits.git
+upstream_commit: c3d1a0803d8827cf5f69140cdb74c97b3597a80b
+upstream_ref: c3d1a0803d8827cf5f69140cdb74c97b3597a80b
+upstream_design: SeeedSystemsRPICANHatLCCAdapter/SeeedSystemsRPICANHatLCCAdapter
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/SeeedSystemsRPICANHatLCCAdapter/SeeedSystemsRPICANHatLCCAdapter.kicad_pcb
+  sha256: ea4dfab8e1738939a727280700020a785d8bc2658588251ebeb125b99ee92d12
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/SeeedSystemsRPICANHatLCCAdapter/SeeedSystemsRPICANHatLCCAdapter.sch
+  sha256: 21a02946c5ad414b2b6b6950815134399e2184b5709d6fdac829839cc5c78319
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/SeeedSystemsRPICANHatLCCAdapter/SeeedSystemsRPICANHatLCCAdapter.pro
+  sha256: 70d4e0f81c8e1b0cd4107ac7fb68b262654e45baf157e5a2b7714ae20485027b
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/SeeedSystemsRPICANHatLCCAdapter/SeeedSystemsRPICANHatLCCAdapter-cache.lib
+  sha256: 73475f51b04497efa902ebdadfc2c5f9d7b7a2cc3355e4f1ef2c034b33f138a7
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/LICENSE
+  sha256: f07e1232bfb730ca4c36b398246a9ac8ff8da32d30b3d2fdbafc8e33151c2215
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/README.md
+  sha256: a0bcd6df51f74d2d5104bd2a6b6c5bc61f0c119d205294f3a2f4714781db71c3
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

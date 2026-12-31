@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/iMX8MP-SOM-EVB.git
+upstream_commit: 54724b6c9ba75aaab09046f3e3a27aca5d20024d
+upstream_ref: 54724b6c9ba75aaab09046f3e3a27aca5d20024d
+upstream_design: HARDWARE/iMX8MP-SOM-EVB-rev.b/iMX8MPLUS-SOM-EVB_Rev_B
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/iMX8MP-SOM-EVB/54724b6c9ba75aaab09046f3e3a27aca5d20024d/HARDWARE/iMX8MP-SOM-EVB-rev.b/iMX8MPLUS-SOM-EVB_Rev_B.kicad_pcb
+  sha256: b8fcba0c00f6d7c344721b3836c01be5d61d5d726cb9b03a53fe1bc341360265
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/iMX8MP-SOM-EVB/54724b6c9ba75aaab09046f3e3a27aca5d20024d/HARDWARE/iMX8MP-SOM-EVB-rev.b/iMX8MPLUS-SOM-EVB_Rev_B.sch
+  sha256: a5c58602fd79fca0791dd40516f21eac0e48dd7e525bd2115835b18a07331c49
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/iMX8MP-SOM-EVB/54724b6c9ba75aaab09046f3e3a27aca5d20024d/HARDWARE/iMX8MP-SOM-EVB-rev.b/iMX8MPLUS-SOM-EVB_Rev_B.pro
+  sha256: 465ff8f43b285f1cbfbfc945fe04c7f243643076a0a87fc6be381156d33b97de
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/iMX8MP-SOM-EVB/54724b6c9ba75aaab09046f3e3a27aca5d20024d/HARDWARE/iMX8MP-SOM-EVB-rev.b/iMX8MPLUS-SOM-EVB_Rev_B-cache.lib
+  sha256: 70cbed64cec54dcf6cdbfbf88dccd68eb43942a86adb8994da4e31ab361832aa
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/iMX8MP-SOM-EVB/54724b6c9ba75aaab09046f3e3a27aca5d20024d/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/iMX8MP-SOM-EVB/54724b6c9ba75aaab09046f3e3a27aca5d20024d/README.md
+  sha256: 2e09df1463b066f8360b1ccb07569279ba52f7f841ab70b890ab1bc426c15833
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

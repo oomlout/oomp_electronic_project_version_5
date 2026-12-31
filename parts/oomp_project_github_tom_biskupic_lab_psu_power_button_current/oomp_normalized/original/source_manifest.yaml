@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/tom-biskupic/LabPSU.git
+upstream_commit: 668298b7c3f3614316c86f4c32ee369d7e9978a1
+upstream_ref: 668298b7c3f3614316c86f4c32ee369d7e9978a1
+upstream_design: KiCAD/PowerButton/PowerButton
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tom-biskupic/LabPSU/668298b7c3f3614316c86f4c32ee369d7e9978a1/KiCAD/PowerButton/PowerButton.kicad_pcb
+  sha256: 9d541ebf84a84b76782f9208559248c59f309875ac109ae5058d87fd8298fc6d
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/tom-biskupic/LabPSU/668298b7c3f3614316c86f4c32ee369d7e9978a1/KiCAD/PowerButton/PowerButton.sch
+  sha256: f8a9238c1d0fe8ab49f5f5f529ff19ef7757cb7346c3f535e8ec54def943c161
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/tom-biskupic/LabPSU/668298b7c3f3614316c86f4c32ee369d7e9978a1/KiCAD/PowerButton/PowerButton.pro
+  sha256: eb88aa7508fb141ad0a0c23b5d3e84e8ae64173d837d65c57bde769640ce8cbb
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/tom-biskupic/LabPSU/668298b7c3f3614316c86f4c32ee369d7e9978a1/KiCAD/PowerButton/PowerButton-cache.lib
+  sha256: 3907ad4727e348e9142e32ced39fdfd24891c39f64171d42f3e727ec5ee9f182
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/tom-biskupic/LabPSU/668298b7c3f3614316c86f4c32ee369d7e9978a1/README.md
+  sha256: b6d981a467f90c10b6686507d000b41b86bc0d236a0041fec2d2d4dda14ba050
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

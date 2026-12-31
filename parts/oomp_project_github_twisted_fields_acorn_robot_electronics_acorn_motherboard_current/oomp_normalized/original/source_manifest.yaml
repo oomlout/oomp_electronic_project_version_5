@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/Twisted-Fields/acorn-robot-electronics.git
+upstream_commit: ff52cafe59ae0856a2f3dfb782a64a45a7852526
+upstream_ref: ff52cafe59ae0856a2f3dfb782a64a45a7852526
+upstream_design: previous_revisions/V1/acorn_motherboard
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/Twisted-Fields/acorn-robot-electronics/ff52cafe59ae0856a2f3dfb782a64a45a7852526/previous_revisions/V1/acorn_motherboard.kicad_pcb
+  sha256: 21e870bea4cdff22925ff3c3b3d373d849890bda0153a3b9faf6279c8b54b7f6
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/Twisted-Fields/acorn-robot-electronics/ff52cafe59ae0856a2f3dfb782a64a45a7852526/previous_revisions/V1/acorn_motherboard.sch
+  sha256: 01185949b0c0a029a00eda0cccbb15a867cd24d18988e008c5b5de3a59b2266b
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/Twisted-Fields/acorn-robot-electronics/ff52cafe59ae0856a2f3dfb782a64a45a7852526/previous_revisions/V1/acorn_motherboard.pro
+  sha256: 9434d34db95b7cc1d096ace710f52842fe67768eb344a4b6bd4f417cd9716f6b
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/Twisted-Fields/acorn-robot-electronics/ff52cafe59ae0856a2f3dfb782a64a45a7852526/previous_revisions/V1/acorn_motherboard-cache.lib
+  sha256: 55bbcb47443bfe57728c3b79e3bff83792c382219ecf9d235bcc314f81bd0bdb
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/Twisted-Fields/acorn-robot-electronics/ff52cafe59ae0856a2f3dfb782a64a45a7852526/README.md
+  sha256: 3c7020d6ca03d0a1a49f140c2ebf16f039f9772e0555a933824c65ef0671b4b0
+- path: upstream/2-LICENSE
+  source_url: https://raw.githubusercontent.com/Twisted-Fields/acorn-robot-electronics/ff52cafe59ae0856a2f3dfb782a64a45a7852526/previous_revisions/V1/LICENSE
+  sha256: ca098743577971142acf257caec2afee182c3ca2f0b8077fdec446eb62d6efa1
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/Twisted-Fields/acorn-robot-electronics/ff52cafe59ae0856a2f3dfb782a64a45a7852526/previous_revisions/V1/README.md
+  sha256: d282c26415f7d3ae7671534c9aa25ee169cc6b6d9e4318150757f1af7b4530f6
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

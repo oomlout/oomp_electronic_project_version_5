@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/loxodes/vna.git
+upstream_commit: 35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c
+upstream_ref: 35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c
+upstream_design: breakouts/mixer_breakout/mixer_breakout
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/mixer_breakout/mixer_breakout.kicad_pcb
+  sha256: 707c8bac06cc3d46005b8a5482ab74f5dad3da3ae2d3e627d0e772c241546145
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/mixer_breakout/mixer_breakout.sch
+  sha256: e188461d253daa2a94497375390a2f4317d9ed2533910606101d5222c460aff3
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/mixer_breakout/mixer_breakout.pro
+  sha256: eb3db56c389d3a5b9367daf7d25bb6eed5846f05d4efbed3c6d586f25d5fcc3d
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/mixer_breakout/mixer_breakout-cache.lib
+  sha256: b810a787dcd9d3830e7c27fbe923ebe484d517e6b52fd84d8375bbc1f253e6e4
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/README.md
+  sha256: 136fc6b2c0a662266c322d067de86e8b41f5d522781daf4dae85ebd8e84c98d6
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

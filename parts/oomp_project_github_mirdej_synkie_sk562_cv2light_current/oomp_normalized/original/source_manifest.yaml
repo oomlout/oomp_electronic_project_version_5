@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/mirdej/synkie.git
+upstream_commit: b7239f05e48f19dde422a37d8c50fa1299e385f8
+upstream_ref: b7239f05e48f19dde422a37d8c50fa1299e385f8
+upstream_design: kicad/sk562-cv2light/sk562-cv2light
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk562-cv2light/sk562-cv2light.kicad_pcb
+  sha256: cbb8a2e642fc05d393a0abc605aa21df5f17f6390349f1a48b06bf1204957d67
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk562-cv2light/sk562-cv2light.sch
+  sha256: e73a0ee7ac7278bda8fe87193bf90e0e77ba73104c4fb2e0dddb1cbbf3ae4b1a
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk562-cv2light/sk562-cv2light.pro
+  sha256: 2883fabedcb259ec4caca8dd56c0ae82aa909404c519e73a894bb350abcb0bfb
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/kicad/sk562-cv2light/sk562-cv2light-cache.lib
+  sha256: e066c05d4960f92a720878d7db0e2a3a8b1964065daa2cae2795908e08a17394
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/mirdej/synkie/b7239f05e48f19dde422a37d8c50fa1299e385f8/README.md
+  sha256: c2fba8553137f0af5ece591e24ff354168ffd2d3de4d582ab171254251c5121b
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

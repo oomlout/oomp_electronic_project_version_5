@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/vul-os/sirboard.git
+upstream_commit: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_ref: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_design: Boards/Microcontrollers/SirIoT/SIM28ML/SIM28ML
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Microcontrollers/SirIoT/SIM28ML/SIM28ML.kicad_pcb
+  sha256: f50ad9216a446373e01606262be93630767e05290a114693c3154b430210b009
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Microcontrollers/SirIoT/SIM28ML/SIM28ML.sch
+  sha256: ea306d9ac7f8b9ae4a480f11beaf9cb7169cf6d77fdb77212c0562fb99a6e639
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Microcontrollers/SirIoT/SIM28ML/SIM28ML.pro
+  sha256: b23fb4d40aaca03cbcc120ca6ffb8059612dc3567a7676882f162087152347f8
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Microcontrollers/SirIoT/SIM28ML/SIM28ML-cache.lib
+  sha256: a221dae1ff3e7279d5409b4e1d9c4715eb7f0fa9d810c8cd84f7dae003292e04
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Microcontrollers/SirIoT/README.md
+  sha256: a6696bd5c540dff1b78b0b55a2e2a63f46c4ebcb44eeb1fee072d77751ccc380
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/README.md
+  sha256: f0eb2ee648e1b0fea2ce30bcec6e69e6304e52b4c245061c3c56df7ee219248e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

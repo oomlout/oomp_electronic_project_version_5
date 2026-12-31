@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/loxodes/vna.git
+upstream_commit: 35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c
+upstream_ref: 35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c
+upstream_design: breakouts/splitter_breakout/splitter_breakout
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/splitter_breakout/splitter_breakout.kicad_pcb
+  sha256: 4d0d2487bd0b0ab922f5a32295d0b86159621eebdfc5f907f77079e8913479b8
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/splitter_breakout/splitter_breakout.sch
+  sha256: 795e645ce6913e8b31b6cbe9e7bee684d36addc4f96e0550da531befb647bf0f
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/splitter_breakout/splitter_breakout.pro
+  sha256: 20e6e7b86f79e63dccdab71c21763f5222b2a345f7f24bcd6b8404bca92cfc02
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/breakouts/splitter_breakout/splitter_breakout-cache.lib
+  sha256: 93b6c6733c2cb1ea6c46072cbbcb34e0c3ebeb6d50977db59abff5fa509acb9c
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/loxodes/vna/35c49decfc713c3bc4ff1b8cac6d3eacd19f8c9c/README.md
+  sha256: 136fc6b2c0a662266c322d067de86e8b41f5d522781daf4dae85ebd8e84c98d6
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

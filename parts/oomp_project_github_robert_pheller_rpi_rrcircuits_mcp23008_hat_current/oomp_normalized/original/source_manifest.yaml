@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/RobertPHeller/RPi-RRCircuits.git
+upstream_commit: c3d1a0803d8827cf5f69140cdb74c97b3597a80b
+upstream_ref: c3d1a0803d8827cf5f69140cdb74c97b3597a80b
+upstream_design: MCP23008Hat/MCP23008Hat
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/MCP23008Hat/MCP23008Hat.kicad_pcb
+  sha256: abf86764a6be1362174e4d887b3033b0e29f24159c74aaf339765b884c0e3922
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/MCP23008Hat/MCP23008Hat.sch
+  sha256: dc0039f0d6960ea15cea28c9571a2ea1bc0ab185a0f2ede4cd2d393f92ebf79c
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/MCP23008Hat/MCP23008Hat.pro
+  sha256: 37e1add6b6ec51406e16be09060bdf8884805a5903f9106902b033169865cb94
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/MCP23008Hat/MCP23008Hat-cache.lib
+  sha256: 5333535708787d6964d2076801534afe94a3fbe1df389a5280338ca085b2b0bd
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/LICENSE
+  sha256: f07e1232bfb730ca4c36b398246a9ac8ff8da32d30b3d2fdbafc8e33151c2215
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/README.md
+  sha256: a0bcd6df51f74d2d5104bd2a6b6c5bc61f0c119d205294f3a2f4714781db71c3
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

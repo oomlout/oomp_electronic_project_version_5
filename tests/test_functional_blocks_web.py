@@ -1,5 +1,3 @@
-import base64
-import gzip
 import json
 import re
 from pathlib import Path
@@ -62,8 +60,8 @@ def test_pages_offline_and_hosted_routes(tmp_path,monkeypatch):
     package_pages.package(site)
     for page in ('parts/functional_block_sample/index.html','parts/oomp_project_a/functional_blocks.html','functional_blocks/index.html'):
         assert (site/page).read_bytes()==b'page'
-    copied=(site/'parts/oomp_project_a/board_explorer.html').read_bytes()
-    assert gzip.decompress(base64.b64decode(re.search(rb"atob\('([^']+)'",copied)[1]))==legacy.read_bytes()
+    assert not list(site.rglob('board_explorer.html'))
+    assert legacy.is_file()
 
 
 def test_github_navigation_and_component_links():

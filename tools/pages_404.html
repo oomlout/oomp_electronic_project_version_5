@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Page not found · OOMP electronic projects</title>
+<style>body{max-width:38rem;margin:12vh auto;padding:1.5rem;font:1.1rem/1.6 system-ui;color:#19273a}a{color:#005caf}</style>
+<h1 id="message">Page not found</h1>
+<p><a id="link" href="https://github.com/oomlout/oomp_electronic_project_version_5">Browse OOMP electronic projects on GitHub</a></p>
+<script>
+// Old README links and bookmarks should still reach the corresponding file.
+const match = location.pathname.match(/\/parts\/(oomp_project_[a-z0-9_]+)\/(board_explorer\.html|data\/interactivehtmlbom\/ibom\.html)$/);
+if (match) {
+  const link = document.getElementById('link');
+  const explorer = match[2] === 'board_explorer.html';
+  const name = explorer ? 'board explorer' : 'interactive BOM';
+  link.href += '/blob/main/parts/' + match[1] + '/oomp_normalized/presentation/' +
+    (explorer ? 'board_explorer.html' : 'ibom.html');
+  link.textContent = 'View the ' + name + ' file on GitHub';
+  document.getElementById('message').textContent = 'The ' + name + ' moved to GitHub';
+  location.replace(link.href);
+}
+</script>
+</html>

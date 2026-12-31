@@ -30,6 +30,13 @@ def test_usage_counts_and_links_without_component_writes(tmp_path):
     assert first['usage']['resistor'][0]['quantity']==2
     assert first['usage']['hole'][0]['references']==['MH1']
     assert 'oomp_electronic_project_version_5' in first['usage']['resistor'][0]['oomp_url']
+    assert first['usage']['resistor'][0]['board_explorer_url'].endswith(
+        '/blob/main/parts/oomp_project_example/board_explorer.html')
+    (project/'oomp_normalized').mkdir()
+    with patch.object(usage,'ROOT',tmp_path),patch.object(usage,'PROJECT_PARTS',parts):
+        normalized = usage.generate_usage()
+    assert normalized['usage']['resistor'][0]['board_explorer_url'].endswith(
+        '/blob/main/parts/oomp_project_example/oomp_normalized/presentation/board_explorer.html')
 
 def test_missing_extraction_retains_explicitly_stale_usage_and_invalid_data_aborts(tmp_path):
     parts,project,data,electronics=fixture(tmp_path)

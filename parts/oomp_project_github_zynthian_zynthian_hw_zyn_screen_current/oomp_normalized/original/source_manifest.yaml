@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/zynthian/zynthian-hw.git
+upstream_commit: abb16c46f5a5c519314c7e7731b5fdb82c2a1b97
+upstream_ref: abb16c46f5a5c519314c7e7731b5fdb82c2a1b97
+upstream_design: ZynScreen_v1.5/ZynScreen _v1.5
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/zynthian/zynthian-hw/abb16c46f5a5c519314c7e7731b5fdb82c2a1b97/ZynScreen_v1.5/ZynScreen%20_v1.5.kicad_pcb
+  sha256: 14db2ccd56268a83ea749c02684ed1d8d9b4fe3110e9a0a1eca723c2e6f68730
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/zynthian/zynthian-hw/abb16c46f5a5c519314c7e7731b5fdb82c2a1b97/ZynScreen_v1.5/ZynScreen%20_v1.5.sch
+  sha256: 1676a977bb4e2240b7c40f2c4467452cc7caf558e437b25d13a6194c6dbca972
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/zynthian/zynthian-hw/abb16c46f5a5c519314c7e7731b5fdb82c2a1b97/ZynScreen_v1.5/ZynScreen%20_v1.5.pro
+  sha256: 5d001485f6b00430844d83b8b69de6b9a1e81f0b780ef43105e6afadadd88065
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/zynthian/zynthian-hw/abb16c46f5a5c519314c7e7731b5fdb82c2a1b97/ZynScreen_v1.5/ZynScreen%20_v1.5-cache.lib
+  sha256: be2f2615628d80dd2f466b900706ecd015269b5b02e44b382c72dfaf13fdc763
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/zynthian/zynthian-hw/abb16c46f5a5c519314c7e7731b5fdb82c2a1b97/README.md
+  sha256: a0cf54aa10d2ad5eb127e17ec39d074441362a432f487a67078920c980a7f929
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

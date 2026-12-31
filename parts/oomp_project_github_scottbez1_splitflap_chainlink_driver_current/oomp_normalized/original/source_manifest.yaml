@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/scottbez1/splitflap.git
+upstream_commit: 87b17c531ca57b0bf10e86754e9d6b404b11a131
+upstream_ref: 87b17c531ca57b0bf10e86754e9d6b404b11a131
+upstream_design: electronics/chainlinkDriver/chainlinkDriver
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/scottbez1/splitflap/87b17c531ca57b0bf10e86754e9d6b404b11a131/electronics/chainlinkDriver/chainlinkDriver.kicad_pcb
+  sha256: 94cb03eb89a1812905a0791abe3416ccfeadac9936320a2f210f6832f725fcd9
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/scottbez1/splitflap/87b17c531ca57b0bf10e86754e9d6b404b11a131/electronics/chainlinkDriver/chainlinkDriver.sch
+  sha256: b73e1f100d0f7564d5ad3e2dbb881b009dd14a387568a875d8b71059161d5a8a
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/scottbez1/splitflap/87b17c531ca57b0bf10e86754e9d6b404b11a131/electronics/chainlinkDriver/chainlinkDriver.pro
+  sha256: 98c0ae536a1d6163698f50ff75e947a8656a20aabb7e56e9cef6b3cacc5d6d8b
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/scottbez1/splitflap/87b17c531ca57b0bf10e86754e9d6b404b11a131/electronics/chainlinkDriver/chainlinkDriver-cache.lib
+  sha256: 3e1a4c10ae6c44cfa2000cb1640e5ad449fd4a1a401718cbb06c4e8fcb2eeee4
+- path: upstream/1-LICENSE.txt
+  source_url: https://raw.githubusercontent.com/scottbez1/splitflap/87b17c531ca57b0bf10e86754e9d6b404b11a131/LICENSE.txt
+  sha256: 565ac5d46931a4f542c995f9643e7899e81602e33018adc85a823962413694fb
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/scottbez1/splitflap/87b17c531ca57b0bf10e86754e9d6b404b11a131/README.md
+  sha256: 7b0eee627ed4c665c597b3607d87a84037a507a6d195897b16f073cde9223d5b
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/RobertPHeller/RPi-RRCircuits.git
+upstream_commit: c3d1a0803d8827cf5f69140cdb74c97b3597a80b
+upstream_ref: c3d1a0803d8827cf5f69140cdb74c97b3597a80b
+upstream_design: ButtonHat/ButtonHat
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/ButtonHat/ButtonHat.kicad_pcb
+  sha256: 6876dc7b22442a99970806a3d747e081505487733f811c0ad8d4e7cc1e7baa02
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/ButtonHat/ButtonHat.sch
+  sha256: 88abdec29a25bae7257618d8f3a4256b19c8c92b054fbfd717b1605a2c75b3ac
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/ButtonHat/ButtonHat.pro
+  sha256: 26100c3edf706757c9fffafa1f3c5c60fd9f2982cb549409bcc110edd2c14b34
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/ButtonHat/ButtonHat-cache.lib
+  sha256: 6a0e1a454cadfc429a881e96b31a26ffd2988105cb151dd151337f97862838a0
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/ButtonHat/README.md
+  sha256: e836e9a0cd723d4d25929ac67c80111bf1e59810da4b3b6e915935cc95d6ff72
+- path: upstream/2-LICENSE
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/LICENSE
+  sha256: f07e1232bfb730ca4c36b398246a9ac8ff8da32d30b3d2fdbafc8e33151c2215
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/README.md
+  sha256: a0bcd6df51f74d2d5104bd2a6b6c5bc61f0c119d205294f3a2f4714781db71c3
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

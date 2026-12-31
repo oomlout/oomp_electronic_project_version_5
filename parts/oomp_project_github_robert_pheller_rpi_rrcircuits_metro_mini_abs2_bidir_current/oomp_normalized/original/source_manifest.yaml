@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/RobertPHeller/RPi-RRCircuits.git
+upstream_commit: c3d1a0803d8827cf5f69140cdb74c97b3597a80b
+upstream_ref: c3d1a0803d8827cf5f69140cdb74c97b3597a80b
+upstream_design: MetroMiniABS2-bidir/MetroMiniABS2-bidir
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/MetroMiniABS2-bidir/MetroMiniABS2-bidir.kicad_pcb
+  sha256: e4b26dd1be7195e7e3b9a15449d9ba0398efcb82f94440323d12b82c4edddf25
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/MetroMiniABS2-bidir/MetroMiniABS2-bidir.sch
+  sha256: 9101d573faac986896a3c9c367287b8139548ccaa2831dde7d387a8f7b185012
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/MetroMiniABS2-bidir/MetroMiniABS2-bidir.pro
+  sha256: 77d9c474ce8ed5376b5ef4c4539bbe7f83df1b051b5bb49d074c3b9474299451
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/MetroMiniABS2-bidir/MetroMiniABS2-bidir-cache.lib
+  sha256: 429ac254f6c39b47a4df743b96490f0f7cb1d17f6e3754a25eae027713e568d6
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/LICENSE
+  sha256: f07e1232bfb730ca4c36b398246a9ac8ff8da32d30b3d2fdbafc8e33151c2215
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/README.md
+  sha256: a0bcd6df51f74d2d5104bd2a6b6c5bc61f0c119d205294f3a2f4714781db71c3
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

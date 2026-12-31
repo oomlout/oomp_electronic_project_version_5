@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/ZeroPhone/ZeroPhone-Mod-PCBs.git
+upstream_commit: 2193c87adc67cb692baa85bcb31ae0a71d77813a
+upstream_ref: 2193c87adc67cb692baa85bcb31ae0a71d77813a
+upstream_design: osd3358_cpu_board/osd3358_cpu_board
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-Mod-PCBs/2193c87adc67cb692baa85bcb31ae0a71d77813a/osd3358_cpu_board/osd3358_cpu_board.kicad_pcb
+  sha256: cdb3cf2a173f87c5c802259953a00f767dbc34566abbfd43e84a602921a74aea
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-Mod-PCBs/2193c87adc67cb692baa85bcb31ae0a71d77813a/osd3358_cpu_board/osd3358_cpu_board.sch
+  sha256: a143637d88e31ef88c2a7b3e0bb5755dde4147165216dd03a87115df53cdde1e
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-Mod-PCBs/2193c87adc67cb692baa85bcb31ae0a71d77813a/osd3358_cpu_board/osd3358_cpu_board.pro
+  sha256: 0b5a6cae8275459f3d22526de4d03c3d69e520ec3de90b32e877ad428f9aec53
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-Mod-PCBs/2193c87adc67cb692baa85bcb31ae0a71d77813a/osd3358_cpu_board/osd3358_cpu_board-cache.lib
+  sha256: 093a360b53edffe56d88d46843c8794f4c02201aeff3dc0f48de30e4519cf9d0
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-Mod-PCBs/2193c87adc67cb692baa85bcb31ae0a71d77813a/LICENSE
+  sha256: 589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ZeroPhone/ZeroPhone-Mod-PCBs/2193c87adc67cb692baa85bcb31ae0a71d77813a/README.md
+  sha256: 06e001708f554a1670fadec828ea50bb07630b41c0205bed681e69a06f32b3d8
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

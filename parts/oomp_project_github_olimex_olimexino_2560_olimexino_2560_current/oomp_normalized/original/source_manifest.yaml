@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/OLIMEXINO-2560.git
+upstream_commit: ba430b3442d76cd77c71061acac8f35c5f0fa773
+upstream_ref: ba430b3442d76cd77c71061acac8f35c5f0fa773
+upstream_design: HARDWARE/OLIMEXINO-2560_Rev_B
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/OLIMEXINO-2560/ba430b3442d76cd77c71061acac8f35c5f0fa773/HARDWARE/OLIMEXINO-2560_Rev_B.kicad_pcb
+  sha256: a29e9eb8821b13a02c0949969694f8a39150ce1deec618a59168d1b85ac65d6b
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/OLIMEXINO-2560/ba430b3442d76cd77c71061acac8f35c5f0fa773/HARDWARE/OLIMEXINO-2560_Rev_B.sch
+  sha256: f1fbe213030ba6df9df5c06213cb55a505db22daa881d058f34847923b1796be
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/OLIMEXINO-2560/ba430b3442d76cd77c71061acac8f35c5f0fa773/HARDWARE/OLIMEXINO-2560_Rev_B.pro
+  sha256: 97c421a3e5afdd6acdd494893476ffae9a53a5cf81dd28ceb2db636344c102b0
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/OLIMEXINO-2560/ba430b3442d76cd77c71061acac8f35c5f0fa773/HARDWARE/OLIMEXINO-2560_Rev_B-cache.lib
+  sha256: 884bb129ccb39e7dcae5b7813de413bdc5300fcb4bbd1daebfa273bc665d6fb1
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/OLIMEXINO-2560/ba430b3442d76cd77c71061acac8f35c5f0fa773/README.md
+  sha256: 6b9b855940558f9ee65c1df26abcb9bcc02b8ca8f5fdf18e823f85cc4b400ce9
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

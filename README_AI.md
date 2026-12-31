@@ -1,8 +1,16 @@
 # OOMP electronic projects for agents
 
+GitHub Pages serves functional block viewers and usage navigation. Keep `board_explorer.html` and `ibom.html` in `parts/<id>/oomp_normalized/presentation/` and link to each file on GitHub with `kicad_agents.normalized_readme.github_viewer_url`. The [Pages build](tools/package_pages.py) excludes both downloads and reports the publication size before upload.
+
 **Adding boards?** Follow [source intake](boards/ingestion/source_check/README.md). Check the source package, install the definition and record a handoff for the later build. Keep intake and production ledgers separate. The matching, generation and review commands below belong to later phases.
 
 For the audited bulk handoff, preview with `action_process_only.bat --dry-run`. The [two-pass processor](boards/ingestion/processing/README.md) automatically commits and pushes every 100 successful boards per pass unless given `--no-sync`.
+
+Processing workspaces are temporary. The next attempt retires its predecessor under the board lock. A published match keeps reusable evidence in `parts/<id>/data_not_in_git/analysis/` and releases the run folder. Use `matched_analysis` to locate the matching project. Never infer the main attempt from a directory timestamp alone. See [scratch retention](boards/ingestion/processing/README.md#automatic-scratch-cleanup) for verification and recovery.
+
+New matches write [one uncompressed YAML file per component](boards/matching/component_records/README.md). Use `read_component(path)` to resolve inherited definitions. Keep board-level match data for linked CAD and rendering. The processor's `--cleanup-only` option only removes empty staging folders.
+
+Run `action_migrate_components.bat` for the local component migration. Preview with `--dry-run` and stop from a second terminal with `--stop`. The migration has its own checkpoints and never launches the production queue or Git.
 
 Start with [the human overview](README.md), [the board schema](config/part_details/README.md) and [asset coverage](report/board_assets.md). This is an AI-assisted reference collection. Keep original evidence, generated facts, inferred descriptions and human review decisions distinguishable.
 

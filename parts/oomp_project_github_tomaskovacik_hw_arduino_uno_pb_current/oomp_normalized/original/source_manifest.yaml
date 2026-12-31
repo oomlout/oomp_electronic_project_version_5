@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/tomaskovacik/hw.git
+upstream_commit: b7d2674663122be453987875e13449d3cf13da8b
+upstream_ref: b7d2674663122be453987875e13449d3cf13da8b
+upstream_design: kicad/arduino_unoPB/arduino_unoPB
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/kicad/arduino_unoPB/arduino_unoPB.kicad_pcb
+  sha256: 476886ba40b28c258c027457f4d1a3d05359a5447ea4e736fbb97dabb11a02b0
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/kicad/arduino_unoPB/arduino_unoPB.sch
+  sha256: 6325452ee5e594baeb097147f2dc13bab68b117b84c14010217a1e54e25a516a
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/kicad/arduino_unoPB/arduino_unoPB.pro
+  sha256: 4bba032bd8381a6f14a38082f6f16a3ded03be92fc0ff5ff3202e931d5daef52
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/kicad/arduino_unoPB/arduino_unoPB-cache.lib
+  sha256: a0db0d4bfe577b49bc54b30efd15f372349b95c01971921f29b650d0efb76e35
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/LICENSE.md
+  sha256: 04c115b982c1ff9beff16358b98685069bc9113f57fedaf94f3f44d3307271cc
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/README.md
+  sha256: 2989216a282f67beb825405ca492154e1217c43d7d918074427978a82ae88fe5
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/kicad/README.md
+  sha256: 70323f208dfdcbc6bbbbec1c557bb989218b94d0d9345bd8b346ac7aa811cc39
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

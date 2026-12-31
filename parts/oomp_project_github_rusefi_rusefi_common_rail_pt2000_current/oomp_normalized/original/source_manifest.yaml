@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/rusefi/rusefi.git
+upstream_commit: 71085f73b2e0be75d9591d5f4bc3682b277b4ebf
+upstream_ref: 71085f73b2e0be75d9591d5f4bc3682b277b4ebf
+upstream_design: hardware/Common_Rail_PT2000/Common_Rail_PT2000
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi/71085f73b2e0be75d9591d5f4bc3682b277b4ebf/hardware/Common_Rail_PT2000/Common_Rail_PT2000.kicad_pcb
+  sha256: ece03b8879bc75eb237f67ea64bb893eb01725927449571aacae03efdb36caf3
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi/71085f73b2e0be75d9591d5f4bc3682b277b4ebf/hardware/Common_Rail_PT2000/Common_Rail_PT2000.sch
+  sha256: 020dd551b0524fd3683ed842f39b82654aa0cbad3b694f0be5edcde69833eb4b
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi/71085f73b2e0be75d9591d5f4bc3682b277b4ebf/hardware/Common_Rail_PT2000/Common_Rail_PT2000.pro
+  sha256: 1993179ce1a47481708fd9e499f468177a232f656de71763c68d4cd6a85c672c
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi/71085f73b2e0be75d9591d5f4bc3682b277b4ebf/hardware/Common_Rail_PT2000/Common_Rail_PT2000-cache.lib
+  sha256: 7eaec74165e334b5efafbc57276b4b3fe169fed0a2d6007f1ea06534a92ee20b
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi/71085f73b2e0be75d9591d5f4bc3682b277b4ebf/README.md
+  sha256: 08cb7586c4fcb94f736f44e9e6136a167f79a537206d52ce5e4bf9a218e44834
+- path: upstream/2-license.txt
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi/71085f73b2e0be75d9591d5f4bc3682b277b4ebf/hardware/license.txt
+  sha256: 195a88035c19b2e3d2fd41ea029eb719bf9ab118fc630c0c1477e3d4a289ac96
+- path: upstream/3-readme.md
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi/71085f73b2e0be75d9591d5f4bc3682b277b4ebf/hardware/readme.md
+  sha256: f42deb8f45bd5ce45fdbeacc58743f8e382a7f9e7e1c9e1f5a38c055c1aaf62a
+- path: upstream/4-license.txt
+  source_url: https://raw.githubusercontent.com/rusefi/rusefi/71085f73b2e0be75d9591d5f4bc3682b277b4ebf/license.txt
+  sha256: c00933d6e786a01b553cb1b15d6fb6b32e5a4720f4b167ee9b24fa4fb418dde6
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

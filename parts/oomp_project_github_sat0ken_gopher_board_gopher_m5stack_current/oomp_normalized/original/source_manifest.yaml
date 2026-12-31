@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/sat0ken/gopher-board.git
+upstream_commit: cba3f7fda502e277524a2dcb0417b19899a19116
+upstream_ref: cba3f7fda502e277524a2dcb0417b19899a19116
+upstream_design: m5stack/gopher_m5stack/gopher_m5stack
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/sat0ken/gopher-board/cba3f7fda502e277524a2dcb0417b19899a19116/m5stack/gopher_m5stack/gopher_m5stack.kicad_pcb
+  sha256: 754ca5c05fa4e1c45a5a56e353b4c57cdcfe3df8213fb8a0a68bfa9c7be6e619
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/sat0ken/gopher-board/cba3f7fda502e277524a2dcb0417b19899a19116/m5stack/gopher_m5stack/gopher_m5stack.sch
+  sha256: 243c7ce9f41abe33b545d77dae51649afc7c07948622243c8795a52bc8909e15
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/sat0ken/gopher-board/cba3f7fda502e277524a2dcb0417b19899a19116/m5stack/gopher_m5stack/gopher_m5stack.pro
+  sha256: 4372cd003e84010a884f2beafde183a2d745091b860fc7a5e77ba2f551c943ab
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/sat0ken/gopher-board/cba3f7fda502e277524a2dcb0417b19899a19116/m5stack/gopher_m5stack/gopher_m5stack-cache.lib
+  sha256: de126f7731c14dece0904880510fe2bb607ed1952b941c1730cd0717367aca0f
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/sat0ken/gopher-board/cba3f7fda502e277524a2dcb0417b19899a19116/LICENSE
+  sha256: 234adaf6d5d452ef5b8107d93bbcebc39d7bedf36a93c86634fe2f3cc3c4a301
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/sat0ken/gopher-board/cba3f7fda502e277524a2dcb0417b19899a19116/README.md
+  sha256: 806c6607e20624b02274890e5315a0717a990bf6c056b817dd768dbe828803c1
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

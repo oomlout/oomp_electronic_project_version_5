@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/OLINUXINO.git
+upstream_commit: 85eee9c17ee13af65617d73bdd94de7ec49cfb42
+upstream_ref: 85eee9c17ee13af65617d73bdd94de7ec49cfb42
+upstream_design: HARDWARE/LCDs/LCD-OLinuXino-5CTS/Hardware revision A/LCD-OLinuXino-5TS
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/OLINUXINO/85eee9c17ee13af65617d73bdd94de7ec49cfb42/HARDWARE/LCDs/LCD-OLinuXino-5CTS/Hardware%20revision%20A/LCD-OLinuXino-5TS.kicad_pcb
+  sha256: a21e8b2cb53897b4de4d1e0101eaad3aa38b5d75dad5cbcf0b88e9c099485160
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/OLINUXINO/85eee9c17ee13af65617d73bdd94de7ec49cfb42/HARDWARE/LCDs/LCD-OLinuXino-5CTS/Hardware%20revision%20A/LCD-OLinuXino-5TS.sch
+  sha256: 8ef63652f9c0310684dceca389ca6cab05f02e98c305e8d38661a67c9d62afb3
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/OLINUXINO/85eee9c17ee13af65617d73bdd94de7ec49cfb42/HARDWARE/LCDs/LCD-OLinuXino-5CTS/Hardware%20revision%20A/LCD-OLinuXino-5TS.pro
+  sha256: d8592f9536e68ca020f553c0ac17fc79e7714de00f1f6ac295e62f3ca63bac29
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/OLINUXINO/85eee9c17ee13af65617d73bdd94de7ec49cfb42/HARDWARE/LCDs/LCD-OLinuXino-5CTS/Hardware%20revision%20A/LCD-OLinuXino-5TS-cache.lib
+  sha256: 0b8892b8ff200d973ccc01a0fa3e611cc928348c6c66e78b0f9a6bea4fb1bf81
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/OLINUXINO/85eee9c17ee13af65617d73bdd94de7ec49cfb42/HARDWARE/LCDs/LCD-OLinuXino-5CTS/README.md
+  sha256: 16434ca64381cc615672344641017b6d9ed8cb31e417b6057c1381546d8f6669
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/OLINUXINO/85eee9c17ee13af65617d73bdd94de7ec49cfb42/README.md
+  sha256: 12075e80a710bba6d7a73f186aa0d3d7fa7fabdd2b40e630a01abe3bb129b1e4
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

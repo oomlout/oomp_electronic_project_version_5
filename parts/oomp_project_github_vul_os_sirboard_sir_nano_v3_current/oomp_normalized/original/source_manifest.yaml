@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/vul-os/sirboard.git
+upstream_commit: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_ref: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_design: Boards/Microcontrollers/SirNano/SirNanoV3/SirNanoV3
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Microcontrollers/SirNano/SirNanoV3/SirNanoV3.kicad_pcb
+  sha256: ecf114c6a33aa7392ce8749554cbf6e9255fc3bda626b1009996e2844f31d1fe
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Microcontrollers/SirNano/SirNanoV3/SirNanoV3.sch
+  sha256: bf1dcf20e70eb45d3471ce59a2389a0d30d26c14e1908799b1a3bc2bccccfe81
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Microcontrollers/SirNano/SirNanoV3/SirNanoV3.pro
+  sha256: e4da91df97635809935f9c144399d99adb294a75c6de22c6e02c301d350a9fe1
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Microcontrollers/SirNano/SirNanoV3/SirNanoV3-cache.lib
+  sha256: b4e33412df7c9be8c36c86a127600aacdf6352971d99cfbbb2089b84d212326b
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Microcontrollers/SirNano/README.md
+  sha256: 0e956fa9566ed5b572ddf5856c171f65bfe909c1ed0158d14b9323e8f451fa47
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/README.md
+  sha256: f0eb2ee648e1b0fea2ce30bcec6e69e6304e52b4c245061c3c56df7ee219248e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

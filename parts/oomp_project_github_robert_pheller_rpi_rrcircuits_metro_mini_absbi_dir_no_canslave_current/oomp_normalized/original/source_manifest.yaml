@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/RobertPHeller/RPi-RRCircuits.git
+upstream_commit: c3d1a0803d8827cf5f69140cdb74c97b3597a80b
+upstream_ref: c3d1a0803d8827cf5f69140cdb74c97b3597a80b
+upstream_design: MetroMiniABSBiDir-noCANSlave/MetroMiniABSBiDir-noCANSlave
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/MetroMiniABSBiDir-noCANSlave/MetroMiniABSBiDir-noCANSlave.kicad_pcb
+  sha256: 0d89d8f11560b2647faf0cd5e342decbba4ceffdedfa71b66837c6e71571faa3
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/MetroMiniABSBiDir-noCANSlave/MetroMiniABSBiDir-noCANSlave.sch
+  sha256: 82803e5a0460ec4d9b045d175decbfcefe48b9bc120df78fb7fedb7508e1a5ab
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/MetroMiniABSBiDir-noCANSlave/MetroMiniABSBiDir-noCANSlave.pro
+  sha256: 4adf0df241fd136258099fd9b633aa14694eeab7be7f64a9b66ee6b42dd7136f
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/MetroMiniABSBiDir-noCANSlave/MetroMiniABSBiDir-noCANSlave-cache.lib
+  sha256: d224471d5b49ee6c52b54807f3da5ab29eefec78b0a2e913928ada3eeb941429
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/LICENSE
+  sha256: f07e1232bfb730ca4c36b398246a9ac8ff8da32d30b3d2fdbafc8e33151c2215
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/README.md
+  sha256: a0bcd6df51f74d2d5104bd2a6b6c5bc61f0c119d205294f3a2f4714781db71c3
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

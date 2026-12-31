@@ -1,6 +1,6 @@
 # HARDWARE/ESP32-C6-DevKit-Lipo.Rev.A/ESP32-C6-DevKit-Lipo_Rev_A
 
-[Board explorer](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_olimex_esp32_c6_dev_kit_lipo_esp32_c6_dev_kit_lipo_current/board_explorer.html) · [Interactive BOM](https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_olimex_esp32_c6_dev_kit_lipo_esp32_c6_dev_kit_lipo_current/data/interactivehtmlbom/ibom.html) · [Schematic](oomp_normalized/presentation/data/generated_data/src/schematic.svg) · [OOBB holder catalogue](https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5)
+[Board explorer on GitHub](https://github.com/oomlout/oomp_electronic_project_version_5/blob/main/parts/oomp_project_github_olimex_esp32_c6_dev_kit_lipo_esp32_c6_dev_kit_lipo_current/oomp_normalized/presentation/board_explorer.html) · [Interactive BOM on GitHub](https://github.com/oomlout/oomp_electronic_project_version_5/blob/main/parts/oomp_project_github_olimex_esp32_c6_dev_kit_lipo_esp32_c6_dev_kit_lipo_current/oomp_normalized/presentation/ibom.html) · [Schematic](oomp_normalized/presentation/data/generated_data/src/schematic.svg) · [OOBB holder catalogue](https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5)
 
 <!-- oomp:reference:start -->
 ## Board reference

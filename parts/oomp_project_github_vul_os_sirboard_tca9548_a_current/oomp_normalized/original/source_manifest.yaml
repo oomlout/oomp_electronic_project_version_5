@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/vul-os/sirboard.git
+upstream_commit: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_ref: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_design: Boards/Interface/SirExpand/TCA9548A/TCA9548A
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Interface/SirExpand/TCA9548A/TCA9548A.kicad_pcb
+  sha256: 901bdcdcd13e74564f6f936d0c5fde20144f1a3c36af50c54ff35990732ba896
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Interface/SirExpand/TCA9548A/TCA9548A.sch
+  sha256: 7a5270b1ffb1f0013cb03e0501645ce900d6846a4f3ac21857412fb991f3e307
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Interface/SirExpand/TCA9548A/TCA9548A.pro
+  sha256: 322a95fa038a1ad891ac2bdc5d53eef35ca1335304c46733bac14a3dac1728e4
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Interface/SirExpand/TCA9548A/TCA9548A-cache.lib
+  sha256: 09c339c0aec2b90928fc55b1a6b51772e8e6bf8595f78978ba900d6162d2958a
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Interface/SirExpand/README.md
+  sha256: e8aea6116278ad1778e4b86d6b79974d472e2e5cdd97d288e0392bd63f9a8ace
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/README.md
+  sha256: f0eb2ee648e1b0fea2ce30bcec6e69e6304e52b4c245061c3c56df7ee219248e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

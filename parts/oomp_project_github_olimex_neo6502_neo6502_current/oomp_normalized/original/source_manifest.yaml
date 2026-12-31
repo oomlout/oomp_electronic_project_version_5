@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/Neo6502.git
+upstream_commit: 94dbd1c4bbf4ad6cc79a259927c8a539d39c3cde
+upstream_ref: 94dbd1c4bbf4ad6cc79a259927c8a539d39c3cde
+upstream_design: HARDWARE/Neo6502-rev-B/Neo6502_Rev_B
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/Neo6502/94dbd1c4bbf4ad6cc79a259927c8a539d39c3cde/HARDWARE/Neo6502-rev-B/Neo6502_Rev_B.kicad_pcb
+  sha256: a04a7c4d8b133c2cc7b494014b327b4e5a12ea45ac421b276c2d6a57854d4cf5
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/Neo6502/94dbd1c4bbf4ad6cc79a259927c8a539d39c3cde/HARDWARE/Neo6502-rev-B/Neo6502_Rev_B.sch
+  sha256: dfadc9ca7ca532dadcd608921d6f739319e399c84db800391955ae068fa3907c
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/Neo6502/94dbd1c4bbf4ad6cc79a259927c8a539d39c3cde/HARDWARE/Neo6502-rev-B/Neo6502_Rev_B.pro
+  sha256: 04c41989485416c70ab198cf2d8327f9dbceb353e4fe604f56774fdcbf52b692
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/Neo6502/94dbd1c4bbf4ad6cc79a259927c8a539d39c3cde/HARDWARE/Neo6502-rev-B/Neo6502_Rev_B-cache.lib
+  sha256: f00b95149622a518f922a9a155859000d8068b42544da28fd30cf8f5998b3492
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/Neo6502/94dbd1c4bbf4ad6cc79a259927c8a539d39c3cde/HARDWARE/Neo6502-rev-B/Neo6502_Rev_B.kicad_pro
+  sha256: 5b7c9a6f226e06a05643e68e08723c8e5bf4c4f5c6a92386a4b20258c40d3f92
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/Neo6502/94dbd1c4bbf4ad6cc79a259927c8a539d39c3cde/HARDWARE/README.md
+  sha256: 035607cf48c41c4ff4d59b5adaa0a0e716802bb6c5f5fd19a73388fd02652d30
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/Neo6502/94dbd1c4bbf4ad6cc79a259927c8a539d39c3cde/README.md
+  sha256: 12ea66f3df2f1db11cca6bf92722a3d91982a6ac7215282d94f7cabec6ab8f70
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

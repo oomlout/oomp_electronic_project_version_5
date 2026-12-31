@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/ucdart/UCD-EEC134.git
+upstream_commit: 9f923de7db9169fe0f3fb7cffddfa988cfa90ba3
+upstream_ref: 9f923de7db9169fe0f3fb7cffddfa988cfa90ba3
+upstream_design: labs/appendices/kicad/rf-gain-block/rf-gain-block
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/ucdart/UCD-EEC134/9f923de7db9169fe0f3fb7cffddfa988cfa90ba3/labs/appendices/kicad/rf-gain-block/rf-gain-block.kicad_pcb
+  sha256: 77df54d30ed26b5bfa129a7f78baf2242b89eac3c7f6558f78bf717e0e460162
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/ucdart/UCD-EEC134/9f923de7db9169fe0f3fb7cffddfa988cfa90ba3/labs/appendices/kicad/rf-gain-block/rf-gain-block.sch
+  sha256: e153d2c0f38af0e58e48740315dc4c1fd311d2d39ccf61ecb80c976427216702
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/ucdart/UCD-EEC134/9f923de7db9169fe0f3fb7cffddfa988cfa90ba3/labs/appendices/kicad/rf-gain-block/rf-gain-block.pro
+  sha256: f3ed9630c17fd620deb00fd9bcb34c1bb0005cb5fbc1815fddf5eec8d0350465
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/ucdart/UCD-EEC134/9f923de7db9169fe0f3fb7cffddfa988cfa90ba3/labs/appendices/kicad/rf-gain-block/rf-gain-block-cache.lib
+  sha256: 88cdc87ca58cf50c89a3b2d4087af4522dcbf642513e42c23d345ecd0e2d356d
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/ucdart/UCD-EEC134/9f923de7db9169fe0f3fb7cffddfa988cfa90ba3/LICENSE
+  sha256: 1e3cd35ebaec3c2ead5d14017e32b6b4c49e3c20c106899da64e8951ca87eb22
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/ucdart/UCD-EEC134/9f923de7db9169fe0f3fb7cffddfa988cfa90ba3/README.md
+  sha256: 394c7dab5b107afc52bdc83607dd3676d93b3daf923092b1e7790bf33f313d38
+- path: upstream/3-readme.md
+  source_url: https://raw.githubusercontent.com/ucdart/UCD-EEC134/9f923de7db9169fe0f3fb7cffddfa988cfa90ba3/labs/appendices/kicad/readme.md
+  sha256: 76089c2a0e9c71aed63f91a3844617a86b2e5ffef69a60e92fadce4c063584ce
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

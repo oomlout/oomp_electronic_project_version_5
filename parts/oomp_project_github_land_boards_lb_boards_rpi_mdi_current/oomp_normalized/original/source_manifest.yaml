@@ -1,0 +1,22 @@
+format: kicad
+upstream_repository: https://github.com/land-boards/lb-boards.git
+upstream_commit: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_ref: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_design: Raspberry Pi Cards/RPI-MDI/Rev-X2/RPI-MDI
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/RPI-MDI/Rev-X2/RPI-MDI.kicad_pcb
+  sha256: 9054d60798724162843d7791425aaca63293836c7f3748437f11e1e1b8d4c02c
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/RPI-MDI/Rev-X2/RPI-MDI.sch
+  sha256: d2edc9e24962b8df854a5f6ce65dd9368e5c82f3f00518b9569b1d9331151383
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/RPI-MDI/Rev-X2/RPI-MDI.pro
+  sha256: 6cecb895167bc76b3f9aab2dceb8ae467764b04fe3e53539d2d93aed26fca1d6
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/RPI-MDI/Rev-X2/RPI-MDI-cache.lib
+  sha256: 1ce80cb4ef3d82be508fa12be7530925f31c98f45b2a203df1e3a3f672e25c38
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

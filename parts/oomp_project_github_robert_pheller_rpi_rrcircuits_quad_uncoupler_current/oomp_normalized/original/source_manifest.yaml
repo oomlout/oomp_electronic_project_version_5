@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/RobertPHeller/RPi-RRCircuits.git
+upstream_commit: c3d1a0803d8827cf5f69140cdb74c97b3597a80b
+upstream_ref: c3d1a0803d8827cf5f69140cdb74c97b3597a80b
+upstream_design: QuadUncoupler/QuadUncoupler
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/QuadUncoupler/QuadUncoupler.kicad_pcb
+  sha256: f55396b8d5827689672f1227cbcdcc667c7a2dfe618d47af4facef27bb3d84aa
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/QuadUncoupler/QuadUncoupler.sch
+  sha256: 054e2183965c1b3455b94ecc565bc81340288274296c892dd2a28bbc77765835
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/QuadUncoupler/QuadUncoupler.pro
+  sha256: 3e9f20e898f1850bf091fabff76d08d9e69c61e241d6c8eaaed10de30a50c9d9
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/QuadUncoupler/QuadUncoupler-cache.lib
+  sha256: 0b35c739807d8e77ea040d1c3dba775840b3efc7dd9b24fdfbc07a3f208fedff
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/LICENSE
+  sha256: f07e1232bfb730ca4c36b398246a9ac8ff8da32d30b3d2fdbafc8e33151c2215
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/QuadUncoupler/README.md
+  sha256: 6caf4b5a484e23b7d96f5f4f01fc8983634ed38b3e975d28f84f7d9578c13e84
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/RobertPHeller/RPi-RRCircuits/c3d1a0803d8827cf5f69140cdb74c97b3597a80b/README.md
+  sha256: a0bcd6df51f74d2d5104bd2a6b6c5bc61f0c119d205294f3a2f4714781db71c3
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

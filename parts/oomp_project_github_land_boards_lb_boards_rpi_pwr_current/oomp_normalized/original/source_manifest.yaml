@@ -1,0 +1,22 @@
+format: kicad
+upstream_repository: https://github.com/land-boards/lb-boards.git
+upstream_commit: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_ref: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_design: Raspberry Pi Cards/RPI-PWR/Rev_X2/RPI-PWR
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/RPI-PWR/Rev_X2/RPI-PWR.kicad_pcb
+  sha256: f834c0cead900fdceb6c84f2b793f0f1a83bcc4a8e187839d32272e5e6298a2f
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/RPI-PWR/Rev_X2/RPI-PWR.sch
+  sha256: 361e930828e640ffbb4f14469e9ea5abc8f7ef2af5ccc3e402fe827dfbcdd668
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/RPI-PWR/Rev_X2/RPI-PWR.pro
+  sha256: 2822cf148f077df19e509da13c2f8afbc5d96a5ce4f8467ba2a35ab8c042b6ce
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/RPI-PWR/Rev_X2/RPI-PWR-cache.lib
+  sha256: 0a5aadb4771b82166c4b758f6cb4b9bf7b61e7d925ea76332d7c90577e870600
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

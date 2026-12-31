@@ -1,0 +1,829 @@
+EESchema Schematic File Version 5
+LIBS:F-3188_CSR8645_breadbord_Adapter-cache
+EELAYER 29 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 1 1
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L F-3188_CSR8645_breadbord_Adapter-rescue:CONN_01X21-RESCUE-F-3188_CSR8645_breadbord_Adapter P2
+U 1 1 56E97AFF
+P 7950 3650
+F 0 "P2" H 8027 3733 50  0000 L CNN
+F 1 "CONN_01X21" H 8027 3642 50  0000 L CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x21" H 8027 3551 50  0001 L CNN
+F 3 "" H 7950 3650 50  0000 C CNN
+	1    7950 3650
+	1    0    0    -1  
+$EndComp
+$Comp
+L F-3188_CSR8645_breadbord_Adapter-rescue:CONN_01X22-RESCUE-F-3188_CSR8645_breadbord_Adapter P1
+U 1 1 56E97BD5
+P 4700 3700
+F 0 "P1" H 4778 3783 50  0000 L CNN
+F 1 "CONN_01X22" H 4778 3692 50  0000 L CNN
+F 2 "Pin_Headers:Pin_Header_Straight_1x22" H 4778 3601 50  0001 L CNN
+F 3 "" H 4700 3700 50  0000 C CNN
+	1    4700 3700
+	-1   0    0    -1  
+$EndComp
+$Comp
+L F-3188_CSR8645_breadbord_Adapter-rescue:LED-RESCUE-F-3188_CSR8645_breadbord_Adapter D2
+U 1 1 59A3B48E
+P 2600 2000
+F 0 "D2" V 2638 1882 50  0000 R CNN
+F 1 "LED1" V 2547 1882 50  0000 R CNN
+F 2 "LEDs:LED_1206_HandSoldering" H 2600 2000 50  0001 C CNN
+F 3 "" H 2600 2000 50  0001 C CNN
+	1    2600 2000
+	-1   0    0    1   
+$EndComp
+$Comp
+L F-3188_CSR8645_breadbord_Adapter-rescue:R-RESCUE-F-3188_CSR8645_breadbord_Adapter R4
+U 1 1 59A3B572
+P 2100 2000
+F 0 "R4" H 2170 2046 50  0000 L CNN
+F 1 "1k" H 2170 1955 50  0000 L CNN
+F 2 "Resistors_SMD:R_0805_HandSoldering" V 2030 2000 50  0001 C CNN
+F 3 "" H 2100 2000 50  0001 C CNN
+	1    2100 2000
+	0    -1   -1   0   
+$EndComp
+$Comp
+L F-3188_CSR8645_breadbord_Adapter-rescue:LED-RESCUE-F-3188_CSR8645_breadbord_Adapter D1
+U 1 1 59A3B7BD
+P 2600 1650
+F 0 "D1" V 2638 1532 50  0000 R CNN
+F 1 "LED1" V 2547 1532 50  0000 R CNN
+F 2 "LEDs:LED_1206_HandSoldering" H 2600 1650 50  0001 C CNN
+F 3 "" H 2600 1650 50  0001 C CNN
+	1    2600 1650
+	-1   0    0    1   
+$EndComp
+Text Label 5000 4250 0    60   ~ 0
+GND
+Wire Wire Line
+	4900 2650 5350 2650
+Wire Wire Line
+	5350 2750 4900 2750
+Wire Wire Line
+	4900 2850 5350 2850
+Wire Wire Line
+	5350 2950 4900 2950
+Wire Wire Line
+	4900 3050 5350 3050
+Wire Wire Line
+	5350 3150 4900 3150
+Wire Wire Line
+	4900 3250 5350 3250
+Wire Wire Line
+	5350 3350 4900 3350
+Wire Wire Line
+	4900 3450 5350 3450
+Wire Wire Line
+	5350 3550 4900 3550
+Wire Wire Line
+	4900 3650 5350 3650
+Wire Wire Line
+	5350 3750 4900 3750
+Wire Wire Line
+	4900 3850 5350 3850
+Wire Wire Line
+	5350 3950 4900 3950
+Wire Wire Line
+	5350 4050 4900 4050
+Wire Wire Line
+	4900 4150 5350 4150
+Wire Wire Line
+	4900 4250 5200 4250
+Wire Wire Line
+	6050 4500 5450 4500
+Wire Wire Line
+	5450 4500 5450 4350
+Wire Wire Line
+	5450 4350 4900 4350
+Wire Wire Line
+	4900 4450 5400 4450
+Wire Wire Line
+	5400 4450 5400 4550
+Wire Wire Line
+	5400 4550 6150 4550
+Wire Wire Line
+	6150 4550 6150 4500
+Wire Wire Line
+	6250 4500 6250 4600
+Wire Wire Line
+	6250 4600 5350 4600
+Wire Wire Line
+	5350 4600 5350 4550
+Wire Wire Line
+	5350 4550 4900 4550
+Wire Wire Line
+	4900 4650 6350 4650
+Wire Wire Line
+	6350 4650 6350 4500
+Wire Wire Line
+	6450 4500 6450 4750
+Wire Wire Line
+	6450 4750 4900 4750
+Wire Wire Line
+	7750 2650 7350 2650
+Wire Wire Line
+	7750 3050 7350 3050
+Wire Wire Line
+	7350 3150 7750 3150
+Wire Wire Line
+	7750 3250 7350 3250
+Wire Wire Line
+	7350 3350 7750 3350
+Wire Wire Line
+	7750 3450 7350 3450
+Wire Wire Line
+	7350 3550 7750 3550
+Wire Wire Line
+	7750 3650 7350 3650
+Wire Wire Line
+	7350 3750 7750 3750
+Wire Wire Line
+	7750 3850 7350 3850
+Wire Wire Line
+	7350 3950 7750 3950
+Wire Wire Line
+	7750 4050 7350 4050
+Wire Wire Line
+	7350 4150 7750 4150
+Wire Wire Line
+	7750 4250 7350 4250
+Wire Wire Line
+	6850 4500 7200 4500
+Wire Wire Line
+	7200 4500 7200 4350
+Wire Wire Line
+	7200 4350 7750 4350
+Wire Wire Line
+	7750 4450 7250 4450
+Wire Wire Line
+	7250 4450 7250 4550
+Wire Wire Line
+	7250 4550 6750 4550
+Wire Wire Line
+	6750 4550 6750 4500
+Wire Wire Line
+	6650 4500 6650 4600
+Wire Wire Line
+	6650 4600 7300 4600
+Wire Wire Line
+	7300 4600 7300 4550
+Wire Wire Line
+	7300 4550 7750 4550
+Wire Wire Line
+	7750 4650 6550 4650
+Wire Wire Line
+	6550 4650 6550 4500
+Wire Wire Line
+	7750 2850 7350 2850
+Text Label 7500 2850 0    60   ~ 0
+HGND
+Text Label 5000 3950 0    60   ~ 0
+BAT
+Text Label 5000 2750 0    60   ~ 0
+LED1
+Text Label 5000 2850 0    60   ~ 0
+LED0
+Wire Wire Line
+	2750 1650 3400 1650
+Wire Wire Line
+	2750 2000 3400 2000
+Wire Wire Line
+	1950 2000 1650 2000
+Text Label 1300 2000 0    60   ~ 0
+BAT
+Text Label 3400 1650 2    60   ~ 0
+LED1
+Text Label 3400 2000 2    60   ~ 0
+LED0
+$Comp
+L F-3188_CSR8645_breadbord_Adapter-rescue:SW_Push-RESCUE-F-3188_CSR8645_breadbord_Adapter SW1
+U 1 1 59A3B90C
+P 2550 2550
+F 0 "SW1" H 2550 2835 50  0000 C CNN
+F 1 "RESET" H 2550 2744 50  0000 C CNN
+F 2 "Buttons_Switches_SMD:SW_SPST_FSMSM" H 2550 2750 50  0001 C CNN
+F 3 "" H 2550 2750 50  0001 C CNN
+	1    2550 2550
+	1    0    0    -1  
+$EndComp
+Text Label 3400 3000 2    60   ~ 0
+POWER_ON
+Text Label 5000 3850 0    60   ~ 0
+RST#
+$Comp
+L F-3188_CSR8645_breadbord_Adapter-rescue:R-RESCUE-F-3188_CSR8645_breadbord_Adapter R2
+U 1 1 59A3BD2D
+P 1900 3000
+F 0 "R2" H 1970 3046 50  0000 L CNN
+F 1 "10k" H 1970 2955 50  0000 L CNN
+F 2 "Resistors_SMD:R_0805_HandSoldering" V 1830 3000 50  0001 C CNN
+F 3 "" H 1900 3000 50  0001 C CNN
+	1    1900 3000
+	0    -1   -1   0   
+$EndComp
+$Comp
+L F-3188_CSR8645_breadbord_Adapter-rescue:R-RESCUE-F-3188_CSR8645_breadbord_Adapter R1
+U 1 1 59A3BDA7
+P 1900 2550
+F 0 "R1" H 1970 2596 50  0000 L CNN
+F 1 "10k" H 1970 2505 50  0000 L CNN
+F 2 "Resistors_SMD:R_0805_HandSoldering" V 1830 2550 50  0001 C CNN
+F 3 "" H 1900 2550 50  0001 C CNN
+	1    1900 2550
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	1750 2550 1300 2550
+Wire Wire Line
+	1750 3000 1300 3000
+Wire Wire Line
+	2050 2550 2350 2550
+Wire Wire Line
+	2750 2550 3400 2550
+Text Label 3400 2550 2    60   ~ 0
+GND
+Text Label 2100 2550 0    60   ~ 0
+RST#
+Text Label 1300 2550 0    60   ~ 0
+BAT
+Text Label 1300 3000 0    60   ~ 0
+BAT
+Text Label 4950 4050 0    60   ~ 0
+POWER_ON
+$Comp
+L F-3188_CSR8645_breadbord_Adapter-rescue:SCJ368R1NUS0B00G-RESCUE-F-3188_CSR8645_breadbord_Adapter J1
+U 1 1 56E988D9
+P 2800 6800
+F 0 "J1" H 2945 6556 60  0000 R CNN
+F 1 "SCJ368R1NUS0B00G" V 2839 6556 60  0001 R CNN
+F 2 "jacks:3.5mm_stereo_jack_PJ306M" V 2733 6556 60  0001 R CNN
+F 3 "" H 2800 6800 60  0000 C CNN
+	1    2800 6800
+	1    0    0    -1  
+$EndComp
+Text Label 7500 2750 0    60   ~ 0
+HR
+Text Label 7500 2950 0    60   ~ 0
+HL
+Wire Wire Line
+	7350 2950 7750 2950
+Wire Wire Line
+	7350 2750 7750 2750
+Text Label 7450 4150 0    50   ~ 0
+PLAY
+Text Label 7450 3950 0    50   ~ 0
+PREV
+Text Label 7450 3850 0    50   ~ 0
+NEXT
+Text Label 7400 3750 0    50   ~ 0
+VOLDOWN
+Text Label 7400 3650 0    50   ~ 0
+VOLUP
+Text Label 7450 4350 0    50   ~ 0
+MUTE
+$Comp
+L Connector:USB_B_Micro J2
+U 1 1 5D25D6E6
+P 9150 2300
+F 0 "J2" H 9207 2767 50  0000 C CNN
+F 1 "USB_B_Micro" H 9207 2676 50  0000 C CNN
+F 2 "Connect.pretty:USB_Micro-B" H 9300 2250 50  0001 C CNN
+F 3 "~" H 9300 2250 50  0001 C CNN
+	1    9150 2300
+	1    0    0    -1  
+$EndComp
+Text Label 7450 4450 0    50   ~ 0
+USB+
+Text Label 7450 4550 0    50   ~ 0
+USB-
+$Comp
+L power:GND #PWR0101
+U 1 1 5D25E595
+P 5200 4850
+F 0 "#PWR0101" H 5200 4600 50  0001 C CNN
+F 1 "GND" H 5205 4677 50  0000 C CNN
+F 2 "" H 5200 4850 50  0001 C CNN
+F 3 "" H 5200 4850 50  0001 C CNN
+	1    5200 4850
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5200 4850 5200 4250
+Connection ~ 5200 4250
+Wire Wire Line
+	5200 4250 5350 4250
+Wire Wire Line
+	9450 2300 9500 2300
+Wire Wire Line
+	9450 2400 9600 2400
+$Comp
+L Device:R R7
+U 1 1 5D25EB62
+P 10100 2300
+F 0 "R7" V 9893 2300 50  0000 C CNN
+F 1 "22" V 9984 2300 50  0000 C CNN
+F 2 "Resistors_SMD.pretty:R_0805_HandSoldering" V 10030 2300 50  0001 C CNN
+F 3 "~" H 10100 2300 50  0001 C CNN
+	1    10100 2300
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:R R8
+U 1 1 5D25EFD6
+P 10100 2400
+F 0 "R8" V 10300 2400 50  0000 C CNN
+F 1 "22" V 10200 2400 50  0000 C CNN
+F 2 "Resistors_SMD.pretty:R_0805_HandSoldering" V 10030 2400 50  0001 C CNN
+F 3 "~" H 10100 2400 50  0001 C CNN
+	1    10100 2400
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:R R6
+U 1 1 5D25F11B
+P 9150 4450
+F 0 "R6" V 8943 4450 50  0000 C CNN
+F 1 "10k" V 9034 4450 50  0000 C CNN
+F 2 "Resistors_SMD.pretty:R_0805_HandSoldering" V 9080 4450 50  0001 C CNN
+F 3 "~" H 9150 4450 50  0001 C CNN
+	1    9150 4450
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	10250 2300 10550 2300
+Wire Wire Line
+	10250 2400 10550 2400
+Wire Wire Line
+	9800 2100 9800 1700
+$Comp
+L tinkerforge:5V #PWR0102
+U 1 1 5D25FD53
+P 9800 1700
+F 0 "#PWR0102" H 9800 1800 40  0001 C CNN
+F 1 "5V" H 9809 1856 40  0000 C CNN
+F 2 "" H 9800 1700 60  0000 C CNN
+F 3 "" H 9800 1700 60  0000 C CNN
+	1    9800 1700
+	1    0    0    -1  
+$EndComp
+Text Label 10550 2300 2    50   ~ 0
+USB+
+Text Label 10550 2400 2    50   ~ 0
+USB-
+$Comp
+L Device:D_TVS D3
+U 1 1 5D260D7D
+P 9500 2800
+F 0 "D3" V 9450 2600 50  0000 L CNN
+F 1 "CG0603MLC-05E" V 9600 2100 50  0000 L CNN
+F 2 "Resistors_SMD.pretty:R_0603_HandSoldering" H 9500 2800 50  0001 C CNN
+F 3 "~" H 9500 2800 50  0001 C CNN
+	1    9500 2800
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	9150 3400 9150 3550
+$Comp
+L power:GND #PWR0103
+U 1 1 5D25E8E3
+P 9150 3550
+F 0 "#PWR0103" H 9150 3300 50  0001 C CNN
+F 1 "GND" H 9155 3377 50  0000 C CNN
+F 2 "" H 9150 3550 50  0001 C CNN
+F 3 "" H 9150 3550 50  0001 C CNN
+	1    9150 3550
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	9050 3400 9150 3400
+Connection ~ 9150 3400
+Wire Wire Line
+	9050 2700 9050 3400
+Wire Wire Line
+	9150 2700 9150 3400
+$Comp
+L Device:D_TVS D4
+U 1 1 5D263234
+P 9600 3150
+F 0 "D4" V 9554 3229 50  0000 L CNN
+F 1 "CG0603MLC-05E" V 9645 3229 50  0000 L CNN
+F 2 "Resistors_SMD.pretty:R_0603_HandSoldering" H 9600 3150 50  0001 C CNN
+F 3 "~" H 9600 3150 50  0001 C CNN
+	1    9600 3150
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	9500 2650 9500 2300
+Connection ~ 9500 2300
+Wire Wire Line
+	9600 3000 9600 2400
+Connection ~ 9600 2400
+Wire Wire Line
+	9600 3300 9600 3400
+Wire Wire Line
+	9600 3400 9500 3400
+Wire Wire Line
+	9500 2950 9500 3400
+Connection ~ 9500 3400
+Wire Wire Line
+	9500 3400 9150 3400
+$Comp
+L Device:D_TVS D5
+U 1 1 5D263BC1
+P 9800 2800
+F 0 "D5" V 9754 2879 50  0000 L CNN
+F 1 "CG0603MLC-05E" V 9845 2879 50  0000 L CNN
+F 2 "Resistors_SMD.pretty:R_0603_HandSoldering" H 9800 2800 50  0001 C CNN
+F 3 "~" H 9800 2800 50  0001 C CNN
+	1    9800 2800
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	9500 2300 9950 2300
+Wire Wire Line
+	9600 2400 9950 2400
+Wire Wire Line
+	9450 2100 9800 2100
+Wire Wire Line
+	9800 2650 9800 2100
+Connection ~ 9800 2100
+Wire Wire Line
+	9800 2950 9800 3400
+Wire Wire Line
+	9800 3400 9600 3400
+Connection ~ 9600 3400
+Wire Wire Line
+	9150 4300 9150 4100
+Wire Wire Line
+	9150 4600 9150 5300
+Text Label 9150 4100 0    60   ~ 0
+BAT
+$Comp
+L F-3188_CSR8645_breadbord_Adapter-rescue:SW_Push-RESCUE-F-3188_CSR8645_breadbord_Adapter SW2
+U 1 1 5D26734E
+P 9900 4500
+F 0 "SW2" H 9900 4785 50  0000 C CNN
+F 1 "VOL+" H 9900 4694 50  0000 C CNN
+F 2 "Buttons_Switches_SMD:SW_SPST_FSMSM" H 9900 4700 50  0001 C CNN
+F 3 "" H 9900 4700 50  0001 C CNN
+	1    9900 4500
+	1    0    0    -1  
+$EndComp
+$Comp
+L F-3188_CSR8645_breadbord_Adapter-rescue:SW_Push-RESCUE-F-3188_CSR8645_breadbord_Adapter SW3
+U 1 1 5D2682C1
+P 9900 4900
+F 0 "SW3" H 9900 5185 50  0000 C CNN
+F 1 "VOL-" H 9900 5094 50  0000 C CNN
+F 2 "Buttons_Switches_SMD:SW_SPST_FSMSM" H 9900 5100 50  0001 C CNN
+F 3 "" H 9900 5100 50  0001 C CNN
+	1    9900 4900
+	1    0    0    -1  
+$EndComp
+$Comp
+L F-3188_CSR8645_breadbord_Adapter-rescue:SW_Push-RESCUE-F-3188_CSR8645_breadbord_Adapter SW4
+U 1 1 5D26845A
+P 9900 5300
+F 0 "SW4" H 9900 5585 50  0000 C CNN
+F 1 "NEXt" H 9900 5494 50  0000 C CNN
+F 2 "Buttons_Switches_SMD:SW_SPST_FSMSM" H 9900 5500 50  0001 C CNN
+F 3 "" H 9900 5500 50  0001 C CNN
+	1    9900 5300
+	1    0    0    -1  
+$EndComp
+$Comp
+L F-3188_CSR8645_breadbord_Adapter-rescue:SW_Push-RESCUE-F-3188_CSR8645_breadbord_Adapter SW5
+U 1 1 5D2687C1
+P 9900 5700
+F 0 "SW5" H 9900 5985 50  0000 C CNN
+F 1 "PREV" H 9900 5894 50  0000 C CNN
+F 2 "Buttons_Switches_SMD:SW_SPST_FSMSM" H 9900 5900 50  0001 C CNN
+F 3 "" H 9900 5900 50  0001 C CNN
+	1    9900 5700
+	1    0    0    -1  
+$EndComp
+$Comp
+L F-3188_CSR8645_breadbord_Adapter-rescue:SW_Push-RESCUE-F-3188_CSR8645_breadbord_Adapter SW6
+U 1 1 5D268A20
+P 9900 6100
+F 0 "SW6" H 9900 6385 50  0000 C CNN
+F 1 "PLAY" H 9900 6294 50  0000 C CNN
+F 2 "Buttons_Switches_SMD:SW_SPST_FSMSM" H 9900 6300 50  0001 C CNN
+F 3 "" H 9900 6300 50  0001 C CNN
+	1    9900 6100
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	9550 5300 9550 4900
+Wire Wire Line
+	9550 4500 9700 4500
+Wire Wire Line
+	9150 5300 9550 5300
+Wire Wire Line
+	9700 4900 9550 4900
+Connection ~ 9550 4900
+Wire Wire Line
+	9550 4900 9550 4500
+Wire Wire Line
+	9700 5300 9550 5300
+Connection ~ 9550 5300
+Wire Wire Line
+	9700 5700 9550 5700
+Wire Wire Line
+	9550 5700 9550 5300
+Wire Wire Line
+	9700 6100 9550 6100
+Wire Wire Line
+	9550 6100 9550 5700
+Connection ~ 9550 5700
+Wire Wire Line
+	10100 4500 10450 4500
+Wire Wire Line
+	10100 4900 10450 4900
+Wire Wire Line
+	10450 5300 10100 5300
+Wire Wire Line
+	10100 5700 10450 5700
+Wire Wire Line
+	10100 6100 10450 6100
+Text Label 10450 4500 2    50   ~ 0
+VOLUP
+Text Label 10450 4900 2    50   ~ 0
+VOLDOWN
+Text Label 10450 5300 2    50   ~ 0
+NEXT
+Text Label 10450 5700 2    50   ~ 0
+PREV
+Text Label 10450 6100 2    50   ~ 0
+PLAY
+$Comp
+L jacks:PJ-320B U2
+U 1 1 5D26B35F
+P 3350 4550
+F 0 "U2" H 3022 4634 39  0000 R CNN
+F 1 "MIC" H 3022 4709 39  0000 R CNN
+F 2 "jacks:3.5mm_stereo_jack_PJ320B" H 3550 4650 39  0001 C CNN
+F 3 "" H 3550 4650 39  0001 C CNN
+	1    3350 4550
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	2950 4850 2650 4850
+Text Label 2100 5300 0    50   ~ 0
+GND
+$Comp
+L Device:R R5
+U 1 1 5D26DEB9
+P 1750 4450
+F 0 "R5" V 1543 4450 50  0000 C CNN
+F 1 "10k" V 1634 4450 50  0000 C CNN
+F 2 "Resistors_SMD.pretty:R_0805_HandSoldering" V 1680 4450 50  0001 C CNN
+F 3 "~" H 1750 4450 50  0001 C CNN
+	1    1750 4450
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:C C2
+U 1 1 5D26E52D
+P 2100 4100
+F 0 "C2" H 1985 4054 50  0000 R CNN
+F 1 "100n" H 1985 4145 50  0000 R CNN
+F 2 "Capacitors_SMD.pretty:C_0805_HandSoldering" H 2138 3950 50  0001 C CNN
+F 3 "~" H 2100 4100 50  0001 C CNN
+	1    2100 4100
+	-1   0    0    1   
+$EndComp
+$Comp
+L Device:C C3
+U 1 1 5D26EEC7
+P 2100 4750
+F 0 "C3" H 2215 4796 50  0000 L CNN
+F 1 "15p" H 2215 4705 50  0000 L CNN
+F 2 "Capacitors_SMD.pretty:C_0805_HandSoldering" H 2138 4600 50  0001 C CNN
+F 3 "~" H 2100 4750 50  0001 C CNN
+	1    2100 4750
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:L L1
+U 1 1 5D26F264
+P 2500 4450
+F 0 "L1" V 2690 4450 50  0000 C CNN
+F 1 "15nH" V 2599 4450 50  0000 C CNN
+F 2 "Choke_SMD.pretty:Choke_SMD_1206_Handsoldering" H 2500 4450 50  0001 C CNN
+F 3 "~" H 2500 4450 50  0001 C CNN
+	1    2500 4450
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:C C1
+U 1 1 5D26EB31
+P 1350 4100
+F 0 "C1" H 1465 4146 50  0000 L CNN
+F 1 "100n" H 1465 4055 50  0000 L CNN
+F 2 "Capacitors_SMD.pretty:C_0805_HandSoldering" H 1388 3950 50  0001 C CNN
+F 3 "~" H 1350 4100 50  0001 C CNN
+	1    1350 4100
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2100 5300 2100 5050
+Wire Wire Line
+	2100 5050 2650 5050
+Wire Wire Line
+	2650 5050 2650 4850
+Connection ~ 2100 5050
+Wire Wire Line
+	2100 5050 2100 4900
+Wire Wire Line
+	2350 4450 2100 4450
+Wire Wire Line
+	2100 4250 2100 4450
+Connection ~ 2100 4450
+Wire Wire Line
+	2100 4450 1900 4450
+Wire Wire Line
+	2100 4600 2100 4450
+Wire Wire Line
+	1600 4450 1350 4450
+Wire Wire Line
+	1350 4450 1350 4250
+Wire Wire Line
+	2650 4450 2950 4450
+Wire Wire Line
+	1350 4450 950  4450
+Connection ~ 1350 4450
+Wire Wire Line
+	1350 3950 1350 3700
+Wire Wire Line
+	2100 3950 2100 3700
+Text Label 7350 3550 0    50   ~ 0
+MIC_BIAS
+Text Label 7400 3450 0    50   ~ 0
+MIC_AN
+Text Label 7400 3350 0    50   ~ 0
+MIC_AP
+Text Label 7400 3250 0    50   ~ 0
+MIC_BN
+Text Label 7400 3150 0    50   ~ 0
+MIC_BP
+Text Label 950  4450 0    50   ~ 0
+MIC_BIAS
+Text Label 2100 3700 0    50   ~ 0
+MIC_AP
+Text Label 1350 3700 0    50   ~ 0
+MIC_AN
+$Comp
+L F-3188_CSR8645_breadbord_Adapter-rescue:LED-RESCUE-F-3188_CSR8645_breadbord_Adapter D6
+U 1 1 5D39A427
+P 2600 1250
+F 0 "D6" V 2638 1132 50  0000 R CNN
+F 1 "LED1" V 2547 1132 50  0000 R CNN
+F 2 "LEDs:LED_1206_HandSoldering" H 2600 1250 50  0001 C CNN
+F 3 "" H 2600 1250 50  0001 C CNN
+	1    2600 1250
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	2750 1250 3400 1250
+Text Label 3400 1250 2    60   ~ 0
+LED2
+Text Label 5200 2650 2    60   ~ 0
+LED2
+$Comp
+L tinkerforge:5V #PWR0104
+U 1 1 5D3BF16B
+P 9650 1100
+F 0 "#PWR0104" H 9650 1200 40  0001 C CNN
+F 1 "5V" H 9659 1256 40  0000 C CNN
+F 2 "" H 9650 1100 60  0000 C CNN
+F 3 "" H 9650 1100 60  0000 C CNN
+	1    9650 1100
+	1    0    0    -1  
+$EndComp
+$Comp
+L Diode:1N4448 D7
+U 1 1 5D3BF5CC
+P 9400 1150
+F 0 "D7" H 9400 1366 50  0000 C CNN
+F 1 "1N4448" H 9400 1275 50  0000 C CNN
+F 2 "Diodes_SMD:D_SOD-323_HandSoldering" H 9400 975 50  0001 C CNN
+F 3 "https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf" H 9400 1150 50  0001 C CNN
+	1    9400 1150
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	9550 1150 9650 1150
+Wire Wire Line
+	9650 1150 9650 1100
+Wire Wire Line
+	9250 1150 8900 1150
+Text Label 8900 1150 0    50   ~ 0
+BAT
+$Comp
+L F-3188_CSR8645_breadbord_Adapter-rescue:R-RESCUE-F-3188_CSR8645_breadbord_Adapter R9
+U 1 1 5D3B41F6
+P 2100 1650
+F 0 "R9" H 2170 1696 50  0000 L CNN
+F 1 "1k" H 2170 1605 50  0000 L CNN
+F 2 "Resistors_SMD:R_0805_HandSoldering" V 2030 1650 50  0001 C CNN
+F 3 "" H 2100 1650 50  0001 C CNN
+	1    2100 1650
+	0    -1   -1   0   
+$EndComp
+$Comp
+L F-3188_CSR8645_breadbord_Adapter-rescue:R-RESCUE-F-3188_CSR8645_breadbord_Adapter R3
+U 1 1 5D3B42C3
+P 2100 1250
+F 0 "R3" H 2170 1296 50  0000 L CNN
+F 1 "1k" H 2170 1205 50  0000 L CNN
+F 2 "Resistors_SMD:R_0805_HandSoldering" V 2030 1250 50  0001 C CNN
+F 3 "" H 2100 1250 50  0001 C CNN
+	1    2100 1250
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	1950 1650 1650 1650
+Wire Wire Line
+	1650 1650 1650 2000
+Connection ~ 1650 2000
+Wire Wire Line
+	1650 2000 1300 2000
+Wire Wire Line
+	1950 1250 1650 1250
+Wire Wire Line
+	1650 1250 1650 1650
+Connection ~ 1650 1650
+Wire Wire Line
+	2250 2000 2450 2000
+Wire Wire Line
+	2250 1650 2450 1650
+Wire Wire Line
+	2250 1250 2450 1250
+$Comp
+L Device:Jumper_NO_Small JP1
+U 1 1 5D3C20F4
+P 2600 3000
+F 0 "JP1" H 2600 3185 50  0000 C CNN
+F 1 "Jumper" H 2600 3094 50  0000 C CNN
+F 2 "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm" H 2600 3000 50  0001 C CNN
+F 3 "~" H 2600 3000 50  0001 C CNN
+	1    2600 3000
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2050 3000 2450 3000
+Wire Wire Line
+	2700 3000 2800 3000
+Wire Wire Line
+	2800 3000 2800 3100
+Wire Wire Line
+	2800 3100 2450 3100
+Wire Wire Line
+	2450 3100 2450 3000
+Connection ~ 2800 3000
+Wire Wire Line
+	2800 3000 3400 3000
+Connection ~ 2450 3000
+Wire Wire Line
+	2450 3000 2500 3000
+Text Label 1600 6950 0    60   ~ 0
+HR
+Text Label 1600 6650 0    60   ~ 0
+HL
+Wire Wire Line
+	1600 6650 2550 6650
+Wire Wire Line
+	1600 6550 2550 6550
+Wire Wire Line
+	1600 6950 2550 6950
+Text Label 1600 6550 0    60   ~ 0
+HGND
+$Comp
+L F-3188_CSR8645_breadbord_Adapter-rescue:F-3188 U1
+U 1 1 56E97AB3
+P 6550 4200
+F 0 "U1" H 6350 6143 60  0000 C CNN
+F 1 "F-3188_CSR8645" H 6350 6037 60  0000 C CNN
+F 2 "my_modules:F-3188_CSR8645_no_silk_under_antena" H 6350 5931 60  0001 C CNN
+F 3 "" H 6550 2500 60  0000 C CNN
+	1    6550 4200
+	1    0    0    -1  
+$EndComp
+$EndSCHEMATC

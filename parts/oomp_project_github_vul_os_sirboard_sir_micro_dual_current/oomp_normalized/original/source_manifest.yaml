@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/vul-os/sirboard.git
+upstream_commit: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_ref: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_design: Boards/Microcontrollers/SirMicro/SirMicroDual/SirMicroDual
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Microcontrollers/SirMicro/SirMicroDual/SirMicroDual.kicad_pcb
+  sha256: d7397069137ab19a4c38c2d75ac86347fec4d6ab14bafba6e22ea7881ed72216
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Microcontrollers/SirMicro/SirMicroDual/SirMicroDual.sch
+  sha256: 007c6ef42e58a628fffbdd8e33fb2a2384f49422583ec42776243604e5bae202
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Microcontrollers/SirMicro/SirMicroDual/SirMicroDual.pro
+  sha256: 4566d5f2ad2f781b1b1ffb68545afdf3a145062eba1302dc8468d6e45f640b6a
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Microcontrollers/SirMicro/SirMicroDual/SirMicroDual-cache.lib
+  sha256: 10906590683dde2d995ffa5d68a11647e78c97877f08de216a4bce9662880788
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Microcontrollers/SirMicro/README.md
+  sha256: c0c06add90635c6b1e8527c6a670d5de1e357f46342b3d4ae0ee1bb2856bf32f
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/README.md
+  sha256: f0eb2ee648e1b0fea2ce30bcec6e69e6304e52b4c245061c3c56df7ee219248e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

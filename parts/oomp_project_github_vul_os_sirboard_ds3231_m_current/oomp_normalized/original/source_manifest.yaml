@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/vul-os/sirboard.git
+upstream_commit: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_ref: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_design: Boards/Modules/SirTime/DS3231M/DS3231M
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Modules/SirTime/DS3231M/DS3231M.kicad_pcb
+  sha256: 9109d433b056e9e2dab920ac5105f2d006a43d374d15b0c0f67c12ba7885ecb9
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Modules/SirTime/DS3231M/DS3231M.sch
+  sha256: b99b9a1535cfd6f93a7dcd131757d0c6769eb86521847bdaaa3a04a22e64c509
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Modules/SirTime/DS3231M/DS3231M.pro
+  sha256: 556585ea666aca885a4d75c212c9e66d0c982af1457162f60aea7ae5b66a8db0
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Modules/SirTime/DS3231M/DS3231M-cache.lib
+  sha256: 94c095ce59d12046a6db63c7f3143c9d3b17b34012cfb97722af13ad27f22b30
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Modules/SirTime/README.md
+  sha256: 696657d61ecef10b6c7734c5c285b871f43b77854fe175773869d457b376ed60
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/README.md
+  sha256: f0eb2ee648e1b0fea2ce30bcec6e69e6304e52b4c245061c3c56df7ee219248e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

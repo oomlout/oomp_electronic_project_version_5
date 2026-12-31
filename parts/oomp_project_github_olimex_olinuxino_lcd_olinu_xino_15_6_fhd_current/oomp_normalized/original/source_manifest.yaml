@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/OLINUXINO.git
+upstream_commit: 85eee9c17ee13af65617d73bdd94de7ec49cfb42
+upstream_ref: 85eee9c17ee13af65617d73bdd94de7ec49cfb42
+upstream_design: HARDWARE/LCDs/LCD-OLinuXino-15.6FHD/Hardware revision H/LCD-OLinuXino-15.6FHD_Rev_H
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/OLINUXINO/85eee9c17ee13af65617d73bdd94de7ec49cfb42/HARDWARE/LCDs/LCD-OLinuXino-15.6FHD/Hardware%20revision%20H/LCD-OLinuXino-15.6FHD_Rev_H.kicad_pcb
+  sha256: ad5239503b0b256eff0b328dce6c59f6de174b7e31e5f74983e79d3de43d7d91
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/OLINUXINO/85eee9c17ee13af65617d73bdd94de7ec49cfb42/HARDWARE/LCDs/LCD-OLinuXino-15.6FHD/Hardware%20revision%20H/LCD-OLinuXino-15.6FHD_Rev_H.sch
+  sha256: b98dc613bb2871d56bed49c47949450de53a45b7fe62d6413b202bf2d23c9d7c
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/OLINUXINO/85eee9c17ee13af65617d73bdd94de7ec49cfb42/HARDWARE/LCDs/LCD-OLinuXino-15.6FHD/Hardware%20revision%20H/LCD-OLinuXino-15.6FHD_Rev_H.pro
+  sha256: a913f28e0ce5279d9f4adefe918f098c22e55d504a4bfe03baf0600d5dc7ede2
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/OLINUXINO/85eee9c17ee13af65617d73bdd94de7ec49cfb42/HARDWARE/LCDs/LCD-OLinuXino-15.6FHD/Hardware%20revision%20H/LCD-OLinuXino-15.6FHD_Rev_H-cache.lib
+  sha256: 50bdbf9c92b38b0db9307362f974089818f8cebe6284efab60b3794fb01247bb
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/OLINUXINO/85eee9c17ee13af65617d73bdd94de7ec49cfb42/README.md
+  sha256: 12075e80a710bba6d7a73f186aa0d3d7fa7fabdd2b40e630a01abe3bb129b1e4
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

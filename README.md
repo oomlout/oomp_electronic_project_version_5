@@ -8,7 +8,9 @@ For local model training, see [KiCad fundamentals and starter workflows](dataset
 
 To [fill missing studio renders on a GPU computer](BUILDING.md#fill-missing-studio-renders-on-a-gpu-computer), preview with `action_render_run.bat --dry-run`, then run `action_render_run.bat`. Only the finished board PNGs go back into the checkout.
 
-**[Browse all projects](navigation/oomp/project/github/README.md)** · **[Match coverage](report/matching_coverage.md)** · **[Open a board explorer][explorer]** · **[Try an interactive BOM][bom]** · **[Find boards by component][usage]**
+**[Browse all projects](navigation/oomp/project/github/README.md)** · **[Match coverage](report/matching_coverage.md)** · **[Board explorer on GitHub][explorer]** · **[Interactive BOM on GitHub][bom]** · **[Find boards by component][usage]**
+
+Download the board explorer or interactive BOM from GitHub and open the HTML file in a browser. Both work offline.
 
 [![Eight PCB assemblies rendered together in Blender, with a round Circuit Playground Express on the left, Bus Pirate 5 in the centre and Metro RP2350 on the right](docs/project-gallery.png)](docs/project-gallery.png)
 
@@ -54,7 +56,7 @@ For local training, [build the KiCad dataset](dataset_generator/README.md) from 
 
 | Project | What to look for |
 | --- | --- |
-| [Bus Pirate 5][pirate] | Select a net in the [board explorer][explorer] to see its route, then locate the parts it connects in the [interactive BOM][bom]. |
+| [Bus Pirate 5][pirate] | Select a net in the [board explorer][explorer] to see its route. Find the connected parts in the [interactive BOM][bom]. |
 | [Circuit Playground Express][circuit] | Follow the ring of edge pads around the circular PCB in the [placement drawing][ring]. |
 | [Feather RP2040][feather] | Compare the [schematic][schematic] with the [OOMP KiCad design][cad] and see which parts have 3D models in the [placement report][coverage]. |
 | [ADXL345 STEMMA QT][motion] | Inspect the [component matches][matches] and the [printable OOBB holder][holder] that uses its four mounting holes. |
@@ -122,8 +124,8 @@ Open a folder under [`parts/`](parts/) to find its README and `oomp_normalized/`
 [grid]: parts/oomp_project_github_adafruit_adafruit_is31_fl3731_charlie_plex_led_breakout_pcb_adafruit_is31_fl3731_charlie_plex_grid_current/README.md
 [pwm]: parts/oomp_project_github_adafruit_adafruit_16_channel_pwm_servo_driver_pcb_adafruit_pca9685_current/README.md
 [qt]: parts/oomp_project_github_adafruit_adafruit_qt_py_rp2040_pcb_adafruit_qt_py_rp2040_current/README.md
-[explorer]: https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_current/board_explorer.html
-[bom]: https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_current/data/interactivehtmlbom/ibom.html
+[explorer]: https://github.com/oomlout/oomp_electronic_project_version_5/blob/main/parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_current/oomp_normalized/presentation/board_explorer.html
+[bom]: https://github.com/oomlout/oomp_electronic_project_version_5/blob/main/parts/oomp_project_github_dangerousprototypes_buspirate5_hardware_current/oomp_normalized/presentation/ibom.html
 [usage]: https://oomlout.github.io/oomp_electronic_project_version_5/usage/index.html
 [holder]: https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5/tree/main/parts/oobb_part_holder_electronic_breakout_sensor_motion_accelerometer_adxl345_stemma_qt_adafruit_1231/
 [ring]: parts/oomp_project_github_adafruit_adafruit_circuit_playground_express_pcb_adafruit_circuit_playground_express_current/oomp_normalized/presentation/data/generated_data/src/board.png

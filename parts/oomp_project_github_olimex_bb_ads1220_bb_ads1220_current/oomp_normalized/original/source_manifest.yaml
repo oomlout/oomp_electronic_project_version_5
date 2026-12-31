@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/BB-ADS1220.git
+upstream_commit: 20fedb011be4a11f65b5f146d6bc3166edc40d56
+upstream_ref: 20fedb011be4a11f65b5f146d6bc3166edc40d56
+upstream_design: HARDWARE/BB-ADS1220_Rev.A/bb-ads1220
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-ADS1220/20fedb011be4a11f65b5f146d6bc3166edc40d56/HARDWARE/BB-ADS1220_Rev.A/bb-ads1220.kicad_pcb
+  sha256: 1f97af672d11a4e5cbdd14aae69f22669d6e5a4c72e21ba609531b8f5cf678e2
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-ADS1220/20fedb011be4a11f65b5f146d6bc3166edc40d56/HARDWARE/BB-ADS1220_Rev.A/bb-ads1220.sch
+  sha256: a29427328533b1115fd0cce99dcf762e566d46eff977495371805ed608260b66
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-ADS1220/20fedb011be4a11f65b5f146d6bc3166edc40d56/HARDWARE/BB-ADS1220_Rev.A/bb-ads1220.pro
+  sha256: d9b309633232057e9d7e943ce832ac194496db0ead07746ebcbbf364e7b36e12
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-ADS1220/20fedb011be4a11f65b5f146d6bc3166edc40d56/HARDWARE/BB-ADS1220_Rev.A/bb-ads1220-cache.lib
+  sha256: d2f3a0244bdfd843da2c023599891eb136ebecc7a1257191a1798962d40836ea
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-ADS1220/20fedb011be4a11f65b5f146d6bc3166edc40d56/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-ADS1220/20fedb011be4a11f65b5f146d6bc3166edc40d56/README.md
+  sha256: caed1de9eceea17a04028423fd0a376520af21f634e4a89cd4d062519e8de79e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

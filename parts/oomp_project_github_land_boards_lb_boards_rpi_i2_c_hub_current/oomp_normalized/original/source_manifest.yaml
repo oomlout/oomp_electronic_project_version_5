@@ -1,0 +1,22 @@
+format: kicad
+upstream_repository: https://github.com/land-boards/lb-boards.git
+upstream_commit: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_ref: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_design: Raspberry Pi Cards/RPI-I2C-HUB/Rev-X4/RPI-I2C-HUB
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/RPI-I2C-HUB/Rev-X4/RPI-I2C-HUB.kicad_pcb
+  sha256: 3291948f7705457cb44cc838a8b63db0e6532a6e93410f9b14c41117402db166
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/RPI-I2C-HUB/Rev-X4/RPI-I2C-HUB.sch
+  sha256: 6e26c0f6a8da312b55de25b555f63b63ec0e818b1f7d08d1ca7d30e9f7147717
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/RPI-I2C-HUB/Rev-X4/RPI-I2C-HUB.pro
+  sha256: 3303b3d1c2ccbf0f0d8cfd9155b6d13867fe1ad2eb94ca2aa34714170a18193b
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/RPI-I2C-HUB/Rev-X4/RPI-I2C-HUB-cache.lib
+  sha256: d4e6d7533acfbd27e2d72e5d02181e9b06d7be50b0630f7e7242f49bfe6a209f
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

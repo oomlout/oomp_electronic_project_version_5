@@ -1,0 +1,34 @@
+format: kicad
+upstream_repository: https://github.com/tomaskovacik/hw.git
+upstream_commit: b7d2674663122be453987875e13449d3cf13da8b
+upstream_ref: b7d2674663122be453987875e13449d3cf13da8b
+upstream_design: kicad/audio_preamplifier/audio_preamplifier
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/kicad/audio_preamplifier/audio_preamplifier.kicad_pcb
+  sha256: af5cc8a03f5850d1b2ed084fce881829b1a2fe855f2fdbb4fb90793ba8ffd585
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/kicad/audio_preamplifier/audio_preamplifier.sch
+  sha256: ebe765642fd9be0e4d9139077a29b5a17bfb9a63b14d2a04c8bc495c75008af2
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/kicad/audio_preamplifier/audio_preamplifier.pro
+  sha256: 79623f635f118a0590a49df81524deb659f61f82215a7aca2c1ff9a6967870bf
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/kicad/audio_preamplifier/audio_preamplifier-cache.lib
+  sha256: 190eeff9672eccc55131daf4f16867989df401508d5c8f973754e4bcd0bfc131
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/LICENSE.md
+  sha256: 04c115b982c1ff9beff16358b98685069bc9113f57fedaf94f3f44d3307271cc
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/README.md
+  sha256: 2989216a282f67beb825405ca492154e1217c43d7d918074427978a82ae88fe5
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/kicad/README.md
+  sha256: 70323f208dfdcbc6bbbbec1c557bb989218b94d0d9345bd8b346ac7aa811cc39
+- path: upstream/4-README.md
+  source_url: https://raw.githubusercontent.com/tomaskovacik/hw/b7d2674663122be453987875e13449d3cf13da8b/kicad/audio_preamplifier/README.md
+  sha256: ce4886cd06076ea51e51813395de2e9016ded9db69e38aef01d61d6dcd3e8d49
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/ESP32-C6-EVB.git
+upstream_commit: 99d8637f4738581a250544ca1df04698de18e10e
+upstream_ref: 99d8637f4738581a250544ca1df04698de18e10e
+upstream_design: HARDWARE/Hardware-revision-A/ESP32-C6-EVB_Rev_A
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-C6-EVB/99d8637f4738581a250544ca1df04698de18e10e/HARDWARE/Hardware-revision-A/ESP32-C6-EVB_Rev_A.kicad_pcb
+  sha256: 61ba1c8d4d3252f77cd07d0b4d08cfe44cda10ff90b010ac828e3f4a754af1aa
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-C6-EVB/99d8637f4738581a250544ca1df04698de18e10e/HARDWARE/Hardware-revision-A/ESP32-C6-EVB_Rev_A.sch
+  sha256: 65badca5c8f847fa6f6791378d7afade62506b37bfd8cb5ce05822878fac60dd
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-C6-EVB/99d8637f4738581a250544ca1df04698de18e10e/HARDWARE/Hardware-revision-A/ESP32-C6-EVB_Rev_A.pro
+  sha256: 2f27bfe285f28321bdef3dc2be63d54dae46aa6521dd6cb8aaea063e2d1a7694
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-C6-EVB/99d8637f4738581a250544ca1df04698de18e10e/HARDWARE/Hardware-revision-A/ESP32-C6-EVB_Rev_A-cache.lib
+  sha256: 125f0d1b90efe95be6b28acf9af2b99aeecb3ae4e5fda7067054cd2bc0ec38e3
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-C6-EVB/99d8637f4738581a250544ca1df04698de18e10e/HARDWARE/README.md
+  sha256: ea0c0a75edbc65581fb5e624aba751ef209015e98591838bc9ab248b351388fe
+- path: upstream/2-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-C6-EVB/99d8637f4738581a250544ca1df04698de18e10e/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-C6-EVB/99d8637f4738581a250544ca1df04698de18e10e/README.md
+  sha256: 44b9e3d13a1974d2fdb400335995fa4f0236676c312099d2bb38078fc7684baa
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

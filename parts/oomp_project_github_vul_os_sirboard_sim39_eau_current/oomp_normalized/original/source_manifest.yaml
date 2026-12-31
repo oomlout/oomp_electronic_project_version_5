@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/vul-os/sirboard.git
+upstream_commit: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_ref: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_design: Boards/Microcontrollers/SirIoT/SIM39EAU/SIM39EAU
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Microcontrollers/SirIoT/SIM39EAU/SIM39EAU.kicad_pcb
+  sha256: 9c6fb04fbf078c48335d8e9780fa9aea6e18efe90e3c01e53615039687e746e0
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Microcontrollers/SirIoT/SIM39EAU/SIM39EAU.sch
+  sha256: 2cd0e9c3fd19ba86a4d262b760f01e254d2f47df4742f774b0c614929cf953c9
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Microcontrollers/SirIoT/SIM39EAU/SIM39EAU.pro
+  sha256: 07e7053c42e0a98b837af9078a1f3cb854e7dd5d05afec7207d2e8b65c38abe7
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Microcontrollers/SirIoT/SIM39EAU/SIM39EAU-cache.lib
+  sha256: 301607d414cf53b4b6a5867da26cd693354d886a8381092e99c9e735df3efba5
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Microcontrollers/SirIoT/README.md
+  sha256: a6696bd5c540dff1b78b0b55a2e2a63f46c4ebcb44eeb1fee072d77751ccc380
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/README.md
+  sha256: f0eb2ee648e1b0fea2ce30bcec6e69e6304e52b4c245061c3c56df7ee219248e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/ESP32-SBC-FabGL.git
+upstream_commit: 41d29f087e3ca05e07179c1a1e783370f264df31
+upstream_ref: 41d29f087e3ca05e07179c1a1e783370f264df31
+upstream_design: HARDWARE/Hardware-revision-A/ESP32-SBC-FabGL_Rev_A
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-SBC-FabGL/41d29f087e3ca05e07179c1a1e783370f264df31/HARDWARE/Hardware-revision-A/ESP32-SBC-FabGL_Rev_A.kicad_pcb
+  sha256: 8e54ce7950b6297430d0f67b0939d289032ba07ec121bdff4f9fd9c5a28c6cf9
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-SBC-FabGL/41d29f087e3ca05e07179c1a1e783370f264df31/HARDWARE/Hardware-revision-A/ESP32-SBC-FabGL_Rev_A.sch
+  sha256: b7fd358a570030875cc973749b3fbb2ba9540e813b55c14deeecc3c549dc6928
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-SBC-FabGL/41d29f087e3ca05e07179c1a1e783370f264df31/HARDWARE/Hardware-revision-A/ESP32-SBC-FabGL_Rev_A.pro
+  sha256: 4f4260303ccb76e008d9ade5b2918af504d131d709f78f990c5613410cb69768
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-SBC-FabGL/41d29f087e3ca05e07179c1a1e783370f264df31/HARDWARE/Hardware-revision-A/ESP32-SBC-FabGL_Rev_A-cache.lib
+  sha256: eb1e8e1edb9b56337f243cb6c8666faec6cdf60b3eef8b31f056772c54f42309
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-SBC-FabGL/41d29f087e3ca05e07179c1a1e783370f264df31/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-SBC-FabGL/41d29f087e3ca05e07179c1a1e783370f264df31/README.md
+  sha256: bc30888fe90163e17fc0417f470e7d53580010d0de4bcd967cedbe42d13c7ed7
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

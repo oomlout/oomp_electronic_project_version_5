@@ -1,0 +1,31 @@
+format: kicad
+upstream_repository: https://github.com/VoronDesign/Voron-Hardware.git
+upstream_commit: 5e5fca5761380576a8bb77f7301cdee90afa0e6e
+upstream_ref: 5e5fca5761380576a8bb77f7301cdee90afa0e6e
+upstream_design: STM32_Mini12864/KiCad/stm32-mini12864
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/VoronDesign/Voron-Hardware/5e5fca5761380576a8bb77f7301cdee90afa0e6e/STM32_Mini12864/KiCad/stm32-mini12864.kicad_pcb
+  sha256: 9e91dc4fbec929df47c275af8b745d254f58a82667b1a4497f967f2ac06bc7f5
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/VoronDesign/Voron-Hardware/5e5fca5761380576a8bb77f7301cdee90afa0e6e/STM32_Mini12864/KiCad/stm32-mini12864.sch
+  sha256: 73a87e03fc951f90336f2988e1ebdddc7418f328163f22f5051217258f5f9eeb
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/VoronDesign/Voron-Hardware/5e5fca5761380576a8bb77f7301cdee90afa0e6e/STM32_Mini12864/KiCad/stm32-mini12864.pro
+  sha256: e144d0dfe49d97b3e56acf42b6ae5cc5c1d832a14ac1b49a6dee73999869efee
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/VoronDesign/Voron-Hardware/5e5fca5761380576a8bb77f7301cdee90afa0e6e/STM32_Mini12864/KiCad/stm32-mini12864-cache.lib
+  sha256: 5253f61f18902d7b5a37f7707a123c8598338c08dd6883ba126b07afb28385d3
+- path: upstream/1-LICENSE.md
+  source_url: https://raw.githubusercontent.com/VoronDesign/Voron-Hardware/5e5fca5761380576a8bb77f7301cdee90afa0e6e/LICENSE.md
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/VoronDesign/Voron-Hardware/5e5fca5761380576a8bb77f7301cdee90afa0e6e/README.md
+  sha256: 813f7fca9a887773619c6074647b4bbe77ffee3ad903f8f0ae077af79e101376
+- path: upstream/3-README.md
+  source_url: https://raw.githubusercontent.com/VoronDesign/Voron-Hardware/5e5fca5761380576a8bb77f7301cdee90afa0e6e/STM32_Mini12864/README.md
+  sha256: 520827971f4f6e883bc0e66a2841bfb7eb2abe1f08baa6b3328e720d1f190a77
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

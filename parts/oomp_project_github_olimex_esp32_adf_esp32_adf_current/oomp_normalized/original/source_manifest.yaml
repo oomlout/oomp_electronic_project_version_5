@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/ESP32-ADF.git
+upstream_commit: 0c8be17c9b54dd790953d77f1a5ded12204756dc
+upstream_ref: 0c8be17c9b54dd790953d77f1a5ded12204756dc
+upstream_design: HARDWARE/ESP32-ADF Rev.B/ESP32-ADF_Rev_B
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-ADF/0c8be17c9b54dd790953d77f1a5ded12204756dc/HARDWARE/ESP32-ADF%20Rev.B/ESP32-ADF_Rev_B.kicad_pcb
+  sha256: 26ac2574cf334bef7ca35c68af6803bb98c462fb3e368c022950c085678a2117
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-ADF/0c8be17c9b54dd790953d77f1a5ded12204756dc/HARDWARE/ESP32-ADF%20Rev.B/ESP32-ADF_Rev_B.sch
+  sha256: 23c707ab6082d9754c0d6237289ef0cb68e62bde4a35f5c61098ea173c165e2b
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-ADF/0c8be17c9b54dd790953d77f1a5ded12204756dc/HARDWARE/ESP32-ADF%20Rev.B/ESP32-ADF_Rev_B.pro
+  sha256: fffedbd4e888b75a1779985b2d5cd6db101b3ff1e71e1e72aab46fdd67376bfc
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-ADF/0c8be17c9b54dd790953d77f1a5ded12204756dc/HARDWARE/ESP32-ADF%20Rev.B/ESP32-ADF_Rev_B-cache.lib
+  sha256: d768637f01b4e50847efa2c9f995769d54c6c16fbed3b14764d3c2803658fd6c
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP32-ADF/0c8be17c9b54dd790953d77f1a5ded12204756dc/README.md
+  sha256: f8272201e264eeaf81a0489928869d0c7388199648601a59582a9c5056c09278
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

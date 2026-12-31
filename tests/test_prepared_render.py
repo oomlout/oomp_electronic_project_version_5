@@ -129,7 +129,8 @@ def test_render_queue_prepares_missing_scene_then_reuses_it(tmp_path, monkeypatc
     assert calls == ['assembly', 'setup', 'render']
     assert list((board/'data_not_in_git').glob('render-*')) == runs
     refreshed = readme.read_text(encoding='utf-8')
-    assert '[Board explorer](https://' in refreshed
+    assert '[Board explorer on GitHub](https://github.com/' in refreshed
+    assert '/oomp_normalized/presentation/board_explorer.html)' in refreshed
     assert '](oomp_normalized/presentation/images/pcb_studio.png)' in refreshed
     ledger = runner.load_json(board/'data_not_in_git/published_sha256.json')
     assert ledger['README.md'] == runner.checksum(readme)

@@ -1,0 +1,22 @@
+format: kicad
+upstream_repository: https://github.com/land-boards/lb-boards.git
+upstream_commit: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_ref: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_design: RetroCPUs/Z80_CPU-3ICs/Rev2/Z80_CPU
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/RetroCPUs/Z80_CPU-3ICs/Rev2/Z80_CPU.kicad_pcb
+  sha256: b4c1d48c2be3563a34d3c4bc5e4c49c7b52ec665e1e6002bfb18362ea64b904c
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/RetroCPUs/Z80_CPU-3ICs/Rev2/Z80_CPU.sch
+  sha256: dba039e6e764ccd4bd562548bc75a914a80df9af322c757b14609ff55f1d4096
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/RetroCPUs/Z80_CPU-3ICs/Rev2/Z80_CPU.pro
+  sha256: ad2a15cf59173d7976ca71ceed3ef69f3a9a82d0a59d7074fe288ccb8acea531
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/RetroCPUs/Z80_CPU-3ICs/Rev2/Z80_CPU-cache.lib
+  sha256: 95dddf997870246459e8d41ea001b4928218f98ecae5f627cf12b28646c8329a
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

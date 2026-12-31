@@ -1,0 +1,23 @@
+format: kicad
+upstream_repository: https://github.com/oaslananka/zaptrace.git
+upstream_commit: fbbf37fb524970780735e9b534c71a5d3bc45520
+upstream_ref: fbbf37fb524970780735e9b534c71a5d3bc45520
+upstream_design: benchmarks/lipo_charger_node/golden/lipo_charger_node
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/oaslananka/zaptrace/fbbf37fb524970780735e9b534c71a5d3bc45520/benchmarks/lipo_charger_node/golden/lipo_charger_node.kicad_pcb
+  sha256: 90749a7df0a6b169d7314d94246f618c161fa9720d92bbfb3d49b0874d64ffec
+- path: working.kicad_sch
+  source_url: https://raw.githubusercontent.com/oaslananka/zaptrace/fbbf37fb524970780735e9b534c71a5d3bc45520/benchmarks/lipo_charger_node/golden/lipo_charger_node.kicad_sch
+  sha256: d6251100548157b89ca282b288d5b19d6622b3b0a41789a9d7f1936a6bdaef68
+- path: working.kicad_pro
+  source_url: https://raw.githubusercontent.com/oaslananka/zaptrace/fbbf37fb524970780735e9b534c71a5d3bc45520/benchmarks/lipo_charger_node/golden/lipo_charger_node.kicad_pro
+  sha256: 73a02dc77ba3a3f7e20f9c749f8754e1003cf7da6ba08155eb873415e97bb0c4
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/oaslananka/zaptrace/fbbf37fb524970780735e9b534c71a5d3bc45520/LICENSE
+  sha256: 0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/oaslananka/zaptrace/fbbf37fb524970780735e9b534c71a5d3bc45520/README.md
+  sha256: b21a31462c78f79f40b7f65b77f0dc00e1de91c37cd4ec3fe11f2f6b63e1a14c
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.

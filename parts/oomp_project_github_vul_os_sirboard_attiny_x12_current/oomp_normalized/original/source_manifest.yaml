@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/vul-os/sirboard.git
+upstream_commit: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_ref: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_design: Boards/Microcontrollers/SirTiny/ATTinyX12/ATTinyX12
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Microcontrollers/SirTiny/ATTinyX12/ATTinyX12.kicad_pcb
+  sha256: 296ba80918edb059b3a63d21d8d72b5930d1a584c8ace0340e9dcfd7f3d2563b
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Microcontrollers/SirTiny/ATTinyX12/ATTinyX12.sch
+  sha256: 88f0c3535a481555dd67ba6baab85138a499605eafea1bb151c58511dc892e96
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Microcontrollers/SirTiny/ATTinyX12/ATTinyX12.pro
+  sha256: dbf7480d4e1dec08218418552c3a7e427a4146db2a76b133f3b2ab94dee4f61b
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Microcontrollers/SirTiny/ATTinyX12/ATTinyX12-cache.lib
+  sha256: 6d84d19fc8a045bdd77219e13e9aabb98c9a7fe21d2cdc9d4119963a518b9572
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Microcontrollers/SirTiny/README.md
+  sha256: cc7cc9d435d9960725e896ecad70bd1182eee7620fbf7fc271f85671e2a88902
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/README.md
+  sha256: f0eb2ee648e1b0fea2ce30bcec6e69e6304e52b4c245061c3c56df7ee219248e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/RK3328-SOM-EBV.git
+upstream_commit: 0b6bb8aefd9b1f46acbfe0997752294316314ef4
+upstream_ref: 0b6bb8aefd9b1f46acbfe0997752294316314ef4
+upstream_design: HARDWARE/RK3328-SOM-EVB_Rev-A/RK3328-SOM-EVB_Rev_A
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/RK3328-SOM-EBV/0b6bb8aefd9b1f46acbfe0997752294316314ef4/HARDWARE/RK3328-SOM-EVB_Rev-A/RK3328-SOM-EVB_Rev_A.kicad_pcb
+  sha256: df2a1d3fcc307f16fe6fce27ef1a026002428270aa83379641e82e468d05628a
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/RK3328-SOM-EBV/0b6bb8aefd9b1f46acbfe0997752294316314ef4/HARDWARE/RK3328-SOM-EVB_Rev-A/RK3328-SOM-EVB_Rev_A.sch
+  sha256: eea296975d44da8221a0f184ba37c8af9f2dcc43b31dcc8dd11f10115596847a
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/RK3328-SOM-EBV/0b6bb8aefd9b1f46acbfe0997752294316314ef4/HARDWARE/RK3328-SOM-EVB_Rev-A/RK3328-SOM-EVB_Rev_A.pro
+  sha256: bd8ba6d489c8914515736fbec961b8d2d58a204405e4822bd1621f33a251a7f5
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/RK3328-SOM-EBV/0b6bb8aefd9b1f46acbfe0997752294316314ef4/HARDWARE/RK3328-SOM-EVB_Rev-A/RK3328-SOM-EVB_Rev_A-cache.lib
+  sha256: e0efca7a2877b8fcd6c76aab2ba31210dac2a4dca3c531ef8fde65938820cbeb
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/RK3328-SOM-EBV/0b6bb8aefd9b1f46acbfe0997752294316314ef4/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/RK3328-SOM-EBV/0b6bb8aefd9b1f46acbfe0997752294316314ef4/README.md
+  sha256: 2d5fce79991a74be5dbc0193b587abac7825fe9af6f7baddc6f6b17e26084e53
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

@@ -43,7 +43,9 @@ def test_match_resume_clear_and_rebuild(tmp_path, monkeypatch):
     assert runner.run_action(board, 'match', checkpoint) == 'current'
     assert checkpoint.record.call_count == 1
     runs = board/'data_not_in_git'
-    assert len(list(runs.glob('run-*'))) == 1
+    assert not list(runs.glob('run-*'))
+    assert (runs/'analysis/workbook/data/generated_data/project.json').is_file()
+    assert not (runs/'analysis/cache').exists()
     # The saved workbook predates the skip check and already has fingerprints.
     (board/'working.yaml').write_text('name: example\nproject_match_blocked: {U1: review}\n')
     assert not runner.match_is_current(board, runner.FileHashes())
@@ -70,7 +72,7 @@ def test_match_resume_clear_and_rebuild(tmp_path, monkeypatch):
     runner.run_action(board, 'match')
     assert all((normalized/name).is_file() for name in runner.MATCH_OUTPUTS)
     assert runner.run_action(board, 'match') == 'current'
-    assert len(list(runs.glob('run-*'))) == 3
+    assert not list(runs.glob('run-*'))
 
     original = normalized/'original'
     original.mkdir()
@@ -92,7 +94,7 @@ def test_match_resume_clear_and_rebuild(tmp_path, monkeypatch):
     assert review['completed_boards_by_stage'] == {'match': 1}
     log, = (board/'log').glob('run-*.log')
     assert 'Skipped matching' in log.read_text(encoding='utf-8')
-    assert len(list(runs.glob('run-*'))) == 3
+    assert not list(runs.glob('run-*'))
 
 
 def test_match_publication_without_local_ledger(tmp_path, monkeypatch):

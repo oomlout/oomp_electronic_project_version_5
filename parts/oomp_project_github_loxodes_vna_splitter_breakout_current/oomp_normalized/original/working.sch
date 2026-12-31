@@ -1,0 +1,191 @@
+EESchema Schematic File Version 2
+LIBS:power
+LIBS:device
+LIBS:transistors
+LIBS:conn
+LIBS:linear
+LIBS:regul
+LIBS:74xx
+LIBS:cmos4000
+LIBS:adc-dac
+LIBS:memory
+LIBS:xilinx
+LIBS:microcontrollers
+LIBS:dsp
+LIBS:microchip
+LIBS:analog_switches
+LIBS:motorola
+LIBS:texas
+LIBS:intel
+LIBS:audio
+LIBS:interface
+LIBS:digital-audio
+LIBS:philips
+LIBS:display
+LIBS:cypress
+LIBS:siliconi
+LIBS:opto
+LIBS:atmel
+LIBS:contrib
+LIBS:valves
+LIBS:adf4355-3
+LIBS:adl5380
+LIBS:adl5902
+LIBS:adm7150
+LIBS:conn_sma
+LIBS:hmc321
+LIBS:hmc629
+LIBS:mga-82563
+LIBS:mounting_hole
+LIBS:pwr_splitter
+LIBS:rf_crossbar
+LIBS:scbd-16-63
+LIBS:tcm-63ax+
+LIBS:mounting_box
+LIBS:splitter_breakout-cache
+EELAYER 25 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 1 1
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L PWR_SPLITTER U3
+U 1 1 56A5DB75
+P 7650 3800
+F 0 "U3" H 7250 4200 60  0000 C CNN
+F 1 "PWR_SPLITTER" H 7500 4300 60  0000 C CNN
+F 2 "vna_footprints:PS1608" H 7650 3800 60  0001 C CNN
+F 3 "" H 7650 3800 60  0000 C CNN
+	1    7650 3800
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6700 3800 7050 3800
+Wire Wire Line
+	8600 3350 9200 3350
+Wire Wire Line
+	8600 3350 8600 3650
+Wire Wire Line
+	8600 3650 8200 3650
+Wire Wire Line
+	8200 3950 8600 3950
+Wire Wire Line
+	8600 3950 8600 4200
+Wire Wire Line
+	8600 4200 9200 4200
+$Comp
+L GND #PWR01
+U 1 1 56A5E0B0
+P 6300 4350
+F 0 "#PWR01" H 6300 4100 50  0001 C CNN
+F 1 "GND" H 6300 4200 50  0000 C CNN
+F 2 "" H 6300 4350 60  0000 C CNN
+F 3 "" H 6300 4350 60  0000 C CNN
+	1    6300 4350
+	1    0    0    -1  
+$EndComp
+$Comp
+L GND #PWR02
+U 1 1 56CE4FC7
+P 7600 4300
+F 0 "#PWR02" H 7600 4050 50  0001 C CNN
+F 1 "GND" H 7600 4150 50  0000 C CNN
+F 2 "" H 7600 4300 60  0000 C CNN
+F 3 "" H 7600 4300 60  0000 C CNN
+	1    7600 4300
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7600 4250 7600 4300
+$Comp
+L CONN_SMA_2GND U101
+U 1 1 576CD210
+P 6300 3800
+F 0 "U101" H 6000 4000 60  0000 C CNN
+F 1 "CONN_SMA_2GND" H 6350 4100 60  0000 C CNN
+F 2 "vna_footprints:SMA_CPW_1MM_.2MM" H 6300 3800 60  0001 C CNN
+F 3 "" H 6300 3800 60  0000 C CNN
+	1    6300 3800
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6250 4250 6250 4300
+Wire Wire Line
+	6250 4300 6350 4300
+Wire Wire Line
+	6350 4300 6350 4250
+Wire Wire Line
+	6300 4300 6300 4350
+Connection ~ 6300 4300
+$Comp
+L GND #PWR03
+U 1 1 576CD392
+P 9600 4750
+F 0 "#PWR03" H 9600 4500 50  0001 C CNN
+F 1 "GND" H 9600 4600 50  0000 C CNN
+F 2 "" H 9600 4750 60  0000 C CNN
+F 3 "" H 9600 4750 60  0000 C CNN
+	1    9600 4750
+	-1   0    0    -1  
+$EndComp
+$Comp
+L CONN_SMA_2GND U103
+U 1 1 576CD398
+P 9600 4200
+F 0 "U103" H 9300 4400 60  0000 C CNN
+F 1 "CONN_SMA_2GND" H 9650 4500 60  0000 C CNN
+F 2 "vna_footprints:SMA_CPW_1MM_.2MM" H 9600 4200 60  0001 C CNN
+F 3 "" H 9600 4200 60  0000 C CNN
+	1    9600 4200
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	9650 4650 9650 4700
+Wire Wire Line
+	9650 4700 9550 4700
+Wire Wire Line
+	9550 4700 9550 4650
+Wire Wire Line
+	9600 4700 9600 4750
+Connection ~ 9600 4700
+$Comp
+L GND #PWR04
+U 1 1 576CD427
+P 9600 3900
+F 0 "#PWR04" H 9600 3650 50  0001 C CNN
+F 1 "GND" H 9600 3750 50  0000 C CNN
+F 2 "" H 9600 3900 60  0000 C CNN
+F 3 "" H 9600 3900 60  0000 C CNN
+	1    9600 3900
+	-1   0    0    -1  
+$EndComp
+$Comp
+L CONN_SMA_2GND U102
+U 1 1 576CD42D
+P 9600 3350
+F 0 "U102" H 9300 3550 60  0000 C CNN
+F 1 "CONN_SMA_2GND" H 9650 3650 60  0000 C CNN
+F 2 "vna_footprints:SMA_CPW_1MM_.2MM" H 9600 3350 60  0001 C CNN
+F 3 "" H 9600 3350 60  0000 C CNN
+	1    9600 3350
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	9650 3800 9650 3850
+Wire Wire Line
+	9650 3850 9550 3850
+Wire Wire Line
+	9550 3850 9550 3800
+Wire Wire Line
+	9600 3850 9600 3900
+Connection ~ 9600 3850
+$EndSCHEMATC

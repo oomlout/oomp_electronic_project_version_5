@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/minisystem/880.git
+upstream_commit: 581eb7b9dda236f579902a9df290b32004351089
+upstream_ref: 581eb7b9dda236f579902a9df290b32004351089
+upstream_design: step_switch_board/step_switch_board
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/minisystem/880/581eb7b9dda236f579902a9df290b32004351089/step_switch_board/step_switch_board.kicad_pcb
+  sha256: 5538864c7b4c1e4c495ede78904952c62b92974f3fb44b0c994e01785228d470
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/minisystem/880/581eb7b9dda236f579902a9df290b32004351089/step_switch_board/step_switch_board.sch
+  sha256: bcc38a6ea31a9c5c9f02678de1520b65660e4952b8abfa890b7217c643f63db8
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/minisystem/880/581eb7b9dda236f579902a9df290b32004351089/step_switch_board/step_switch_board.pro
+  sha256: 1ee87048b2a0547fb857f8c79cde9603cddd23d174722282e6fafe7dcab0f18c
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/minisystem/880/581eb7b9dda236f579902a9df290b32004351089/step_switch_board/step_switch_board-cache.lib
+  sha256: 76d81201d52336f74055235e4b4b2c958a67e9f89c60b9b2deab63a45ccd2df9
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/minisystem/880/581eb7b9dda236f579902a9df290b32004351089/README.md
+  sha256: 5109b061839bce7b854a5b71a7eb8ef0e24a8fecb596ffd26792b7b044543db0
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

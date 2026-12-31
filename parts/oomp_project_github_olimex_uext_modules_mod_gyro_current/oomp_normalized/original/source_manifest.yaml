@@ -1,0 +1,25 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/UEXT-MODULES.git
+upstream_commit: 8730ede82a3820b29b65e40f6b49b7691d973bde
+upstream_ref: 8730ede82a3820b29b65e40f6b49b7691d973bde
+upstream_design: MOD-MPU9150/mod-gyro
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/UEXT-MODULES/8730ede82a3820b29b65e40f6b49b7691d973bde/MOD-MPU9150/mod-gyro.kicad_pcb
+  sha256: 364f9aa7f1b616b44b2570ac5fe964ef3ee632abb22bf02e84f4e4aa04e39bc2
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/UEXT-MODULES/8730ede82a3820b29b65e40f6b49b7691d973bde/MOD-MPU9150/mod-gyro.sch
+  sha256: 78c509479915321e66fc4e3fcfe0167779e2d74ab5794689278f7b5573713c14
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/UEXT-MODULES/8730ede82a3820b29b65e40f6b49b7691d973bde/MOD-MPU9150/mod-gyro.pro
+  sha256: 6ccd5c3c36be07089d13f7be51c66300cbaf56841ccb60e422122b80ce594406
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/UEXT-MODULES/8730ede82a3820b29b65e40f6b49b7691d973bde/MOD-MPU9150/mod-gyro-cache.lib
+  sha256: 428b07290d5690504ffb10647a6e8ddcd2e7180cea331dd7b4974adf5a5b48ff
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/UEXT-MODULES/8730ede82a3820b29b65e40f6b49b7691d973bde/README.md
+  sha256: 6896e75da96557b673bcf6171cec1b6c2e9e587fffca9606b053c413e1fe1083
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

@@ -1,0 +1,22 @@
+format: kicad
+upstream_repository: https://github.com/land-boards/lb-boards.git
+upstream_commit: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_ref: 1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d
+upstream_design: Raspberry Pi Cards/RPP-GPIO-Ext/RPP-GPIO-Ext
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/RPP-GPIO-Ext/RPP-GPIO-Ext.kicad_pcb
+  sha256: 302d755c6a315bd2c49816a6a74cea18ff0479ca69031d1a61b9b8d9aa7e7b0c
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/RPP-GPIO-Ext/RPP-GPIO-Ext.sch
+  sha256: d024de74f111e749dec5a8ac8fb9f1a22b0ab53d5f06fbb96571bd91c0cfa586
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/RPP-GPIO-Ext/RPP-GPIO-Ext.pro
+  sha256: 6873ed23642cb3032aa733609adc0a622371af048483d5ee21790d5ba41366e8
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/land-boards/lb-boards/1bd12b7a2e17fe6bcd89d1aada2c1ff30012084d/Raspberry%20Pi%20Cards/RPP-GPIO-Ext/RPP-GPIO-Ext-cache.lib
+  sha256: fe159cb7a9b108181761d72fa24e1e9a26f15f3308cad3c7469d0debd9149884
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2

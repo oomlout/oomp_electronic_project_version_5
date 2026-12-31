@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/STMP1-A13-EVB.git
+upstream_commit: 6ac5a07e93d5c622dd11209f3b61c7b24476cd5d
+upstream_ref: 6ac5a07e93d5c622dd11209f3b61c7b24476cd5d
+upstream_design: HARDWARE/STMP1(A13)-SOM-EVB-Rev-B/STMP1(A13)-SOM-EVB_Rev_B
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/STMP1-A13-EVB/6ac5a07e93d5c622dd11209f3b61c7b24476cd5d/HARDWARE/STMP1%28A13%29-SOM-EVB-Rev-B/STMP1%28A13%29-SOM-EVB_Rev_B.kicad_pcb
+  sha256: 11fdbf3ea2e8eb0ca32daf291c5fc9b508baad9bfd6f0d37a779399c7e10cedb
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/STMP1-A13-EVB/6ac5a07e93d5c622dd11209f3b61c7b24476cd5d/HARDWARE/STMP1%28A13%29-SOM-EVB-Rev-B/STMP1%28A13%29-SOM-EVB_Rev_B.sch
+  sha256: c630effc50383511c92e02a1d33ffd7d3a62b9e07caaefa56f4e7aaf26f862b7
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/STMP1-A13-EVB/6ac5a07e93d5c622dd11209f3b61c7b24476cd5d/HARDWARE/STMP1%28A13%29-SOM-EVB-Rev-B/STMP1%28A13%29-SOM-EVB_Rev_B.pro
+  sha256: b92b35c7e9826968a5900e04d63a6bd0b3bc8d52af389bc37d1c140b9737be73
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/STMP1-A13-EVB/6ac5a07e93d5c622dd11209f3b61c7b24476cd5d/HARDWARE/STMP1%28A13%29-SOM-EVB-Rev-B/STMP1%28A13%29-SOM-EVB_Rev_B-cache.lib
+  sha256: e317ad569cb0dfc1322c0c44f7bbe888a2f6c64ddf9e594f7b99f97781563a68
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/STMP1-A13-EVB/6ac5a07e93d5c622dd11209f3b61c7b24476cd5d/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/STMP1-A13-EVB/6ac5a07e93d5c622dd11209f3b61c7b24476cd5d/README.md
+  sha256: 92bbef48080d062edd9f27e1d8af62602a5227c85b6fcfee54b642de418e193c
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

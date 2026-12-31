@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/vul-os/sirboard.git
+upstream_commit: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_ref: d8cf54d452867eb5fca43e35d5bb63d60c618511
+upstream_design: Boards/Microcontrollers/SirIoT/ESP32/ESP32
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Microcontrollers/SirIoT/ESP32/ESP32.kicad_pcb
+  sha256: 10c648d42ecd6556d56ab54295d95fd7c02d0975afc49f2cde6836057f11197e
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Microcontrollers/SirIoT/ESP32/ESP32.sch
+  sha256: a34488f728b10e8ee454322ec32bdfb4f96c2b2fc455d781bbf29de3cfe87161
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Microcontrollers/SirIoT/ESP32/ESP32.pro
+  sha256: 233bd8e648ff5788aa9290f80c888f674f9de421c7683450cd64114380b5e0c5
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Microcontrollers/SirIoT/ESP32/ESP32-cache.lib
+  sha256: 7202c9300fdd822fa712dfad9104d4687003627930b1de137eeca0679c125c00
+- path: upstream/1-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/Boards/Microcontrollers/SirIoT/README.md
+  sha256: a6696bd5c540dff1b78b0b55a2e2a63f46c4ebcb44eeb1fee072d77751ccc380
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/vul-os/sirboard/d8cf54d452867eb5fca43e35d5bb63d60c618511/README.md
+  sha256: f0eb2ee648e1b0fea2ce30bcec6e69e6304e52b4c245061c3c56df7ee219248e
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

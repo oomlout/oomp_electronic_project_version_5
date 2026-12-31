@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/vlukash/corne-trackpad.git
+upstream_commit: 380758599c3133b7d0604d681d72c4731715016b
+upstream_ref: 380758599c3133b7d0604d681d72c4731715016b
+upstream_design: connector-no-flex/trackpad_conn_no_flex
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/vlukash/corne-trackpad/380758599c3133b7d0604d681d72c4731715016b/connector-no-flex/trackpad_conn_no_flex.kicad_pcb
+  sha256: 3ef4ae4b06d5eeab0171f47350a7221dd723c3fce7f97f7e72ded2aaef0450ac
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/vlukash/corne-trackpad/380758599c3133b7d0604d681d72c4731715016b/connector-no-flex/trackpad_conn_no_flex.sch
+  sha256: ba7fe5439fb55ebb40b8016f5ea644b2665471d8e302bede878477b16411a426
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/vlukash/corne-trackpad/380758599c3133b7d0604d681d72c4731715016b/connector-no-flex/trackpad_conn_no_flex.pro
+  sha256: 89fa55a72e7ff715e2cf991e020aedf8527dfcaf19fd56dddd69eb0267a16e94
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/vlukash/corne-trackpad/380758599c3133b7d0604d681d72c4731715016b/connector-no-flex/trackpad_conn_no_flex-cache.lib
+  sha256: cb3701d11c519ae962a03b21a08dad1dd051a1b2feda7bf4f1b117b56d8902e3
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/vlukash/corne-trackpad/380758599c3133b7d0604d681d72c4731715016b/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/vlukash/corne-trackpad/380758599c3133b7d0604d681d72c4731715016b/README.md
+  sha256: e472285ea52207b8846b93606450c1452d1efb311ee89e78c1be235729e14bb9
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

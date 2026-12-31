@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/ESP-PROG.git
+upstream_commit: 8dfb3bb217bd9967871e181cad9a7f7fb1343ac5
+upstream_ref: 8dfb3bb217bd9967871e181cad9a7f7fb1343ac5
+upstream_design: HARDWARE/ESP-PROG-Rev.C/ESP-PROG_Rev.C
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP-PROG/8dfb3bb217bd9967871e181cad9a7f7fb1343ac5/HARDWARE/ESP-PROG-Rev.C/ESP-PROG_Rev.C.kicad_pcb
+  sha256: 5bf2ac43c912bfe089efb79cd9c2a15c45c6c2723aead188453499424030fc12
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP-PROG/8dfb3bb217bd9967871e181cad9a7f7fb1343ac5/HARDWARE/ESP-PROG-Rev.C/ESP-PROG_Rev.C.sch
+  sha256: b1654bff959246c229f3a94883c68ed14919e77c418afc5874d35c6620f50c93
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP-PROG/8dfb3bb217bd9967871e181cad9a7f7fb1343ac5/HARDWARE/ESP-PROG-Rev.C/ESP-PROG_Rev.C.pro
+  sha256: 6c388a186e28f22ce4ac7d52df98367e67584259e4a8121dc57a98020de8b61d
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP-PROG/8dfb3bb217bd9967871e181cad9a7f7fb1343ac5/HARDWARE/ESP-PROG-Rev.C/ESP-PROG_Rev.C-cache.lib
+  sha256: 84004387dc1f35bde92d6f8fd59a5131578f1a129fba7ae77f8a1baa9c279afa
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP-PROG/8dfb3bb217bd9967871e181cad9a7f7fb1343ac5/LICENSE
+  sha256: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/ESP-PROG/8dfb3bb217bd9967871e181cad9a7f7fb1343ac5/README.md
+  sha256: 29d3dae96fb24c6d99652077e129503b249b4e5087b47977edceb9d2276a82bd
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 4

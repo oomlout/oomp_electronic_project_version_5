@@ -1,0 +1,28 @@
+format: kicad
+upstream_repository: https://github.com/OLIMEX/BB-PWR-8009.git
+upstream_commit: 7212aa316ec45b24c6625b199ef836c351ad1c37
+upstream_ref: 7212aa316ec45b24c6625b199ef836c351ad1c37
+upstream_design: BB-PWR-8009_revA
+files:
+- path: working.kicad_pcb
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-PWR-8009/7212aa316ec45b24c6625b199ef836c351ad1c37/BB-PWR-8009_revA.kicad_pcb
+  sha256: 7c0f75262f47fef61f292a0e7cd6cb39160c2e243065b512641f35c8179e4427
+- path: working.sch
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-PWR-8009/7212aa316ec45b24c6625b199ef836c351ad1c37/BB-PWR-8009_revA.sch
+  sha256: 8f2b4001257d6b135200630b40f099aff51eacda6fc9e759bb3eb995f90a70fd
+- path: working.pro
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-PWR-8009/7212aa316ec45b24c6625b199ef836c351ad1c37/BB-PWR-8009_revA.pro
+  sha256: 9f4f9e18eba36f650eb5d344a96ca9395273bf2ac2b46c042848a1197e14466f
+- path: working-cache.lib
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-PWR-8009/7212aa316ec45b24c6625b199ef836c351ad1c37/BB-PWR-8009_revA-cache.lib
+  sha256: 408b8de2fa1645fd4f2555075299876b9b8171c9723d34deccf5ba6e4c4e71a0
+- path: upstream/1-LICENSE
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-PWR-8009/7212aa316ec45b24c6625b199ef836c351ad1c37/LICENSE
+  sha256: c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08
+- path: upstream/2-README.md
+  source_url: https://raw.githubusercontent.com/OLIMEX/BB-PWR-8009/7212aa316ec45b24c6625b199ef836c351ad1c37/README.md
+  sha256: ac81cdfeb5398d14a85c0f7f3a4456fae99114c5099f04495ef9fafb07198070
+warnings:
+- Proposed intake only. Review hardware licensing and CAD before promotion.
+- Review translated schematic and project settings against working.sch and working.pro.
+legacy_sheet: Eeschema 2
