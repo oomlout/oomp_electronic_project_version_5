@@ -1,0 +1,130 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 82459e3fc48f1b46eb4c1ab74ad97f561c043306a2db66a782aebbb7cbbe4b19
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-_wxgdacc\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 21fb0e0a7e5e0f2add41bd9487086c34c8ae692a2ff5e128452f11090b5a169c
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-_wxgdacc\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: fd8d3fc98e5510610bfcadc9ba8ff88fb8b2182410b34a0c9c73af82c4bade5f
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-_wxgdacc\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 7429c8a5993523884546dbed374fcdea244a124cc56574446472d1e43f546822
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-_wxgdacc\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 43a7c895bc552ff5c3154bd9da5522667a265fe24280c7b46a4c1bd7a3dbe47c
+  working.kicad_sch: f1eaa9c8b307f26bc761f06a3ca63a0a175df8eab9e3550a403b898abe630be4
+  working.kicad_pro: fd8d3fc98e5510610bfcadc9ba8ff88fb8b2182410b34a0c9c73af82c4bade5f
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 4
+  symbols_converted: 0
+  symbols_skipped: 10
+footprints:
+- reference: J2
+  source: Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005d037ab2
+- reference: J3
+  source: Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005d037afd
+- reference: J1
+  source: Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005d037b4a
+- reference: J4
+  source: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005d03825b
+symbols:
+- references:
+  - J1
+  source: cache:Connector_Generic_Conn_01x08
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 7f1782b4-1a86-54e4-ae1d-8c0066d11c76
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0101'
+  source: cache:power_VCC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: cache:Connector_Generic_Conn_01x06
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 6d5c2f86-8e9d-5305-a0c0-d53461bd40dc
+  file: kicad_file.kicad_sch
+- references:
+  - J3
+  source: cache:Connector_Generic_Conn_01x06
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 29d48d01-f280-5153-8ad1-0cf07797bc58
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0103'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0104'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0105'
+  source: cache:power_VCC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0106'
+  source: cache:power_VCC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0107'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J4
+  source: cache:Connector_Generic_Conn_01x01
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 71ca0129-a708-5b3f-a0dc-2bafa2967555
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 4
+  netlist_nets: 8
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

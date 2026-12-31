@@ -1,0 +1,54 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 133a6e85801c5c8a3d31326af4ea255312f1baf248339f5bfb594c1486051d93
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-mcbq6q9k\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: f67b5c116d12ae9669aca62377a309b21086d2e6299e22f5db1d2d9e27a84702
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-mcbq6q9k\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: a32da2a835cd08717ea0d84476e893f863b95864a9efc752e54e3bab6dc9bf57
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-mcbq6q9k\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: e4c4a8423fc493f1d2e5f17714ecc4721f3b24322c1de7543f1dd74000212236
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-mcbq6q9k\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 891a4c9d7b5775fe350972b303b84509b0025a01f2a702751f534f7f9c1e7979
+  working.kicad_sch: fb837409fb03ef98a0138ed2895105155d289918917e4db2df955bcdc1708d3d
+  working.kicad_pro: a32da2a835cd08717ea0d84476e893f863b95864a9efc752e54e3bab6dc9bf57
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 2
+  symbols_converted: 0
+  symbols_skipped: 2
+footprints:
+- reference: J1
+  source: microusb_breakout:MICROUSB_REINFORCED
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: Connector_PinHeader_2.00mm:PinHeader_1x05_P2.00mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - J1
+  source: cache:Connector_USB_B_Micro
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: cache:Connector_Generic_Conn_01x05
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 2
+  netlist_nets: 5
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

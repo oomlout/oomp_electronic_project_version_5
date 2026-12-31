@@ -1,0 +1,161 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 11bb3c6d60ad030f27397242dd5926133b8d4dbffbfad0bdb3a75495db4b5a66
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-6gx0kgad\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 11abee54bb8595d43d93c3bf267f2dc685aa7c22b2b2227ef25895a8796da4ce
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-6gx0kgad\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: a973c8b46b63e2ad111267821f1f7dbb5fc0d7eeacb375f1a047c88f394b9221
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-6gx0kgad\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 89282c219a5e51360d1cbedda33e4d7004d4d6dea76d2b139ee7470ce3d6d150
+  working.kicad_sch: 8f935e2bd491e0ca53d226b24fa508b7ac7480fc6c2514d8aeb85056474918f5
+  working.kicad_pro: a973c8b46b63e2ad111267821f1f7dbb5fc0d7eeacb375f1a047c88f394b9221
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 8
+  symbols_converted: 3
+  symbols_skipped: 10
+footprints:
+- reference: J3
+  source: Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: model_usb_a_male:CONN_480370001_MOL
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: Connector_USB:USB_A_Molex_67643_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R2
+  source: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+  status: skipped
+  oomp_id: electronic_resistor_0603_100000_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 080ba962-19f4-41e4-b71a-fe775d2df7b2
+- reference: R1
+  source: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+  status: skipped
+  oomp_id: electronic_resistor_0603_100000_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 90c88006-4912-4cc8-949d-6118f1c24d47
+- reference: R3
+  source: Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder
+  status: skipped
+  oomp_id: electronic_resistor_0603_200000_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 9562ac19-d9e3-455c-ba0a-ad53f036f250
+- reference: Q1
+  source: Package_TO_SOT_SMD:SOT-23
+  status: skipped
+  reason: No approved OOMP match.
+- reference: Q2
+  source: Package_TO_SOT_SMD:SOT-23
+  status: skipped
+  oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_2n7002
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: d20107a6-992c-4add-915b-c5dd2348867e
+symbols:
+- references:
+  - '#PWR04'
+  source: power:+5V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R3
+  source: Device:R_Small
+  status: converted
+  oomp_id: electronic_resistor_0603_200000_ohm
+  target: OOMP:electronic_resistor_0603_200000_ohm
+  linked_uuid: 468bd0ac-2b3e-49bf-849d-42bd8308d4c0
+  file: kicad_file.kicad_sch
+- references:
+  - J3
+  source: Connector_Generic:Conn_01x02
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - Q2
+  source: Transistor_FET:2N7002
+  status: skipped
+  oomp_id: electronic_transistor_sot_23_mosfet_n_channel_enhancement_mode_60_volt_2n7002
+  reason: Embedded symbol differs from the installed KiCad master.
+  linked_uuid: 4b4f5a83-9eca-4037-aa77-431368b1b639
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: Device:R_Small
+  status: converted
+  oomp_id: electronic_resistor_0603_100000_ohm
+  target: OOMP:electronic_resistor_0603_100000_ohm
+  linked_uuid: a8139d4e-6d86-456b-bd10-4d9adba7866a
+  file: kicad_file.kicad_sch
+- references:
+  - Q1
+  source: Transistor_FET:DMG2301L
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R2
+  source: Device:R_Small
+  status: converted
+  oomp_id: electronic_resistor_0603_100000_ohm
+  target: OOMP:electronic_resistor_0603_100000_ohm
+  linked_uuid: c2795fa5-36f5-44db-91e1-4c839c45f7f0
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: Connector:USB_A
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector:USB_A
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR03'
+  source: power:+5V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR05'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 8
+  netlist_nets: 9
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

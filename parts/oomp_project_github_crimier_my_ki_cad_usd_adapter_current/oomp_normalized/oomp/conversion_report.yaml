@@ -1,0 +1,54 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 8b786fdbd82669fa4d628b624721292b455c1894a44e44304bf185cd2ac671f3
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-eyua0u2w\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 5d78a0e66df29fdd7d2367e9ed11b8bf8068123734f156d83fb250abd9419da0
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-eyua0u2w\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: d0eabd7c3dc6ef6d039451d38f210d56b9600a67f15847273f9189c9d0690db3
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-eyua0u2w\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 1dfb2974d125c45faf3746a8f86cf40a4842a6fa6aaf219e1c7c4b39bfbe75df
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-eyua0u2w\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: c556cd43a6a6740ca7546034b3e471ec1937358e23fb7f0a4f1551dac32d99fb
+  working.kicad_sch: 1e9c89d5504b5ca2b9d15c7aa1e48976e36a21fd77dea35fe840a6840bdceb5d
+  working.kicad_pro: d0eabd7c3dc6ef6d039451d38f210d56b9600a67f15847273f9189c9d0690db3
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 2
+  symbols_converted: 0
+  symbols_skipped: 2
+footprints:
+- reference: J1
+  source: connectors:usd
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: connectors:FPC_8
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - J1
+  source: cache:usd-plug_usd-plug
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: cache:Connector_Generic_Conn_01x08
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 2
+  netlist_nets: 8
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

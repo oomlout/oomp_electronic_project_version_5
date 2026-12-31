@@ -1,0 +1,300 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: e2ca8ff804ed01b89bc24b62ab5d1fb26886874789c736f9aadcb50f3455c0a1
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-86itm1bk\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: ce264bad9827d8a371dbddbd184d05575c139fc1c8b464b9a6e8a4839049c381
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-86itm1bk\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: ada463413851eb7deddc4d27e580294051b11c8803fff50b5d3d2e6172b56704
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-86itm1bk\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 10c7f1ad9a6ee198dc97a1b3c9e213a02a9bcefb434a82fa649e1972805d7472
+  working.kicad_sch: 35bbd2e859236f0476c8caa7796a24a22137510ea6cb5004095a196115ad11c8
+  working.kicad_pro: ada463413851eb7deddc4d27e580294051b11c8803fff50b5d3d2e6172b56704
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 19
+  symbols_converted: 1
+  symbols_skipped: 29
+footprints:
+- reference: C1
+  source: Capacitors_THT:CP_Radial_D8.0mm_P3.50mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C2
+  source: Capacitors_THT:CP_Radial_D8.0mm_P3.50mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: D1
+  source: LEDs:LED_0805_HandSoldering
+  status: skipped
+  oomp_id: electronic_led_0805
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-0000603c6ae4
+- reference: J0
+  source: Connectors:USB_B
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: Pin_Headers:Pin_Header_Angled_1x02_Pitch2.54mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: Pin_Headers:Pin_Header_Angled_1x02_Pitch2.54mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J3
+  source: Pin_Headers:Pin_Header_Angled_1x02_Pitch2.54mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J4
+  source: Pin_Headers:Pin_Header_Angled_1x02_Pitch2.54mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: Resistors_SMD:R_0805_HandSoldering
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U1
+  source: TO_SOT_Packages_THT:TO-92-2pin_Inline_Narrow_Oval
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U2
+  source: TO_SOT_Packages_THT:TO-92-2pin_Inline_Narrow_Oval
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U3
+  source: TO_SOT_Packages_THT:TO-92-2pin_Inline_Narrow_Oval
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U4
+  source: TO_SOT_Packages_THT:TO-92-2pin_Inline_Narrow_Oval
+  status: skipped
+  reason: No approved OOMP match.
+- reference: PS1
+  source: Converters_DCDC_ACDC:DCDC-Conv_RECOM_R-78S-0.1
+  status: skipped
+  reason: No approved OOMP match.
+- reference: H1
+  source: Mounting_Holes:MountingHole_3.2mm_M3_Pad_Via
+  status: skipped
+  reason: No approved OOMP match.
+- reference: H2
+  source: Mounting_Holes:MountingHole_3.2mm_M3_Pad_Via
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-0000603cb18d
+- reference: H3
+  source: Mounting_Holes:MountingHole_3.2mm_M3_Pad_Via
+  status: skipped
+  reason: No approved OOMP match.
+- reference: H4
+  source: Mounting_Holes:MountingHole_3.2mm_M3_Pad_Via
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J5
+  source: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: a044aa95-19f7-4805-83ae-d7a52020b4e0
+symbols:
+- references:
+  - PS1
+  source: Converter_DCDC:ITX0503SA-H
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J0
+  source: Connector:USB_B
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0101'
+  source: power:GND1
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0102'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0103'
+  source: power:+24V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: Driver_LED:CL220N5-G
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U2
+  source: Driver_LED:CL220N5-G
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U3
+  source: Driver_LED:CL220N5-G
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U4
+  source: Driver_LED:CL220N5-G
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0104'
+  source: power:+24V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector:Conn_01x02_Male
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: Connector:Conn_01x02_Male
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J3
+  source: Connector:Conn_01x02_Male
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J4
+  source: Connector:Conn_01x02_Male
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0105'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: Device:CP1_Small
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C2
+  source: Device:CP1_Small
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - D1
+  source: Device:LED
+  status: converted
+  oomp_id: electronic_led_0805
+  target: OOMP:electronic_led_0805
+  linked_uuid: 00000000-0000-0000-0000-0000603f78a2
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: Device:R_Small_US
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0106'
+  source: power:+24V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0107'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H3
+  source: Mechanical:MountingHole_Pad
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H4
+  source: Mechanical:MountingHole_Pad
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H1
+  source: Mechanical:MountingHole_Pad
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H2
+  source: Mechanical:MountingHole_Pad
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+  reason: Embedded symbol differs from the installed KiCad master.
+  linked_uuid: 00000000-0000-0000-0000-000060411287
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0108'
+  source: power:GND1
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J5
+  source: Connector:Conn_01x02_Male
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 04c877dc-86e7-4d6b-b354-0ba706f86dc1
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR03'
+  source: power:GND1
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: power:+5V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: power:+5V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 19
+  netlist_nets: 13
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

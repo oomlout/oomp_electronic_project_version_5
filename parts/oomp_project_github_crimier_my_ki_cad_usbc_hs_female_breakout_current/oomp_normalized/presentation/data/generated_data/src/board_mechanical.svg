@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-34.5000 -8.0000 84.0000 30.0000">
+<defs>
+<style>
+.page { fill: var(--brd-page, #FFFFFF); }
+.board { fill: var(--brd-board-fill, #FFFFFF); stroke: var(--brd-board-outline, #000000); stroke-width: 0.35; }
+.edge-cut { fill: none; stroke: var(--brd-board-outline, #000000); stroke-width: 0.25; }
+.mechanical-pad { fill: var(--brd-page, #FFFFFF); stroke: var(--brd-component-outline, #000000); stroke-width: 0.18; }
+.mounting-hole { fill: var(--brd-page, #FFFFFF); stroke: var(--brd-component-outline, #000000); stroke-width: 0.22; }
+.origin { fill: none; stroke: var(--brd-text, #000000); stroke-width: 0.18; }
+.leader { fill: none; stroke: var(--brd-text, #000000); stroke-width: 0.12; }
+.mechanical-text { fill: var(--brd-text, #000000); font-family: Arial, sans-serif; font-size: 1.0px; }
+</style>
+</defs>
+<rect class="page" x="-34.5000" y="-8.0000" width="84.0000" height="30.0000" />
+<rect class="board" x="0" y="0" width="15.0000" height="14.0000" rx="1.0" />
+<polyline class="edge-cut" points="15.0000,14.0000 0.0000,14.0000" />
+<polyline class="edge-cut" points="0.0000,0.0000 15.0000,0.0000" />
+<polyline class="edge-cut" points="0.0000,14.0000 0.0000,0.0000" />
+<polyline class="edge-cut" points="15.0000,0.0000 15.0000,14.0000" />
+<line class="origin" x1="-1.2000" y1="0" x2="5.0000" y2="0" />
+<line class="origin" x1="0" y1="-1.2000" x2="0" y2="5.0000" />
+<circle class="origin" cx="0" cy="0" r="0.55" />
+<text class="mechanical-text" x="0.8" y="-0.8">0,0</text>
+<text class="mechanical-text" x="5.4000" y="-0.55">+X</text>
+<text class="mechanical-text" x="0.4" y="5.8000">+Y</text>
+<circle class="mounting-hole" cx="9.1600" cy="4.4000" r="0.3250" />
+<line class="leader" x1="9.1600" y1="4.4000" x2="16.0000" y2="3.5500" />
+<text class="mechanical-text" x="16.0000" y="3.5500" text-anchor="start"><tspan x="16.0000" dy="0">MH1 J1</tspan><tspan x="16.0000" dy="1.3500">Mounting Hole 0.65 mm Round Unplated</tspan><tspan x="16.0000" dy="1.3500">x 9.160 y 4.400</tspan><tspan x="16.0000" dy="1.3500">dia 0.65 mm NPTH</tspan></text>
+<g transform="rotate(360.0000 9.1600 11.6000)"><path class="mounting-hole" d="M 9.0100 11.2750 A 0.3250 0.3250 0 0 0 9.0100 11.9250 L 9.3100 11.9250 A 0.3250 0.3250 0 0 0 9.3100 11.2750 Z" /><circle class="mounting-hole" cx="9.0100" cy="11.6000" r="0.3250" style="fill: none" /><circle class="mounting-hole" cx="9.3100" cy="11.6000" r="0.3250" style="fill: none" /></g>
+<line class="leader" x1="9.1600" y1="11.6000" x2="16.0000" y2="9.9500" />
+<text class="mechanical-text" x="16.0000" y="9.9500" text-anchor="start"><tspan x="16.0000" dy="0">MH2 J1</tspan><tspan x="16.0000" dy="1.3500">Mounting Hole 0.65 mm x 0.95 mm Slot Unplated</tspan><tspan x="16.0000" dy="1.3500">x 9.160 y 11.600</tspan><tspan x="16.0000" dy="1.3500">0.95 x 0.65 mm NPTH</tspan></text>
+</svg>

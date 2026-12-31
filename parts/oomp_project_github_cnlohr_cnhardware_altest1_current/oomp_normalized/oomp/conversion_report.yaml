@@ -1,0 +1,71 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 0eab2c1633acb059f134d30fe0be50f424b05513e9130e960b3b70385d63c756
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-gr78_orx\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 3b37e29a02536105f26dd4df5240942a9a51d381e6e876481385f1d4593eff9c
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-gr78_orx\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 6ff8db5a1ab456ad15dd861c5c0b5a9e76f46082806caa924c75e4cb42b383df
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-gr78_orx\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: cc28631a7995979d8843e94b267c8036b6c75377900df716c3762706f9994a12
+  working.kicad_sch: 3c85bd7a9428bf36617cfd0e6a375a19202c11f2e014c211bc628926b90f43bd
+  working.kicad_pro: 6ff8db5a1ab456ad15dd861c5c0b5a9e76f46082806caa924c75e4cb42b383df
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 4
+  symbols_converted: 0
+  symbols_skipped: 4
+footprints:
+- reference: TP3
+  source: TestPoint:TestPoint_Pad_D2.0mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: TP2
+  source: TestPoint:TestPoint_Pad_D2.0mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: D1
+  source: cnhardware:LED_1W_3W_R8-FOR-ALUMINIUM-SUBSTRATE
+  status: skipped
+  reason: No approved OOMP match.
+- reference: TP1
+  source: TestPoint:TestPoint_Pad_D2.0mm
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - TP3
+  source: Connector:TestPoint
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - TP2
+  source: Connector:TestPoint
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - TP1
+  source: Connector:TestPoint
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - D1
+  source: cnhardware:LED_1W_3W
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 4
+  netlist_nets: 3
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

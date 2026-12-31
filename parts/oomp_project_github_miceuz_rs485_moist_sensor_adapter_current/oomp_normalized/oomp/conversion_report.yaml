@@ -1,0 +1,122 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: c7a74e43ab3edb080d1c328146f297a5a9d215e638dd8b2d6cfa72aecb36b365
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-xuxvcqak\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: e908993ecf72b3286ab7bd3f135f350b74f8de67202dbf5148905ab29f0b58dc
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-xuxvcqak\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 426b2c1f6388061fd2a3aef2177446b83f8eda5dc86471145e1c2f980df9606b
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-xuxvcqak\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 65e4b3d13898e321bbf7972ef30986f34698a1499c4121cbd42cef6ac92321ad
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-xuxvcqak\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 834f714d4777c146d556bb639db41453921fa361b4ed14fbe3e39a0374e26175
+  working.kicad_sch: d447c973c3f2ef5f4052b922dc4d723e07d9f2ff8dff1d0e735b596c2d47f817
+  working.kicad_pro: 426b2c1f6388061fd2a3aef2177446b83f8eda5dc86471145e1c2f980df9606b
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 7
+  symbols_converted: 0
+  symbols_skipped: 10
+footprints:
+- reference: J1
+  source: Pin_Headers:Pin_Header_Angled_1x04_Pitch2.54mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: Connector_RJ:RJ45_Amphenol_54602-x08_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J3
+  source: TerminalBlock_RND:TerminalBlock_RND_205-00287_Pitch5.08mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: JP2
+  source: Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: G***
+  source: miceuz-lib:catnip
+  status: skipped
+  reason: No approved OOMP match.
+- reference: JP3
+  source: Jumper:SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm_NumberLabels
+  status: skipped
+  reason: No approved OOMP match.
+- reference: JP1
+  source: Jumper:SolderJumper-2_P1.3mm_Open_Pad1.0x1.5mm
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - '#PWR100071'
+  source: cache:power_VCC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR100072'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR100073'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR100074'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J3
+  source: cache:Connector_Conn_01x02_Male
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - JP1
+  source: cache:Jumper_Jumper_2_Open
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - JP2
+  source: cache:Jumper_Jumper_2_Open
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: cache:Connector_Conn_01x04_Male
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - JP3
+  source: cache:Jumper_Jumper_3_Bridged12
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: cache:Connector_RJ45
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 6
+  netlist_nets: 8
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

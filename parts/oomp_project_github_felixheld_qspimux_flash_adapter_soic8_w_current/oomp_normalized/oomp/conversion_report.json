@@ -1,0 +1,95 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "e99d3d80b30aa46b537f3d6f25ffab6050017d389c9dd67449a82fc10e7adc34",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-owwf33ik\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "e97f2097d31fa05290ad837c656fdb39c817a079c2f82de41e558161510483d9",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-owwf33ik\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "3994b28b6401ce1a7a01eef0f315a3d2cf590ed9228175fb957469f1c048bc15",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-owwf33ik\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    },
+    "source_eagle.sch": {
+      "sha256": "84518a282d6538ec223b61541799108c0fc8963693210b605343eb6718713727",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-owwf33ik\\oomp_project_input\\data\\source_eagle.sch"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "42ff73f6b310766504d70d284634d9f3ce34f19375039ce578f341749ff8a68d",
+    "working.kicad_sch": "e5b5854c8b35ace54435376488ce182b1c97cddbdf7740f1d2022c85ac95519b",
+    "working.kicad_pro": "3994b28b6401ce1a7a01eef0f315a3d2cf590ed9228175fb957469f1c048bc15",
+    "sym-lib-table": "21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786",
+    "fp-lib-table": "01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 3,
+    "symbols_converted": 0,
+    "symbols_skipped": 3
+  },
+  "footprints": [
+    {
+      "reference": "U101",
+      "source": "Package_SO:SOIJ-8_5.3x5.3mm_P1.27mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C101",
+      "source": "Capacitor_SMD:C_0603_1608Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0603_100_nano_farad",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "00000000-0000-0000-0000-00005b4c9d92"
+    },
+    {
+      "reference": "J101",
+      "source": "Connector_PinHeader_1.27mm:PinHeader_2x04_P1.27mm_Vertical_SMD",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "C101"
+      ],
+      "source": "cache:Device{colon}C",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0603_100_nano_farad",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "fb68f21f-226a-51f5-a1fd-af1fac6db314",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J101"
+      ],
+      "source": "cache:Connector_Generic{colon}Conn_02x04_Odd_Even",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "U101"
+      ],
+      "source": "cache:Memory_Flash{colon}W25Q64FVSS",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 3,
+    "netlist_nets": 8,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}

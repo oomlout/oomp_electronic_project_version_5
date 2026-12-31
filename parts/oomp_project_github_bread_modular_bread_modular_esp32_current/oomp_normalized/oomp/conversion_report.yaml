@@ -1,0 +1,85 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: f2e19dafeb7fe9aa60fcb29f7d404bf73ce007246ddf4afe82b260ec944daa31
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-3q6918_d\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 533b6c3c75e5077912791eefd741973d999e2cf48043170a7d441c5046f84355
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-3q6918_d\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: cb934c30eb89b9b479e4f5f5a110118b6e86ff97468efdc94a51c6dd521df13b
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-3q6918_d\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: c003e8e0f9e8552656bc3e5a2819a951223b70202beca7e3fccb72b4481522c7
+  working.kicad_sch: 12f59325b224c0641a43d780d1f211435aae9d9c299a655ca3cd85444c194ae0
+  working.kicad_pro: cb934c30eb89b9b479e4f5f5a110118b6e86ff97468efdc94a51c6dd521df13b
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 9
+  symbols_converted: 0
+  symbols_skipped: 3
+footprints:
+- reference: mouse-bite-2mm-slot
+  source: BreadModular_Panalize:mouse-bite-2mm-slot
+  status: skipped
+  reason: No approved OOMP match.
+- reference: mouse-bite-2mm-slot
+  source: BreadModular_Panalize:mouse-bite-2mm-slot
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U2
+  source: RF_Module:ESP32-S2-MINI-1
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U2
+  source: Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: mouse-bite-2mm-slot
+  source: BreadModular_Panalize:mouse-bite-2mm-slot
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J3
+  source: Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J4
+  source: Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: Connector_PinSocket_2.54mm:PinSocket_1x10_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - J2
+  source: Connector:Conn_01x10_Socket
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector:Conn_01x10_Socket
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U2
+  source: RF_Module:ESP32-S3-MINI-1
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 3
+  netlist_nets: 42
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly
