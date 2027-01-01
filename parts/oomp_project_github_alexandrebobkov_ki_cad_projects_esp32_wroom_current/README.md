@@ -1,4 +1,4 @@
-# esp32-wroom/esp32-wroom/esp32-wroom
+# esp32-wroom
 
 [Board explorer on GitHub](https://github.com/oomlout/oomp_electronic_project_version_5/blob/main/parts/oomp_project_github_alexandrebobkov_ki_cad_projects_esp32_wroom_current/oomp_normalized/presentation/board_explorer.html) · [Interactive BOM on GitHub](https://github.com/oomlout/oomp_electronic_project_version_5/blob/main/parts/oomp_project_github_alexandrebobkov_ki_cad_projects_esp32_wroom_current/oomp_normalized/presentation/ibom.html) · [Schematic](oomp_normalized/presentation/data/generated_data/src/schematic.svg) · [OOBB holder catalogue](https://github.com/oomlout/oomlout_oobb_part_holder_electronic_breakout_board_version_5)
 
@@ -70,3 +70,60 @@ Conversion validation **passed**. The netlist check reports that component value
 Fabrication outputs have not been generated.
 
 [Original KICAD files](oomp_normalized/original/) · [Converted KiCad files](oomp_normalized/original_converted/) · [OOMP CAD](oomp_normalized/oomp/) · [Upstream repository](https://github.com/alexandrebobkov/KiCAD-Projects)
+
+
+<!-- square:start -->
+## Inside the board
+
+[board_pattern_mcu_esp32](../board_pattern_mcu_esp32/README.md) / [Example 62](../board_pattern_mcu_esp32/example/example_0062/README.md)
+
+[![Board modules](oomp_normalized/presentation/module_square.svg)](oomp_normalized/presentation/module_square.svg)
+
+[Pattern comparison](oomp_normalized/presentation/pattern.svg) · [Linked KiCad project](oomp_normalized/oomp/working.kicad_pro) · [Model checks](oomp_normalized/oomp/model_references.json)
+
+| Function | Circuit | References |
+|---|---|---|
+| [Indicator](oomp_normalized/presentation/modules/B1.svg) | [functional_block_indicator_activity](../functional_block_indicator_activity/README.md) / [Example 1116](../functional_block_indicator_activity/example/example_1116/README.md) | D1, R5 |
+| [ESP32-WROOM-32](oomp_normalized/presentation/modules/B2.svg) | [functional_block_controller_microcontroller_esp32](../functional_block_controller_microcontroller_esp32/README.md) / [Example 104](../functional_block_controller_microcontroller_esp32/example/example_0104/README.md) | U1 |
+| [Capacitor](oomp_normalized/presentation/modules/B3.svg) | [functional_block_analog_capacitor](../functional_block_analog_capacitor/README.md) / [Example 2125](../functional_block_analog_capacitor/example/example_2125/README.md) | C3 |
+| [Capacitor](oomp_normalized/presentation/modules/B4.svg) | [functional_block_analog_capacitor](../functional_block_analog_capacitor/README.md) / [Example 2126](../functional_block_analog_capacitor/example/example_2126/README.md) | C4 |
+| [Capacitor](oomp_normalized/presentation/modules/B5.svg) | [functional_block_analog_capacitor](../functional_block_analog_capacitor/README.md) / [Example 2127](../functional_block_analog_capacitor/example/example_2127/README.md) | C5 |
+| [Rail bias](oomp_normalized/presentation/modules/B6.svg) | [functional_block_analog_rail_bias](../functional_block_analog_rail_bias/README.md) / [Example 2622](../functional_block_analog_rail_bias/example/example_2622/README.md) | R2 |
+| [Rail bias](oomp_normalized/presentation/modules/B7.svg) | [functional_block_analog_rail_bias](../functional_block_analog_rail_bias/README.md) / [Example 2623](../functional_block_analog_rail_bias/example/example_2623/README.md) | R3 |
+| [Resistor](oomp_normalized/presentation/modules/B8.svg) | [functional_block_analog_resistor](../functional_block_analog_resistor/README.md) / [Example 1743](../functional_block_analog_resistor/example/example_1743/README.md) | R1 |
+| [Resistor](oomp_normalized/presentation/modules/B9.svg) | [functional_block_analog_resistor](../functional_block_analog_resistor/README.md) / [Example 1744](../functional_block_analog_resistor/example/example_1744/README.md) | R4 |
+| [Header](oomp_normalized/presentation/modules/B10.svg) | [functional_block_connector_header](../functional_block_connector_header/README.md) / [Example 3376](../functional_block_connector_header/example/example_3376/README.md) | J4 |
+| [Header](oomp_normalized/presentation/modules/B11.svg) | [functional_block_connector_header](../functional_block_connector_header/README.md) / [Example 3377](../functional_block_connector_header/example/example_3377/README.md) | J5 |
+| [Header](oomp_normalized/presentation/modules/B12.svg) | [functional_block_connector_header](../functional_block_connector_header/README.md) / [Example 3378](../functional_block_connector_header/example/example_3378/README.md) | J6 |
+| [Header](oomp_normalized/presentation/modules/B13.svg) | [functional_block_connector_header](../functional_block_connector_header/README.md) / [Example 3379](../functional_block_connector_header/example/example_3379/README.md) | J1 |
+| [Header](oomp_normalized/presentation/modules/B14.svg) | [functional_block_connector_header](../functional_block_connector_header/README.md) / [Example 3380](../functional_block_connector_header/example/example_3380/README.md) | J3 |
+| [Header](oomp_normalized/presentation/modules/B15.svg) | [functional_block_connector_header](../functional_block_connector_header/README.md) / [Example 3381](../functional_block_connector_header/example/example_3381/README.md) | J2 |
+| [Switch](oomp_normalized/presentation/modules/B16.svg) | [functional_block_input_switch](../functional_block_input_switch/README.md) / [Example 818](../functional_block_input_switch/example/example_0818/README.md) | SW2 |
+| [Bypass · +3V3](oomp_normalized/presentation/modules/B17.svg) | [functional_block_power_supply_bypass](../functional_block_power_supply_bypass/README.md) / [Example 1544](../functional_block_power_supply_bypass/example/example_1544/README.md) | C1, C2 |
+| [Reset](oomp_normalized/presentation/modules/B18.svg) | [functional_block_programming_reset](../functional_block_programming_reset/README.md) / [Example 239](../functional_block_programming_reset/example/example_0239/README.md) | SW1 |
+| [LM7803_TO220](oomp_normalized/presentation/modules/B19.svg) | [functional_block_unresolved_device](../functional_block_unresolved_device/README.md) / [Example 466](../functional_block_unresolved_device/example/example_0466/README.md) | U2 |
+
+[LED current-limiting resistor](oomp_normalized/presentation/classifications/component_role_indicator_current_limiting_resistor.svg) · [Indicator LED](oomp_normalized/presentation/classifications/component_role_indicator_led.svg)
+
+[Source at 800bec0705](https://github.com/alexandrebobkov/KiCAD-Projects/tree/800bec0705f84f27a313743eeda735ef5c205496) · [Source manifest](../../config/part_details/oomp_project_github_alexandrebobkov_ki_cad_projects_esp32_wroom_current/original/source_manifest.yaml) · [CAD validation](oomp_normalized/oomp/validation.json)
+
+Model registration found 6 placements, 0 missing models and 0 placements to review. 15 footprints remain unmatched.
+
+Original design from [alexandrebobkov/KiCAD-Projects](https://github.com/alexandrebobkov/KiCAD-Projects). OOMP adds normalized KiCad files, component links, diagrams and analysis. The pinned originals and upstream notices are preserved.
+
+[1-LICENSE](../../config/part_details/oomp_project_github_alexandrebobkov_ki_cad_projects_esp32_wroom_current/original/upstream/1-LICENSE) · [2-README.md](../../config/part_details/oomp_project_github_alexandrebobkov_ki_cad_projects_esp32_wroom_current/original/upstream/2-README.md)
+<!-- square:end -->
+
+<!-- catalogue-blocks:start -->
+## Functional blocks
+
+Proposed from the project description and CAD evidence including ESP32. Preliminary roles from component identifiers, pad groups and placement.
+
+[![Functional overview](oomp_normalized/presentation/functional_blocks.png)](oomp_normalized/presentation/functional_blocks.pdf)
+
+19 blocks · 111 terminals · proposed
+
+[Open locally](oomp_normalized/presentation/functional_blocks.html) · [PDF](oomp_normalized/presentation/functional_blocks.pdf) · [Analysis](oomp_normalized/analysis/functional_blocks.yaml)
+
+Confirm functional roles, device identity and assembly options from the source.
+<!-- catalogue-blocks:end -->

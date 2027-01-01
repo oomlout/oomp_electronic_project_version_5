@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "filename": "working.kicad_pro",
+    "version": 1
+  },
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_track_width": 0.127,
+        "min_via_diameter": 0.6,
+        "min_through_hole_diameter": 0.4,
+        "min_hole_clearance": 0.3048,
+        "min_microvia_diameter": 0.0,
+        "min_microvia_drill": 0.0
+      }
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.127,
+        "track_width": 0.127,
+        "via_diameter": 0.7,
+        "via_drill": 0.4,
+        "microvia_diameter": 0.7,
+        "microvia_drill": 0.4,
+        "diff_pair_width": 0.127,
+        "diff_pair_gap": 0.127,
+        "diff_pair_via_gap": 0.25
+      },
+      {
+        "name": "Differential_Z=100R",
+        "clearance": 0.127,
+        "track_width": 0.127,
+        "via_diameter": 0.7,
+        "via_drill": 0.4,
+        "microvia_diameter": 0.7,
+        "microvia_drill": 0.4,
+        "diff_pair_width": 0.127,
+        "diff_pair_gap": 0.127,
+        "diff_pair_via_gap": 0.25
+      },
+      {
+        "name": "Differential_Z=90R",
+        "clearance": 0.127,
+        "track_width": 0.15748,
+        "via_diameter": 0.7,
+        "via_drill": 0.4,
+        "microvia_diameter": 0.7,
+        "microvia_drill": 0.4,
+        "diff_pair_width": 0.15748,
+        "diff_pair_gap": 0.127,
+        "diff_pair_via_gap": 0.25
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "Differential_Z=100R",
+        "pattern": "/SGMII_RX+"
+      },
+      {
+        "netclass": "Differential_Z=100R",
+        "pattern": "/SGMII_RX-"
+      },
+      {
+        "netclass": "Differential_Z=100R",
+        "pattern": "/SGMII_RX_N"
+      },
+      {
+        "netclass": "Differential_Z=100R",
+        "pattern": "/SGMII_RX_P"
+      },
+      {
+        "netclass": "Differential_Z=100R",
+        "pattern": "/SGMII_TX_N"
+      },
+      {
+        "netclass": "Differential_Z=100R",
+        "pattern": "/SGMII_TX_P"
+      },
+      {
+        "netclass": "Differential_Z=90R",
+        "pattern": "/USB-D_N"
+      },
+      {
+        "netclass": "Differential_Z=90R",
+        "pattern": "/USB-D_P"
+      },
+      {
+        "netclass": "Differential_Z=90R",
+        "pattern": "/USB_D+"
+      },
+      {
+        "netclass": "Differential_Z=90R",
+        "pattern": "/USB_D-"
+      }
+    ]
+  }
+}

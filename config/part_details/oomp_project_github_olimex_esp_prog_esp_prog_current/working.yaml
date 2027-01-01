@@ -61,3 +61,373 @@ hardware_evidence:
   url: https://raw.githubusercontent.com/OLIMEX/ESP-PROG/8dfb3bb217bd9967871e181cad9a7f7fb1343ac5/README.md
   commit: 8dfb3bb217bd9967871e181cad9a7f7fb1343ac5
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 7c260539bec5c60893b1cbc348af8f9353b1e206699613a3b5d2c7626f166022
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 00a0ed49cac81b2bb5659ffd5555db71d55e7d57bf52ee920e35e7306c86c039
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: C1
+    value: 2.2uF
+    footprint: OLIMEX_RLC-FP:C_0603_5MIL_DWS
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_2_2_micro_farad
+    candidate: null
+  - reference: C2
+    value: 27pF
+    footprint: OLIMEX_RLC-FP:C_0402_5MIL_DWS
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_27_pico_farad
+    candidate: null
+  - reference: C3
+    value: 2.2uF
+    footprint: OLIMEX_RLC-FP:C_0603_5MIL_DWS
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0603_2_2_micro_farad
+    candidate: null
+  - reference: C4
+    value: 27pF
+    footprint: OLIMEX_RLC-FP:C_0402_5MIL_DWS
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_27_pico_farad
+    candidate: null
+  - reference: CON1
+    value: CON6
+    footprint: OLIMEX_Connectors-FP:WU06SM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q1
+    value: BC817-40(SOT23)
+    footprint: OLIMEX_Transistors-FP:SOT23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Q2
+    value: BC817-40(SOT23)
+    footprint: OLIMEX_Transistors-FP:SOT23
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R1
+    value: 1K
+    footprint: OLIMEX_RLC-FP:R_0402_5MIL_DWS
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1000_ohm
+    candidate: null
+  - reference: R3
+    value: 100R
+    footprint: OLIMEX_RLC-FP:R_0402_5MIL_DWS
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_100_ohm
+    candidate: null
+  - reference: R4
+    value: 100R
+    footprint: OLIMEX_RLC-FP:R_0402_5MIL_DWS
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_100_ohm
+    candidate: null
+  - reference: U1
+    value: CH340H/T
+    footprint: OLIMEX_IC-FP:SSOP-20W
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: USB1
+    value: USB-uicro-B
+    footprint: OLIMEX_Connectors-FP:USB-MICRO_MISB-SWMM-5B_LF
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: R2
+    value: 1K
+    footprint: OLIMEX_RLC-FP:R_0402_5MIL_DWS
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_1000_ohm
+    candidate: null
+  - reference: CON2
+    value: CON6
+    footprint: OLIMEX_Connectors-FP:HN1x7
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: U2
+    value: ME6210-SOT89
+    footprint: OLIMEX_Transistors-FP:SOT89
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Y1
+    value: Q12MHz/20pF/10ppm/4P/3.2x2.5mm
+    footprint: OLIMEX_Crystal-FP:TSX-3.2x2.5mm_GND(3)
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 31.75
+  height: 14.5
+  thickness: 1.6
+  origin:
+  - 114.0
+  - 91.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 4.5
+  - - - 0.0
+      - 4.5
+    - - 1.0
+      - 5.0
+  - - - 0.0
+      - 13.5
+    - - 0.0
+      - 14.5
+  - - - 0.0
+      - 14.5
+    - - 31.75
+      - 14.5
+  - - - 1.0
+      - 5.0
+    - - 1.0
+      - 13.0
+  - - - 1.0
+      - 13.0
+    - - 0.0
+      - 13.5
+  - - - 31.75
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 31.75
+      - 14.5
+    - - 31.75
+      - 0.0
+  holes:
+  - reference: USB1
+    role: locating
+    x: 5.4
+    y: 11.0
+    drill_x: 0.6
+    drill_y: 0.6
+    plating: unplated
+  - reference: USB1
+    role: locating
+    x: 5.4
+    y: 7.0
+    drill_x: 0.6
+    drill_y: 0.6
+    plating: unplated
+  pins:
+  - reference: CON1
+    pin: '1'
+    name: /U0TXD
+    net: /U0TXD
+    description: PCB net, function unverified
+    side: front
+    x: 29.4
+    y: 5.875
+  - reference: CON1
+    pin: '2'
+    name: /DCOM
+    net: /DCOM
+    description: PCB net, function unverified
+    side: front
+    x: 29.4
+    y: 7.125
+  - reference: CON1
+    pin: '3'
+    name: /U0RXD
+    net: /U0RXD
+    description: PCB net, function unverified
+    side: front
+    x: 29.4
+    y: 8.375
+  - reference: CON1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 29.4
+    y: 9.625
+  - reference: CON1
+    pin: '5'
+    name: /+3.3V
+    net: /+3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 29.4
+    y: 10.875
+  - reference: CON1
+    pin: '6'
+    name: /EN
+    net: /EN
+    description: Enable (inferred)
+    side: front
+    x: 29.4
+    y: 12.125
+  - reference: USB1
+    pin: '0'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.72
+    y: 12.6
+  - reference: USB1
+    pin: '0'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.72
+    y: 5.4
+  - reference: USB1
+    pin: '0'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.25
+    y: 12.6
+  - reference: USB1
+    pin: '0'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 3.25
+    y: 5.4
+  - reference: USB1
+    pin: '0'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.1
+    y: 10.5
+  - reference: USB1
+    pin: '0'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 2.1
+    y: 7.5
+  - reference: USB1
+    pin: '1'
+    name: Net-(C1-Pad1)
+    net: Net-(C1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 6.65
+    y: 7.6125
+  - reference: USB1
+    pin: '2'
+    name: /D_N
+    net: /D_N
+    description: PCB net, function unverified
+    side: front
+    x: 6.65
+    y: 8.35
+  - reference: USB1
+    pin: '3'
+    name: /D_P
+    net: /D_P
+    description: PCB net, function unverified
+    side: front
+    x: 6.65
+    y: 9.0
+  - reference: USB1
+    pin: '4'
+    name: Net-(USB1-Pad4)
+    net: Net-(USB1-Pad4)
+    description: PCB net, function unverified
+    side: front
+    x: 6.65
+    y: 9.65
+  - reference: USB1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 6.65
+    y: 10.3875
+  - reference: CON2
+    pin: '1'
+    name: /U0TXD
+    net: /U0TXD
+    description: PCB net, function unverified
+    side: front
+    x: 29.79
+    y: 2.0
+  - reference: CON2
+    pin: '2'
+    name: /DCOM
+    net: /DCOM
+    description: PCB net, function unverified
+    side: front
+    x: 27.25
+    y: 2.0
+  - reference: CON2
+    pin: '3'
+    name: /U0RXD
+    net: /U0RXD
+    description: PCB net, function unverified
+    side: front
+    x: 24.71
+    y: 2.0
+  - reference: CON2
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 22.17
+    y: 2.0
+  - reference: CON2
+    pin: '5'
+    name: /+3.3V
+    net: /+3.3V
+    description: PCB net, function unverified
+    side: front
+    x: 19.63
+    y: 2.0
+  - reference: CON2
+    pin: '6'
+    name: /EN
+    net: /EN
+    description: Enable (inferred)
+    side: front
+    x: 17.09
+    y: 2.0
+  - reference: CON2
+    pin: '7'
+    name: Net-(C1-Pad1)
+    net: Net-(C1-Pad1)
+    description: PCB net, function unverified
+    side: front
+    x: 14.55
+    y: 2.0
+# END generated CAD

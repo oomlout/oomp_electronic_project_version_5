@@ -18,3 +18,18 @@ Connector detection uses footprint names and references. Net descriptions are in
 
 [Generated file hashes](oomp_normalized/generated_reference.json)
 <!-- oomp:reference:end -->
+
+
+<!-- catalogue-blocks:start -->
+## Functional evidence
+
+[Open locally](oomp_normalized/presentation/functional_blocks.html) · [PDF](oomp_normalized/presentation/functional_blocks.pdf) · [Analysis](oomp_normalized/analysis/functional_blocks.yaml)
+
+Pattern `board_pattern_input_keyboard` · partial · machine · 245 assigned terminals.
+
+Use `components[ref].pins[].leaf` for membership and `routing.aliases` to resolve schematic names. Routes cover whole-net segments. Inspect `issues` before reuse. No hardware validation or ideal selection.
+
+Confirm functional roles, device identity and assembly options from the source.
+
+Planned Pages route after publication · https://oomlout.github.io/oomp_electronic_project_version_5/parts/oomp_project_github_baldengineer_bit_preserve_platinum_iie_keyboard_current/functional_blocks.html
+<!-- catalogue-blocks:end -->
