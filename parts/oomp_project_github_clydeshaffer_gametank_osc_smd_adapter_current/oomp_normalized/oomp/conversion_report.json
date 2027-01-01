@@ -1,0 +1,103 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "f19a1dbbe1b461359a476806c70da78330065d6b95ff2d345bd4ad2265a17990",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-2mky1c8f\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "40235db79734bad051ccb8f60e6dafd68f99bfb7fe1768ac16e28c5ebfd9bb5f",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-2mky1c8f\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "5f8b9ab5ea76b0f8fe7ef9802a5eba0f35fd2d71ef53b80c7b7d23256bec9d0f",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-2mky1c8f\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    },
+    "source_eagle.brd": {
+      "sha256": "8239b768fda101931578996ddeb7c77cea3961e0282dafccb78b4eabc1d6c50d",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-2mky1c8f\\oomp_project_input\\data\\source_eagle.brd"
+    },
+    "source_eagle.sch": {
+      "sha256": "d83533feca8a36b76a45b68965ea02c9c795b820dd2d27e545b3b5fafe74483f",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-2mky1c8f\\oomp_project_input\\data\\source_eagle.sch"
+    },
+    "sym-lib-table": {
+      "sha256": "64fb876909fead6ca84e7668f6503dc8d722719f85eb874c353f51d76298a707",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-2mky1c8f\\oomp_project_input\\data\\sym-lib-table"
+    },
+    "fp-lib-table": {
+      "sha256": "75ed56e69cc038af44b0007ff7b853adefba9fdbb00aab67d2637f470cf78561",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-2mky1c8f\\oomp_project_input\\data\\fp-lib-table"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "950f77841b281c5a4986a4bc20c02694644c8d33dc3883d1fb7ac63b3680e319",
+    "working.kicad_sch": "5de26d15d56ff1b2f3412fe1fba6f3c011c1ad68e3913ae8279d7926114148b1",
+    "working.kicad_pro": "5f8b9ab5ea76b0f8fe7ef9802a5eba0f35fd2d71ef53b80c7b7d23256bec9d0f",
+    "sym-lib-table": "ec94af13c8525fdaaf240960dc16ea715a0c9f03682afa2a9faee17843759b08",
+    "fp-lib-table": "f96b0f674c7ebaf430c0ad16505048a8308ab9fd5728ef0f4e7f92e27bfaa502"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 3,
+    "symbols_converted": 0,
+    "symbols_skipped": 3
+  },
+  "footprints": [
+    {
+      "reference": "U$1",
+      "source": "working-import-fps:OSCPADS",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "U$2",
+      "source": "working-import-fps:CRYSTAL800MIL",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "SJ1",
+      "source": "working-import-fps:SJ",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "SJ1"
+      ],
+      "source": "working-eagle-import:SJ",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "U$1"
+      ],
+      "source": "working-eagle-import:OSC2",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "U$2"
+      ],
+      "source": "working-eagle-import:OSCILLATORMODULEDIL14",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 3,
+    "netlist_nets": 5,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}

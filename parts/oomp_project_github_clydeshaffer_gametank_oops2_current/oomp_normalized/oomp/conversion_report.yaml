@@ -1,0 +1,75 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 1e2e9db48ab2151cf29df73f03568e8817925c5790c1891e802425748bddd6d3
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-dcnqkk78\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 5ffff6ceec9fa848bd8397af5d549c50b89b509acb407128d315d06a8f69a087
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-dcnqkk78\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 1991dd6ba11edb247aaadbf4847aebd4a18967bfb1e51b541a005bec218d71c1
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-dcnqkk78\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.brd:
+    sha256: e30d411890d8b2cccdc05083f8ca3f2a917951b2da1f73ff02ccaba3d0a5c4ea
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-dcnqkk78\oomp_project_input\data\source_eagle.brd
+  source_eagle.sch:
+    sha256: 4b5b0fc983c02f54f2d34088e4e6a9358fe2ff7654461be50f19f280b2a8af3a
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-dcnqkk78\oomp_project_input\data\source_eagle.sch
+  sym-lib-table:
+    sha256: 64fb876909fead6ca84e7668f6503dc8d722719f85eb874c353f51d76298a707
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-dcnqkk78\oomp_project_input\data\sym-lib-table
+  fp-lib-table:
+    sha256: 75ed56e69cc038af44b0007ff7b853adefba9fdbb00aab67d2637f470cf78561
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-dcnqkk78\oomp_project_input\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: e530a8bac44f925f4d13d0ff6a6a91df3b97a0dd66cc05ab3c8b248f88f61aac
+  working.kicad_sch: f48f2ff4f260ac246b544a2948e526260e566e7b63c8b8da69a2ff262eca4103
+  working.kicad_pro: 1991dd6ba11edb247aaadbf4847aebd4a18967bfb1e51b541a005bec218d71c1
+  sym-lib-table: ec94af13c8525fdaaf240960dc16ea715a0c9f03682afa2a9faee17843759b08
+  fp-lib-table: f96b0f674c7ebaf430c0ad16505048a8308ab9fd5728ef0f4e7f92e27bfaa502
+summary:
+  footprints_converted: 0
+  footprints_skipped: 2
+  symbols_converted: 0
+  symbols_skipped: 4
+footprints:
+- reference: IC1
+  source: working-import-fps:DIL16
+  status: skipped
+  reason: No approved OOMP match.
+- reference: IC2
+  source: working-import-fps:DIL16
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - IC1
+  source: working-eagle-import:4040N
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - IC2
+  source: working-eagle-import:4040N
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - IC1
+  source: working-eagle-import:4040N
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - IC2
+  source: working-eagle-import:4040N
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 2
+  netlist_nets: 17
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

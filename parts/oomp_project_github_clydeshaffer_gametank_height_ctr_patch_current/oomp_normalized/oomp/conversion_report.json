@@ -1,0 +1,112 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "9229d3fb64dbda7e815b2ee472847ddd5b0fec9a322738fc2464fa67824fb494",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-pj0361bf\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "3924130ae619faac492e74c0ce44596679d6bbe3c85339d883d577e0b3b77198",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-pj0361bf\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "a8ff5aa8ed708b4dd78dfc40d6aadd87270612b24697feb1f67b0a7865e1ca66",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-pj0361bf\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    },
+    "source_eagle.brd": {
+      "sha256": "74be7c2da4fe19f9977ba99c690059a4742c09933ef3a11790b8cf4eb84825a2",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-pj0361bf\\oomp_project_input\\data\\source_eagle.brd"
+    },
+    "source_eagle.sch": {
+      "sha256": "a38900ed8c0eb7ddb45d678ff9c8ace9c316771056a1cd3105cb38721b43b0e2",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-pj0361bf\\oomp_project_input\\data\\source_eagle.sch"
+    },
+    "sym-lib-table": {
+      "sha256": "64fb876909fead6ca84e7668f6503dc8d722719f85eb874c353f51d76298a707",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-pj0361bf\\oomp_project_input\\data\\sym-lib-table"
+    },
+    "fp-lib-table": {
+      "sha256": "75ed56e69cc038af44b0007ff7b853adefba9fdbb00aab67d2637f470cf78561",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-pj0361bf\\oomp_project_input\\data\\fp-lib-table"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "fedb2f3bcaf7ad8a0e5e4e4f0e0fbc9cadc219cc136b91fe336b73be7ab3de53",
+    "working.kicad_sch": "43a499dc16496b587642ed7cc2205fd8e2a520ff30462b93cf9354ef65e19abd",
+    "working.kicad_pro": "a8ff5aa8ed708b4dd78dfc40d6aadd87270612b24697feb1f67b0a7865e1ca66",
+    "sym-lib-table": "ec94af13c8525fdaaf240960dc16ea715a0c9f03682afa2a9faee17843759b08",
+    "fp-lib-table": "f96b0f674c7ebaf430c0ad16505048a8308ab9fd5728ef0f4e7f92e27bfaa502"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 3,
+    "symbols_converted": 0,
+    "symbols_skipped": 4
+  },
+  "footprints": [
+    {
+      "reference": "IC1",
+      "source": "working-import-fps:SOT23-5",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "U$2",
+      "source": "working-import-fps:DIL16",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "U$1",
+      "source": "working-import-fps:DIL16",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "U$2"
+      ],
+      "source": "working-eagle-import:CD40103",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "U$1"
+      ],
+      "source": "working-eagle-import:CD40103",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "IC1"
+      ],
+      "source": "working-eagle-import:741G04DBVLVC",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#GND1"
+      ],
+      "source": "working-eagle-import:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 3,
+    "netlist_nets": 16,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}

@@ -1,0 +1,124 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 0db7cc9eed095930b528d62df3fa901d5a390687021929d58e3a70c0586fbedc
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-qo5gvjfs\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 038c645723a160f2e5fcd5873b8961d3170dbcb407126868a13310a11393ee51
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-qo5gvjfs\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: fd8d3fc98e5510610bfcadc9ba8ff88fb8b2182410b34a0c9c73af82c4bade5f
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-qo5gvjfs\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 9f7b129874638c7ba3fdd536910b4d9c924e16bc62cbff3ba7f932ae3f87dd71
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-qo5gvjfs\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 3fb08b85bcab95f14d70cabe42d07d6943ebe283baac9724a27444343a8657f5
+  working.kicad_sch: c1b26a6389b646f25177e762ebfc49f262e51ed5895c919a19b8d82891180081
+  working.kicad_pro: fd8d3fc98e5510610bfcadc9ba8ff88fb8b2182410b34a0c9c73af82c4bade5f
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 9
+  symbols_converted: 0
+  symbols_skipped: 9
+footprints:
+- reference: J1
+  source: custom-footprints:solder-pad
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: custom-footprints:solder-pad
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J3
+  source: custom-footprints:solder-pad
+  status: skipped
+  reason: No approved OOMP match.
+- reference: JP1
+  source: Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J6
+  source: custom-footprints:solder-pad
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J7
+  source: custom-footprints:solder-pad
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J4
+  source: Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J5
+  source: Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - J1
+  source: cache:Connector_Conn_01x01_Female
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J5
+  source: cache:Connector_Conn_01x04_Female
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J4
+  source: cache:Connector_Conn_01x02_Female
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: cache:Device_R_US
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - JP1
+  source: cache:Device_Jumper_NO_Small
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: cache:Connector_Conn_01x01_Female
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J3
+  source: cache:Connector_Conn_01x01_Female
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J6
+  source: cache:Connector_Conn_01x01_Female
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J7
+  source: cache:Connector_Conn_01x01_Female
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 9
+  netlist_nets: 4
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly
