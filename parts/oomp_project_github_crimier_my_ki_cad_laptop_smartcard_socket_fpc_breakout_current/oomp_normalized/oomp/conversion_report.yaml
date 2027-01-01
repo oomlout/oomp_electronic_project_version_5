@@ -1,0 +1,59 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 10eab30f3abe6e36904b877c8fceb7eb242fe0a8824570ac83eceee178c7ae76
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-g7xuoojj\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: fba9c006e5646e14b0215d2a9d04479ef2cdefa5fbe7b25e83dee0a8288d2a86
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-g7xuoojj\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: a32da2a835cd08717ea0d84476e893f863b95864a9efc752e54e3bab6dc9bf57
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-g7xuoojj\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 971b9f27f2e21b75f0a797843f6aed8f44ec019e816b38b4c89e454397e45072
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-g7xuoojj\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: d9ba3f219d9af1822e2ce47d1389eecebf4e6fb21b69616c028ec8834269eee9
+  working.kicad_sch: 996334111fadf71bf00802481c28fe5df0d092865d30bf2db7a981777da1ba68
+  working.kicad_pro: a32da2a835cd08717ea0d84476e893f863b95864a9efc752e54e3bab6dc9bf57
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 2
+  symbols_converted: 0
+  symbols_skipped: 2
+footprints:
+- reference: J1
+  source: Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005e730f72
+- reference: J2
+  source: Connector_JST:JST_SH_SM10B-SRSS-TB_1x10-1MP_P1.00mm_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - J2
+  source: cache:Connector_Generic_MountingPin_Conn_01x10_MountingPin
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: cache:Connector_Generic_Conn_01x10
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_10_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 70ebc6b3-f918-55df-a95f-681f05ba6752
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 2
+  netlist_nets: 11
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

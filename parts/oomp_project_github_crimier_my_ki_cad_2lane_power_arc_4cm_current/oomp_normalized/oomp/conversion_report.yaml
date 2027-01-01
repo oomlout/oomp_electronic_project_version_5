@@ -1,0 +1,76 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: d6ee670ad6ffe756e1f42148aa2fb4470f4fe6d4e0d14ba4d77ef702335d637e
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-rd4atgus\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 657ec6bb9f114b30be62a918fb6125392afd7dfb302e17044bacabaa1e2ca2e9
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-rd4atgus\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: fd8d3fc98e5510610bfcadc9ba8ff88fb8b2182410b34a0c9c73af82c4bade5f
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-rd4atgus\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: fabbd40e7f67e187bbde89c6c3289a9f6b6412a4d225d335fdc3c52cee14d31c
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-rd4atgus\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 5c643c3ea8724afe52b1feda82a6ce9c2357448b1b03534e7213cdd2b975f6d5
+  working.kicad_sch: 38ba7deb6820ea3ecd48c51f4e507125d2b260f19a8b446232f7160822e74fda
+  working.kicad_pro: fd8d3fc98e5510610bfcadc9ba8ff88fb8b2182410b34a0c9c73af82c4bade5f
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 3
+  symbols_converted: 0
+  symbols_skipped: 3
+footprints:
+- reference: J1
+  source: 2lane_power_arc_4cm:PinHeader_1x02_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005dd3c2a0
+- reference: J2
+  source: 2lane_power_arc_4cm:PinHeader_1x02_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005dd3c2aa
+- reference: J3
+  source: 2lane_power_arc_4cm:PinHeader_1x02_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005dd3c2b4
+symbols:
+- references:
+  - J1
+  source: cache:Connector_Generic_Conn_01x02
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 9872879a-d1c1-5df9-a1c2-ca1a29b88b15
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: cache:Connector_Generic_Conn_01x02
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: c00610ce-c3ca-5fb3-936b-1ab2f1539e53
+  file: kicad_file.kicad_sch
+- references:
+  - J3
+  source: cache:Connector_Generic_Conn_01x02
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 59151299-1cef-5a52-ac98-09a3399ddf3f
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 3
+  netlist_nets: 2
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

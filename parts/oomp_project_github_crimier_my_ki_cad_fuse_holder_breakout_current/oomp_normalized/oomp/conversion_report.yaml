@@ -1,0 +1,74 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 19197054f072de30c4bbafd6e0043446a1d509d197bcf4bb9439d35c01f4c505
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-scmwrgob\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: aa7b39786acd23b2a81ac5b2f85432387838c0283a57fd3036df5ca304df05bf
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-scmwrgob\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: fd8d3fc98e5510610bfcadc9ba8ff88fb8b2182410b34a0c9c73af82c4bade5f
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-scmwrgob\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: a2d6e07315016ce99d6343c1c5e51e98f272cb06c58091958929ee2ef8c1d29c
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-scmwrgob\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 5c7e3df9fee59db3f12fc2504ed038b70b0b961f6f0c01c3900cd2a35b2a16cf
+  working.kicad_sch: 98e5af704d14121a37981f3e910e1266e1869e42ade6d02a0778d164acde7f37
+  working.kicad_pro: fd8d3fc98e5510610bfcadc9ba8ff88fb8b2182410b34a0c9c73af82c4bade5f
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 4
+  symbols_converted: 0
+  symbols_skipped: 4
+footprints:
+- reference: F1
+  source: fuse_holder_breakout:Fuseholder5x20_horiz_open_universal_Type-III
+  status: skipped
+  reason: No approved OOMP match.
+- reference: F2
+  source: fuse_holder_breakout:Fuseholder5x20_horiz_SemiClosed_Casing10x25mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: fuse_holder_breakout:WireConnection_2mmDrill
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: fuse_holder_breakout:WireConnection_2mmDrill
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - F1
+  source: cache:Device_Fuse
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: cache:Connector_Generic_Conn_01x02
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: cache:Connector_Generic_Conn_01x02
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - F2
+  source: cache:Device_Fuse
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 4
+  netlist_nets: 2
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

@@ -1,0 +1,101 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: a0e268c7e03bdd5f9f64002080e74749f049b9a6021104893f2bbe400c3c6c13
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-kcrq5mh_\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: b57e163133572781ffa22204bf598d947c164bc2f90dd4cc166225a14adf4e59
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-kcrq5mh_\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 4b88df8f0164aba318ffe53c82b937b167c188175cd91a7a7406115ae5133917
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-kcrq5mh_\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 00c12e1d7c9076b1f46e86ea8f137e1d63c7524381230a99a7bdf8f6b44a8f61
+  working.kicad_sch: 16afa9cd96c5604af2848f981d443bdbf86af76e5699e66544388ab5204230e5
+  working.kicad_pro: 4b88df8f0164aba318ffe53c82b937b167c188175cd91a7a7406115ae5133917
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 5
+  symbols_converted: 3
+  symbols_skipped: 2
+footprints:
+- reference: J3
+  source: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005edbe36d
+- reference: J4
+  source: Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005edc083a
+- reference: J1
+  source: Connector_PinHeader_2.54mm:PinHeader_2x12_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_12_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005edc2d84
+- reference: C1
+  source: Capacitor_SMD:C_0805_2012Metric
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005edc3385
+symbols:
+- references:
+  - J2
+  source: Connector_Generic:Conn_01x12
+  status: converted
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_12_pin
+  target: OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_12_pin
+  linked_uuid: 00000000-0000-0000-0000-00005edbd27c
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector_Generic:Conn_02x12_Odd_Even
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J3
+  source: Connector_Generic:Conn_01x01
+  status: converted
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+  target: OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+  linked_uuid: 00000000-0000-0000-0000-00005edbdfea
+  file: kicad_file.kicad_sch
+- references:
+  - J4
+  source: Connector_Generic:Conn_01x01
+  status: converted
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+  target: OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+  linked_uuid: 00000000-0000-0000-0000-00005edc1c5d
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: Device:C_Small
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: Embedded symbol differs from the installed KiCad master.
+  linked_uuid: 00000000-0000-0000-0000-00005edc20af
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 5
+  netlist_nets: 11
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

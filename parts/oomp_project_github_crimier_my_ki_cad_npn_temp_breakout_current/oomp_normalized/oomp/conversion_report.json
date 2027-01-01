@@ -1,0 +1,91 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "214de268114fb74d095bd47eb8c3f3752f083b29bf2eaa135a0b62af8c3d6b69",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-34m5lwdm\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "822721e3cb69203c074a5bfe9405893db51d453c6b6f4d4b9449b76c3af9a4af",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-34m5lwdm\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "a32da2a835cd08717ea0d84476e893f863b95864a9efc752e54e3bab6dc9bf57",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-34m5lwdm\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    },
+    "source_eagle.sch": {
+      "sha256": "dd1f8b398326b8a76dbfe69db184ecb5d1b09347cf52b5dee2e2d444191a2f50",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-34m5lwdm\\oomp_project_input\\data\\source_eagle.sch"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "dd5893e4169e7ccd82a5f3ff45126cac569dae2aab1e3cfd6693981faf15e0b1",
+    "working.kicad_sch": "74d35fcb9ccfbcc15ffe6599be0484eb9f3804db42861d499907cb12b48ebf9e",
+    "working.kicad_pro": "a32da2a835cd08717ea0d84476e893f863b95864a9efc752e54e3bab6dc9bf57",
+    "sym-lib-table": "21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786",
+    "fp-lib-table": "01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 3,
+    "symbols_converted": 0,
+    "symbols_skipped": 3
+  },
+  "footprints": [
+    {
+      "reference": "Q1",
+      "source": "Package_TO_SOT_SMD:SOT-23",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "TP1",
+      "source": "TestPoint:TestPoint_Pad_1.5x1.5mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "TP2",
+      "source": "TestPoint:TestPoint_Pad_1.5x1.5mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "Q1"
+      ],
+      "source": "cache:Device_Q_NPN_BEC",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "TP1"
+      ],
+      "source": "cache:Connector_TestPoint",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "TP2"
+      ],
+      "source": "cache:Connector_TestPoint",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 3,
+    "netlist_nets": 2,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}

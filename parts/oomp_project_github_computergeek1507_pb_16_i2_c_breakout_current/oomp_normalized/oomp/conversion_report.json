@@ -1,0 +1,201 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "93eafed94f9d9beb9d569bebfef3183d8a4457484b62403dc208e2a3baa031cb",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-ynikv3fq\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "9681d5e29ef00a005d3a17a60267c87e0ae6f29d00bddb45221d42cf708a0123",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-ynikv3fq\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "97701c6b72787aa729d3c8315a1927aa3b3bdac5111812b0981f74857db71a71",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-ynikv3fq\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    },
+    "source_eagle.sch": {
+      "sha256": "38b03332f756d3fcdf834376631bfdf4592b9ef2b0324ff4e9b09edc0371b32f",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-ynikv3fq\\oomp_project_input\\data\\source_eagle.sch"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "4d7fb85dbf44f4db846b4021699a558548169c7a13e841dbacf88d56a5a6bf3e",
+    "working.kicad_sch": "ac8dae490c9b3e76b83ffe071d291c62d2f37da257be6b08136b174fe4264622",
+    "working.kicad_pro": "97701c6b72787aa729d3c8315a1927aa3b3bdac5111812b0981f74857db71a71",
+    "sym-lib-table": "21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786",
+    "fp-lib-table": "01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 5,
+    "symbols_converted": 0,
+    "symbols_skipped": 13
+  },
+  "footprints": [
+    {
+      "reference": "R1",
+      "source": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_4700_ohm",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "00000000-0000-0000-0000-00005d92a825"
+    },
+    {
+      "reference": "R2",
+      "source": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_4700_ohm",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "00000000-0000-0000-0000-00005d92a83c"
+    },
+    {
+      "reference": "U1",
+      "source": "Package_DIP:DIP-8_W7.62mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C1",
+      "source": "Capacitor_THT:C_Rect_L7.0mm_W2.0mm_P5.00mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "J1",
+      "source": "Connector_PinSocket_2.54mm:PinSocket_1x05_P2.54mm_Vertical",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "U1"
+      ],
+      "source": "cache:Memory_EEPROM_24LC32",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J1"
+      ],
+      "source": "cache:Connector_Conn_01x05_Female",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "R2"
+      ],
+      "source": "cache:Device_R",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_4700_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "9b02e6ed-b799-5657-913d-e03d88499444",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "R1"
+      ],
+      "source": "cache:Device_R",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_4700_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "54c343c4-6dd1-517b-9d78-8b9e6634e2e2",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR05"
+      ],
+      "source": "cache:power_+3.3V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR01"
+      ],
+      "source": "cache:power_GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR03"
+      ],
+      "source": "cache:power_GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR04"
+      ],
+      "source": "cache:power_GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR07"
+      ],
+      "source": "cache:power_GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR02"
+      ],
+      "source": "cache:power_+3.3V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR06"
+      ],
+      "source": "cache:power_+3.3V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "C1"
+      ],
+      "source": "cache:Device_C",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR08"
+      ],
+      "source": "cache:power_GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 5,
+    "netlist_nets": 5,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}

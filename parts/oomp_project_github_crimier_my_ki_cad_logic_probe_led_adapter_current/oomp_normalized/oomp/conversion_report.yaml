@@ -1,0 +1,54 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: cef5a6c7e54a835e500464ca974a4c64ff1b6366d84e83d83468dae7ec4e610b
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-ixd9734w\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 6e52a8923b3c5c2dd30280b1ec3045cc997cca6579271601fa91b707749ef079
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-ixd9734w\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: d0eabd7c3dc6ef6d039451d38f210d56b9600a67f15847273f9189c9d0690db3
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-ixd9734w\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 1a85b718f9b49d34c838d25225f1c26ee690604ae56c73e7d9aa8158b78e85b0
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-ixd9734w\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: b5efe4dda3940c6e54bae8be654d9bfe4265d79479a22f553b6977470f61860a
+  working.kicad_sch: 25fbfe9427bef181b22bf7b76db60c7c0fffeee8d8a3b4155f63d461ece8c00a
+  working.kicad_pro: d0eabd7c3dc6ef6d039451d38f210d56b9600a67f15847273f9189c9d0690db3
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 2
+  symbols_converted: 0
+  symbols_skipped: 2
+footprints:
+- reference: D1
+  source: LEDs:LED_RGB_1210
+  status: skipped
+  reason: No approved OOMP match.
+- reference: D2
+  source: LEDs:LED_RGB_1210
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - D1
+  source: cache:LED_ARGB
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - D2
+  source: cache:LED_RGBA
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 2
+  netlist_nets: 4
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly
