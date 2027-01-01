@@ -1,0 +1,119 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "R0603-R"
+		(layer "F.Cu")
+		(descr "Chip Resistor 0603 reflow solder\n\nMetric Code Size 1608")
+		(property "Reference" "REF**"
+			(at 0 -0.75 0)
+			(layer "F.SilkS")
+			(uuid "582e4f10-7dad-495e-ade7-774245f187f9")
+			(effects
+				(font
+					(size 0.92 0.92)
+					(thickness 0.08)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Value" "R0603-R"
+			(at 0 1.75 0)
+			(layer "F.Fab")
+			(uuid "0f2f2162-dd2f-47f9-959c-e8269f0d347d")
+			(effects
+				(font
+					(size 0.92 0.92)
+					(thickness 0.08)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cd3d2821-6fe4-461e-baf0-72825d048913")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "53c93536-7680-4d2c-b1ac-699a39eb1811")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.725 -0.35)
+			(end 0.725 -0.35)
+			(stroke
+				(width 0.1016)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "e4f34943-90e2-4c5f-9dd1-cb73b31eed39")
+		)
+		(fp_line
+			(start 0.725 0.35)
+			(end -0.725 0.35)
+			(stroke
+				(width 0.1016)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "5d83c1b2-533d-45eb-8934-34b19af2ee43")
+		)
+		(fp_poly
+			(pts
+				(xy -0.8 0.4) (xy -0.45 0.4) (xy -0.45 -0.4) (xy -0.8 -0.4)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "97b77fc9-b94d-4004-945b-7316d349e460")
+		)
+		(fp_poly
+			(pts
+				(xy 0.45 0.4) (xy 0.8 0.4) (xy 0.8 -0.4) (xy 0.45 -0.4)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "1d9b976f-ea02-4770-8edc-9b6ca684fadd")
+		)
+		(pad "1" smd rect
+			(at -0.75 0)
+			(size 1 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.075)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "ae6a8a0c-9479-47cc-a804-dfb0420d15ac")
+		)
+		(pad "2" smd rect
+			(at 0.75 0)
+			(size 1 1)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.075)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "f1733409-9c53-40c6-a90f-c7d08be08eca")
+		)
+		(embedded_fonts no)
+	)
+)

@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "filename": "working.kicad_pro",
+    "version": 1
+  },
+  "board": {
+    "design_settings": {
+      "rules": {}
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.2,
+        "track_width": 0.381,
+        "via_diameter": 0.6,
+        "via_drill": 0.4,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1
+      },
+      {
+        "name": "Power",
+        "clearance": 0.2,
+        "track_width": 0.508,
+        "via_diameter": 1.2,
+        "via_drill": 0.4,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1
+      },
+      {
+        "name": "TRACK",
+        "clearance": 0.2,
+        "track_width": 1.524,
+        "via_diameter": 0.6,
+        "via_drill": 0.4,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "Power",
+        "pattern": "+5V"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "VCC"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "VDD"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "VPP"
+      },
+      {
+        "netclass": "Power",
+        "pattern": "VSS"
+      },
+      {
+        "netclass": "TRACK",
+        "pattern": "Net-(C9-Pad1)"
+      },
+      {
+        "netclass": "TRACK",
+        "pattern": "Net-(D10-Pad2)"
+      },
+      {
+        "netclass": "TRACK",
+        "pattern": "Net-(D71-Pad1)"
+      },
+      {
+        "netclass": "TRACK",
+        "pattern": "Net-(D71-Pad2)"
+      },
+      {
+        "netclass": "TRACK",
+        "pattern": "Net-(D73-Pad2)"
+      },
+      {
+        "netclass": "TRACK",
+        "pattern": "Net-(D81-Pad1)"
+      },
+      {
+        "netclass": "TRACK",
+        "pattern": "Net-(D81-Pad2)"
+      },
+      {
+        "netclass": "TRACK",
+        "pattern": "Net-(D83-Pad2)"
+      }
+    ]
+  }
+}

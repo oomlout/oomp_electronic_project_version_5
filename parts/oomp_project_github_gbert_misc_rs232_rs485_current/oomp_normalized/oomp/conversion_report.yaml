@@ -1,0 +1,200 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: f2050dd7453e584409b05fbcb67c1a1c081fc21d747ee2b56ea83357d2ab7bd3
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-7eojob76\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: c3dbc6cf142a28a12c3cb0222cda98994c7823f1d199afff02b4bb58ecd791f0
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-7eojob76\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: a32da2a835cd08717ea0d84476e893f863b95864a9efc752e54e3bab6dc9bf57
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-7eojob76\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 6247c02810bce7b2b14eb906f1a72d3389595382479700479a0c3c3a67ae416f
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-7eojob76\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 8cc99b9e5dcf759f34a70a7b5c6489ef9ff32431a5de13e582f8c2e782643a55
+  working.kicad_sch: b59e34921652da3fc4f2d0df281109df569f6c34993a95c02b081664c1fa6e4a
+  working.kicad_pro: a32da2a835cd08717ea0d84476e893f863b95864a9efc752e54e3bab6dc9bf57
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 8
+  symbols_converted: 0
+  symbols_skipped: 19
+footprints:
+- reference: D1
+  source: LED_SMD:LED_0805_2012Metric
+  status: skipped
+  oomp_id: electronic_led_0805
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005cf9715e
+- reference: U2
+  source: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: Package_DIP:DIP-8_W7.62mm_Socket
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: Resistor_SMD:R_0805_2012Metric
+  status: skipped
+  oomp_id: electronic_resistor_0805_1500_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005cf98afd
+- reference: J2
+  source: Connector_PinHeader_2.00mm:PinHeader_1x03_P2.00mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U1
+  source: Package_TO_SOT_SMD:SOT-23-6
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R2
+  source: Resistor_SMD:R_0805_2012Metric
+  status: skipped
+  oomp_id: electronic_resistor_0805_1000_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005cf98b0e
+- reference: R3
+  source: Resistor_SMD:R_0805_2012Metric
+  status: skipped
+  oomp_id: electronic_resistor_0805_1000_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005cf98b1f
+symbols:
+- references:
+  - '#PWR0101'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U2
+  source: cache:Interface_UART_MAX3072E
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0102'
+  source: cache:power_VCC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0103'
+  source: cache:power_VCC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: cache:Device_R
+  status: skipped
+  oomp_id: electronic_resistor_0805_1500_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 1d6d1854-d3ec-56dd-922f-9ede914bad0b
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0104'
+  source: cache:power_VCC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0105'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: cache:MCU_Microchip_PIC10_PIC10F322-IOT
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: cache:Connector_Generic_Conn_01x03
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: cache:Connector_Generic_Conn_02x04_Counter_Clockwise
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0106'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0107'
+  source: cache:power_VCC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#FLG0101'
+  source: cache:power_PWR_FLAG
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#FLG0102'
+  source: cache:power_PWR_FLAG
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - D1
+  source: cache:Device_LED
+  status: skipped
+  oomp_id: electronic_led_0805
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 4a76ed0c-3f99-5d27-9161-b3fe395c8f44
+  file: kicad_file.kicad_sch
+- references:
+  - R2
+  source: cache:Device_R
+  status: skipped
+  oomp_id: electronic_resistor_0805_1000_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 33b25680-63d7-5022-aedb-2427c7840ad1
+  file: kicad_file.kicad_sch
+- references:
+  - R3
+  source: cache:Device_R
+  status: skipped
+  oomp_id: electronic_resistor_0805_1000_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 21c2623d-524a-5306-9f5d-8fac261d332d
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0108'
+  source: cache:power_VCC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0109'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 8
+  netlist_nets: 11
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

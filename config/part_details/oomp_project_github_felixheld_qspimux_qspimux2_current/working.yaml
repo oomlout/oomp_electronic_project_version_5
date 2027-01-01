@@ -60,3 +60,341 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: a3546ad51da6f34ee78123d4a2b75daf1a5ab712bc84d38fb2fe95162bf69f22
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: bc8631c01381429fa5153571fef6d8da571cf1d8738856e8dc729e221469edb6
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R101
+    value: 4k7
+    footprint: Resistor_SMD:R_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0402_4700_ohm
+    candidate: null
+  - reference: C101
+    value: 100n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: U101
+    value: TS3A27518ERTWR
+    footprint: qspimux-footprints:QFN-24_1EP_3.9x3.9mm_Pitch0.5mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J103
+    value: Conn_02x04_Odd_Even
+    footprint: qspimux-footprints:FTSH-104-01-F-DH
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J102
+    value: Conn_02x04_Odd_Even
+    footprint: qspimux-footprints:CLP-104-02-F-DH
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J101
+    value: Conn_01x10_MountingPin
+    footprint: qspimux-footprints:ZF5S-10-01-T-WT
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C102
+    value: 100n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: U102
+    value: MAX40200AUK
+    footprint: Package_TO_SOT_SMD:SOT-23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C103
+    value: 100n
+    footprint: Capacitor_SMD:C_0402_1005Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0402_100_nano_farad
+    candidate: null
+  - reference: U103
+    value: MAX40200AUK
+    footprint: Package_TO_SOT_SMD:SOT-23-5
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 14.0
+  height: 23.2
+  thickness: 1.6
+  origin:
+  - 91.25
+  - 47.3
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 14.0
+      - 0.0
+  - - - 0.0
+      - 23.2
+    - - 0.0
+      - 0.0
+  - - - 6.0
+      - 21.7
+    - - 6.0
+      - 23.2
+  - - - 6.0
+      - 23.2
+    - - 0.0
+      - 23.2
+  - - - 14.0
+      - 0.0
+    - - 14.0
+      - 21.7
+  - - - 14.0
+      - 21.7
+    - - 6.0
+      - 21.7
+  holes: []
+  pins:
+  - reference: J103
+    pin: '1'
+    name: /VCC_BOARD
+    net: /VCC_BOARD
+    description: PCB net, function unverified
+    side: front
+    x: 1.095
+    y: 18.875
+  - reference: J103
+    pin: '2'
+    name: /~{CS_BOARD}
+    net: /~{CS_BOARD}
+    description: Chip select (inferred)
+    side: front
+    x: 1.095
+    y: 15.825
+  - reference: J103
+    pin: '3'
+    name: /IO3_~{HOLD_BOARD}
+    net: /IO3_~{HOLD_BOARD}
+    description: PCB net, function unverified
+    side: front
+    x: 2.365
+    y: 18.875
+  - reference: J103
+    pin: '4'
+    name: /IO1_DO_BOARD
+    net: /IO1_DO_BOARD
+    description: PCB net, function unverified
+    side: front
+    x: 2.365
+    y: 15.825
+  - reference: J103
+    pin: '5'
+    name: /CLK_BOARD
+    net: /CLK_BOARD
+    description: PCB net, function unverified
+    side: front
+    x: 3.635
+    y: 18.875
+  - reference: J103
+    pin: '6'
+    name: /IO2_~{WP_BOARD}
+    net: /IO2_~{WP_BOARD}
+    description: PCB net, function unverified
+    side: front
+    x: 3.635
+    y: 15.825
+  - reference: J103
+    pin: '7'
+    name: /IO0_DI_BOARD
+    net: /IO0_DI_BOARD
+    description: PCB net, function unverified
+    side: front
+    x: 4.905
+    y: 18.875
+  - reference: J103
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.905
+    y: 15.825
+  - reference: J102
+    pin: '1'
+    name: /VCC_FLASH
+    net: /VCC_FLASH
+    description: PCB net, function unverified
+    side: front
+    x: 1.095
+    y: 0.96
+  - reference: J102
+    pin: '2'
+    name: /~{CS_FLASH}
+    net: /~{CS_FLASH}
+    description: Chip select (inferred)
+    side: front
+    x: 1.095
+    y: 4.94
+  - reference: J102
+    pin: '3'
+    name: /IO3_~{HOLD_FLASH}
+    net: /IO3_~{HOLD_FLASH}
+    description: PCB net, function unverified
+    side: front
+    x: 2.365
+    y: 0.96
+  - reference: J102
+    pin: '4'
+    name: /IO1_DO_FLASH
+    net: /IO1_DO_FLASH
+    description: PCB net, function unverified
+    side: front
+    x: 2.365
+    y: 4.94
+  - reference: J102
+    pin: '5'
+    name: /CLK_FLASH
+    net: /CLK_FLASH
+    description: PCB net, function unverified
+    side: front
+    x: 3.635
+    y: 0.96
+  - reference: J102
+    pin: '6'
+    name: /IO2_~{WP_FLASH}
+    net: /IO2_~{WP_FLASH}
+    description: PCB net, function unverified
+    side: front
+    x: 3.635
+    y: 4.94
+  - reference: J102
+    pin: '7'
+    name: /IO0_DI_FLASH
+    net: /IO0_DI_FLASH
+    description: PCB net, function unverified
+    side: front
+    x: 4.905
+    y: 0.96
+  - reference: J102
+    pin: '8'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 4.905
+    y: 4.94
+  - reference: J101
+    pin: '1'
+    name: /VCC_BOARD
+    net: /VCC_BOARD
+    description: PCB net, function unverified
+    side: front
+    x: 8.725
+    y: 13.75
+  - reference: J101
+    pin: '2'
+    name: /MUX_SEL
+    net: /MUX_SEL
+    description: PCB net, function unverified
+    side: front
+    x: 8.725
+    y: 13.25
+  - reference: J101
+    pin: '3'
+    name: /IO0_DI_PROG
+    net: /IO0_DI_PROG
+    description: PCB net, function unverified
+    side: front
+    x: 8.725
+    y: 12.75
+  - reference: J101
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 8.725
+    y: 12.25
+  - reference: J101
+    pin: '5'
+    name: /CLK_PROG
+    net: /CLK_PROG
+    description: PCB net, function unverified
+    side: front
+    x: 8.725
+    y: 11.75
+  - reference: J101
+    pin: '6'
+    name: /IO2_~{WP_PROG}
+    net: /IO2_~{WP_PROG}
+    description: PCB net, function unverified
+    side: front
+    x: 8.725
+    y: 11.25
+  - reference: J101
+    pin: '7'
+    name: /IO3_~{HOLD_PROG}
+    net: /IO3_~{HOLD_PROG}
+    description: PCB net, function unverified
+    side: front
+    x: 8.725
+    y: 10.75
+  - reference: J101
+    pin: '8'
+    name: /IO1_DO_PROG
+    net: /IO1_DO_PROG
+    description: PCB net, function unverified
+    side: front
+    x: 8.725
+    y: 10.25
+  - reference: J101
+    pin: '9'
+    name: /VCC_PROG
+    net: /VCC_PROG
+    description: PCB net, function unverified
+    side: front
+    x: 8.725
+    y: 9.75
+  - reference: J101
+    pin: '10'
+    name: /~{CS_PROG}
+    net: /~{CS_PROG}
+    description: Chip select (inferred)
+    side: front
+    x: 8.725
+    y: 9.25
+  - reference: J101
+    pin: MP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.705
+    y: 15.397
+  - reference: J101
+    pin: MP
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 10.705
+    y: 7.603
+# END generated CAD

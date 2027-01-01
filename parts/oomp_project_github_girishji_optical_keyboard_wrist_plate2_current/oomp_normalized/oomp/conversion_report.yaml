@@ -1,0 +1,80 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 25214863e9d9d5de93f01eccb6429b2b35b4d53452147816870439f659dff7be
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-em9vruzx\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 39ce18b5fa8c500920612fbf8e9c56b82fe6b01b524336077abe894255e9a401
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-em9vruzx\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 9805f73b49e6973dbc66ba17fa5894f37c81c962d6c2d018652980a4b05c4bb3
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-em9vruzx\oomp_project_input\data\kicad_file.kicad_pro
+  fp-lib-table:
+    sha256: da8f1f9bb900e37201fb3be99c9bd2749b52bdc013f6b2b249633a3637085dc0
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-em9vruzx\oomp_project_input\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: 20f60de2bf64f69dd7e926318c2877c6dd466018a7b09d11bac6686394563020
+  working.kicad_sch: 2cbda2839492ffe21d25d5a00ba92321b71563f1e2495c6c469fa9211bcf4b0f
+  working.kicad_pro: 9805f73b49e6973dbc66ba17fa5894f37c81c962d6c2d018652980a4b05c4bb3
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 3502ad2fa2cb21a384055841356326348447d9ddab90726a0029420d6d1e0d5a
+summary:
+  footprints_converted: 0
+  footprints_skipped: 4
+  symbols_converted: 0
+  symbols_skipped: 5
+footprints:
+- reference: H1
+  source: giri:SMTSO_M2_Pad_M2_hole
+  status: skipped
+  reason: No approved OOMP match.
+- reference: H2
+  source: giri:SMTSO_M2_Pad_M2_hole
+  status: skipped
+  reason: No approved OOMP match.
+- reference: H3
+  source: giri:SMTSO_M2_Pad_M2_hole
+  status: skipped
+  reason: No approved OOMP match.
+- reference: H4
+  source: giri:SMTSO_M2_Pad_M2_hole
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - H2
+  source: Mechanical:MountingHole_Pad
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H1
+  source: Mechanical:MountingHole_Pad
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H3
+  source: Mechanical:MountingHole_Pad
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H4
+  source: Mechanical:MountingHole_Pad
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 4
+  netlist_nets: 1
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly
