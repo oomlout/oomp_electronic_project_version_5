@@ -1,0 +1,169 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 0e27dad66e3e150838e459afd51f9536ed696cca51857c8e28ab8c502cd84ad1
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-mrvr04c8\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: e45585a8dbc7b83314e3dc76345004ca67c2ae336241830c7861af180205a576
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-mrvr04c8\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 3c358aa4ab17edd3ef19c301ffc012a67d8c7d95cc80ad9af2ca2d49bb6b956c
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-mrvr04c8\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 7cee6edabf345056c2a4b7f1a943da74f3fbff7a7f35c2675a60f92ccb95743b
+  working.kicad_sch: 20fa56a274c21e7d93c63b9872b806811a2bac7df1614e53791ca11182cd96e9
+  working.kicad_pro: 3c358aa4ab17edd3ef19c301ffc012a67d8c7d95cc80ad9af2ca2d49bb6b956c
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 6
+  symbols_converted: 2
+  symbols_skipped: 14
+footprints:
+- reference: BT1
+  source: BK_912_TR:MPD_BK-912-TR
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+  status: skipped
+  oomp_id: electronic_resistor_0805_270_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 81cd25f5-c273-4e94-a44c-e0dd2a588e93
+- reference: J1
+  source: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 98beb5e6-d1d4-48ab-bb9b-312fb181cdc9
+- reference: C6
+  source: Capacitor_SMD:C_1210_3225Metric
+  status: skipped
+  oomp_id: electronic_capacitor_1210_100_micro_farad
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: c0856e89-3a45-4c3a-9f37-d7154d4a0e93
+- reference: Q1
+  source: Package_TO_SOT_SMD:SOT-23
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C5
+  source: Capacitor_SMD:C_1210_3225Metric
+  status: skipped
+  oomp_id: electronic_capacitor_1210_100_micro_farad
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: fe0f7f16-6ed5-4f13-81dd-cc1055766f16
+symbols:
+- references:
+  - C6
+  source: Device:C_Small
+  status: skipped
+  oomp_id: electronic_capacitor_1210_100_micro_farad
+  reason: Embedded symbol differs from the installed KiCad master.
+  linked_uuid: 0021cb5f-52bc-4ed2-a505-adffa6c6324c
+  file: kicad_file.kicad_sch
+- references:
+  - Q1
+  source: Transistor_FET:AO3400A
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - BT1
+  source: BK_912_TR:BK-912-TR
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR06'
+  source: power:+3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR028'
+  source: power:+3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: Device:R_Small
+  status: converted
+  oomp_id: electronic_resistor_0805_270_ohm
+  target: OOMP:electronic_resistor_0805_270_ohm
+  linked_uuid: 50804ea7-8488-45d4-b59f-e98bb3fec460
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR04'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C5
+  source: Device:C_Small
+  status: skipped
+  oomp_id: electronic_capacitor_1210_100_micro_farad
+  reason: Embedded symbol differs from the installed KiCad master.
+  linked_uuid: 552a4f90-984f-4bb0-91a5-ce9e897d4d98
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR05'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector_Generic:Conn_01x03
+  status: converted
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+  target: OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+  linked_uuid: 62666965-e52c-4193-9275-b747d42d304c
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR029'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR031'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR030'
+  source: power:+3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR03'
+  source: power:+3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: power:+3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 6
+  netlist_nets: 4
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

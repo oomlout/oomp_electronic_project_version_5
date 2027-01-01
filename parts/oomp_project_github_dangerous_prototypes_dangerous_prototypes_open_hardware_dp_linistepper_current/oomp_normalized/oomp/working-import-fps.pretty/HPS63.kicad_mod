@@ -1,0 +1,161 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "HPS63"
+		(layer "F.Cu")
+		(descr "High Ohmic Value (up to 1.5 G?), High Power Resistors\n\n(up to 10 W at 25 °C) Thick Film Technology\nSource: Vishay Dale .. hps.pdf")
+		(property "Reference" "REF**"
+			(at -4.925 -1.27 0)
+			(layer "F.SilkS")
+			(uuid "cea82c52-1151-4acd-be17-6c99734cbc35")
+			(effects
+				(font
+					(size 1.6002 1.6002)
+					(thickness 0.1778)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "HPS63"
+			(at -4.595 0.835 0)
+			(layer "F.Fab")
+			(uuid "57c2d8b3-14d7-45a6-a08e-fc4c9cf14ab9")
+			(effects
+				(font
+					(size 1.6002 1.6002)
+					(thickness 0.1778)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1a855b5e-5d04-45e7-a7a0-236040479773")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "99af20af-7faa-4019-bfca-2d77c6d13bfe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -4.93 -1.125)
+			(end -4.93 1.125)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "a2e7ba04-af44-446e-be83-b8f69320f659")
+		)
+		(fp_line
+			(start -4.93 1.125)
+			(end 4.93 1.125)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "55e50db1-2581-4641-a891-68eeaf6e31ed")
+		)
+		(fp_line
+			(start 4.93 -1.125)
+			(end -4.93 -1.125)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "fb1151e9-a89f-43b0-b732-37b526f4d7c3")
+		)
+		(fp_line
+			(start 4.93 1.125)
+			(end 4.93 -1.125)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "804d6b77-4287-4152-b346-27ec2309226d")
+		)
+		(fp_poly
+			(pts
+				(xy -5.56 0.3) (xy -5.005 0.3) (xy -5.005 -0.3) (xy -5.56 -0.3)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "2f77688b-2d08-45a7-a3a5-9fbaf3170b96")
+		)
+		(fp_poly
+			(pts
+				(xy 5.005 0.3) (xy 5.56 0.3) (xy 5.56 -0.3) (xy 5.005 -0.3)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "29c2f11f-b3cd-42b1-a03f-fb1358316fd7")
+		)
+		(fp_line
+			(start -6.83 0)
+			(end -5.56 0)
+			(stroke
+				(width 0.6)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "022f0af1-cabb-4287-841b-18e0b615d967")
+		)
+		(fp_line
+			(start 5.56 0)
+			(end 6.83 0)
+			(stroke
+				(width 0.6)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "a6baa317-b1da-4dba-a899-5320edefea17")
+		)
+		(pad "1" thru_hole circle
+			(at -6.83 0)
+			(size 1.5 1.5)
+			(drill 0.9)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.0508)
+			(thermal_bridge_angle 0)
+			(uuid "43dac674-83ac-47a6-8b20-060e53bb3a69")
+		)
+		(pad "2" thru_hole circle
+			(at 6.83 0)
+			(size 1.5 1.5)
+			(drill 0.9)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.0508)
+			(thermal_bridge_angle 0)
+			(uuid "7b9c9aba-69ab-49a9-83d8-408e53c3c908")
+		)
+		(embedded_fonts no)
+	)
+)

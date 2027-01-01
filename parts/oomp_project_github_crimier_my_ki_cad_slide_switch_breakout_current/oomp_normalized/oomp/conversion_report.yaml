@@ -1,0 +1,100 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 7a5e1f62ae6eaf652cf88875aa6f2a3de608fc34edd0ad1c2f7391a21145f95e
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-on9khq7i\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: ade586a25747c076030a68d36a5b88468d20517fdd8a5abe4f58b5f95c3a1e7f
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-on9khq7i\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: d0eabd7c3dc6ef6d039451d38f210d56b9600a67f15847273f9189c9d0690db3
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-on9khq7i\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 2a107762547a17595903683b9126a5885a7272416e2245890e88ead052355c93
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-on9khq7i\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 6d92290dad0b274b72c67ef2e17c0c144c214f346ae5316b47abbb2389c5367a
+  working.kicad_sch: 9866619bfbbdfb00a59656752f94da574a72d038c9ea4c92f97f0dd1bbc42a7b
+  working.kicad_pro: d0eabd7c3dc6ef6d039451d38f210d56b9600a67f15847273f9189c9d0690db3
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 4
+  symbols_converted: 0
+  symbols_skipped: 7
+footprints:
+- reference: DIS1
+  source: Buttons_Switches_SMD:SW_SPDT_PCM12
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: Pin_Headers:Pin_Header_Straight_1x04_Pitch2.54mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: Resistors_SMD:R_0402
+  status: skipped
+  oomp_id: electronic_resistor_0402_0_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005c2f2570
+- reference: R2
+  source: Resistors_SMD:R_0402
+  status: skipped
+  oomp_id: electronic_resistor_0402_10000_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005c2f2576
+symbols:
+- references:
+  - '#PWR01'
+  source: cache:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - DIS1
+  source: cache:SW_SPDT
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R2
+  source: cache:R_Small
+  status: skipped
+  oomp_id: electronic_resistor_0402_10000_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 7b2318a0-3508-53bf-b7f5-16fa2d2f72a8
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: cache:Conn_01x04
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: cache:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: cache:R_Small
+  status: skipped
+  oomp_id: electronic_resistor_0402_0_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 6d21dcc4-cc7a-5720-8250-4780eacea0e0
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR03'
+  source: cache:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 4
+  netlist_nets: 4
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

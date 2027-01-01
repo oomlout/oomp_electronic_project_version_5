@@ -1,0 +1,156 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 68052df8bd56621774f6d715b5b843824bafe37808147bbaa23fcefd5c1edf55
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-3wsuapc7\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 075684a1a764301b3e86d339492194e424288329bc97fc1f213b2f94458078e3
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-3wsuapc7\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 8544a5072608fd732dafed3f96cea6d4d0fdbb64e3648a22f8f8540bb7f9e532
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-3wsuapc7\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 5106ff840a4302c18c222bdd48260acc1dd2c4df608aa76560e3d9d57b0ac1ac
+  working.kicad_sch: f78ffb57111b35d88cb2b8ab81b7918c683b14f9436d1a94a1b62626e8fb09c5
+  working.kicad_pro: 8544a5072608fd732dafed3f96cea6d4d0fdbb64e3648a22f8f8540bb7f9e532
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 6
+  symbols_converted: 0
+  symbols_skipped: 16
+footprints:
+- reference: J1
+  source: Connector_PinHeader_1.27mm:PinHeader_1x04_P1.27mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J6
+  source: Connector_PinHeader_1.27mm:PinHeader_1x04_P1.27mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C18
+  source: Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder
+  status: skipped
+  oomp_id: electronic_capacitor_0603_100_nano_farad
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 444342d0-75b0-4018-9313-b1d6a48429e9
+- reference: J4
+  source: Connector_PinHeader_1.27mm:PinHeader_1x04_P1.27mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J5
+  source: Connector_PinHeader_1.27mm:PinHeader_1x04_P1.27mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U1
+  source: EKMB1101111:EKMB11_PAN
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - J6
+  source: Connector_Generic_MountingPin:Conn_01x04_MountingPin
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR051'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector_Generic_MountingPin:Conn_01x04_MountingPin
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C18
+  source: Device:C_Small
+  status: skipped
+  oomp_id: electronic_capacitor_0603_100_nano_farad
+  reason: Embedded symbol differs from the installed KiCad master.
+  linked_uuid: 26d9cf38-9047-4dda-9283-2572f90b9337
+  file: kicad_file.kicad_sch
+- references:
+  - J5
+  source: Connector_Generic_MountingPin:Conn_01x04_MountingPin
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J4
+  source: Connector_Generic_MountingPin:Conn_01x04_MountingPin
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR054'
+  source: power:+3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR05'
+  source: power:+3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR064'
+  source: power:+3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR065'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR056'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR053'
+  source: power:+3V3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: EKMB1101111:EKMB1101111
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR052'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR06'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR055'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 6
+  netlist_nets: 16
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

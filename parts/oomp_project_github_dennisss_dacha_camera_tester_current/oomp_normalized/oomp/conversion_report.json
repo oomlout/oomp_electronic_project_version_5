@@ -1,0 +1,235 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "f71ad6387808eca93458b2d2b27106121dd73a2798c8acb0a0d36de7ae9138d3",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-2tq9h6ht\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "d521223482bca001df54da1e4da6640b4f3e097d6e3f8a034fe4bbd71754b793",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-2tq9h6ht\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "0f6e02fe4a0568141da2032df022c2d1807f41cd80610474f27557533dc41d2e",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-2tq9h6ht\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "0c31879b0cd8aaac14eec9db540f1d6aab1255c0ef6c233f33932f4beb67750b",
+    "working.kicad_sch": "69eeb663dc0dca2bdb104b53f786fbfc306a04622efe0f7ebce76a8e1f499941",
+    "working.kicad_pro": "0f6e02fe4a0568141da2032df022c2d1807f41cd80610474f27557533dc41d2e",
+    "sym-lib-table": "21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786",
+    "fp-lib-table": "01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 7,
+    "symbols_converted": 4,
+    "symbols_skipped": 11
+  },
+  "footprints": [
+    {
+      "reference": "J3",
+      "source": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_2_pin",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "706b4953-d9d8-44e5-a25e-6f7d197f25e0"
+    },
+    {
+      "reference": "U1",
+      "source": "Components:XIAO_NRF52840",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "J2",
+      "source": "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_2_pin",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "d96cc45a-b8a3-449e-bf84-ad56f5f3c384"
+    },
+    {
+      "reference": "J1",
+      "source": "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical",
+      "status": "skipped",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "e57436df-2f61-40ff-91f6-26b80857cf62"
+    },
+    {
+      "reference": "R1",
+      "source": "Resistor_SMD:R_0805_2012Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0805_100000_ohm",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "010e1dc9-c662-46db-8b50-20aab9be4d0d"
+    },
+    {
+      "reference": "Q2",
+      "source": "Package_TO_SOT_SMD:SOT-23",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "CR1",
+      "source": "MSS1P3L_M3_89A:DIODE_MSP3V3",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "Q2"
+      ],
+      "source": "Transistor_FET:AO3401A",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR06"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "U1"
+      ],
+      "source": "Components:XIAO_NRF52840",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR03"
+      ],
+      "source": "power:+3V3",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J3"
+      ],
+      "source": "Connector_Generic:Conn_01x02",
+      "status": "converted",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_2_pin",
+      "target": "OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_2_pin",
+      "linked_uuid": "510c925a-008e-4533-bd60-6b8236b05266",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "CR1"
+      ],
+      "source": "MSS1P3L_M3_89A:MSS1P3L-M3_89A",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J2"
+      ],
+      "source": "Connector_Generic:Conn_01x02",
+      "status": "converted",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_2_pin",
+      "target": "OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_2_pin",
+      "linked_uuid": "6920cd87-e6f7-43ac-acac-156598ead1f8",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR05"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR02"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR04"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "R1"
+      ],
+      "source": "Device:R_Small",
+      "status": "converted",
+      "oomp_id": "electronic_resistor_0805_100000_ohm",
+      "target": "OOMP:electronic_resistor_0805_100000_ohm",
+      "linked_uuid": "b6cc6c6e-584c-4cd4-80c4-62ff4a5382fd",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR07"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR01"
+      ],
+      "source": "power:+3V3",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR08"
+      ],
+      "source": "power:+3V3",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J1"
+      ],
+      "source": "Connector_Generic:Conn_02x03_Odd_Even",
+      "status": "converted",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin",
+      "target": "OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin",
+      "linked_uuid": "f80a8300-0107-4a28-adb5-8e97bbf22e60",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 7,
+    "netlist_nets": 18,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}

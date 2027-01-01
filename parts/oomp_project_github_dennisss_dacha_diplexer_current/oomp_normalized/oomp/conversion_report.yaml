@@ -1,0 +1,107 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 11fc46adedbfe4799bb3ed893af63bd319e40b003f1660329a562149f0e83e35
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-wiemubhk\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 79ae70bcf2c39cc14cfa03a791d9f449ccf00f439767657cb0f8cb8a4d1f0b18
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-wiemubhk\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 10b2909c0457a4238c4168e8fee5c8c044648001a5968ce4e7adb2349ca69ccc
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-wiemubhk\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 1c448dcd4a99e40a5d4ed96267851bb3a20870343bae8a2735d382869426e4a5
+  working.kicad_sch: 13b54c4d1a0632d3b6d2a4aa506e83f5bed870383984ec22f3a269f069dd1077
+  working.kicad_pro: 10b2909c0457a4238c4168e8fee5c8c044648001a5968ce4e7adb2349ca69ccc
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 4
+  symbols_converted: 0
+  symbols_skipped: 10
+footprints:
+- reference: J4
+  source: Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U1
+  source: Components:DPX1608LKU2R2460L
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J6
+  source: Connector_Coaxial:SMA_Molex_73251-2120_EdgeMount_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J5
+  source: Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - J4
+  source: Connector:Conn_Coaxial_Small
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: Components:DPX1608LKU2R2460L
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR012'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR011'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR016'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR09'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J5
+  source: Connector:Conn_Coaxial_Small
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J6
+  source: Connector:Conn_Coaxial_Small
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR013'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR010'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 4
+  netlist_nets: 4
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

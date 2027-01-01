@@ -1,0 +1,84 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 0a44fba88413bceac6f6215ade82c293041df46ad5c3ff69c833ea6e3085b6ee
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-p3836x6m\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 0702fb2413253e0fa019a588600790d81f9ccb45985b534a1087e75d5beaa77c
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-p3836x6m\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: d0eabd7c3dc6ef6d039451d38f210d56b9600a67f15847273f9189c9d0690db3
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-p3836x6m\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 8cc1e4db02caf234f3033e317be6ae901fa02d0a6a1dab2c46b088606f1f2ffe
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-p3836x6m\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 1a8bb6361b362d13957d8b4a1882787244bd11e4c244108b7ce5b956b870cde6
+  working.kicad_sch: 3e244cc6fe3e65a69e193a90c81485368e477104abfc17ad76f2b762ab891727
+  working.kicad_pro: d0eabd7c3dc6ef6d039451d38f210d56b9600a67f15847273f9189c9d0690db3
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 5
+  symbols_converted: 0
+  symbols_skipped: 5
+footprints:
+- reference: J1
+  source: Wire_Connections_Bridges:WireConnection_2.00mmDrill
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: Wire_Connections_Bridges:WireConnection_2.00mmDrill
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J3
+  source: Wire_Connections_Bridges:WireConnection_2.00mmDrill
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J4
+  source: Wire_Connections_Bridges:WireConnection_2.00mmDrill
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U1
+  source: traco_5wi_breakout:TRACO_TEN_5WI_S
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - U1
+  source: cache:TRACO_TEN5WI_S
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: cache:Conn_01x02
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: cache:Conn_01x02
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J3
+  source: cache:Conn_01x02
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J4
+  source: cache:Conn_01x02
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 5
+  netlist_nets: 5
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

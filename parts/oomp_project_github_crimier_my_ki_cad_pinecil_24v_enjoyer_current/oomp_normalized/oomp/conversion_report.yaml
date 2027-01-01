@@ -1,0 +1,84 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 08d1ba1005fe136e6aa9a1b25273f7460664d2d45a39fe9ce3b82fc0284c76e6
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-fn86uc5h\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 10ead3ef19e2d4964bc23ac1bb1dfee37db2721796d81eaca660feae9aeefa23
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-fn86uc5h\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: a32da2a835cd08717ea0d84476e893f863b95864a9efc752e54e3bab6dc9bf57
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-fn86uc5h\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: a9ca90653dfe99552119fce8e56858011f3b79f24355b66bc0707a947a1b2d1f
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-fn86uc5h\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 200ebffa1243b05d79c27f50c3d8175597ea491c64c94b2fc923026828548fb5
+  working.kicad_sch: e28547d223cd86491f4a236d62ef9af684d96ac20763e8aecd410d1acc85eb5b
+  working.kicad_pro: a32da2a835cd08717ea0d84476e893f863b95864a9efc752e54e3bab6dc9bf57
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 5
+  symbols_converted: 0
+  symbols_skipped: 5
+footprints:
+- reference: D1
+  source: Diode_SMD:D_SOD-123
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J3
+  source: Connector_PinHeader_2.00mm:PinHeader_1x01_P2.00mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: Resistor_SMD:R_0805_2012Metric
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - J3
+  source: cache:Connector_Generic_Conn_01x01
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: cache:Connector_Generic_Conn_01x01
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: cache:Connector_Generic_Conn_01x01
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - D1
+  source: cache:Device_D_Zener_Small
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: cache:Device_R_Small
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 5
+  netlist_nets: 3
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly
