@@ -1,0 +1,917 @@
+{
+  "catalogue_sha256": "128504fd1476ded506855f595b5a998f47eb8f2e72c4021c806e5aff457eafdc",
+  "analysis_sha256": "17cc6299f9790b1d13245c6339f94dc4205660496fe776a357f41dd0b798702f",
+  "pcb_sha256": "026ba11289e9fb0e1b937ba2eebd170fc531f828112e60cefaf1e09d2e5091e9",
+  "references": {
+    "#PWR0101": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "GND",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "C1": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_capacitor_0805_100_pico_farad",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_capacitor_0805_100_pico_farad",
+      "inferred": {
+        "kind": "capacitor",
+        "package_size": "0805",
+        "value": "100pF",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "C2": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "electronic_capacitor_0805_330_farad",
+      "inferred": {
+        "kind": "capacitor",
+        "package_size": "0805",
+        "value": "330",
+        "mpn": null
+      },
+      "reasons": [
+        "The exact normalized component is not present in the OOMP parts directory."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_capacitor_0805_330_nano_farad",
+          "score": 0.2967,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0805_330_pico_farad",
+          "score": 0.2967,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0805_33_nano_farad",
+          "score": 0.2959,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0805_33_pico_farad",
+          "score": 0.2959,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0805_300_pico_farad",
+          "score": 0.2953,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        }
+      ]
+    },
+    "C3": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "electronic_capacitor_0805_270_farad",
+      "inferred": {
+        "kind": "capacitor",
+        "package_size": "0805",
+        "value": "270",
+        "mpn": null
+      },
+      "reasons": [
+        "The exact normalized component is not present in the OOMP parts directory."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_capacitor_0805_270_pico_farad",
+          "score": 0.2967,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0805_20_nano_farad",
+          "score": 0.2959,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0805_20_pico_farad",
+          "score": 0.2959,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0805_27_nano_farad",
+          "score": 0.2959,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0805_27_pico_farad",
+          "score": 0.2959,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        }
+      ]
+    },
+    "C4": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "electronic_capacitor_0805_680_farad",
+      "inferred": {
+        "kind": "capacitor",
+        "package_size": "0805",
+        "value": "680",
+        "mpn": null
+      },
+      "reasons": [
+        "The exact normalized component is not present in the OOMP parts directory."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_capacitor_0805_680_nano_farad",
+          "score": 0.2967,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0805_680_pico_farad",
+          "score": 0.2967,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0805_68_nano_farad",
+          "score": 0.2959,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0805_68_pico_farad",
+          "score": 0.2959,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0805_160_pico_farad",
+          "score": 0.2953,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        }
+      ]
+    },
+    "C5": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "electronic_capacitor_0805_200_farad",
+      "inferred": {
+        "kind": "capacitor",
+        "package_size": "0805",
+        "value": "200",
+        "mpn": null
+      },
+      "reasons": [
+        "The exact normalized component is not present in the OOMP parts directory."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_capacitor_0805_200_pico_farad",
+          "score": 0.2967,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0805_20_nano_farad",
+          "score": 0.2959,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0805_20_pico_farad",
+          "score": 0.2959,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0805_100_nano_farad",
+          "score": 0.2953,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0805_100_pico_farad",
+          "score": 0.2953,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        }
+      ]
+    },
+    "C6": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "electronic_capacitor_0805_680_farad",
+      "inferred": {
+        "kind": "capacitor",
+        "package_size": "0805",
+        "value": "680",
+        "mpn": null
+      },
+      "reasons": [
+        "The exact normalized component is not present in the OOMP parts directory."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_capacitor_0805_680_nano_farad",
+          "score": 0.2967,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0805_680_pico_farad",
+          "score": 0.2967,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0805_68_nano_farad",
+          "score": 0.2959,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0805_68_pico_farad",
+          "score": 0.2959,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0805_160_pico_farad",
+          "score": 0.2953,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        }
+      ]
+    },
+    "C7": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "electronic_capacitor_0805_270_farad",
+      "inferred": {
+        "kind": "capacitor",
+        "package_size": "0805",
+        "value": "270",
+        "mpn": null
+      },
+      "reasons": [
+        "The exact normalized component is not present in the OOMP parts directory."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_capacitor_0805_270_pico_farad",
+          "score": 0.2967,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0805_20_nano_farad",
+          "score": 0.2959,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0805_20_pico_farad",
+          "score": 0.2959,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0805_27_nano_farad",
+          "score": 0.2959,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0805_27_pico_farad",
+          "score": 0.2959,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        }
+      ]
+    },
+    "C8": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "electronic_capacitor_0805_330_farad",
+      "inferred": {
+        "kind": "capacitor",
+        "package_size": "0805",
+        "value": "330",
+        "mpn": null
+      },
+      "reasons": [
+        "The exact normalized component is not present in the OOMP parts directory."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_capacitor_0805_330_nano_farad",
+          "score": 0.2967,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0805_330_pico_farad",
+          "score": 0.2967,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0805_33_nano_farad",
+          "score": 0.2959,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0805_33_pico_farad",
+          "score": 0.2959,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0805_300_pico_farad",
+          "score": 0.2953,
+          "reasons": [
+            "same component family",
+            "same package size",
+            "nearby normalized value"
+          ]
+        }
+      ]
+    },
+    "C9": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_capacitor_0805_100_pico_farad",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_capacitor_0805_100_pico_farad",
+      "inferred": {
+        "kind": "capacitor",
+        "package_size": "0805",
+        "value": "100pF",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "J1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "BNC",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "J2": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "BNC",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "MTG4": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "MTG_HOLE",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "P1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "BNC",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "P2": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "BNC",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "T1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "Transformer_1P_1S",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "T2": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "Transformer_1P_1S",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "TESTED": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "COUPON",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "TESTED1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "COUPON",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "Y1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "crystal",
+        "package_size": null,
+        "value": "9.000",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_crystal_3225_surface_mount_4_pin_16_mhz_9_pf_50_ohm_esr",
+          "score": 0.0915,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_crystal_hc_49s_through_hole_2_pin_10_mhz_20_pf_60_ohm_esr",
+          "score": 0.0762,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_crystal_hc_49s_through_hole_2_pin_19_0699_mhz_20_pf",
+          "score": 0.0727,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_crystal_hc_49s_through_hole_2_pin_4_096_mhz_20_pf_120_ohm_esr",
+          "score": 0.0725,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_crystal_hc_49s_smd_surface_mount_2_pin_10_mhz_20_pf_60_ohm_esr",
+          "score": 0.072,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    },
+    "Y2": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "crystal",
+        "package_size": null,
+        "value": "9.000",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_crystal_3225_surface_mount_4_pin_16_mhz_9_pf_50_ohm_esr",
+          "score": 0.0915,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_crystal_hc_49s_through_hole_2_pin_10_mhz_20_pf_60_ohm_esr",
+          "score": 0.0762,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_crystal_hc_49s_through_hole_2_pin_19_0699_mhz_20_pf",
+          "score": 0.0727,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_crystal_hc_49s_through_hole_2_pin_4_096_mhz_20_pf_120_ohm_esr",
+          "score": 0.0725,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_crystal_hc_49s_smd_surface_mount_2_pin_10_mhz_20_pf_60_ohm_esr",
+          "score": 0.072,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    },
+    "Y3": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "crystal",
+        "package_size": null,
+        "value": "9.000",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_crystal_3225_surface_mount_4_pin_16_mhz_9_pf_50_ohm_esr",
+          "score": 0.0915,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_crystal_hc_49s_through_hole_2_pin_10_mhz_20_pf_60_ohm_esr",
+          "score": 0.0762,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_crystal_hc_49s_through_hole_2_pin_19_0699_mhz_20_pf",
+          "score": 0.0727,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_crystal_hc_49s_through_hole_2_pin_4_096_mhz_20_pf_120_ohm_esr",
+          "score": 0.0725,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_crystal_hc_49s_smd_surface_mount_2_pin_10_mhz_20_pf_60_ohm_esr",
+          "score": 0.072,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    },
+    "Y4": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "crystal",
+        "package_size": null,
+        "value": "9.000",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_crystal_3225_surface_mount_4_pin_16_mhz_9_pf_50_ohm_esr",
+          "score": 0.0915,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_crystal_hc_49s_through_hole_2_pin_10_mhz_20_pf_60_ohm_esr",
+          "score": 0.0762,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_crystal_hc_49s_through_hole_2_pin_19_0699_mhz_20_pf",
+          "score": 0.0727,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_crystal_hc_49s_through_hole_2_pin_4_096_mhz_20_pf_120_ohm_esr",
+          "score": 0.0725,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_crystal_hc_49s_smd_surface_mount_2_pin_10_mhz_20_pf_60_ohm_esr",
+          "score": 0.072,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    },
+    "Y5": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "crystal",
+        "package_size": null,
+        "value": "9.000",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_crystal_3225_surface_mount_4_pin_16_mhz_9_pf_50_ohm_esr",
+          "score": 0.0915,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_crystal_hc_49s_through_hole_2_pin_10_mhz_20_pf_60_ohm_esr",
+          "score": 0.0762,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_crystal_hc_49s_through_hole_2_pin_19_0699_mhz_20_pf",
+          "score": 0.0727,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_crystal_hc_49s_through_hole_2_pin_4_096_mhz_20_pf_120_ohm_esr",
+          "score": 0.0725,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "electronic_crystal_hc_49s_smd_surface_mount_2_pin_10_mhz_20_pf_60_ohm_esr",
+          "score": 0.072,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    }
+  }
+}

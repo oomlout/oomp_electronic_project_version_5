@@ -1,0 +1,109 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 0c7706b02338645d8b85dbb15b68218b203f3be1e88bc209926ed626c1ad206c
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-04rkfodx\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 305e7d0a5cad094df14b7690c7acc3f3390cae0685ba6ebe444d964cf5f138c1
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-04rkfodx\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 23356b0c53cf589844667cf16557855d32bd4342a6625785809654fd6799e5ec
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-04rkfodx\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 0f5d4203592b57e41b27354c261758bb57b7d3d1cf2a9650596c804ccd8811f0
+  working.kicad_sch: 7e8021b0e13ab78982538241e9f17063f113a4d7633126a224cde29f83ec729a
+  working.kicad_pro: 23356b0c53cf589844667cf16557855d32bd4342a6625785809654fd6799e5ec
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 9
+  symbols_converted: 0
+  symbols_skipped: 7
+footprints:
+- reference: TEST
+  source: LandBoards_Marking:TEST_BLK-REAR
+  status: skipped
+  reason: No approved OOMP match.
+- reference: P1
+  source: Pin_Headers:Pin_Header_Angled_2x13_Pitch2.54mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: LandBoards_Conns:DB25MC
+  status: skipped
+  reason: No approved OOMP match.
+- reference: MTG1
+  source: LandBoards_MountHoles:MTG-6-32
+  status: skipped
+  reason: No approved OOMP match.
+- reference: MTG2
+  source: LandBoards_MountHoles:MTG-6-32
+  status: skipped
+  reason: No approved OOMP match.
+- reference: MTG3
+  source: LandBoards_MountHoles:MTG-6-32
+  status: skipped
+  reason: No approved OOMP match.
+- reference: MTG?1
+  source: LandBoards_MountHoles:MTG-6-32
+  status: skipped
+  reason: No approved OOMP match.
+- reference: ''
+  source: LandBoards_Marking:TEST_BLK-REAR
+  status: skipped
+  reason: No approved OOMP match.
+- reference: ''
+  source: LandBoards_Marking:TEST_BLK-REAR
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - MTG?1
+  source: DB25RIBBONADAPTER-rescue:MTG_HOLE
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - MTG3
+  source: DB25RIBBONADAPTER-rescue:MTG_HOLE
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - MTG2
+  source: DB25RIBBONADAPTER-rescue:MTG_HOLE
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - MTG1
+  source: DB25RIBBONADAPTER-rescue:MTG_HOLE
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - TEST1
+  source: DB25RIBBONADAPTER-rescue:COUPON
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: DB25RIBBONADAPTER-rescue:DB25
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - P1
+  source: DB25RIBBONADAPTER-rescue:CONN_01X26
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 7
+  netlist_nets: 26
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

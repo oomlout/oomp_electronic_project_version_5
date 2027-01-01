@@ -58,3 +58,403 @@ hardware_intake:
   notices: 0
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: f02f868cdabae1666d7d172a459208a417be3d119eeaca7c958fe3f34b889cfd
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 65e19818f9413483dde6b72276115679a98c157b54496ecfce7e234c7bec58f8
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U1
+    value: FT230XS
+    footprint: ssop-16
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J2
+    value: RASPIO
+    footprint: pin_array_13x2
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D1
+    value: LED
+    footprint: LEDs:LED-3MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: LED
+    footprint: LEDs:LED-3MM
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 10uF
+    footprint: Capacitors_SMD:C_1210_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_1210_10_micro_farad
+    candidate: null
+  - reference: C2
+    value: 0.1uF
+    footprint: Capacitors_SMD:C_0805_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_100_nano_farad
+    candidate: null
+  - reference: R1
+    value: '270'
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_270_ohm
+    candidate: null
+  - reference: R2
+    value: '270'
+    footprint: Resistors_SMD:R_0805_HandSoldering
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0805_270_ohm
+    candidate: null
+  - reference: P1
+    value: CONN_2
+    footprint: Pin_Headers:Pin_Header_Angled_1x02
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: USB-MICRO-B
+    footprint: DougsNewMods:USB_Micro-B-Wellco-SMT
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 33.655
+  height: 30.48
+  thickness: 1.6
+  origin:
+  - 0.0
+  - 0.0
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 33.655
+      - 0.0
+  - - - 0.0
+      - 30.48
+    - - 0.0
+      - 0.0
+  - - - 33.655
+      - 0.0
+    - - 33.655
+      - 30.48
+  - - - 33.655
+      - 30.48
+    - - 0.0
+      - 30.48
+  holes:
+  - reference: J1
+    role: locating
+    x: 3.475
+    y: 25.73
+    drill_x: 0.55
+    drill_y: 0.55
+    plating: unplated
+  - reference: J1
+    role: locating
+    x: 3.475
+    y: 21.73
+    drill_x: 0.55
+    drill_y: 0.55
+    plating: unplated
+  pins:
+  - reference: J2
+    pin: '1'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 1.905
+    y: 4.445
+  - reference: J2
+    pin: '2'
+    name: /+5V
+    net: /+5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.905
+    y: 1.905
+  - reference: J2
+    pin: '3'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 4.445
+    y: 4.445
+  - reference: J2
+    pin: '4'
+    name: /+5V
+    net: /+5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 4.445
+    y: 1.905
+  - reference: J2
+    pin: '5'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 6.985
+    y: 4.445
+  - reference: J2
+    pin: '6'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 6.985
+    y: 1.905
+  - reference: J2
+    pin: '7'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 9.525
+    y: 4.445
+  - reference: J2
+    pin: '8'
+    name: /PI2USB
+    net: /PI2USB
+    description: PCB net, function unverified
+    side: front
+    x: 9.525
+    y: 1.905
+  - reference: J2
+    pin: '9'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 12.065
+    y: 4.445
+  - reference: J2
+    pin: '10'
+    name: /USB2PI
+    net: /USB2PI
+    description: PCB net, function unverified
+    side: front
+    x: 12.065
+    y: 1.905
+  - reference: J2
+    pin: '11'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 14.605
+    y: 4.445
+  - reference: J2
+    pin: '12'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 14.605
+    y: 1.905
+  - reference: J2
+    pin: '13'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 17.145
+    y: 4.445
+  - reference: J2
+    pin: '14'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 17.145
+    y: 1.905
+  - reference: J2
+    pin: '15'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 19.685
+    y: 4.445
+  - reference: J2
+    pin: '16'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 19.685
+    y: 1.905
+  - reference: J2
+    pin: '17'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 22.225
+    y: 4.445
+  - reference: J2
+    pin: '18'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 22.225
+    y: 1.905
+  - reference: J2
+    pin: '19'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 24.765
+    y: 4.445
+  - reference: J2
+    pin: '20'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 24.765
+    y: 1.905
+  - reference: J2
+    pin: '21'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 27.305
+    y: 4.445
+  - reference: J2
+    pin: '22'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 27.305
+    y: 1.905
+  - reference: J2
+    pin: '23'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 29.845
+    y: 4.445
+  - reference: J2
+    pin: '24'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 29.845
+    y: 1.905
+  - reference: J2
+    pin: '25'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: front
+    x: 32.385
+    y: 4.445
+  - reference: J2
+    pin: '26'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: front
+    x: 32.385
+    y: 1.905
+  - reference: P1
+    pin: '1'
+    name: /+5V
+    net: /+5V
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 17.018
+    y: 15.24
+  - reference: P1
+    pin: '2'
+    name: /+5V-USB
+    net: /+5V-USB
+    description: PCB net, function unverified
+    side: front
+    x: 17.018
+    y: 17.78
+  - reference: J1
+    pin: '1'
+    name: /+5V-USB
+    net: /+5V-USB
+    description: PCB net, function unverified
+    side: back
+    x: 4.4
+    y: 25.03
+  - reference: J1
+    pin: '2'
+    name: /DM
+    net: /DM
+    description: PCB net, function unverified
+    side: back
+    x: 4.4
+    y: 24.38
+  - reference: J1
+    pin: '3'
+    name: /DP
+    net: /DP
+    description: PCB net, function unverified
+    side: back
+    x: 4.4
+    y: 23.73
+  - reference: J1
+    pin: '4'
+    name: Net-(J1-Pad4)
+    net: Net-(J1-Pad4)
+    description: PCB net, function unverified
+    side: back
+    x: 4.4
+    y: 23.08
+  - reference: J1
+    pin: '5'
+    name: /GND
+    net: /GND
+    description: Ground reference
+    side: back
+    x: 4.4
+    y: 22.43
+  - reference: J1
+    pin: '6'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 1.375
+    y: 19.78
+  - reference: J1
+    pin: '7'
+    name: —
+    net: ''
+    description: No named connection in PCB
+    side: back
+    x: 1.375
+    y: 27.68
+# END generated CAD

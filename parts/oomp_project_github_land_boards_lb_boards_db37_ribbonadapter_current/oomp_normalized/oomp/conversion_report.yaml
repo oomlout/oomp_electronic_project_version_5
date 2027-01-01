@@ -1,0 +1,112 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: bcf3b159fc700337a3c864a3d2a6ee02b6670bb7e7626242c4ee8474ba866205
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-tlo2vk3e\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 7db6db4624857899c7783373dc37e0b82d0b7987e52e1b012c27f1545bd75425
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-tlo2vk3e\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 96e6457ff2aa8b567517170ddf1796bbae8d16964ec33a84533abaed2c07eda2
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-tlo2vk3e\oomp_project_input\data\kicad_file.kicad_pro
+  sym-lib-table:
+    sha256: 248af7d7b6711e09420a0868e98fc0c8cf6d7b324b3864c1e0acdafcaff8878e
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-tlo2vk3e\oomp_project_input\data\sym-lib-table
+output_sha256:
+  working.kicad_pcb: 7a646b300f3d5687850459322564442a4dfd40b87b73573dbc193a44a947ce98
+  working.kicad_sch: b8b106c6bd80a61b55ea5ddbf1bd6313c71dc847775d44ce932d686f0815d04d
+  working.kicad_pro: 96e6457ff2aa8b567517170ddf1796bbae8d16964ec33a84533abaed2c07eda2
+  sym-lib-table: 5cd53222193416d42c618f1bcb277f73a55361dfe1010c4ffbf4dfce807204f5
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 9
+  symbols_converted: 0
+  symbols_skipped: 7
+footprints:
+- reference: P1
+  source: Pin_Headers:Pin_Header_Angled_2x20_Pitch2.54mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: LandBoards_Conns:DB37FC_FIXED
+  status: skipped
+  reason: No approved OOMP match.
+- reference: TEST
+  source: LandBoards_Marking:TEST_BLK-REAR
+  status: skipped
+  reason: No approved OOMP match.
+- reference: MTG1
+  source: LandBoards_MountHoles:MTG-6-32
+  status: skipped
+  reason: No approved OOMP match.
+- reference: MTG2
+  source: LandBoards_MountHoles:MTG-6-32
+  status: skipped
+  reason: No approved OOMP match.
+- reference: MTG3
+  source: LandBoards_MountHoles:MTG-6-32
+  status: skipped
+  reason: No approved OOMP match.
+- reference: MTG?1
+  source: LandBoards_MountHoles:MTG-6-32
+  status: skipped
+  reason: No approved OOMP match.
+- reference: ''
+  source: LandBoards_Marking:TEST_BLK-REAR
+  status: skipped
+  reason: No approved OOMP match.
+- reference: ''
+  source: LandBoards_Marking:TEST_BLK-REAR
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - MTG?1
+  source: DB37RIBBONADAPTER-rescue:MTG_HOLE
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - MTG3
+  source: DB37RIBBONADAPTER-rescue:MTG_HOLE
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - MTG2
+  source: DB37RIBBONADAPTER-rescue:MTG_HOLE
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - MTG1
+  source: DB37RIBBONADAPTER-rescue:MTG_HOLE
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - TEST1
+  source: DB37RIBBONADAPTER-rescue:COUPON
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: DB37RIBBONADAPTER-rescue:DB37
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - P1
+  source: DB37RIBBONADAPTER-rescue:CONN_01X40
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 7
+  netlist_nets: 40
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

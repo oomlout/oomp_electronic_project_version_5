@@ -1,0 +1,307 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 0b3cb922608c462478119db5b5295e94089a3c2c1709c51d5cf10187248a6361
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-7hswyrgh\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 85ad9aa0a70f1ba08414a383ad668c4a8922e35fb7b64ff00970cd1cdac7dbbd
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-7hswyrgh\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 9d10d0475ceda3a1af2b82082363e1576b70aaa67cec6b7acae67e73c057b5a5
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-7hswyrgh\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 5b84ba7b7671f7438eaf2200853add2b9515184048f447ad7e01d25ea074d582
+  working.kicad_sch: a79433981642a2e0364304823ba87f50f17cb4fe44ad7c8be96b2129840447bc
+  working.kicad_pro: 9d10d0475ceda3a1af2b82082363e1576b70aaa67cec6b7acae67e73c057b5a5
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 18
+  symbols_converted: 1
+  symbols_skipped: 30
+footprints:
+- reference: U1
+  source: Package_SO:SO-14_3.9x8.65mm_P1.27mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: PB1
+  source: BNC-RT
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C1
+  source: Capacitors_SMD:C_0805_HandSoldering
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-0000571a61be
+- reference: DS1
+  source: LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+  status: skipped
+  oomp_id: electronic_led_0805
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-0000571a61c9
+- reference: R1
+  source: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+  status: skipped
+  reason: No approved OOMP match.
+- reference: PA1
+  source: LandBoards_Conns:SMA_EDGE-F
+  status: skipped
+  reason: No approved OOMP match.
+- reference: MTG1
+  source: LandBoards_MountHoles:MTG-4-40
+  status: skipped
+  reason: No approved OOMP match.
+- reference: MTG4
+  source: LandBoards_MountHoles:MTG-4-40
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R7
+  source: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+  status: skipped
+  oomp_id: electronic_resistor_0805_10000_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 66f76973-40c9-48a0-a302-16190ae68f62
+- reference: J1
+  source: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Horizontal
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 95aed042-4cef-4360-9184-83bbe2dcfbaa
+- reference: TEST
+  source: LandBoards_Marking:TEST_BLK-REAR
+  status: skipped
+  reason: No approved OOMP match.
+- reference: MTG2
+  source: LandBoards_MountHoles:MTG-4-40
+  status: skipped
+  reason: No approved OOMP match.
+- reference: MTG3
+  source: LandBoards_MountHoles:MTG-4-40
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R2
+  source: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R3
+  source: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R4
+  source: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R5
+  source: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R6
+  source: Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - R2
+  source: Device:R
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: 74xx:74LS14
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R3
+  source: Device:R
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R4
+  source: Device:R
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R5
+  source: Device:R
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R6
+  source: Device:R
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - PB1
+  source: Connector:Conn_Coaxial
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - PA1
+  source: Connector:Conn_Coaxial
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR04'
+  source: power:VCC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C4
+  source: Device:C
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: 00000000-0000-0000-0000-0000519b6558
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: Device:R
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - DS1
+  source: LandBoards_Semis:LED-fixed
+  status: skipped
+  oomp_id: electronic_led_0805
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 00000000-0000-0000-0000-0000519cd6e4
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: 74xx:74LS14
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: 74xx:74LS14
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: 74xx:74LS14
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: 74xx:74LS14
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: 74xx:74LS14
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0102'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: 74xx:74LS14
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - MTG4
+  source: LandBoards:MTG_HOLE
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector_Generic:Conn_01x03
+  status: converted
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+  target: OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+  linked_uuid: 611d239c-7bb4-4580-be04-31aaf1b56b5f
+  file: kicad_file.kicad_sch
+- references:
+  - TEST1
+  source: LandBoards:COUPON
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0104'
+  source: power:VCC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R7
+  source: Device:R
+  status: skipped
+  oomp_id: electronic_resistor_0805_10000_ohm
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: 84ab0bb7-74b4-475f-990a-92f6d473e83b
+  file: kicad_file.kicad_sch
+- references:
+  - MTG2
+  source: LandBoards:MTG_HOLE
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - MTG3
+  source: LandBoards:MTG_HOLE
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0103'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0101'
+  source: power:VCC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - MTG1
+  source: LandBoards:MTG_HOLE
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 18
+  netlist_nets: 11
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly
