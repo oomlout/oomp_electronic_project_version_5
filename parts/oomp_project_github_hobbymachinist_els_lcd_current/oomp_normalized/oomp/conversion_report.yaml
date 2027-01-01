@@ -1,0 +1,82 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 6c14e9718cc77b0943e005be9c26007192514bfdeb5590353f85b69e6ff73b66
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-dtr_d8dq\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: e69264b261b4964fb82f5b9b5b14db6ea503e808b0e6f8fa15276b24f91fbe86
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-dtr_d8dq\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 2e78af31439e298758bc5747cdf10ff3df9ea04d9688ea73d7925a77b58b8f41
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-dtr_d8dq\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 862b061c27da0917cae4e08b12268829092b0f3b891ab48aaad591eef0fff4a9
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-dtr_d8dq\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 3e0bf2f64940e1bde122991c6c2796778ceb165aa5f1463a69b7b227d3da6cdb
+  working.kicad_sch: 56d2243d6675d0e0da9c0eb78c2f670feae470b0651f467d1940fc595a345ef9
+  working.kicad_pro: 2e78af31439e298758bc5747cdf10ff3df9ea04d9688ea73d7925a77b58b8f41
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 6
+  symbols_converted: 0
+  symbols_skipped: 2
+footprints:
+- reference: A1
+  source: Module:Arduino_UNO_R3
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: Connector_IDC:IDC-Header_2x08_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: REF**
+  source: MountingHole:MountingHole_3.2mm_M3_Pad
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-0000611aa4ab
+- reference: REF**
+  source: MountingHole:MountingHole_3.2mm_M3_Pad
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-0000611aa4c0
+- reference: REF**
+  source: MountingHole:MountingHole_3.2mm_M3_Pad
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-0000611aa4ce
+- reference: REF**
+  source: MountingHole:MountingHole_3.2mm_M3_Pad
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-0000611cda24
+symbols:
+- references:
+  - J1
+  source: cache:Connector_Generic_Conn_02x08_Top_Bottom
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - A1
+  source: cache:MCU_Module_Arduino_UNO_R3
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 2
+  netlist_nets: 30
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

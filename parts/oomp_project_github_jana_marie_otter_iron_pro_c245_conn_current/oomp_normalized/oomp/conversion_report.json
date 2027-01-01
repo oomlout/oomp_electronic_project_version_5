@@ -1,0 +1,122 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "1037275e178bd0e361601ab5dce0f1a816cd7bae740e4592b31d77bb2cf00285",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-szuddpm6\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "7feac0cd65dbd30749b171c3a9584dea005c4fa12e7795918870146b8a018577",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-szuddpm6\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "fd8d3fc98e5510610bfcadc9ba8ff88fb8b2182410b34a0c9c73af82c4bade5f",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-szuddpm6\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    },
+    "source_eagle.sch": {
+      "sha256": "b25507d3b030eb9a5b27decf777a50181db58990224f75c858cc960bcc3c6322",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-szuddpm6\\oomp_project_input\\data\\source_eagle.sch"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "f006d57e643e06e2ab73bc8d026c982b36d4ba0bec75865feedbffe00c9e924c",
+    "working.kicad_sch": "8ad0ba4aee6456f0705145008c22925ba28e31e468f63678b4c3551d0cb243c7",
+    "working.kicad_pro": "fd8d3fc98e5510610bfcadc9ba8ff88fb8b2182410b34a0c9c73af82c4bade5f",
+    "sym-lib-table": "21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786",
+    "fp-lib-table": "01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 6,
+    "symbols_converted": 0,
+    "symbols_skipped": 4
+  },
+  "footprints": [
+    {
+      "reference": "J2",
+      "source": "otter:RPC1-12RB-6P(71)",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "J1",
+      "source": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+      "status": "skipped",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_4_pin",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "00000000-0000-0000-0000-00005e939ec4"
+    },
+    {
+      "reference": "REF**",
+      "source": "otter:pad_1.5_3",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "REF**",
+      "source": "otter:pad_1.5_3",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "REF**",
+      "source": "otter:pad_1.5_3",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "REF**",
+      "source": "otter:pad_1.5_3",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "J2"
+      ],
+      "source": "cache:Connector_Conn_01x06_Male",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0101"
+      ],
+      "source": "cache:power_GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR0102"
+      ],
+      "source": "cache:power_GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J1"
+      ],
+      "source": "cache:Connector_Conn_01x04_Male",
+      "status": "skipped",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_4_pin",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "5caba0a9-9ead-50d1-aa6c-cc93cb6c2caf",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 2,
+    "netlist_nets": 7,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}

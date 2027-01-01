@@ -1,0 +1,116 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: b511a655ec539548ccef9badf1d0c45d8f1e79897455ad5ce7dfa07628f3552f
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-3xvx6qz_\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 6520d7bfd9848a63d477f66ea2a496ad2241835674034f50f55bf4eefebe27cb
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-3xvx6qz_\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 2700112ddeb64bf7768f5431de82e3acff4bb1dbc4340d090cb961c592c13779
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-3xvx6qz_\oomp_project_input\data\kicad_file.kicad_pro
+  fp-lib-table:
+    sha256: 85e62bb167d9094c484977832b5d96f70b8a4c8fce7bf0652640e1d6ba331677
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-3xvx6qz_\oomp_project_input\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: dc8fbe3bdcb52599515dcb792d8aaad5d14840bdb46cdb6bc49045113174697c
+  working.kicad_sch: d0dae998ef79c358f0964df8a5728210d2d91fde43f1089afeefa5f7f4780c94
+  working.kicad_pro: 2700112ddeb64bf7768f5431de82e3acff4bb1dbc4340d090cb961c592c13779
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 40599cca07057ab0855e0aaa1b7c206447ba14571c6a924a3883b89130fa0dc4
+summary:
+  footprints_converted: 0
+  footprints_skipped: 7
+  symbols_converted: 0
+  symbols_skipped: 9
+footprints:
+- reference: L1
+  source: footprints:hexastorm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: L3
+  source: footprints:lasersafety
+  status: skipped
+  reason: No approved OOMP match.
+- reference: L2
+  source: footprints:hexastorm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: footprints:throughholeplate
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J3
+  source: footprints:throughholeplate
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J4
+  source: footprints:throughholeplate
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: footprints:throughholeplate
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - L1
+  source: Graphic:Logo_Open_Hardware_Large
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - L2
+  source: Graphic:Logo_Open_Hardware_Large
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - L3
+  source: Graphic:Logo_Open_Hardware_Large
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#FLG01'
+  source: power:PWR_FLAG
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector_Generic:Conn_01x01
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: Connector_Generic:Conn_01x01
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J4
+  source: Connector_Generic:Conn_01x01
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J3
+  source: Connector_Generic:Conn_01x01
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 7
+  netlist_nets: 4
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

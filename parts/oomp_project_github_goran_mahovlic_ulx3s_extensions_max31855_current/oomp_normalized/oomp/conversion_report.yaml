@@ -1,0 +1,156 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 4a79e89358a0717f0710024034b1c3ce5ff170900d8cc983af46767dd2dae6d9
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-ma82c5pb\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 038e2f3bd13987ac9b4dd832bb1ed44edf3fb7aca2938a9ac76a52fa638da33d
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-ma82c5pb\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: a32da2a835cd08717ea0d84476e893f863b95864a9efc752e54e3bab6dc9bf57
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-ma82c5pb\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: b2d51d4970e6d61d8375ceb93219470b2696fe4d20adaee4e1df771b7a2a75c9
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-ma82c5pb\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 1ba86ab592083b0e8253a163cb3cbdc613a5d043d0d27dcaf46a4fc3e9ba5cc6
+  working.kicad_sch: b2c6e638af4c50e138713eecd4e4d3b6bbbca3d67415360dbda4e7825a44a61a
+  working.kicad_pro: a32da2a835cd08717ea0d84476e893f863b95864a9efc752e54e3bab6dc9bf57
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 11
+  symbols_converted: 0
+  symbols_skipped: 9
+footprints:
+- reference: C2
+  source: Capacitor_SMD:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder
+  status: skipped
+  oomp_id: electronic_capacitor_0603_1_micro_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005c12c5cc
+- reference: C3
+  source: Capacitor_SMD:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder
+  status: skipped
+  oomp_id: electronic_capacitor_0603_10_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005c12c5dd
+- reference: C4
+  source: Capacitor_SMD:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder
+  status: skipped
+  oomp_id: electronic_capacitor_0603_100_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005c12c5ee
+- reference: J1
+  source: Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Horizontal
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005c12c655
+- reference: J2
+  source: Connectors_Terminal_Blocks:TerminalBlock_Pheonix_MPT-2.54mm_2pol
+  status: skipped
+  reason: No approved OOMP match.
+- reference: L1
+  source: Inductor_SMD:L_0603_1608Metric_Pad1.05x0.95mm_HandSolder
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U1
+  source: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: Resistor_SMD:R_0603_1608Metric_Pad1.05x0.95mm_HandSolder
+  status: skipped
+  oomp_id: electronic_resistor_0603_10000_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005c12c91e
+- reference: C1
+  source: Capacitor_SMD:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder
+  status: skipped
+  oomp_id: electronic_capacitor_0603_10_micro_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005c12db12
+- reference: G***
+  source: parts:radiona-12mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: G***
+  source: parts:shutleworth-12mm
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - U1
+  source: cache:Sensor_Temperature_MAX31855JASA
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: cache:Connector_Generic_Conn_01x06
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 03fe8196-3edb-5285-a9f4-dd9148aae95f
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: cache:Connector_Generic_Conn_01x02
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C3
+  source: cache:Device_C
+  status: skipped
+  oomp_id: electronic_capacitor_0603_10_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 649dbd4b-7962-58cb-948d-0b725573dc04
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: cache:Device_R
+  status: skipped
+  oomp_id: electronic_resistor_0603_10000_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: cf050349-c191-5d2c-8c6b-a88345ea1761
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: cache:Device_C
+  status: skipped
+  oomp_id: electronic_capacitor_0603_10_micro_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 42683768-4223-533f-8bdb-312fdaab91c1
+  file: kicad_file.kicad_sch
+- references:
+  - C2
+  source: cache:Device_C
+  status: skipped
+  oomp_id: electronic_capacitor_0603_1_micro_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: c37587b8-f0eb-59a0-ac58-d7ac3e26a9ba
+  file: kicad_file.kicad_sch
+- references:
+  - C4
+  source: cache:Device_C
+  status: skipped
+  oomp_id: electronic_capacitor_0603_100_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 26fe2388-d1a2-58b0-8964-6534ab148982
+  file: kicad_file.kicad_sch
+- references:
+  - L1
+  source: cache:Device_L
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 9
+  netlist_nets: 9
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

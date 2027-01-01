@@ -1,0 +1,74 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: e4290d0b04384fe8f6bd9d638a2b1998408b1b3236fb1a2c7aba6e84e7645385
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-lio2hash\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 574b3dcc7a4265a53635d46524632c51d73686f6f227c3af6620b757d80fb386
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-lio2hash\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: a32da2a835cd08717ea0d84476e893f863b95864a9efc752e54e3bab6dc9bf57
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-lio2hash\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: f22f5753f1c1847d5460a5fb423d6d1ad203df27258074eb18d34583e7f4e50b
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-lio2hash\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 5f485710fbb9aaf1a5c936e62842475b9af7631eb9c4e0c234548f79de3aab0d
+  working.kicad_sch: 1de81da24d78d6fa340deb54758138bf8362133ad34ce537f409e3e9baaeda74
+  working.kicad_pro: a32da2a835cd08717ea0d84476e893f863b95864a9efc752e54e3bab6dc9bf57
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 3
+  symbols_converted: 0
+  symbols_skipped: 3
+footprints:
+- reference: J1
+  source: Connector_PinHeader_2.54mm:PinHeader_1x22_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_22_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005ffccb34
+- reference: J2
+  source: Connector_PinHeader_2.54mm:PinHeader_1x22_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_22_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005ffccb5e
+- reference: U1
+  source: vr_rom_footprint:VR_ROM_EU_44pin
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - U1
+  source: cache:vr_rom_library_MR-16420-T-RevIng
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: cache:Connector_Conn_01x22_Male
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_22_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 02e4172b-9bb7-5828-b86d-cf72914cc6be
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: cache:Connector_Conn_01x22_Male
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_22_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 438d2d86-4ed8-5d36-b6bc-d99c3b36c4bc
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 3
+  netlist_nets: 44
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

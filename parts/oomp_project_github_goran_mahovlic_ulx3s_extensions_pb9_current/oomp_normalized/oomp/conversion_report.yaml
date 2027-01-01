@@ -1,0 +1,80 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: c4593b877ca8664d25ffe0f28c45a383596a9ef3d162da20d1baf9b3f568a01e
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-n2_4o1a3\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: a9f722eee998d42a93b9772b2a65a7fb1e2cf2ace6522928303b77412dd02ccd
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-n2_4o1a3\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: a32da2a835cd08717ea0d84476e893f863b95864a9efc752e54e3bab6dc9bf57
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-n2_4o1a3\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 41176f2503a3d0584ca206aa62ec59ce805a3836ac22f540493d315a97386577
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-n2_4o1a3\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 8cde3337ac476f84ae5eee3a68e66fc5e7fbbf9c82f91616684b1d6c6a7caa1a
+  working.kicad_sch: 87a17abd982f168892cbb00fa877af832788a1dd9428d8253612819f0cb93cce
+  working.kicad_pro: a32da2a835cd08717ea0d84476e893f863b95864a9efc752e54e3bab6dc9bf57
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 7
+  symbols_converted: 0
+  symbols_skipped: 3
+footprints:
+- reference: J1
+  source: Connector_PinSocket_2.54mm:PinSocket_2x06_P2.54mm_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: Connector_Dsub:DSUB-9_Male_Horizontal_P2.77x2.54mm_EdgePinOffset9.40mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J3
+  source: Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: G***
+  source: parts:shutleworth-12mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: G***
+  source: parts:radiona-12mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: G***
+  source: parts:radiona-12mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: G***
+  source: parts:shutleworth-12mm
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - J2
+  source: cache:Connector_DB9_Male
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: cache:Connector_Generic_Conn_02x06_Odd_Even
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J3
+  source: cache:Connector_Generic_Conn_01x02
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 3
+  netlist_nets: 10
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

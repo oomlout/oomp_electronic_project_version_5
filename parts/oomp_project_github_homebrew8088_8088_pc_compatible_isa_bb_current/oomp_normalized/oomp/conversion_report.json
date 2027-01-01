@@ -1,0 +1,99 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "2b49f9fd9ac52c9cd1e67b8d22022f91f351c31f38e23eae18b3d7eb752a96cc",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-ly007qy8\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "36ddc3457f012b0a0479950a3951e96a68250b21620fa8b5b845d503659f53e4",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-ly007qy8\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "fd8d3fc98e5510610bfcadc9ba8ff88fb8b2182410b34a0c9c73af82c4bade5f",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-ly007qy8\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    },
+    "source_eagle.sch": {
+      "sha256": "d354ba608a7255ee5fb68bce3c1010aa91595e7e4a7aee5275155b4a00b7a983",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-ly007qy8\\oomp_project_input\\data\\source_eagle.sch"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "db2e16e57d5fff0af3e514c1d5b9549dd495241791ef8d52b7457a5e6205ec9b",
+    "working.kicad_sch": "cdabfceecebec03ffde5f6ff6114550de443a0d9396b4b57f036f36333231254",
+    "working.kicad_pro": "fd8d3fc98e5510610bfcadc9ba8ff88fb8b2182410b34a0c9c73af82c4bade5f",
+    "sym-lib-table": "21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786",
+    "fp-lib-table": "01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 3,
+    "symbols_converted": 0,
+    "symbols_skipped": 3
+  },
+  "footprints": [
+    {
+      "reference": "J2",
+      "source": "Motherboard:8-bit-ISA",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "J1",
+      "source": "Connector_PinHeader_2.54mm:PinHeader_1x31_P2.54mm_Vertical",
+      "status": "skipped",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_31_pin",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "00000000-0000-0000-0000-00005fe7bbcb"
+    },
+    {
+      "reference": "J3",
+      "source": "Connector_PinHeader_2.54mm:PinHeader_1x31_P2.54mm_Vertical",
+      "status": "skipped",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_31_pin",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "00000000-0000-0000-0000-00005fe7bc44"
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "J2"
+      ],
+      "source": "cache:Connector_Bus_ISA_8bit",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J3"
+      ],
+      "source": "cache:Connector_Generic_Conn_01x31",
+      "status": "skipped",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_31_pin",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "ac5429f5-494f-5775-97f7-f4d63e2c97a8",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J1"
+      ],
+      "source": "cache:Connector_Generic_Conn_01x31",
+      "status": "skipped",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_31_pin",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "74e2d414-79d0-5446-8ff8-48d95afc5719",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 3,
+    "netlist_nets": 62,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}

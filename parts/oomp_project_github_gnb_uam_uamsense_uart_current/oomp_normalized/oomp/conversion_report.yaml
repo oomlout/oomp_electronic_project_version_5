@@ -1,0 +1,309 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: d79b4e18f8842a8de304f3ea08c5ca60483eb637d854de4f20bbb2fb11d61b17
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-sbk8hpus\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: d3a91f981e45d0d57a19dc6422c5878613ede81140b64e3bb31ddb6b5be34143
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-sbk8hpus\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: bdeacb2d2ca3f9c7d8d40217148c5543967102c2b2540bae0d2d8aead16ced18
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-sbk8hpus\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 9cd5f4f9a248084161949dca34d4164539265d44db392f11207cdf635102fb44
+  working.kicad_sch: 4683fd6c53aa59e112f724f8982db60e5e6ab1c7e9389a055ae56a4ee7ec4b2a
+  working.kicad_pro: bdeacb2d2ca3f9c7d8d40217148c5543967102c2b2540bae0d2d8aead16ced18
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 14
+  symbols_converted: 0
+  symbols_skipped: 35
+footprints:
+- reference: J1
+  source: Pin_Headers:Pin_Header_Angled_1x04_Pitch2.54mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: Resistors_SMD:R_0805_HandSoldering
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R2
+  source: Resistors_SMD:R_0805_HandSoldering
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R3
+  source: Resistors_SMD:R_0805_HandSoldering
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R4
+  source: Resistors_SMD:R_0805_HandSoldering
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R5
+  source: Resistors_SMD:R_0805_HandSoldering
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R6
+  source: Resistors_SMD:R_0805_HandSoldering
+  status: skipped
+  reason: No approved OOMP match.
+- reference: SW1
+  source: smd_button:smd_button
+  status: skipped
+  reason: No approved OOMP match.
+- reference: SW2
+  source: smd_button:smd_button
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U1
+  source: bosch:BME280
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U2
+  source: esp8266:ESP-12
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C1
+  source: Capacitors_SMD:C_1206_HandSoldering
+  status: skipped
+  oomp_id: electronic_capacitor_1206_10_micro_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-000059d4c1b3
+- reference: C2
+  source: Capacitors_SMD:C_0805_HandSoldering
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-000059d4c1c4
+- reference: C3
+  source: Capacitors_SMD:C_0805_HandSoldering
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-000059d4c1d5
+symbols:
+- references:
+  - U2
+  source: uart-rescue:ESP-12
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: uart-rescue:Conn_01x04_Male
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: uart-rescue:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: uart-rescue:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - SW1
+  source: uart-rescue:SW_Push
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - SW2
+  source: uart-rescue:SW_Push
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R3
+  source: uart-rescue:R
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: uart-rescue:R
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR03'
+  source: uart-rescue:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR04'
+  source: uart-rescue:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR05'
+  source: uart-rescue:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R2
+  source: uart-rescue:R
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R6
+  source: uart-rescue:R
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: uart-rescue:BMXX80
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR010'
+  source: uart-rescue:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR06'
+  source: uart-rescue:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR011'
+  source: uart-rescue:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR07'
+  source: uart-rescue:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR08'
+  source: uart-rescue:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR09'
+  source: uart-rescue:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR012'
+  source: uart-rescue:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R4
+  source: uart-rescue:R
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R5
+  source: uart-rescue:R
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR013'
+  source: uart-rescue:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR014'
+  source: uart-rescue:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: uart-rescue:C
+  status: skipped
+  oomp_id: electronic_capacitor_1206_10_micro_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 00000000-0000-0000-0000-000059d4c166
+  file: kicad_file.kicad_sch
+- references:
+  - C2
+  source: uart-rescue:C
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 00000000-0000-0000-0000-000059d4c1ed
+  file: kicad_file.kicad_sch
+- references:
+  - C3
+  source: uart-rescue:C
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 00000000-0000-0000-0000-000059d4c2b0
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR015'
+  source: uart-rescue:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR016'
+  source: uart-rescue:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR017'
+  source: uart-rescue:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR018'
+  source: uart-rescue:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR019'
+  source: uart-rescue:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR020'
+  source: uart-rescue:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR?'
+  source: uart-rescue:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 14
+  netlist_nets: 16
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

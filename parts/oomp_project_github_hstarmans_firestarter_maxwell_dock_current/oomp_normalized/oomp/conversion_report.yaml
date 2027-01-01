@@ -1,0 +1,73 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 1d4b771d4e8d0fbdc0743c1af92d52ec99b030e4d66f02939cca709956d42aea
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-wkt5c4s2\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 2f61a6df714154aac1ecd61c7d3659783816beedcffcd75070e067a567350713
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-wkt5c4s2\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 403bf5f8f0ab9be9506c577f4a1b1af8ed02d1e060d6f46d3130a5b2b6c81ca6
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-wkt5c4s2\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 22dcf170a25e40f7b1086480e22d013c6a7b1f4f5cede0963cf0f65b145b787c
+  working.kicad_sch: d495572ec8577a8d176aaebad34903a761d35d6591b6f93324e6c6cf80e65afa
+  working.kicad_pro: 403bf5f8f0ab9be9506c577f4a1b1af8ed02d1e060d6f46d3130a5b2b6c81ca6
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 3
+  symbols_converted: 0
+  symbols_skipped: 5
+footprints:
+- reference: TP2
+  source: footprints:TestPoint_Pad_D8.0mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: TP3
+  source: footprints:TestPoint_Pad_D8.0mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: TP1
+  source: footprints:TestPoint_Pad_D8.0mm
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - TP2
+  source: Connector:TestPoint
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - TP3
+  source: Connector:TestPoint
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - TP1
+  source: Connector:TestPoint
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#FLG01'
+  source: power:PWR_FLAG
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 3
+  netlist_nets: 1
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

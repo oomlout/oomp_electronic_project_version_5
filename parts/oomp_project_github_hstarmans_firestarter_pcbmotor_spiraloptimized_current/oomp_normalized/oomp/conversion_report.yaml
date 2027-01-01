@@ -1,0 +1,97 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 99427b8e90dd3101b989f46c4da006e99b8c7fc5ffce2f67427d30fbc35964c4
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-nma7ad5c\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 9f884798c1b41f49e58b28ee747c4617f02975f1824c9e24826d25ba0f5be649
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-nma7ad5c\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: f22f8674d8276c552cb180cfc499110087368b8752ced4b34b26631ff81c35ed
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-nma7ad5c\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 14891de7e7e19313ed1e8361ceac06f9ee0827171acebb4b9f22391db49c7d11
+  working.kicad_sch: 69f84d6b7d84d5e571c7abb4ef792ab5474a7fc005b6e1d9956747ec395a063c
+  working.kicad_pro: f22f8674d8276c552cb180cfc499110087368b8752ced4b34b26631ff81c35ed
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 5
+  symbols_converted: 4
+  symbols_skipped: 1
+footprints:
+- reference: J5
+  source: pcbmotor:motorconnector_D8.0mm_Drill4.1mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J4
+  source: pcbmotor:PinHeader_1x01_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 6808d90d-1749-4812-acd0-68d055e878ec
+- reference: J3
+  source: pcbmotor:PinHeader_1x01_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 9d987e6a-116c-47a9-ac17-13005215e73a
+- reference: J2
+  source: pcbmotor:PinHeader_1x01_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: a4e25c15-75c9-4e52-8788-b8ac21d2b9a5
+- reference: J1
+  source: pcbmotor:PinHeader_1x03_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 25f1074a-6ae7-40ed-8106-5e5622cabe99
+symbols:
+- references:
+  - J4
+  source: Connector_Generic:Conn_01x01
+  status: converted
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+  target: OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+  linked_uuid: 1b21026f-648d-4f3e-878b-01a207c60393
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector_Generic:Conn_01x03
+  status: converted
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+  target: OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+  linked_uuid: 40e14d60-f28f-42cd-8797-951b962a1671
+  file: kicad_file.kicad_sch
+- references:
+  - J3
+  source: Connector_Generic:Conn_01x01
+  status: converted
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+  target: OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+  linked_uuid: 47bacba9-fc75-45d3-a444-acb97ec4dd52
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: Connector_Generic:Conn_01x01
+  status: converted
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+  target: OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+  linked_uuid: 79bd1c5c-3dc3-40de-8cb3-047a0f9741de
+  file: kicad_file.kicad_sch
+- references:
+  - J5
+  source: Connector_Generic:Conn_01x01
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 5
+  netlist_nets: 5
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

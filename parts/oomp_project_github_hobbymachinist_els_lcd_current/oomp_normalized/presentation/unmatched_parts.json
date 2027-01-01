@@ -1,0 +1,99 @@
+{
+  "count": 2,
+  "components": [
+    {
+      "reference": "A1",
+      "fields": {
+        "reference": "A1",
+        "value": "Arduino_UNO_R3",
+        "footprint": "Module:Arduino_UNO_R3",
+        "library_id": "cache:MCU_Module_Arduino_UNO_R3",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": null,
+          "package_size": null,
+          "value": "Arduino_UNO_R3",
+          "mpn": null
+        },
+        "reasons": [
+          "No supported OOMP component family could be inferred."
+        ],
+        "candidates": []
+      },
+      "generated_file": "components/A1.yaml"
+    },
+    {
+      "reference": "J1",
+      "fields": {
+        "reference": "J1",
+        "value": "Conn_02x08_Top_Bottom",
+        "footprint": "Connector_IDC:IDC-Header_2x08_P2.54mm_Vertical",
+        "library_id": "cache:Connector_Generic_Conn_02x08_Top_Bottom",
+        "mpn": "",
+        "manufacturer": ""
+      },
+      "match": {
+        "status": "unmatched",
+        "accepted": false,
+        "oomp_id": null,
+        "confidence": 0.0,
+        "proposed_oomp_id": null,
+        "inferred": {
+          "kind": "connector",
+          "package_size": null,
+          "value": "Conn_02x08_Top_Bottom",
+          "mpn": null
+        },
+        "reasons": [
+          "Component family was inferred, but package size was not."
+        ],
+        "candidates": [
+          {
+            "oomp_id": "electronic_connector_header_oobb_2_54_mm_pitch_vertical_6_row_8_position_6_contact",
+            "score": 0.1764,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_header_oobb_2_54_mm_pitch_vertical_8_row_10_position_8_contact",
+            "score": 0.1755,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_idc_box_header_2_mm_pitch_through_hole_dual_row_10_pin",
+            "score": 0.1688,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_idc_box_header_2_54_mm_pitch_through_hole_dual_row_10_pin",
+            "score": 0.1628,
+            "reasons": [
+              "same component family"
+            ]
+          },
+          {
+            "oomp_id": "electronic_connector_idc_box_header_2_54_mm_pitch_through_hole_dual_row_16_pin",
+            "score": 0.1628,
+            "reasons": [
+              "same component family"
+            ]
+          }
+        ]
+      },
+      "generated_file": "components/J1.yaml"
+    }
+  ]
+}
