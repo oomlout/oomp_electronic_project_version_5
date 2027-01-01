@@ -1,0 +1,52 @@
+{
+  "meta": {
+    "filename": "working.kicad_pro",
+    "version": 1
+  },
+  "board": {
+    "design_settings": {
+      "rules": {}
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.2,
+        "track_width": 0.25,
+        "via_diameter": 0.4,
+        "via_drill": 0.3,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1
+      },
+      {
+        "name": "GND",
+        "clearance": 0.2,
+        "track_width": 0.5,
+        "via_diameter": 0.4,
+        "via_drill": 0.3,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1
+      },
+      {
+        "name": "VCC",
+        "clearance": 0.2,
+        "track_width": 0.5,
+        "via_diameter": 0.4,
+        "via_drill": 0.3,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "GND",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "VCC",
+        "pattern": "VCC"
+      }
+    ]
+  }
+}

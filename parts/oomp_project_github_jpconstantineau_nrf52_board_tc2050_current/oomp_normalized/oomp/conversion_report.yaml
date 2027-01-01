@@ -1,0 +1,54 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 439218f52f2286954459d97d22b536f4a16d7d0fcd21be40c12ebb9832a8c882
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-96_cfnol\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 14e36d4d870785de13e8648b7a0081420cb5182a75aa1b3622b7dc9213a19b26
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-96_cfnol\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: a32da2a835cd08717ea0d84476e893f863b95864a9efc752e54e3bab6dc9bf57
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-96_cfnol\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: cbc27a5ec7bd3c6efcd85098df61343627a57a2dbe483be0ed4b03ce37710cf7
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-96_cfnol\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 6d2e907cc087356306f25b73229e75a7bdaa384641fdc55813220626e6bb7f2c
+  working.kicad_sch: 41708437b471aeaedbbd62c1baeacbd9047720e88d20eac8433f366471daa342
+  working.kicad_pro: a32da2a835cd08717ea0d84476e893f863b95864a9efc752e54e3bab6dc9bf57
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 2
+  symbols_converted: 0
+  symbols_skipped: 2
+footprints:
+- reference: J1
+  source: Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: Connector_PinHeader_1.27mm:PinHeader_2x05_P1.27mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - J1
+  source: cache:Connector_Generic{colon}Conn_02x05_Counter_Clockwise
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: cache:Connector_Generic{colon}Conn_02x05_Counter_Clockwise
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 2
+  netlist_nets: 10
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

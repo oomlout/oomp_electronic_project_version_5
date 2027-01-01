@@ -1,0 +1,742 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "0b0ec9f95dbb94e6d408aea0712a29f53b056cb02d3a474ccdaa890051b4e3be",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-pyiam0ui\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "418fb4679df3bd1d2d2b09841e0e70e9c093a91f8025016898034f26c4f44f13",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-pyiam0ui\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "e59d90b97218e72bf7238fa3121239fbe82825611f347e868b5b3b93cc8bfd9f",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-pyiam0ui\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "743e588f6956941108a121a10b6bc254b0eb633fcc9c8f1cce0a4f7a85a5efc9",
+    "working.kicad_sch": "c32a3019357b62a6799efefb49028489a6d2f8beaff47c7d79d4659ac1e90d46",
+    "working.kicad_pro": "e59d90b97218e72bf7238fa3121239fbe82825611f347e868b5b3b93cc8bfd9f",
+    "sym-lib-table": "21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786",
+    "fp-lib-table": "01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 7,
+    "symbols_converted": 14,
+    "symbols_skipped": 54
+  },
+  "footprints": [
+    {
+      "reference": "JP3",
+      "source": "Fiducial:Fiducial_0.5mm_Mask1.5mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "F1",
+      "source": "Fiducial:Fiducial_0.5mm_Mask1.5mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "J2",
+      "source": "217179-0001:2171790001_MOL",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "CN3",
+      "source": "Connector_PinHeader_2.00mm:PinHeader_1x06_P2.00mm_Vertical",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "CN2",
+      "source": "Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "CN1",
+      "source": "Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Vertical",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "LOGO",
+      "source": "KICAD_USER_OH_FOOTPRINT_DIR:LOGO_OH_NoText_Small",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "C3"
+      ],
+      "source": "Device:C",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0603_1_micro_farad",
+      "reason": "OOMP canonical symbol differs in graphics, pins or units.",
+      "linked_uuid": "00000000-0000-0000-0000-00000a51d459",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "JP3"
+      ],
+      "source": "Mechanical:Fiducial",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "D2"
+      ],
+      "source": "Device:LED",
+      "status": "converted",
+      "oomp_id": "electronic_led_0603_red",
+      "target": "OOMP:electronic_led_0603_red",
+      "linked_uuid": "00000000-0000-0000-0000-00001997b8bf",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "C2"
+      ],
+      "source": "Device:C_Polarized_Small",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "R1"
+      ],
+      "source": "Device:R_Small",
+      "status": "converted",
+      "oomp_id": "electronic_resistor_0603_1000_ohm",
+      "target": "OOMP:electronic_resistor_0603_1000_ohm",
+      "linked_uuid": "00000000-0000-0000-0000-0000420ec5c7",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "U1"
+      ],
+      "source": "Regulator_Linear:MIC5219-5.0YM5",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "C1"
+      ],
+      "source": "Device:C_Polarized_Small",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "C4"
+      ],
+      "source": "Device:C",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0603_100_nano_farad",
+      "reason": "OOMP canonical symbol differs in graphics, pins or units.",
+      "linked_uuid": "00000000-0000-0000-0000-000088676885",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "CN2"
+      ],
+      "source": "Connector:Conn_01x12_Pin",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "CN1"
+      ],
+      "source": "Connector:Conn_01x12_Pin",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "JP6"
+      ],
+      "source": "Mechanical:Fiducial",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "F1"
+      ],
+      "source": "Device:Thermistor_PTC",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR015"
+      ],
+      "source": "power:+5V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR07"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR020"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR021"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR022"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR08"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "R9"
+      ],
+      "source": "Device:R_Small",
+      "status": "converted",
+      "oomp_id": "electronic_resistor_0603_4700_ohm",
+      "target": "OOMP:electronic_resistor_0603_4700_ohm",
+      "linked_uuid": "152f6b83-718b-4584-8587-efe6c2bac106",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR025"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR09"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "U4"
+      ],
+      "source": "Reference_Voltage:REF3040",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "Y2"
+      ],
+      "source": "Device:Crystal_Small",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "U2"
+      ],
+      "source": "Power_Management:TPS2116DRL",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR017"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "D5"
+      ],
+      "source": "Device:LED",
+      "status": "converted",
+      "oomp_id": "electronic_led_0603_yellow",
+      "target": "OOMP:electronic_led_0603_yellow",
+      "linked_uuid": "35d152f8-f77d-4e35-b680-1d282f69d0af",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR030"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "D1"
+      ],
+      "source": "Device:LED",
+      "status": "converted",
+      "oomp_id": "electronic_led_0603_green",
+      "target": "OOMP:electronic_led_0603_green",
+      "linked_uuid": "46fc6369-6eb4-4836-9cb4-5ef982dbd67d",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "C11"
+      ],
+      "source": "Device:C",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0603_1_micro_farad",
+      "reason": "OOMP canonical symbol differs in graphics, pins or units.",
+      "linked_uuid": "47f7c7b1-03d7-4080-af2f-bac69288db54",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR010"
+      ],
+      "source": "power:+5V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "C13"
+      ],
+      "source": "Device:C",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0603_100_nano_farad",
+      "reason": "OOMP canonical symbol differs in graphics, pins or units.",
+      "linked_uuid": "4d6447f5-4cb3-4b10-a545-77bd8f5f6d5b",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "R10"
+      ],
+      "source": "Device:R_Small",
+      "status": "converted",
+      "oomp_id": "electronic_resistor_0603_5100_ohm",
+      "target": "OOMP:electronic_resistor_0603_5100_ohm",
+      "linked_uuid": "4de94eb5-6959-41e5-9bac-616eb4f33a06",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR013"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR026"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "C10"
+      ],
+      "source": "Device:C_Polarized_Small",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR01"
+      ],
+      "source": "power:+5V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR023"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR018"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "R12"
+      ],
+      "source": "Device:R_Small",
+      "status": "converted",
+      "oomp_id": "electronic_resistor_0603_5100_ohm",
+      "target": "OOMP:electronic_resistor_0603_5100_ohm",
+      "linked_uuid": "7cf2910e-e2d0-4c85-be7d-fd7a1d81f916",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR011"
+      ],
+      "source": "power:+5V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "R2"
+      ],
+      "source": "Device:R_Small",
+      "status": "converted",
+      "oomp_id": "electronic_resistor_0201_10000_ohm",
+      "target": "OOMP:electronic_resistor_0201_10000_ohm",
+      "linked_uuid": "9653059f-cba5-449b-b192-6e8e3ee9c1b3",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR028"
+      ],
+      "source": "power:+5V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "R11"
+      ],
+      "source": "Device:R_Small",
+      "status": "converted",
+      "oomp_id": "electronic_resistor_0603_5100_ohm",
+      "target": "OOMP:electronic_resistor_0603_5100_ohm",
+      "linked_uuid": "98f482c4-fdbb-47af-897d-8b29acfcd2f8",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR019"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "C15"
+      ],
+      "source": "Device:C_Small",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0603_22_pico_farad",
+      "reason": "Embedded symbol differs from the installed KiCad master.",
+      "linked_uuid": "b294c1d9-ef03-42ba-86ac-b120aecf1eb2",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "R7"
+      ],
+      "source": "Device:R_Small",
+      "status": "converted",
+      "oomp_id": "electronic_resistor_0603_15000_ohm",
+      "target": "OOMP:electronic_resistor_0603_15000_ohm",
+      "linked_uuid": "b55edaea-667e-4625-a6eb-91f45a282fa6",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "C5"
+      ],
+      "source": "Device:C",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0603_100_nano_farad",
+      "reason": "OOMP canonical symbol differs in graphics, pins or units.",
+      "linked_uuid": "b6b9a6a0-a5b6-4d28-9eeb-210ee6472b1c",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR02"
+      ],
+      "source": "power:+5V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR027"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR024"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR031"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "C12"
+      ],
+      "source": "Device:C",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0603_1_micro_farad",
+      "reason": "OOMP canonical symbol differs in graphics, pins or units.",
+      "linked_uuid": "c2302bc8-568f-4e81-bd49-b540809996cf",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "R14"
+      ],
+      "source": "Device:R_Small",
+      "status": "converted",
+      "oomp_id": "electronic_resistor_0603_330_ohm",
+      "target": "OOMP:electronic_resistor_0603_330_ohm",
+      "linked_uuid": "c254504f-c36d-48f5-a58f-240bd1e8e327",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "R13"
+      ],
+      "source": "Device:R_Small",
+      "status": "converted",
+      "oomp_id": "electronic_resistor_0603_5100_ohm",
+      "target": "OOMP:electronic_resistor_0603_5100_ohm",
+      "linked_uuid": "c4dcf736-14ec-4f3d-bf70-a8a4aa58cafc",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR014"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR04"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR016"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR029"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "R8"
+      ],
+      "source": "Device:R_Small",
+      "status": "converted",
+      "oomp_id": "electronic_resistor_0603_4700_ohm",
+      "target": "OOMP:electronic_resistor_0603_4700_ohm",
+      "linked_uuid": "d5053e60-3985-4e49-82f6-18f65943858f",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "R3"
+      ],
+      "source": "Device:R_Small",
+      "status": "converted",
+      "oomp_id": "electronic_resistor_0603_330_ohm",
+      "target": "OOMP:electronic_resistor_0603_330_ohm",
+      "linked_uuid": "dd8a0f43-991d-45a6-a761-b7248feed4a0",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR012"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "C16"
+      ],
+      "source": "Device:C",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0603_470_pico_farad",
+      "reason": "OOMP canonical symbol differs in graphics, pins or units.",
+      "linked_uuid": "dfa73612-5112-443b-8d2d-1c631eca1a48",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J2"
+      ],
+      "source": "2026-04-29_08-52-02:2171790001",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "U5"
+      ],
+      "source": "MCU_Microchip_ATmega:ATmega32U4-M",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "CN3"
+      ],
+      "source": "Connector:Conn_01x06_Pin",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR06"
+      ],
+      "source": "power:+5V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "C14"
+      ],
+      "source": "Device:C_Small",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0603_22_pico_farad",
+      "reason": "Embedded symbol differs from the installed KiCad master.",
+      "linked_uuid": "f72075c9-10b3-4b4f-a728-105b9f5a896e",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR03"
+      ],
+      "source": "power:+5V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 38,
+    "netlist_nets": 49,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}
