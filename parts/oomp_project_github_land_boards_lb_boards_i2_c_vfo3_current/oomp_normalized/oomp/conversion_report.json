@@ -1,0 +1,239 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "05d0c37b99e0f5f28d1c4a5341cce6778cf6e8342daf0dfbcec30ba9bf1df9ba",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-1pl0l5tp\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "b822dee30b1f52143ee277a8388f23fa00237820be99cfe7878830ab38128fec",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-1pl0l5tp\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "cca1cd27f55736cdc9f51fadc776a86f5abc672d6ddd6a1bf79e2a5e212eeb56",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-1pl0l5tp\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    },
+    "source_eagle.sch": {
+      "sha256": "9c8541f9267d4b0eb3fc7b4d92a1b59323f21fff62433cd2ec9897ce67a880de",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-1pl0l5tp\\oomp_project_input\\data\\source_eagle.sch"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "118e665af8ebdd8deefb45f4a688ffbcf5ef434bb8d2d8a2d862ddbac27cc79f",
+    "working.kicad_sch": "efb5e98617b76bf2f4b4622eed501d82ea321b9f339c859370c64c536be3a387",
+    "working.kicad_pro": "cca1cd27f55736cdc9f51fadc776a86f5abc672d6ddd6a1bf79e2a5e212eeb56",
+    "sym-lib-table": "21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786",
+    "fp-lib-table": "01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 7,
+    "symbols_converted": 0,
+    "symbols_skipped": 15
+  },
+  "footprints": [
+    {
+      "reference": "C1",
+      "source": "Capacitors_SMD:C_0805_HandSoldering",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0805_100_nano_farad",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "00000000-0000-0000-0000-0000561d62a6"
+    },
+    {
+      "reference": "U1",
+      "source": "Package_SO:MSOP-10_3x3mm_P0.5mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "Y1",
+      "source": "Crystal:Crystal_HC49-U_Vertical",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "J1",
+      "source": "Connector_PinHeader_2.54mm:PinHeader_2x04_P2.54mm_Vertical",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "J2",
+      "source": "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical",
+      "status": "skipped",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "00000000-0000-0000-0000-00005f5cf786"
+    },
+    {
+      "reference": "R1",
+      "source": "Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0805_2200_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "00000000-0000-0000-0000-00005f5ce61f"
+    },
+    {
+      "reference": "R2",
+      "source": "Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0805_2200_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "00000000-0000-0000-0000-00005f5ce620"
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "#PWR01"
+      ],
+      "source": "cache:power_GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "R2"
+      ],
+      "source": "cache:Device_R",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0805_2200_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "ad61c091-e469-5f23-ab93-aabdf2fe1700",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "R1"
+      ],
+      "source": "cache:Device_R",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0805_2200_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "1f3a13d3-509a-522a-b7f6-79dab647765d",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR03"
+      ],
+      "source": "cache:power_GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "C1"
+      ],
+      "source": "cache:Device_C",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0805_100_nano_farad",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "02775a0e-dfcc-54c7-9040-32e43b338e4a",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR06"
+      ],
+      "source": "cache:power_GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "U1"
+      ],
+      "source": "cache:LandBoards_Semis_Si5351A",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR05"
+      ],
+      "source": "cache:power_+3.3V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR04"
+      ],
+      "source": "cache:power_+3.3V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "Y1"
+      ],
+      "source": "cache:Device_Crystal",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J1"
+      ],
+      "source": "cache:Connector_Generic_Conn_02x04_Odd_Even",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J2"
+      ],
+      "source": "cache:Connector_Generic_Conn_02x03_Odd_Even",
+      "status": "skipped",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "b126e017-0fde-57ae-b0c1-8264c45b2d98",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR08"
+      ],
+      "source": "cache:power_GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR02"
+      ],
+      "source": "cache:power_+3.3V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR100092"
+      ],
+      "source": "cache:power_+3.3V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 7,
+    "netlist_nets": 9,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}

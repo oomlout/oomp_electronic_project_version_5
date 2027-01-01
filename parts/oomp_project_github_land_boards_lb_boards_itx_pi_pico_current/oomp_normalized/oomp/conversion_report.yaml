@@ -1,0 +1,161 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 0817be7daac6e71143e9f167123cc5201505045c798f1d30a69403450867e8e9
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-gvrffmwf\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 5e502410d095213c1e3967c1a2b66e6723c5f81bd4c5ee5ab3a2faa63adcaa42
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-gvrffmwf\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: be5d32a93f8001f81cd1be4d85caa718a289f7d80ababac865fd8e8e70a6eba7
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-gvrffmwf\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: feab31cf6cec9be2d1fc67cb1fe090f4414ba130c0f8ab91350fca7034d8c52d
+  working.kicad_sch: 646ee32185b422b0d35f4983849d538603ee8ad746d4b9b5eaad808148065da3
+  working.kicad_pro: be5d32a93f8001f81cd1be4d85caa718a289f7d80ababac865fd8e8e70a6eba7
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 7
+  symbols_converted: 0
+  symbols_skipped: 17
+footprints:
+- reference: U1
+  source: LandBoards_BoardOutlines:RasPiPico
+  status: skipped
+  reason: No approved OOMP match.
+- reference: MTG1
+  source: LandBoards_MountHoles:MTG-4-40
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C2
+  source: Capacitor_THT:C_Rect_L4.0mm_W2.5mm_P2.50mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: LandBoards_Conns:PinHeader_2x25_P2.54mm_Horizontal-FLIPPED
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C1
+  source: Capacitor_THT:CP_Radial_D5.0mm_P2.50mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: MTG2
+  source: LandBoards_MountHoles:MTG-4-40
+  status: skipped
+  reason: No approved OOMP match.
+- reference: TEST
+  source: LandBoards_Marking:TEST_BLK-REAR
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - MTG1
+  source: LandBoards:MTG_HOLE
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: LandBoards_Semis:RPi-PICO
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - TEST1
+  source: LandBoards:COUPON
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0103'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0101'
+  source: power:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0134'
+  source: power:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: Device:C
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0102'
+  source: power:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0108'
+  source: power:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C2
+  source: Device:C_Small
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0104'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector_Generic:Conn_02x25_Odd_Even
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - MTG2
+  source: LandBoards:MTG_HOLE
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0107'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0133'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0106'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0105'
+  source: power:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 7
+  netlist_nets: 51
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

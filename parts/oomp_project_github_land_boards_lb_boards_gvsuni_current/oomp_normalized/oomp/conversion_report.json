@@ -1,0 +1,125 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "f590255764f2380c41b690521801264d332e7e791ec68b0c9f4dd7aa4c267501",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-xhloq9so\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "1618860d6a31255c34827baee360633aa588eee4cba57117be8ab5cb654af8e5",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-xhloq9so\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "9fbca7e794aa209cd951bf79a40bf4ffe3c181b398bdc5c3c78dbbd6193852fe",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-xhloq9so\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    },
+    "source_eagle.sch": {
+      "sha256": "f35737c88c34315eeac42b07124e7e2f85a4737ac73f36128ad7ecc3b0976f01",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-xhloq9so\\oomp_project_input\\data\\source_eagle.sch"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "42ab9a64ce9d093be6d9bb3ed59015b66d73e7ddf332b7269a7567aa5ac77d92",
+    "working.kicad_sch": "72a806fff8fc0763af7ecacad80673871dce2878e8fa5ec411974d161803f7a3",
+    "working.kicad_pro": "9fbca7e794aa209cd951bf79a40bf4ffe3c181b398bdc5c3c78dbbd6193852fe",
+    "sym-lib-table": "21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786",
+    "fp-lib-table": "01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 5,
+    "symbols_converted": 0,
+    "symbols_skipped": 5
+  },
+  "footprints": [
+    {
+      "reference": "J1",
+      "source": "Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "P1",
+      "source": "Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "P2",
+      "source": "Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "P3",
+      "source": "Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R1",
+      "source": "Resistors_SMD:R_0805_HandSoldering",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0805_10000_ohm",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "00000000-0000-0000-0000-0000590b3341"
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "R1"
+      ],
+      "source": "cache:R",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0805_10000_ohm",
+      "reason": "Source is not a known official KiCad symbol.",
+      "linked_uuid": "4d4d1ba9-79f7-5592-9729-38c9cbc1197d",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "P1"
+      ],
+      "source": "cache:CONN_01X03",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "P2"
+      ],
+      "source": "cache:CONN_01X03",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "P3"
+      ],
+      "source": "cache:CONN_01X03",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J1"
+      ],
+      "source": "cache:GVS",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 5,
+    "netlist_nets": 3,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}
