@@ -1,0 +1,89 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: c3ae94d8f9b2238e109e9e9a71bc475638e480f3a0b278198fa011240e9252d3
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-znavsvc5\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: a3a65ddfd576228de8db85e3132b4151134b8fca33b6c471d29a37773cd8dc15
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-znavsvc5\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: faf5d6df5f8af693ec8b8a8d6acb11ee4efc42fb08290b9e9e25d46c2c0a0a00
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-znavsvc5\oomp_project_input\data\kicad_file.kicad_pro
+  sym-lib-table:
+    sha256: 4967ecac0da1515f8ada5974ce309e442f5f225c3c098f426a8518741faca626
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-znavsvc5\oomp_project_input\data\sym-lib-table
+  fp-lib-table:
+    sha256: 79326a4ba7573b61429829a8ff556acfc34cd464d7edf26fb1704c21cccdfa29
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-znavsvc5\oomp_project_input\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: 32d9e71e51bee5e1717a5a6e14512b97b00615a9592fd9631cc95b604a49bfcd
+  working.kicad_sch: 52383b019652b1bde3ec19978828bea57b5bc3380d17e932b45ffc9a1270e930
+  working.kicad_pro: faf5d6df5f8af693ec8b8a8d6acb11ee4efc42fb08290b9e9e25d46c2c0a0a00
+  sym-lib-table: b2ea20ec1fbfd660b08e703bbc15aaf85d37c74d6604e412d9872cb62673e69e
+  fp-lib-table: cf7bfa7b7d5e01182e2218d91de335460d097637885bf17f33f894a0f0691e0f
+summary:
+  footprints_converted: 0
+  footprints_skipped: 3
+  symbols_converted: 0
+  symbols_skipped: 5
+footprints:
+- reference: J3
+  source: Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 159df840-768e-4a72-87cd-9b5243d08006
+- reference: J1
+  source: Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: fde16849-5acf-430d-b2d9-92d4a9291a7c
+- reference: J2
+  source: asl_footprints:RJ45_TH_Vertical_PJ012
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - J2
+  source: asl_symbols_new:RJ45_pyControl
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J3
+  source: Connector:Conn_01x06_Socket
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: 6279be80-ea83-45c6-bd69-de79489f4fb5
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector:Conn_01x06_Socket
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: 9058a6ad-c202-4282-8db6-d7527a8f1088
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 3
+  netlist_nets: 14
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

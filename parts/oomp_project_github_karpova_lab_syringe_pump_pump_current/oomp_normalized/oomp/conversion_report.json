@@ -1,0 +1,129 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "778e73d3e7defee1b8c4833d449180335b92295f63f19e0e973c80dab06d0206",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-b6ifsnb2\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "242ab78b0a793fd59fa2534d2ac982835ed910e7178345225501c6d292b985dc",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-b6ifsnb2\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "f22c050c2f1df36fa3f2d398661b14292fa236bbfd000ef6bc6d1678ef71f20e",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-b6ifsnb2\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    },
+    "sym-lib-table": {
+      "sha256": "4967ecac0da1515f8ada5974ce309e442f5f225c3c098f426a8518741faca626",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-b6ifsnb2\\oomp_project_input\\data\\sym-lib-table"
+    },
+    "fp-lib-table": {
+      "sha256": "79326a4ba7573b61429829a8ff556acfc34cd464d7edf26fb1704c21cccdfa29",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-b6ifsnb2\\oomp_project_input\\data\\fp-lib-table"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "b47bf0eca13c05477291a459cadb5c2be078c93766fbea9e0fcba8f89dbb93b7",
+    "working.kicad_sch": "df8277abf169e3a6f1def98adf52d593980faf3744340341417a5d73436be819",
+    "working.kicad_pro": "f22c050c2f1df36fa3f2d398661b14292fa236bbfd000ef6bc6d1678ef71f20e",
+    "sym-lib-table": "b2ea20ec1fbfd660b08e703bbc15aaf85d37c74d6604e412d9872cb62673e69e",
+    "fp-lib-table": "cf7bfa7b7d5e01182e2218d91de335460d097637885bf17f33f894a0f0691e0f"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 5,
+    "symbols_converted": 0,
+    "symbols_skipped": 5
+  },
+  "footprints": [
+    {
+      "reference": "SW1",
+      "source": "asl_footprints:SW_ESE-22MV21T",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "SW2",
+      "source": "asl_footprints:SW_ESE-22MV21T",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "J4",
+      "source": "asl_footprints:JST_PH_S6B-PH-SM4-TB_1x06-1MP_P2.00mm_Horizontal",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "J2",
+      "source": "Connector_PinSocket_2.54mm:PinSocket_1x14_P2.54mm_Horizontal",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "J1",
+      "source": "Connector_PinHeader_2.54mm:PinHeader_1x14_P2.54mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_14_pin",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "e13a838d-f22f-4d5b-b0a8-a1700a86903b"
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "J4"
+      ],
+      "source": "Connector:Conn_01x06_Socket",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "SW1"
+      ],
+      "source": "Switch:SW_SPST",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J1"
+      ],
+      "source": "Connector:Conn_01x14_Pin",
+      "status": "skipped",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_14_pin",
+      "reason": "OOMP canonical symbol differs in graphics, pins or units.",
+      "linked_uuid": "3a8fbc37-33fb-42c3-877f-48caf0bc28bc",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "SW2"
+      ],
+      "source": "Switch:SW_SPST",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J2"
+      ],
+      "source": "Connector:Conn_01x14_Socket",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 5,
+    "netlist_nets": 15,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}
