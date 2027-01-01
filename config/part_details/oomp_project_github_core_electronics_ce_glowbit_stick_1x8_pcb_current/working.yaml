@@ -51,3 +51,196 @@ catalogue_expansion:
   linked_cad: true
   batch: 40
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 0afd0b85c3d8f5d57600d8947c0a11b42660ae5a1ddfbdba33ab479c078732cb
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 22923b30c5e108416f04cfd9a460f9d3534c60a86f1017a827b3aa5f68b82808
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: D5
+    value: WS2812B
+    footprint: CoreElectronics_Components:LED_GlowBit_WS2812B_NoSilk
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D13
+    value: WS2812B
+    footprint: CoreElectronics_Components:LED_GlowBit_WS2812B_NoSilk
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_01x04_Male
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+    side: front
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+    candidate: null
+  - reference: D1
+    value: WS2812B
+    footprint: CoreElectronics_Components:LED_GlowBit_WS2812B_NoSilk
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D10
+    value: WS2812B
+    footprint: CoreElectronics_Components:LED_GlowBit_WS2812B_NoSilk
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D14
+    value: WS2812B
+    footprint: CoreElectronics_Components:LED_GlowBit_WS2812B_NoSilk
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D9
+    value: WS2812B
+    footprint: CoreElectronics_Components:LED_GlowBit_WS2812B_NoSilk
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D2
+    value: WS2812B
+    footprint: CoreElectronics_Components:LED_GlowBit_WS2812B_NoSilk
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: D6
+    value: WS2812B
+    footprint: CoreElectronics_Components:LED_GlowBit_WS2812B_NoSilk
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J4
+    value: Conn_01x03_Male
+    footprint: lib:3-pin-pads
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J3
+    value: Conn_01x03_Male
+    footprint: lib:3-pin-pads
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 9.2
+  height: 54.864
+  thickness: 1.6
+  origin:
+  - 141.991
+  - 91.481
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 0.0
+      - 54.864
+  - - - 0.0
+      - 54.864
+    - - 9.2
+      - 54.864
+  - - - 9.2
+      - 0.0
+    - - 0.0
+      - 0.0
+  - - - 9.2
+      - 54.864
+    - - 9.2
+      - 0.0
+  holes: []
+  pins:
+  - reference: J1
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: front
+    x: 1.326
+    y: 23.622
+  - reference: J1
+    pin: '2'
+    name: /Dout
+    net: /Dout
+    description: PCB net, function unverified
+    side: front
+    x: 1.326
+    y: 26.162
+  - reference: J1
+    pin: '3'
+    name: /Din
+    net: /Din
+    description: PCB net, function unverified
+    side: front
+    x: 1.326
+    y: 28.702
+  - reference: J1
+    pin: '4'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: front
+    x: 1.326
+    y: 31.242
+  - reference: J4
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 7.295
+    y: 1.9
+  - reference: J4
+    pin: '2'
+    name: /Dout
+    net: /Dout
+    description: PCB net, function unverified
+    side: back
+    x: 4.755
+    y: 1.9
+  - reference: J4
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 2.215
+    y: 1.9
+  - reference: J3
+    pin: '1'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 7.295
+    y: 52.964
+  - reference: J3
+    pin: '2'
+    name: /Din
+    net: /Din
+    description: PCB net, function unverified
+    side: back
+    x: 4.755
+    y: 52.964
+  - reference: J3
+    pin: '3'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 2.215
+    y: 52.964
+# END generated CAD

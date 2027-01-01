@@ -1,0 +1,197 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "c037e2109980ba657ffe921b800010153439f875ce29ed76b9f626bbe72dae56",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-330liw3k\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "e0109b89204daee845b1cc40e6bf11840ddbc6cab6ca13dc1780c2a180cf6d67",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-330liw3k\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "470e30792dece92bea69792e138469a54e04f1b672c04623a070ffde2a5097c4",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-330liw3k\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "00de650dbf4ae6805d7e6fb7bd330de1d30998b659e31d1601246031b43775d0",
+    "working.kicad_sch": "b17ce7f54068e57729d2b221665326ba33b2b75e30dad8f4cb1491427165a7ad",
+    "working.kicad_pro": "470e30792dece92bea69792e138469a54e04f1b672c04623a070ffde2a5097c4",
+    "sym-lib-table": "21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786",
+    "fp-lib-table": "01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 6,
+    "symbols_converted": 1,
+    "symbols_skipped": 10
+  },
+  "footprints": [
+    {
+      "reference": "J1",
+      "source": "XCB-FPC-DS-06-0.5mm:XCB-FPC-DS-06-0.5mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "H4",
+      "source": "MountingHole:MountingHole_3.2mm_M3_ISO14580_Pad",
+      "status": "skipped",
+      "oomp_id": "mechanical_mounting_hole_3_2_mm_round_plated",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "210150e5-0416-4edd-91ea-b4ff97b2e850"
+    },
+    {
+      "reference": "H1",
+      "source": "MountingHole:MountingHole_3.2mm_M3_ISO14580_Pad",
+      "status": "skipped",
+      "oomp_id": "mechanical_mounting_hole_3_2_mm_round_plated",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "2fd97344-cdd3-4595-b0b8-338a11f1393b"
+    },
+    {
+      "reference": "J2",
+      "source": "Connector_PinHeader_2.54mm:PinHeader_2x06_P2.54mm_Vertical",
+      "status": "skipped",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_12_pin",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "b281a1a0-bfbb-46b5-9a74-2fb02126d839"
+    },
+    {
+      "reference": "H2",
+      "source": "MountingHole:MountingHole_3.2mm_M3_ISO14580_Pad",
+      "status": "skipped",
+      "oomp_id": "mechanical_mounting_hole_3_2_mm_round_plated",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "c6dbef43-f892-48ef-b955-86a562014002"
+    },
+    {
+      "reference": "H3",
+      "source": "MountingHole:MountingHole_3.2mm_M3_ISO14580_Pad",
+      "status": "skipped",
+      "oomp_id": "mechanical_mounting_hole_3_2_mm_round_plated",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "ec565fa6-f0cf-4ec0-954f-cc20f019b4f8"
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "#PWR02"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "H4"
+      ],
+      "source": "Connector_Generic:Conn_01x01",
+      "status": "skipped",
+      "oomp_id": "mechanical_mounting_hole_3_2_mm_round_plated",
+      "reason": "OOMP canonical symbol differs in graphics, pins or units.",
+      "linked_uuid": "2390cf99-8350-4965-8864-0527beef8ac0",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR04"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J2"
+      ],
+      "source": "Connector_Generic:Conn_02x06_Odd_Even",
+      "status": "converted",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_12_pin",
+      "target": "OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_12_pin",
+      "linked_uuid": "5976576f-cf6f-448a-adc8-a369b03a573c",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR01"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "H2"
+      ],
+      "source": "Connector_Generic:Conn_01x01",
+      "status": "skipped",
+      "oomp_id": "mechanical_mounting_hole_3_2_mm_round_plated",
+      "reason": "OOMP canonical symbol differs in graphics, pins or units.",
+      "linked_uuid": "6e1000bd-c46c-4431-b236-b6e1c84ee364",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "H1"
+      ],
+      "source": "Connector_Generic:Conn_01x01",
+      "status": "skipped",
+      "oomp_id": "mechanical_mounting_hole_3_2_mm_round_plated",
+      "reason": "OOMP canonical symbol differs in graphics, pins or units.",
+      "linked_uuid": "786f2152-f5d5-44ce-a888-bddb6d8a6852",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR03"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR05"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "H3"
+      ],
+      "source": "Connector_Generic:Conn_01x01",
+      "status": "skipped",
+      "oomp_id": "mechanical_mounting_hole_3_2_mm_round_plated",
+      "reason": "OOMP canonical symbol differs in graphics, pins or units.",
+      "linked_uuid": "a368887e-4593-4a97-bda3-1e8193a9ce72",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J1"
+      ],
+      "source": "Connector_Generic:Conn_01x07",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 6,
+    "netlist_nets": 7,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}

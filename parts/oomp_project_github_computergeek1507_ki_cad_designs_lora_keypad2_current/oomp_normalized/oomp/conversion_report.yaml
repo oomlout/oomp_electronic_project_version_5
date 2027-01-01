@@ -1,0 +1,201 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 1291925c5a0ba54573698732939e35dafdfad857a3496d526beb6635a89d5689
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-rh8mwop5\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: d061aba5dd28e8d7292c6a773db0aa2878c5fe6394b6f34e76f8fb01bea30163
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-rh8mwop5\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: b458d1da75bacaeb99512891577137c5e383ebfe9c0ac73ad118bda12360c49e
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-rh8mwop5\oomp_project_input\data\kicad_file.kicad_pro
+  sym-lib-table:
+    sha256: c4df0bf0ce41f839dc064439f2a0c16990630d6c53e7be9d7ea838056465500e
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-rh8mwop5\oomp_project_input\data\sym-lib-table
+  fp-lib-table:
+    sha256: ea2d2b9d741fe67657731b988965797b8c0c4025a5d5c39e4b48b2a6c5b0553f
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-rh8mwop5\oomp_project_input\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: d63b7e8330d4518bc5624223b4ac0cb01d32e73e349ea4dde9d77f09de38c7e1
+  working.kicad_sch: 3f6c206a7c1ca85efe6b76c77b2965dd36d747551598a25a5e9f5bf8ff553abd
+  working.kicad_pro: b458d1da75bacaeb99512891577137c5e383ebfe9c0ac73ad118bda12360c49e
+  sym-lib-table: 165f0a707ce2642a9f35d71b6d409a78655b7131c3184c9c88d5170c88b8ede4
+  fp-lib-table: 8a9c3464de48997a07d057dc6b6a9dc226d05ae2d923913d3721a5e49d58f16a
+summary:
+  footprints_converted: 0
+  footprints_skipped: 9
+  symbols_converted: 0
+  symbols_skipped: 18
+footprints:
+- reference: J1
+  source: Scotts:OLED-SSD1306-128X64-I2C-THT_2HOLE
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R3
+  source: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+  status: skipped
+  oomp_id: electronic_resistor_quarter_watt_through_hole_4700_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 3f6d8825-56be-40c8-86b4-120a1ebcd147
+- reference: R1
+  source: Resistor_SMD:R_0603_1608Metric
+  status: skipped
+  oomp_id: electronic_resistor_0603_4700_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 449e7e50-212f-441f-92bb-9744cfa83997
+- reference: R4
+  source: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+  status: skipped
+  oomp_id: electronic_resistor_quarter_watt_through_hole_4700_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 7fbc2648-3463-45f1-b79c-2ac4c800a5f5
+- reference: R2
+  source: Resistor_SMD:R_0603_1608Metric
+  status: skipped
+  oomp_id: electronic_resistor_0603_4700_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: d02e4d1f-c94a-42ca-a9f3-605df3eb66c8
+- reference: U1
+  source: keypad:3x4_keypad
+  status: skipped
+  reason: No approved OOMP match.
+- reference: G***
+  source: Scotts:chewi_15
+  status: skipped
+  reason: No approved OOMP match.
+- reference: A2
+  source: Scotts:XBEE
+  status: skipped
+  reason: No approved OOMP match.
+- reference: A1
+  source: Module:Adafruit_Feather
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - '#PWR05'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR09'
+  source: power:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR03'
+  source: power:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: Device:R
+  status: skipped
+  oomp_id: electronic_resistor_0603_4700_ohm
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: 469775d8-26fc-465e-b69f-80cfe373633d
+  file: kicad_file.kicad_sch
+- references:
+  - A1
+  source: MCU_Module:Adafruit_Feather_Generic
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R3
+  source: Device:R
+  status: skipped
+  oomp_id: electronic_resistor_quarter_watt_through_hole_4700_ohm
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: 4e873ad8-03e3-480b-9d2c-4b20d5f271e5
+  file: kicad_file.kicad_sch
+- references:
+  - R4
+  source: Device:R
+  status: skipped
+  oomp_id: electronic_resistor_quarter_watt_through_hole_4700_ohm
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: 5856ab97-5146-44ba-997e-9422ec6c7879
+  file: kicad_file.kicad_sch
+- references:
+  - A2
+  source: xbee:XBee_THT
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: power:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: keypad:3x4_keypad
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR08'
+  source: power:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R2
+  source: Device:R
+  status: skipped
+  oomp_id: electronic_resistor_0603_4700_ohm
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: 732a9a31-d4cd-44d1-a06d-af6abd9a172d
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR04'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR06'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector:Conn_01x04_Socket
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: power:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR07'
+  source: power:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR010'
+  source: power:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 8
+  netlist_nets: 47
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

@@ -1,0 +1,172 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: b1109ae0a36884421be7cc5420d5c0289bc925b11dec9b1f0f3ae3cf45f6b96f
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-606as_gx\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 45265125653d7e93be3e4822eadfa1e6f4fdfdc1b527c198f26e5d2fe891efe1
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-606as_gx\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: cec38258327e5fd4a6f2b12949b8b7c146a4b11f9150b74c0a036f25b96b69f0
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-606as_gx\oomp_project_input\data\kicad_file.kicad_pro
+  sym-lib-table:
+    sha256: 02304d9dad2a1e47c2db376f37c1cab91c315ce570ec560e67d98f8338a369b1
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-606as_gx\oomp_project_input\data\sym-lib-table
+  fp-lib-table:
+    sha256: ea2d2b9d741fe67657731b988965797b8c0c4025a5d5c39e4b48b2a6c5b0553f
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-606as_gx\oomp_project_input\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: 83da1fc8a97c99554bac4c8aa758e278b3117117061dd675d5c98e6a9c8380d9
+  working.kicad_sch: 1c8e6753ac8ae8ee8964043c35de4c73632eed003209b082e2bb5f62e07d89a0
+  working.kicad_pro: cec38258327e5fd4a6f2b12949b8b7c146a4b11f9150b74c0a036f25b96b69f0
+  sym-lib-table: 7ca38298d34f520d5038cf5c95d38f07f6f7cddc5ef38758b5f11e3bfe6bc992
+  fp-lib-table: 8a9c3464de48997a07d057dc6b6a9dc226d05ae2d923913d3721a5e49d58f16a
+summary:
+  footprints_converted: 0
+  footprints_skipped: 8
+  symbols_converted: 0
+  symbols_skipped: 13
+footprints:
+- reference: U1
+  source: Heltec_wifi_LoRa_v2:Heltec_WiFi_LoRa_V2
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 1144e3e3-6204-4181-87fc-01981719d589
+- reference: U2
+  source: keypad:3x4_keypad
+  status: skipped
+  reason: No approved OOMP match.
+- reference: G***
+  source: Scotts:chewi_10
+  status: skipped
+  reason: No approved OOMP match.
+- reference: H3
+  source: MountingHole:MountingHole_3.2mm_M3
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 8715a281-782d-42b1-a173-b229456e6280
+- reference: H1
+  source: MountingHole:MountingHole_3.2mm_M3
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: c34cad9e-c9f9-482b-913f-1d81731efb6f
+- reference: H2
+  source: MountingHole:MountingHole_3.2mm_M3
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: d9e3753b-e977-4f8b-9400-f76bb1a0c0b1
+- reference: H4
+  source: MountingHole:MountingHole_3.2mm_M3
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: f4b8884b-8a6f-4c06-b562-3487adc2cf5e
+symbols:
+- references:
+  - '#PWR04'
+  source: power:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H1
+  source: Mechanical:MountingHole
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
+  reason: Embedded symbol differs from the installed KiCad master.
+  linked_uuid: 1173a9fb-40f1-4c86-baea-0baed20b6648
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U2
+  source: keypad:3x4_keypad
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H4
+  source: Mechanical:MountingHole
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
+  reason: Embedded symbol differs from the installed KiCad master.
+  linked_uuid: 1e6632a9-8be0-4853-832d-28c9b8828018
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: heltec_wifi_lora_v1:Heltec_Wifi_LoRa_V1
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR03'
+  source: power:+5V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR05'
+  source: power:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H3
+  source: Mechanical:MountingHole
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
+  reason: Embedded symbol differs from the installed KiCad master.
+  linked_uuid: 8591f072-c86c-4a87-8a3b-70af872c5c09
+  file: kicad_file.kicad_sch
+- references:
+  - H2
+  source: Mechanical:MountingHole
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
+  reason: Embedded symbol differs from the installed KiCad master.
+  linked_uuid: 940f160a-26f4-497c-9f37-7e87885a051e
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector:Conn_01x06_Pin
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: ade437b0-3eed-4f8b-b670-8eb685024f70
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR06'
+  source: power:+5V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 7
+  netlist_nets: 39
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

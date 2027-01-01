@@ -1,0 +1,181 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 4a058104cf1bd7965d158e80c3f067684ce5b4c9e4e273eb8031f3e7482ac269
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-7cyw8nvl\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: e59a7753e97591e68f5bd031f356bd355f7ca14ada674aad48b4a9217a15d504
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-7cyw8nvl\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: f0e41c768bf76169a83418623e9dd32961e7455630ab101de5a02b9f161af84a
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-7cyw8nvl\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 396b1b724470fff41e2ae359fc2060fbafddce15ec5808079227ab7b566bba32
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-7cyw8nvl\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 3661e8f97883cd44a1809c47b19531adaff2b8ac79bc2203f9bc4b3ccf8c3476
+  working.kicad_sch: b50ebff54e8785209fc34ab5e98dfc675ed0f7e34c21a4d428b0075445458240
+  working.kicad_pro: f0e41c768bf76169a83418623e9dd32961e7455630ab101de5a02b9f161af84a
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 10
+  symbols_converted: 0
+  symbols_skipped: 17
+footprints:
+- reference: J1
+  source: Connector_IDC:IDC-Header_2x20_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: H2
+  source: MountingHole:MountingHole_4.3mm_M4
+  status: skipped
+  reason: No approved OOMP match.
+- reference: H3
+  source: MountingHole:MountingHole_4.3mm_M4
+  status: skipped
+  reason: No approved OOMP match.
+- reference: H1
+  source: MountingHole:MountingHole_4.3mm_M4
+  status: skipped
+  reason: No approved OOMP match.
+- reference: H4
+  source: MountingHole:MountingHole_4.3mm_M4
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J3
+  source: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-000060b93c8a
+- reference: J4
+  source: MKDS1_2-3.81:PHOENIX_MKDS1_2-3.81
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: 302-S241:OST_302-S241
+  status: skipped
+  reason: No approved OOMP match.
+- reference: REF**
+  source: Symbol:OSHW-Logo2_9.8x8mm_SilkScreen
+  status: skipped
+  reason: No approved OOMP match.
+- reference: REF**
+  source: Symbol:KiCad-Logo2_5mm_SilkScreen
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - J2
+  source: cache:Connector_Generic_Conn_02x12_Odd_Even
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0105'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0106'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J3
+  source: cache:Connector_Conn_01x02_Male
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: cfef8790-201a-5a28-9061-b27400cab3d8
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0101'
+  source: cache:power_+5V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR012'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J4
+  source: cache:Connector_Screw_Terminal_01x02
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: cache:Connector_Generic_Conn_02x20_Odd_Even
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR014'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR018'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR016'
+  source: cache:power_+5V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR017'
+  source: cache:power_+5V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR013'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H1
+  source: cache:Mechanical_MountingHole
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H2
+  source: cache:Mechanical_MountingHole
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H3
+  source: cache:Mechanical_MountingHole
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H4
+  source: cache:Mechanical_MountingHole
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 8
+  netlist_nets: 25
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

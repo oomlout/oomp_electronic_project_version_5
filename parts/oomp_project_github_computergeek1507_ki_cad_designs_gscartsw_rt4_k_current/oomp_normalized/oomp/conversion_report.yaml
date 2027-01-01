@@ -1,0 +1,136 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: c1985995d56e9fc61b6e828d02b85e521c38840786b507d4521a2b0a2f2b01f3
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-4iar7w69\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 03e88b80ddd7fe917cf996e8453d87a45bbf3d9c4d75f27367c17895a01eb1cf
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-4iar7w69\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 027573e4c9c708816fca1d20fba30de87f0d6da915a072f37c833f47243b0dbc
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-4iar7w69\oomp_project_input\data\kicad_file.kicad_pro
+  sym-lib-table:
+    sha256: 3c19e3e7783ccc8cff5333a68e8dccd4448fcf0c1b7fed57e8b9a31434943675
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-4iar7w69\oomp_project_input\data\sym-lib-table
+  fp-lib-table:
+    sha256: 002c12da0d0087c827d7fb595c010919706db740e5110002ffcbc5e0c096f9a1
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-4iar7w69\oomp_project_input\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: bfd481cac1e04741297024d3d55745d34030a0e2719e3c4899c452b049a67b32
+  working.kicad_sch: dec74efcf3d66a7300249156d2ee2a711adf1666b6c01f3ba6302da65eb5d4fe
+  working.kicad_pro: 027573e4c9c708816fca1d20fba30de87f0d6da915a072f37c833f47243b0dbc
+  sym-lib-table: 98c43f48cc855e2486e77ebf574b27749a43c3b0a5aa8c959007de22e916e787
+  fp-lib-table: e5cba4c7ef5084edf4f5252241d003bd8505cf8ff60e17762a5c17cd741fc728
+summary:
+  footprints_converted: 0
+  footprints_skipped: 4
+  symbols_converted: 0
+  symbols_skipped: 13
+footprints:
+- reference: J1
+  source: scott:PinSocket_2x04_P2.54mm_Horizontal_SMD
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J3
+  source: SJ_3524_SMT_TR_PI:CUI_SJ-3524-SMT-PI
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U1
+  source: Package_SO:SOIC-8W_5.3x5.3mm_P1.27mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C1
+  source: Capacitor_SMD:C_0603_1608Metric
+  status: skipped
+  oomp_id: electronic_capacitor_0603_100_nano_farad
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: e1d1c228-2c5a-4b51-bdea-22c453807ecf
+symbols:
+- references:
+  - '#PWR04'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR06'
+  source: power:+5V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J3
+  source: SJ-3524-SMT-PI:SJ-3524-SMT-PI
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector_Generic:Conn_02x04_Top_Bottom
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR8'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR05'
+  source: power:+5V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: MCU_Microchip_ATtiny:ATtiny85-20S
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR03'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: PJ-320B:PJ-320B
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: Device:C
+  status: skipped
+  oomp_id: electronic_capacitor_0603_100_nano_farad
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: c9d0190d-8cfa-4f6f-ae5a-228892d302f5
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR07'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: power:+5V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 5
+  netlist_nets: 11
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

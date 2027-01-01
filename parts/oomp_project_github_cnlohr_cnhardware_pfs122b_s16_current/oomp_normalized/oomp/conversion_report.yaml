@@ -1,0 +1,149 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 54f445bc2c1457d8a7064d33be0fad4fd9ec344831c9a211937812337d33d7e2
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-wqbr069x\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 98e6dd01eeeb1c294c2047f8f5104dbcd9d3e65d9c923ba4e6ff0c4844ca78ac
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-wqbr069x\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 33117572a495417efe1a0ca11fd002e876dcd2acf788a696393c0b22a17e80ed
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-wqbr069x\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: acbba8d16dacad1d27c6cf8b1e73bf512042d59d8b2e1f7966f7980e29f7317f
+  working.kicad_sch: 878b2a00b44d382cb8f289e7b9a329791ba5ef3f460cc63544ade9ccedd5a1c2
+  working.kicad_pro: 33117572a495417efe1a0ca11fd002e876dcd2acf788a696393c0b22a17e80ed
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 8
+  symbols_converted: 3
+  symbols_skipped: 8
+footprints:
+- reference: H1
+  source: MountingHole:MountingHole_3.2mm_M3_Pad
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 18cafd7b-d28f-409a-84fb-559c9f745316
+- reference: J2
+  source: Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U1
+  source: Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: Resistor_SMD:R_0603_1608Metric
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C1
+  source: Capacitor_SMD:C_0402_1005Metric
+  status: skipped
+  oomp_id: electronic_capacitor_0402_100_nano_farad
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 6fa979fb-bbff-4a9e-9d9c-bb441b7e1f92
+- reference: D1
+  source: LED_SMD:LED_0603_1608Metric
+  status: skipped
+  oomp_id: electronic_led_0603_red
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 9b342cd5-c4f5-4030-aed0-5edc7381c472
+- reference: H2
+  source: MountingHole:MountingHole_3.2mm_M3_Pad
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: fdac6e22-2449-46ea-84be-0812bb3ff24f
+symbols:
+- references:
+  - H1
+  source: Mechanical:MountingHole_Pad
+  status: converted
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+  target: OOMP:mechanical_mounting_hole_3_2_mm_round_plated
+  linked_uuid: 1f8994f5-efc5-43c7-9c59-88f1a299a287
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector_Generic:Conn_02x08_Odd_Even
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: Device:R
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: Connector_Generic:Conn_02x08_Odd_Even
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - D1
+  source: Device:LED
+  status: converted
+  oomp_id: electronic_led_0603_red
+  target: OOMP:electronic_led_0603_red
+  linked_uuid: 99906862-b21f-4079-bd60-bc06b43595d1
+  file: kicad_file.kicad_sch
+- references:
+  - H2
+  source: Mechanical:MountingHole_Pad
+  status: converted
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+  target: OOMP:mechanical_mounting_hole_3_2_mm_round_plated
+  linked_uuid: a6bc6b90-128e-4bea-a7b7-457d654230f3
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR03'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: cnhardware:PFS122B-S16
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: Device:C
+  status: skipped
+  oomp_id: electronic_capacitor_0402_100_nano_farad
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: c78c6e5b-aa25-4b0c-8164-1ac37e05503b
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 8
+  netlist_nets: 17
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

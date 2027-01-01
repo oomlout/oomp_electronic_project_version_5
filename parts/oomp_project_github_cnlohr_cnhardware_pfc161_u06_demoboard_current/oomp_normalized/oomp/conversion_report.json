@@ -1,0 +1,185 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "54069ee83865884259bf6fbce67f221935df56b282b5d23fbf190aea62d5d478",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-6hx5qpd_\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "c16561bddc9fa0f953e85c822e8a394456a365e03b5920276ff9a760bfaadeeb",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-6hx5qpd_\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "1e48f921a2282ebd69d25c576c5498ea020561ad20e2449cf4ac65046341bd24",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-6hx5qpd_\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "94919211ca9f00c1d5dfe784bd373903eb0cbba9100d3a0e26eb45885d7ca2d7",
+    "working.kicad_sch": "e134d01607130c4a844efa5d185c383115b72dc84e3999ea771a8ba0806655b7",
+    "working.kicad_pro": "1e48f921a2282ebd69d25c576c5498ea020561ad20e2449cf4ac65046341bd24",
+    "sym-lib-table": "21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786",
+    "fp-lib-table": "01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 7,
+    "symbols_converted": 4,
+    "symbols_skipped": 5
+  },
+  "footprints": [
+    {
+      "reference": "J1",
+      "source": "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical",
+      "status": "skipped",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "0acc5a4f-f4c7-41dd-80b9-088b11e1f04e"
+    },
+    {
+      "reference": "H1",
+      "source": "MountingHole:MountingHole_3.2mm_M3_Pad",
+      "status": "skipped",
+      "oomp_id": "mechanical_mounting_hole_3_2_mm_round_plated",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "277a5bc4-7f9f-4384-a3e8-b98c288a72ba"
+    },
+    {
+      "reference": "D1",
+      "source": "LED_SMD:LED_0603_1608Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_led_0603_red",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "4d2dcab1-d288-4763-85f3-e913ab590b55"
+    },
+    {
+      "reference": "U1",
+      "source": "Package_TO_SOT_SMD:SOT-23-6",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "J2",
+      "source": "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical",
+      "status": "skipped",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "96d406c3-29b6-4c6a-9e38-f8124642d574"
+    },
+    {
+      "reference": "R1",
+      "source": "Resistor_SMD:R_0603_1608Metric",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C1",
+      "source": "Capacitor_SMD:C_0402_1005Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0402_100_nano_farad",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "dde53558-d26a-4da8-b7fe-56957b0069d9"
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "H1"
+      ],
+      "source": "Mechanical:MountingHole_Pad",
+      "status": "converted",
+      "oomp_id": "mechanical_mounting_hole_3_2_mm_round_plated",
+      "target": "OOMP:mechanical_mounting_hole_3_2_mm_round_plated",
+      "linked_uuid": "1f8994f5-efc5-43c7-9c59-88f1a299a287",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J1"
+      ],
+      "source": "Connector_Generic:Conn_02x03_Odd_Even",
+      "status": "converted",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin",
+      "target": "OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin",
+      "linked_uuid": "391b483f-7d95-4aeb-b802-1cc344ac0da8",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "R1"
+      ],
+      "source": "Device:R",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR01"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "D1"
+      ],
+      "source": "Device:LED",
+      "status": "converted",
+      "oomp_id": "electronic_led_0603_red",
+      "target": "OOMP:electronic_led_0603_red",
+      "linked_uuid": "99906862-b21f-4079-bd60-bc06b43595d1",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "U1"
+      ],
+      "source": "cnhardware:PFC161-U06",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J2"
+      ],
+      "source": "Connector_Generic:Conn_02x03_Odd_Even",
+      "status": "converted",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin",
+      "target": "OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_6_pin",
+      "linked_uuid": "bf0fb9ad-8d29-4fed-951b-49e2fa4260aa",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "C1"
+      ],
+      "source": "Device:C",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0402_100_nano_farad",
+      "reason": "OOMP canonical symbol differs in graphics, pins or units.",
+      "linked_uuid": "c78c6e5b-aa25-4b0c-8164-1ac37e05503b",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR02"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 7,
+    "netlist_nets": 7,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}
