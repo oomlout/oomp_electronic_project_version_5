@@ -1,0 +1,134 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: defbca4fd987bbab3cb00879220b5f621a673f19159251d74977b55ee4756ccb
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-kicqx00m\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 00b6576bfe60e43c105e6be820fd97975eb306c4df40b448a35e54f53c809d49
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-kicqx00m\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: fa0f546abf713f756e810000063800b199d99cfb21a69348edccf28e3a3d24ba
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-kicqx00m\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 361e930828e640ffbb4f14469e9ea5abc8f7ef2af5ccc3e402fe827dfbcdd668
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-kicqx00m\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 40942f0256c6e81aeedd510a18a8341ce8d05b737876435794517676444d9b1c
+  working.kicad_sch: 0d4b912e80bc63e23b15d69cf688c3c74828a96a23d3b73c7c3e63a173a5a0f2
+  working.kicad_pro: fa0f546abf713f756e810000063800b199d99cfb21a69348edccf28e3a3d24ba
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 8
+  symbols_converted: 0
+  symbols_skipped: 10
+footprints:
+- reference: F1
+  source: Resistor_SMD:R_1206_3216Metric_Pad1.42x1.75mm_HandSolder
+  status: skipped
+  oomp_id: electronic_fuse_1206_resettable
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005e3dd933
+- reference: J2
+  source: Connector_PinHeader_2.54mm:PinHeader_2x13_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: FID1
+  source: FIDUCIAL
+  status: skipped
+  reason: No approved OOMP match.
+- reference: FID2
+  source: FIDUCIAL
+  status: skipped
+  reason: No approved OOMP match.
+- reference: D1
+  source: LED_THT:LED_D3.0mm_Horizontal_O3.81mm_Z2.0mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: LandBoards_Conns:USB_Micro-B-Hirose-ZX62D-B-5PA9(30)
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+  status: skipped
+  oomp_id: electronic_resistor_0805_270_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005e3dd99a
+- reference: R2
+  source: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - COUP?2
+  source: cache:RPI-PWR-rescue_COUPON
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - COUP?1
+  source: cache:RPI-PWR-rescue_COUPON
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - FID1
+  source: cache:RPI-PWR-rescue_CONN_1
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - FID2
+  source: cache:RPI-PWR-rescue_CONN_1
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: cache:Device_R
+  status: skipped
+  oomp_id: electronic_resistor_0805_270_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 491bf4ac-28b9-54c3-a4d2-fbcb712897be
+  file: kicad_file.kicad_sch
+- references:
+  - D1
+  source: cache:RPI-PWR-rescue_LED-RESCUE-RPI-PWR
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: cache:RPI-PWR-rescue_RASPIO
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: cache:RPI-PWR-rescue_USB-MICRO-B
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R2
+  source: cache:Device_R
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - F1
+  source: cache:RPI-PWR-rescue_FUSE
+  status: skipped
+  oomp_id: electronic_fuse_1206_resettable
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 94983439-098a-54ae-9b5b-eafbf2ae1a64
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 10
+  netlist_nets: 32
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

@@ -1,0 +1,50 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 44b8a067950d63b3d78393a5b8c4f202612f760b3cd9a17a0f2150f2468684f5
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-wmhcfti_\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: ef07206f37ab11149fdc88b15e4d23c74fa6d8357b1134e0e27420154a5ff8c9
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-wmhcfti_\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: d44e858fc33b9f5ea7bb95bc41956e0ae921eb2a19a089aa6048056a2b12d8c2
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-wmhcfti_\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 36000e6313c5a482e6c3809a7b3b7efbfb095932cc44a62e70d946eaeb9a4395
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-wmhcfti_\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 96c830d1f91a9ef72a45970b5a5e6724e1384c807715901cdc832f9d472e557d
+  working.kicad_sch: 3e8d03a86b0a90a7dee9c78cddefce4c1fd01fd632ab91db463937aec531fefb
+  working.kicad_pro: d44e858fc33b9f5ea7bb95bc41956e0ae921eb2a19a089aa6048056a2b12d8c2
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 1
+  symbols_converted: 0
+  symbols_skipped: 2
+footprints:
+- reference: R0
+  source: Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P5.08mm_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - R0
+  source: cache:Device_R
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR100018'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 1
+  netlist_nets: 1
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

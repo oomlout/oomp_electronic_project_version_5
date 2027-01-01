@@ -1,0 +1,107 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 1ea71a908abd164cce6ca2d631368fa8b46b2a6f9b705d8ba0877532caaa0996
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-602hd2b3\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: c2c551d914d48b3f730e82174277ad8a4c0edae16ab22d194b3185ead698f535
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-602hd2b3\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: f1fd999f53bd22db6ebe4c06828ae1eee856d6143192d868370b053e53cf1b9e
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-602hd2b3\oomp_project_input\data\kicad_file.kicad_pro
+  sym-lib-table:
+    sha256: be88652d95e9229249eda444820963462321b410837d81db6be0bbc645eaf935
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-602hd2b3\oomp_project_input\data\sym-lib-table
+output_sha256:
+  working.kicad_pcb: 30625e47cc6998db7b10f8796a66464d84472030df9ed06e2ecb9fee3dfa65d9
+  working.kicad_sch: 21759e4a563589e731b098c3a610ca7a83b32ab899b8a013b3b8cdcde1d6c00f
+  working.kicad_pro: f1fd999f53bd22db6ebe4c06828ae1eee856d6143192d868370b053e53cf1b9e
+  sym-lib-table: c02c65a28c5024232db23d6b334d0d340f329a70467aef3194ad498b211dbcb0
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 5
+  symbols_converted: 1
+  symbols_skipped: 5
+footprints:
+- reference: J1
+  source: Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005f5e6cda
+- reference: R1
+  source: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+  status: skipped
+  oomp_id: electronic_resistor_0805_10000_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005f5e6cdb
+- reference: R2
+  source: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+  status: skipped
+  oomp_id: electronic_resistor_0805_10000_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005f5e6ceb
+- reference: R3
+  source: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+  status: skipped
+  oomp_id: electronic_resistor_0805_10000_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005f5e6cfb
+- reference: SW1
+  source: Rotary_Encoder:RotaryEncoder_Alps_EC12E-Switch_Vertical_H20mm
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - R1
+  source: Device:R
+  status: skipped
+  oomp_id: electronic_resistor_0805_10000_ohm
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: 00000000-0000-0000-0000-00005030efb3
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - SW1
+  source: RotaryEnc-rescue:ROTARY-ENC-NewPot-rescue
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R3
+  source: Device:R
+  status: skipped
+  oomp_id: electronic_resistor_0805_10000_ohm
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: 00000000-0000-0000-0000-000056bfd4b7
+  file: kicad_file.kicad_sch
+- references:
+  - R2
+  source: Device:R
+  status: skipped
+  oomp_id: electronic_resistor_0805_10000_ohm
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: 00000000-0000-0000-0000-000056bfd513
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector_Generic:Conn_01x05
+  status: converted
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+  target: OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_5_pin
+  linked_uuid: 00000000-0000-0000-0000-00005f5e9a8a
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 5
+  netlist_nets: 5
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

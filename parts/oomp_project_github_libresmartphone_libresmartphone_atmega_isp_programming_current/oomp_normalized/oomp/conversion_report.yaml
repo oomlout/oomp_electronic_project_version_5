@@ -1,0 +1,100 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 11a24092f8e4685e9f17870b72ab6c70728617621a94a6d38354a3754e2f1a65
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-a0couuhl\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 9665bca918409bf97528ea1bfdc493b14622a9ffbac850ebe3c5114def7d3d3e
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-a0couuhl\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: d0eabd7c3dc6ef6d039451d38f210d56b9600a67f15847273f9189c9d0690db3
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-a0couuhl\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: cbf170ad7fe1e273fda93762cd8aa88bbddff7282fbb449d9a0ceb3b7f0c71d2
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-a0couuhl\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 8bf8397a273ff324fcd4b680490cee04f2b5bbb732ce500ae89f15c9d1415a1c
+  working.kicad_sch: 627817975ff1350fe23a0f1bc137d26f0f1b3c0d71588a30d85160ca9f3af85c
+  working.kicad_pro: d0eabd7c3dc6ef6d039451d38f210d56b9600a67f15847273f9189c9d0690db3
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 3
+  symbols_converted: 0
+  symbols_skipped: 9
+footprints:
+- reference: C1
+  source: Capacitors_SMD:C_0805_HandSoldering
+  status: skipped
+  reason: No approved OOMP match.
+- reference: P2
+  source: Pin_Headers:Pin_Header_Straight_1x06_Pitch2.54mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: P1
+  source: Pin_Headers:Pin_Header_Straight_2x03_Pitch2.54mm
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - C1
+  source: cache:C_Small
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - P2
+  source: cache:CONN_01X06
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: cache:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: cache:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR03'
+  source: cache:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR04'
+  source: cache:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR05'
+  source: cache:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR06'
+  source: cache:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - P1
+  source: cache:CONN_02X03
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 3
+  netlist_nets: 6
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

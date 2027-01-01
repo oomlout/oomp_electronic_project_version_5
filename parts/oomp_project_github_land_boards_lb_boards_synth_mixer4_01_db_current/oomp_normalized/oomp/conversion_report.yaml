@@ -1,0 +1,271 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: b1013586b7fe82fd6553d2ecab4616bbbe7682edb55b7237e0e6feddf92b784e
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-rlur3uxl\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 011ec165e69457689e703da637b22287e0c30694d639f0709bea254c2fe480e5
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-rlur3uxl\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 1e8dcb17290c8d9acbce3fee068143dc2bcce246b0f48b245a52e48abb14d4cb
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-rlur3uxl\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 928a997007ae12a1e39a70f1619b7efa6c8721b040abb6d6a2a57ce2434905d7
+  working.kicad_sch: 0841d0b483126dbd42daf7be3f75e442aaa8f670812a9980c0e206bf1126705f
+  working.kicad_pro: 1e8dcb17290c8d9acbce3fee068143dc2bcce246b0f48b245a52e48abb14d4cb
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 14
+  symbols_converted: 1
+  symbols_skipped: 29
+footprints:
+- reference: J11
+  source: Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J10
+  source: Connector_PinHeader_2.54mm:PinHeader_2x08_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J8
+  source: Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C3
+  source: Capacitor_THT:CP_Radial_D5.0mm_P2.50mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U1
+  source: Package_DIP:DIP-8_W7.62mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R5
+  source: Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C1
+  source: Capacitor_THT:C_Rect_L4.0mm_W2.5mm_P2.50mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Horizontal
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 85b0f5a3-d7d4-4534-95f7-e7c4bf5ed5cc
+- reference: C2
+  source: Capacitor_THT:C_Rect_L4.0mm_W2.5mm_P2.50mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R4
+  source: Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R3
+  source: Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R2
+  source: Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P7.62mm_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C4
+  source: Capacitor_THT:CP_Radial_D5.0mm_P2.50mm
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - '#PWR0114'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0115'
+  source: power:+12V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector_Generic:Conn_01x02
+  status: converted
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+  target: OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+  linked_uuid: 14b9b1d6-7928-4ddf-9b57-08bd227e1335
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: Amplifier_Operational:TL072
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0103'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0107'
+  source: power:+12V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0102'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J10
+  source: Connector_Generic:Conn_01x16
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0106'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: Device:R
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R4
+  source: Device:R
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0117'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C4
+  source: Device:C_Polarized
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0112'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0116'
+  source: power:+12V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0118'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C3
+  source: Device:C_Polarized
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0110'
+  source: power:-12V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C2
+  source: Device:C
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0113'
+  source: power:-12V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: Amplifier_Operational:TL072
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0101'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R5
+  source: Device:R
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J8
+  source: Connector_Generic:Conn_02x05_Odd_Even
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: Amplifier_Operational:TL072
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R3
+  source: Device:R
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: Device:C
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0105'
+  source: power:-12V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J11
+  source: Connector_Generic:Conn_01x16
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R2
+  source: Device:R
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 14
+  netlist_nets: 18
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

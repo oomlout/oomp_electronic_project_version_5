@@ -1,0 +1,41 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: aabbc56e04b16d6d094b680a21d36eca50b8319311390d38bba26acf2599d670
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-2wpsgx5z\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: f108347393c97929fcedccae60ab8dc5181b438c88e38ddaf187c583827d0131
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-2wpsgx5z\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 19c3ddf4a222ab719c50be8c8f31647f6ad4778b2850d6130ffd119774852463
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-2wpsgx5z\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: dc2bbf1ca11ef47e41741b6ef17f8ab866cdc4d5c080b987264d4165e8790bae
+  working.kicad_sch: ce7bad6de59a279fb61728a3585d0c4824a0e3f56ad701832d5945cddb17c47c
+  working.kicad_pro: 19c3ddf4a222ab719c50be8c8f31647f6ad4778b2850d6130ffd119774852463
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 1
+  symbols_converted: 0
+  symbols_skipped: 1
+footprints:
+- reference: L101
+  source: my_footprints:coil_large
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - L101
+  source: New_Library:coil_s
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 1
+  netlist_nets: 1
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

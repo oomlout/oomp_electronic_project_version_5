@@ -1,0 +1,91 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "a8c41bab2578dea27c98af8dbfbb18fa44c3ada2751c29c74ceeac1af9a40717",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-swb_t_4b\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "92593e1f436b145ba9789446fd81959976ea7b4142f4d4a63b0885fd77852e11",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-swb_t_4b\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "d0eabd7c3dc6ef6d039451d38f210d56b9600a67f15847273f9189c9d0690db3",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-swb_t_4b\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    },
+    "source_eagle.sch": {
+      "sha256": "af398279c1b9aafb6579d4e2e024fa18d596574baeed89480e0336ff1f8e4fdf",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-swb_t_4b\\oomp_project_input\\data\\source_eagle.sch"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "acd6ec751e6e305e5a78a096f5ee823658574b49dffbc26fea0cb65d4f33ae25",
+    "working.kicad_sch": "2a6013e9ea50360be36f0e216512cd8f7c09aaea82f2073e30e5dfd509494c25",
+    "working.kicad_pro": "d0eabd7c3dc6ef6d039451d38f210d56b9600a67f15847273f9189c9d0690db3",
+    "sym-lib-table": "21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786",
+    "fp-lib-table": "01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 3,
+    "symbols_converted": 0,
+    "symbols_skipped": 3
+  },
+  "footprints": [
+    {
+      "reference": "BT2",
+      "source": "footprints:BLM_18650_PC4",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "P1",
+      "source": "Terminal_Blocks:TerminalBlock_Pheonix_PT-3.5mm_2pol",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "BT1",
+      "source": "footprints:KEYSTONE_1048",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "BT1"
+      ],
+      "source": "cache:2X_Battery_Holder",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "P1"
+      ],
+      "source": "cache:CONN_01X02",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "BT2"
+      ],
+      "source": "cache:2X_Battery_Holder",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 3,
+    "netlist_nets": 2,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}

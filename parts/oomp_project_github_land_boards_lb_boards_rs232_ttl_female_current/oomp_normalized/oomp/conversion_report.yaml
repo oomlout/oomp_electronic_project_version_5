@@ -1,0 +1,199 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 410d12e89e06437c4e77eb11de3a2c9ec02e440b6a6f00c73a5482b13c22c87b
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-_z5cdf9p\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 8f47bef6f017caf63dfdd4ba7f7ff50926c0825483383bcaf6fd6333c3b800e5
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-_z5cdf9p\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 60c137d22eb99774d717f019a79cb15305a42280ef9c07d87ad625a2e6737f7a
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-_z5cdf9p\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 3a8182e151bad14878229db7cf6728ce1ca793fac94c61f7e80b71aafaa42315
+  working.kicad_sch: b04f64dd7a741a1cf94dbb1043b3ca53e1c47f01446c55b1b5f1bb8850fa4479
+  working.kicad_pro: 60c137d22eb99774d717f019a79cb15305a42280ef9c07d87ad625a2e6737f7a
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 10
+  symbols_converted: 0
+  symbols_skipped: 18
+footprints:
+- reference: H1
+  source: Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C1
+  source: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005e9b0e11
+- reference: J1
+  source: Connector_Dsub:DSUB-9_Female_Horizontal_P2.77x2.84mm_EdgePinOffset4.94mm_Housed_MountingHolesOffset7.48mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C4
+  source: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005e9b0eda
+- reference: C3
+  source: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005e9b0f0a
+- reference: U1
+  source: Package_SO:SOIC-16_3.9x9.9mm_P1.27mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C2
+  source: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005e9b0fa6
+- reference: C5
+  source: Capacitor_SMD:C_1206_3216Metric_Pad1.42x1.75mm_HandSolder
+  status: skipped
+  oomp_id: electronic_capacitor_1206_10_micro_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005e9b1b37
+- reference: H2
+  source: Connector_PinHeader_2.54mm:PinHeader_2x04_P2.54mm_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+- reference: BD-49X49
+  source: LandBoards_BoardOutlines:BD-49X49
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - U1
+  source: Interface_UART:ICL3232
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector:DB9_Female_MountingHoles
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: Device:C_Small
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: Embedded symbol differs from the installed KiCad master.
+  linked_uuid: 00000000-0000-0000-0000-00005d728776
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR03'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C2
+  source: Device:C_Small
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: Embedded symbol differs from the installed KiCad master.
+  linked_uuid: 00000000-0000-0000-0000-00005d728cce
+  file: kicad_file.kicad_sch
+- references:
+  - C3
+  source: Device:C_Small
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: Embedded symbol differs from the installed KiCad master.
+  linked_uuid: 00000000-0000-0000-0000-00005d728cf8
+  file: kicad_file.kicad_sch
+- references:
+  - C4
+  source: Device:C_Small
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: Embedded symbol differs from the installed KiCad master.
+  linked_uuid: 00000000-0000-0000-0000-00005d728d2a
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0101'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - BRD1
+  source: LandBoards:COUPON
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C5
+  source: Device:C_Small
+  status: skipped
+  oomp_id: electronic_capacitor_1206_10_micro_farad
+  reason: Embedded symbol differs from the installed KiCad master.
+  linked_uuid: 00000000-0000-0000-0000-00005e9b3094
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR04'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H1
+  source: LandBoards_Cards:FTDI
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H2
+  source: Connector_Generic:Conn_02x04_Odd_Even
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0102'
+  source: power:VCC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0103'
+  source: power:VCC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0104'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 10
+  netlist_nets: 21
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

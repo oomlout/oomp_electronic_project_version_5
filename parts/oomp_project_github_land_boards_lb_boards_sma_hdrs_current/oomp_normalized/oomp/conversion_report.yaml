@@ -1,0 +1,74 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 56475744da4a0a77d15e51e75139644d91cca11e303682e7dc6ac2eefa2a0e5e
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-8k6yharc\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 227f7b0e94df9e7ead4a15a1dee673324118ac192a058c5c326814aad73d89e4
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-8k6yharc\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: fd8d3fc98e5510610bfcadc9ba8ff88fb8b2182410b34a0c9c73af82c4bade5f
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-8k6yharc\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: fa8cf87a745d28ae069b48dc15bb560629b7db43dbebf3f9ecfd3de85a6185ed
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-8k6yharc\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 68bfbc0175adc815668fe4c8ae59ee3afd972c66dbd866cfce830aefa60aec3d
+  working.kicad_sch: ed83282870589200fe16993f8a7c3a3e5062201fec1e6789c9b7be121dc327a2
+  working.kicad_pro: fd8d3fc98e5510610bfcadc9ba8ff88fb8b2182410b34a0c9c73af82c4bade5f
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 3
+  symbols_converted: 0
+  symbols_skipped: 3
+footprints:
+- reference: P1
+  source: Connector_Coaxial:SMA_Samtec_SMA-J-P-H-ST-EM1_EdgeMount
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-0000618cedc7
+- reference: J2
+  source: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-0000618cedde
+symbols:
+- references:
+  - P1
+  source: cache:LandBoards_Conns_BNC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: cache:Connector_Generic_Conn_01x04
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: c6196556-896a-5dc4-a404-bd7f30315ca0
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: cache:Connector_Generic_Conn_01x03
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 20a47bea-7a10-54a4-88a5-d7373d8d6294
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 3
+  netlist_nets: 2
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

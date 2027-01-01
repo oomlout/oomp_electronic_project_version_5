@@ -1,0 +1,201 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: bf03f1d2b5fb9d19885ae05aa086ca824134140c3796e5de14b6e1576ef16a0a
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-wlk368nc\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: ace7699432cdd1b8bd551726c05650db5d43c8303dc3a5751ad0d3df98b2712b
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-wlk368nc\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 5022d1e6582655e4104772dd58d9f47e0b83c7e0bee96b8349be63fa5b5c6454
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-wlk368nc\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 327a23c2d88b115f66b6cd6d782c7778895f702939686ab9ff00dc33e68ddc28
+  working.kicad_sch: 041f5797a328fb7fa0b0ae8529d42ff04a7f4a822ce1284b1a17b8d51cf26e24
+  working.kicad_pro: 5022d1e6582655e4104772dd58d9f47e0b83c7e0bee96b8349be63fa5b5c6454
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 11
+  symbols_converted: 2
+  symbols_skipped: 16
+footprints:
+- reference: MTG3
+  source: MTG-4-40
+  status: skipped
+  reason: No approved OOMP match.
+- reference: MTG4
+  source: MTG-4-40
+  status: skipped
+  reason: No approved OOMP match.
+- reference: MTG2
+  source: MTG-4-40
+  status: skipped
+  reason: No approved OOMP match.
+- reference: MTG1
+  source: MTG-4-40
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U2
+  source: Package_SO:SOIC-14_3.9x8.7mm_P1.27mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U1
+  source: Package_SO:SOIC-14_3.9x8.7mm_P1.27mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Horizontal
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_12_pin
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005dd4a630
+- reference: C2
+  source: Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 2f05fd14-5f11-4727-b82f-3500a0f04cfd
+- reference: J2
+  source: Connector_PinHeader_2.54mm:PinHeader_1x12_P2.54mm_Horizontal
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_12_pin
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: aebbc659-2207-4ef5-b8bf-31c56fdf99ef
+- reference: TEST
+  source: LandBoards_Marking:TEST_BLK-REAR
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C1
+  source: Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: f98c8b37-df06-44d5-9c80-f68add38cb35
+symbols:
+- references:
+  - '#PWR02'
+  source: SD_CARD_X49-rescue:GND-RESCUE-GRID49-GRID49-rescue-PS2X49-rescue
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: power:VCC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - MTG1
+  source: SD_CARD_X49-rescue:CONN_1-GRID49-rescue-PS2X49-rescue
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - MTG2
+  source: SD_CARD_X49-rescue:CONN_1-GRID49-rescue-PS2X49-rescue
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - MTG4
+  source: SD_CARD_X49-rescue:CONN_1-GRID49-rescue-PS2X49-rescue
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - MTG3
+  source: SD_CARD_X49-rescue:CONN_1-GRID49-rescue-PS2X49-rescue
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C2
+  source: SD_CARD_X49-rescue:C-RESCUE-GRID49-GRID49-rescue-PS2X49-rescue
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 00000000-0000-0000-0000-000051cca2ce
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: SD_CARD_X49-rescue:C-RESCUE-GRID49-GRID49-rescue-PS2X49-rescue
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 00000000-0000-0000-0000-000057f0f90c
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0101'
+  source: power:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0102'
+  source: power:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U2
+  source: LandBoards_Semis:TXS0104
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0103'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0104'
+  source: power:VCC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector_Generic:Conn_01x12
+  status: converted
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_12_pin
+  target: OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_12_pin
+  linked_uuid: 11eb557e-a7c2-436d-a0a9-d2090a87586c
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: Connector_Generic:Conn_01x12
+  status: converted
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_12_pin
+  target: OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_12_pin
+  linked_uuid: 745d0277-7305-41f7-93c6-aa22db64d773
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0105'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - TEST1
+  source: LandBoards:COUPON
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: LandBoards_Semis:TXS0104
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 11
+  netlist_nets: 23
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

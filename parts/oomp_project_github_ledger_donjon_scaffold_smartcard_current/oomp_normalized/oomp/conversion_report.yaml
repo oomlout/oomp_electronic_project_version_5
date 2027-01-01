@@ -1,0 +1,253 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: c14021d2eee31b6ca50994bc356353a0b9afc722fe639a27835fd20394055efa
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-fke5hpwy\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 9e62a64cf1c05a2d60a1653d7a44b339b83e5f4eda1d726be56fdd115937644e
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-fke5hpwy\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 91168c9442387ebe903e74f57113392a304d33b9e21d7e2d735ff99f309898dc
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-fke5hpwy\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: adb3ad4dc622b536ca8137a6a5eb50f8376d4537a48e45b41d0a88b03cf2d250
+  working.kicad_sch: da14687446d6447238c6aa953b87cfcbff4dd62c46a4adda66df3a8bb1979360
+  working.kicad_pro: 91168c9442387ebe903e74f57113392a304d33b9e21d7e2d735ff99f309898dc
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 11
+  symbols_converted: 2
+  symbols_skipped: 26
+footprints:
+- reference: TP33
+  source: TestPoint:TestPoint_Pad_D1.5mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: TP18
+  source: TestPoint:TestPoint_Pad_D1.5mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: TP19
+  source: TestPoint:TestPoint_Pad_D1.5mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: TP21
+  source: TestPoint:TestPoint_Pad_D1.5mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: TP20
+  source: TestPoint:TestPoint_Pad_D1.5mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: LOGO1
+  source: mykicadlibs:donjon-2000
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: Resistor_SMD:R_0603_1608Metric
+  status: skipped
+  oomp_id: electronic_resistor_0603_100000_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005c2fc173
+- reference: U1
+  source: mykicadlibs:AMPHENOL_SMARTCARD_7334L2622F04LF
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: Connector_PinSocket_2.54mm:PinSocket_2x10_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: Connector_PinSocket_2.54mm:PinSocket_2x10_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R2
+  source: Resistor_SMD:R_0603_1608Metric
+  status: skipped
+  oomp_id: electronic_resistor_0603_10000_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005d39223b
+symbols:
+- references:
+  - TP18
+  source: Connector:TestPoint
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - TP33
+  source: Connector:TestPoint
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0108'
+  source: power:GNDA
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: mylib:SMARTCARD_CTNC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - TP19
+  source: Connector:TestPoint
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - TP20
+  source: Connector:TestPoint
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - TP21
+  source: Connector:TestPoint
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: Device:R_Small
+  status: converted
+  oomp_id: electronic_resistor_0603_100000_ohm
+  target: OOMP:electronic_resistor_0603_100000_ohm
+  linked_uuid: 00000000-0000-0000-0000-00005c17cf9b
+  file: kicad_file.kicad_sch
+- references:
+  - R2
+  source: Device:R_Small
+  status: converted
+  oomp_id: electronic_resistor_0603_10000_ohm
+  target: OOMP:electronic_resistor_0603_10000_ohm
+  linked_uuid: 00000000-0000-0000-0000-00005c1849d9
+  file: kicad_file.kicad_sch
+- references:
+  - LOGO1
+  source: mylib:DUNGEON_LOGO
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0111'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector_Generic:Conn_02x10_Odd_Even
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0101'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0102'
+  source: power:GNDA
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0103'
+  source: power:VDDA
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0104'
+  source: power:VDDA
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0105'
+  source: power:VDDA
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0106'
+  source: power:VDD
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0107'
+  source: power:VDD
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: Connector_Generic:Conn_02x10_Odd_Even
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#FLG0101'
+  source: power:PWR_FLAG
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0109'
+  source: power:GNDA
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#FLG0102'
+  source: power:PWR_FLAG
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0110'
+  source: power:VDD
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#FLG0103'
+  source: power:PWR_FLAG
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0112'
+  source: power:VDDA
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#FLG0104'
+  source: power:PWR_FLAG
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0113'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 11
+  netlist_nets: 43
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

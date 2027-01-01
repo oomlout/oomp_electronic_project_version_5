@@ -1,0 +1,118 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: f171d5148173eeee8403dd92bd3f929883c1cf28e81226380f3d61f50723f66a
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-enne717n\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 511fa0665c671624d90170e74b1d0347a6884feff22457f7f3ffed8c284899bc
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-enne717n\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: a82f56fb95fc7c58c01a0df4b7ae49310ddb7e82dff7642cecb3fafd4ce43924
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-enne717n\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: d024de74f111e749dec5a8ac8fb9f1a22b0ab53d5f06fbb96571bd91c0cfa586
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-enne717n\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: ef77d4cc0814216204e30b1ea98ccf6d47d99874b2546a1325d4876d2d585ae2
+  working.kicad_sch: c3983a9c92cb00981019f63745ce02e0068983dd6d6849df3462a6243fc55431
+  working.kicad_pro: a82f56fb95fc7c58c01a0df4b7ae49310ddb7e82dff7642cecb3fafd4ce43924
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 8
+  symbols_converted: 0
+  symbols_skipped: 8
+footprints:
+- reference: J1
+  source: PIN_ARRAY_20X2
+  status: skipped
+  reason: No approved OOMP match.
+- reference: MTG2
+  source: MTG-2.75MM
+  status: skipped
+  reason: No approved OOMP match.
+- reference: MTG1
+  source: MTG-2.75MM
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J3
+  source: PIN_ARRAY_2X1
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J4
+  source: PIN_ARRAY_2X1
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: PIN_ARRAY_20X2
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: SM0805
+  status: skipped
+  reason: No approved OOMP match.
+- reference: D1
+  source: SM0603
+  status: skipped
+  oomp_id: electronic_led_0603
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-000054306a37
+symbols:
+- references:
+  - J2
+  source: cache:RASPIOPLUS
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - MTG2
+  source: cache:CONN_1
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - MTG1
+  source: cache:CONN_1
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: cache:RASPIOPLUS
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J3
+  source: cache:CONN_2
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J4
+  source: cache:CONN_2
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - D1
+  source: cache:LED
+  status: skipped
+  oomp_id: electronic_led_0603
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: dbc2bf09-0be3-5546-b7b3-db6c7891c7d5
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: cache:R
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 8
+  netlist_nets: 36
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly
