@@ -1,0 +1,64 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 03fcda7682d93fb6e716784f9491dd31e5bfcdc32daa54aae06260f24391429d
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-fadrba7v\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 3cf6b407dfb367890296c792d61cef3318a518b0fd1fb398a4a2fad1303ed7c5
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-fadrba7v\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: c361251fc390d91a438cceae70e55b898ea7bf0d7cfe5af8302054c0de013afd
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-fadrba7v\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 895e2d0fff672535bc3fbf668a3919baf6de969ee17bbb3b5f2ceb78e149a613
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-fadrba7v\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: f6bf5c7316830464fd1fd4a935e0dc54c9d2cf89b4df4e8d2e0d5191c382791c
+  working.kicad_sch: 5d3a2d64dbc79c8db5c8fd3d6587250891978e170f8b9312a51213a209ec8f02
+  working.kicad_pro: c361251fc390d91a438cceae70e55b898ea7bf0d7cfe5af8302054c0de013afd
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 3
+  symbols_converted: 0
+  symbols_skipped: 3
+footprints:
+- reference: P101
+  source: vna_footprints:3221-40-0100-00_conn40
+  status: skipped
+  reason: No approved OOMP match.
+- reference: P102
+  source: vna_footprints:ti_booster40
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U101
+  source: vna_footprints:snail
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - P102
+  source: cache:CONN_01X40
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - P101
+  source: cache:CONN_01X40
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U101
+  source: cache:mounting_box
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 3
+  netlist_nets: 40
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

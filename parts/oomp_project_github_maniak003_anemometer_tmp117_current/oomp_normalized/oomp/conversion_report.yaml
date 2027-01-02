@@ -1,0 +1,141 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: b9d5829dcec124e519874bbe7654e60790151aef8a0ff7e79eeb380ffae7c7e2
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-y1vm649c\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 645f6e3e6179e002619b4272244c364547886ff32123c5015d01231307b7ce3b
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-y1vm649c\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: a32da2a835cd08717ea0d84476e893f863b95864a9efc752e54e3bab6dc9bf57
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-y1vm649c\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 6500af702131c2eced3a75aed19a4a8bcb535cd481a405e5d44d63555e9b1bfa
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-y1vm649c\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 1f6c06535a3f5d109950dd740fb6675eebffdfa9500617c20a6c1b444f9a77f8
+  working.kicad_sch: 23528119f60813513b1e95350bd66fbca62f347736f6726e795309f86f4f81d6
+  working.kicad_pro: a32da2a835cd08717ea0d84476e893f863b95864a9efc752e54e3bab6dc9bf57
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 8
+  symbols_converted: 0
+  symbols_skipped: 10
+footprints:
+- reference: D1
+  source: My-library:TMP117
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: My-library:SMD-CONN
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J4
+  source: My-library:SMD-CONN
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J3
+  source: My-library:SMD-CONN
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: My-library:SMD-CONN
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: Resistor_SMD:R_0402_1005Metric
+  status: skipped
+  oomp_id: electronic_resistor_0402_5100_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-0000623b3a2a
+- reference: R2
+  source: Resistor_SMD:R_0402_1005Metric
+  status: skipped
+  oomp_id: electronic_resistor_0402_5100_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-0000623b3a39
+- reference: C1
+  source: Capacitor_SMD:C_0402_1005Metric
+  status: skipped
+  oomp_id: electronic_capacitor_0402_100_nano_farad
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00006249ac5c
+symbols:
+- references:
+  - D1
+  source: cache:TMP117-rescue_TMP117-My_Library-TMP117-rescue-TMP117-rescue
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0101'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: cache:TMP117-rescue_Conn-My_Library-TMP117-rescue-TMP117-rescue
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: cache:TMP117-rescue_Conn-My_Library-TMP117-rescue-TMP117-rescue
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J3
+  source: cache:TMP117-rescue_Conn-My_Library-TMP117-rescue-TMP117-rescue
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J4
+  source: cache:TMP117-rescue_Conn-My_Library-TMP117-rescue-TMP117-rescue
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: cache:Device_R
+  status: skipped
+  oomp_id: electronic_resistor_0402_5100_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 32325ad8-36b5-530c-8c71-c3a1cb0c2984
+  file: kicad_file.kicad_sch
+- references:
+  - R2
+  source: cache:Device_R
+  status: skipped
+  oomp_id: electronic_resistor_0402_5100_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 28a8bd67-785d-5d5c-9031-ca9088d29dd8
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: cache:Device_C
+  status: skipped
+  oomp_id: electronic_capacitor_0402_100_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: c33600e4-f498-5d67-87f2-1b90b8d094f4
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0103'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 8
+  netlist_nets: 5
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly
