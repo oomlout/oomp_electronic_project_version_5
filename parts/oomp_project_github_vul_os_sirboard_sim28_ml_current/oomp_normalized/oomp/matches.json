@@ -1,0 +1,716 @@
+{
+  "catalogue_sha256": "128504fd1476ded506855f595b5a998f47eb8f2e72c4021c806e5aff457eafdc",
+  "analysis_sha256": "6afd26a6f084beddea9d7bc8fca768c68c020aaeef9a2b60f8e299a27aaeb592",
+  "pcb_sha256": "466792c2855b6123726602eb66ac528874cecfbba61b0b93c2fc31cf46969d73",
+  "references": {
+    "#PWR0101": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "GND",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "#PWR0103": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "GND",
+        "mpn": null
+      },
+      "reasons": [
+        "The symbol has no physical PCB/OOMP part requirement."
+      ],
+      "candidates": []
+    },
+    "AE1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "Antenna_Shield",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "BT1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "Battery_Cell",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "C1": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_capacitor_0603_4_7_micro_farad",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_capacitor_0603_4_7_micro_farad",
+      "inferred": {
+        "kind": "capacitor",
+        "package_size": "0603",
+        "value": "4.7uF",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "C2": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_capacitor_0603_100_nano_farad",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_capacitor_0603_100_nano_farad",
+      "inferred": {
+        "kind": "capacitor",
+        "package_size": "0603",
+        "value": "100nF",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "C3": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_capacitor_0805_10_micro_farad",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_capacitor_0805_10_micro_farad",
+      "inferred": {
+        "kind": "capacitor",
+        "package_size": "0805",
+        "value": "10uF",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "C4": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_capacitor_0805_10_micro_farad",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_capacitor_0805_10_micro_farad",
+      "inferred": {
+        "kind": "capacitor",
+        "package_size": "0805",
+        "value": "10uF",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "C5": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "capacitor",
+        "package_size": "0603",
+        "value": "NC",
+        "mpn": null
+      },
+      "reasons": [
+        "The component value could not be normalized into an OOMP ID."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_capacitor_0603_1_nano_farad",
+          "score": 0.1433,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0603_2_nano_farad",
+          "score": 0.1433,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0603_2_pico_farad",
+          "score": 0.1433,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0603_3_nano_farad",
+          "score": 0.1433,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0603_4_pico_farad",
+          "score": 0.1433,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        }
+      ]
+    },
+    "C7": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "capacitor",
+        "package_size": "0603",
+        "value": "NC",
+        "mpn": null
+      },
+      "reasons": [
+        "The component value could not be normalized into an OOMP ID."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_capacitor_0603_1_nano_farad",
+          "score": 0.1433,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0603_2_nano_farad",
+          "score": 0.1433,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0603_2_pico_farad",
+          "score": 0.1433,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0603_3_nano_farad",
+          "score": 0.1433,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
+          "oomp_id": "electronic_capacitor_0603_4_pico_farad",
+          "score": 0.1433,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        }
+      ]
+    },
+    "G***": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "LOGO",
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "H1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_2_7_mm_round_plated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": "MountingHole",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "mechanical_mounting_hole_5_mm_round_plated",
+          "score": 0.5504,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "mechanical_mounting_hole_5_mm_round_unplated",
+          "score": 0.5428,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "mechanical_mounting_hole_2_5_mm_round_plated",
+          "score": 0.542,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "mechanical_mounting_hole_2_5_mm_round_unplated",
+          "score": 0.5344,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "mechanical_mounting_hole_1_5_mm_round_plated",
+          "score": 0.5341,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    },
+    "H2": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_2_7_mm_round_plated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": "MountingHole",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "mechanical_mounting_hole_5_mm_round_plated",
+          "score": 0.5504,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "mechanical_mounting_hole_5_mm_round_unplated",
+          "score": 0.5428,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "mechanical_mounting_hole_2_5_mm_round_plated",
+          "score": 0.542,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "mechanical_mounting_hole_2_5_mm_round_unplated",
+          "score": 0.5344,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "mechanical_mounting_hole_1_5_mm_round_plated",
+          "score": 0.5341,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    },
+    "H3": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_2_7_mm_round_plated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": "MountingHole",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "mechanical_mounting_hole_5_mm_round_plated",
+          "score": 0.5504,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "mechanical_mounting_hole_5_mm_round_unplated",
+          "score": 0.5428,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "mechanical_mounting_hole_2_5_mm_round_plated",
+          "score": 0.542,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "mechanical_mounting_hole_2_5_mm_round_unplated",
+          "score": 0.5344,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "mechanical_mounting_hole_1_5_mm_round_plated",
+          "score": 0.5341,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    },
+    "H4": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": "mechanical_mounting_hole_2_7_mm_round_plated",
+      "inferred": {
+        "kind": "mounting_hole",
+        "package_size": null,
+        "value": "MountingHole",
+        "mpn": null
+      },
+      "reasons": [
+        "Component family was inferred, but package size was not."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "mechanical_mounting_hole_5_mm_round_plated",
+          "score": 0.5504,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "mechanical_mounting_hole_5_mm_round_unplated",
+          "score": 0.5428,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "mechanical_mounting_hole_2_5_mm_round_plated",
+          "score": 0.542,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "mechanical_mounting_hole_2_5_mm_round_unplated",
+          "score": 0.5344,
+          "reasons": [
+            "same component family"
+          ]
+        },
+        {
+          "oomp_id": "mechanical_mounting_hole_1_5_mm_round_plated",
+          "score": 0.5341,
+          "reasons": [
+            "same component family"
+          ]
+        }
+      ]
+    },
+    "IC1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "SIM28M",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    },
+    "J1": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_5_pin",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_5_pin",
+      "inferred": {
+        "kind": "connector_header",
+        "package_size": null,
+        "value": "Conn_01x05",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "J2": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_5_pin",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_5_pin",
+      "inferred": {
+        "kind": "connector_header",
+        "package_size": null,
+        "value": "Conn_01x05",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "JP2": {
+      "status": "not_applicable",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "SolderJumper_2_Bridged",
+        "mpn": null
+      },
+      "reasons": [
+        "PCB artwork, labels, fiducials, test points and copper features do not require a purchased component."
+      ],
+      "candidates": []
+    },
+    "PWR": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_led_0603",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_led_0603",
+      "inferred": {
+        "kind": "led",
+        "package_size": "0603",
+        "value": "LED",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "R1": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0603_100_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_0603_100_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "0603",
+        "value": "100R",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "R2": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0603_100_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_0603_100_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "0603",
+        "value": "100R",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "R3": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0603_10000_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_0603_10000_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "0603",
+        "value": "10K",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "R4": {
+      "status": "matched",
+      "accepted": true,
+      "oomp_id": "electronic_resistor_0603_0_ohm",
+      "confidence": 1.0,
+      "proposed_oomp_id": "electronic_resistor_0603_0_ohm",
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "0603",
+        "value": "0R",
+        "mpn": null
+      },
+      "reasons": [
+        "Exact OOMP ID resolved from the recorded component identity and package evidence."
+      ],
+      "candidates": []
+    },
+    "R6": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": "resistor",
+        "package_size": "0603",
+        "value": "680E",
+        "mpn": null
+      },
+      "reasons": [
+        "The component value could not be normalized into an OOMP ID."
+      ],
+      "candidates": [
+        {
+          "oomp_id": "electronic_resistor_0603_180_ohm",
+          "score": 0.1667,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_0603_680_ohm",
+          "score": 0.1667,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_0603_820_ohm",
+          "score": 0.1667,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_0603_1800_ohm",
+          "score": 0.1651,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        },
+        {
+          "oomp_id": "electronic_resistor_0603_2800_ohm",
+          "score": 0.1651,
+          "reasons": [
+            "same component family",
+            "same package size"
+          ]
+        }
+      ]
+    },
+    "U1": {
+      "status": "unmatched",
+      "accepted": false,
+      "oomp_id": null,
+      "confidence": 0.0,
+      "proposed_oomp_id": null,
+      "inferred": {
+        "kind": null,
+        "package_size": null,
+        "value": "AP2127K-3.3",
+        "mpn": null
+      },
+      "reasons": [
+        "No supported OOMP component family could be inferred."
+      ],
+      "candidates": []
+    }
+  }
+}

@@ -1,0 +1,148 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 79274ef7fef75d4a2be99038de3021cbdb5139fbc5071708843f7b0b3f32fdc8
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-74w9_rud\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 721d9c5c86a49f4f1fc58292d75a87e320a67789724700d819daff58c9eb881a
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-74w9_rud\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 4b37ea57cc9e6837ed8fc91213052c7c2b2d7cf76742cb234faff803f62514fa
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-74w9_rud\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 95769378d504ea0fc026dfe2e5117cd6cf74b6c21b64153fb7816d182eaa2a8c
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-74w9_rud\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 04babc98a702ebc1a3229d6ba45ddf6004f2bea0ba01ec4e3bafb2aab45f871b
+  working.kicad_sch: e8f1c7e3c714252e5d9ab812b1cc575ae865393373aa89d0a5645ac0e7bbc345
+  working.kicad_pro: 4b37ea57cc9e6837ed8fc91213052c7c2b2d7cf76742cb234faff803f62514fa
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 10
+  symbols_converted: 0
+  symbols_skipped: 10
+footprints:
+- reference: H2
+  source: SirBoardLibrary:MountingHole_M2.5_SirBoard
+  status: skipped
+  reason: No approved OOMP match.
+- reference: H4
+  source: SirBoardLibrary:MountingHole_M2.5_SirBoard
+  status: skipped
+  reason: No approved OOMP match.
+- reference: ESP-12F
+  source: RF_Module:ESP-12E
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J3
+  source: Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Horizontal
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005e9d273a
+- reference: G***
+  source: logo:SirBoard112x35
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005e9e0781
+- reference: J2
+  source: Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005e9e079d
+- reference: REF**
+  source: Symbol:OSHW-Logo2_9.8x8mm_SilkScreen
+  status: skipped
+  reason: No approved OOMP match.
+- reference: G***
+  source: logo:logo94x134
+  status: skipped
+  reason: No approved OOMP match.
+- reference: G***
+  source: logo:SirBoard127x40
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - H1
+  source: cache:Mechanical_MountingHole
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H2
+  source: cache:Mechanical_MountingHole
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H3
+  source: cache:Mechanical_MountingHole
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H4
+  source: cache:Mechanical_MountingHole
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - ESP-12F
+  source: cache:RF_Module_ESP-12F
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0101'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0102'
+  source: cache:power_VCC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J3
+  source: cache:Connector_Generic_Conn_01x06
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 7cdf9ed2-b351-5fd2-93e9-aa8173d15654
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: cache:Connector_Generic_Conn_01x08
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: b5a882e1-8da5-5f99-9670-771acb409868
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: cache:Connector_Generic_Conn_01x08
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 6204ef23-2c57-51a1-9489-20c6001aa81c
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 8
+  netlist_nets: 24
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

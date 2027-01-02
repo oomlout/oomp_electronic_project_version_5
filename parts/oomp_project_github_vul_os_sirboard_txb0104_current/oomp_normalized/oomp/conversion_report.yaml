@@ -1,0 +1,124 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 85cbc1f3cc8c94f064c180a2e8c6b7af739585b91215a646336167a52ec627d8
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-lb2t7cw4\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: affec62162e88956917e337cddb32aa74bdd03801aa9d037d10b8c4fd0713d70
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-lb2t7cw4\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: fd8d3fc98e5510610bfcadc9ba8ff88fb8b2182410b34a0c9c73af82c4bade5f
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-lb2t7cw4\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: cb309d052a02d9afbf426aaaf4409469e3a6c86769019305d3ff0250ebed4d74
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-lb2t7cw4\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 79262a2813d8ca09653386664f29e47690c1894b3f4e40b5301302ec8b0dc4b8
+  working.kicad_sch: 5e504dbd962ae8990b7b74ef4c15396b0664c49d37439e946c633664e1422b23
+  working.kicad_pro: fd8d3fc98e5510610bfcadc9ba8ff88fb8b2182410b34a0c9c73af82c4bade5f
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 8
+  symbols_converted: 0
+  symbols_skipped: 6
+footprints:
+- reference: C1
+  source: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005d2e4d01
+- reference: C2
+  source: Capacitor_SMD:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005d2e4d12
+- reference: J1
+  source: Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005d2e4d2c
+- reference: J2
+  source: Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005d2e4d46
+- reference: R1
+  source: Resistor_SMD:R_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+  status: skipped
+  oomp_id: electronic_resistor_0805_4700_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005d2ef6b7
+- reference: TXB0104
+  source: Package_SO:TSSOP-14_4.4x5mm_P0.65mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: G***
+  source: logo:logo42x59
+  status: skipped
+  reason: No approved OOMP match.
+- reference: G***
+  source: logo:SirBoard60x21
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - C2
+  source: cache:Device_C
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: e673af10-0a00-5ea1-bf6c-d5d2345e874c
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: cache:Device_C
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: aed09a20-31bd-5b3d-b7c6-ced866a240d2
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: cache:Connector_Generic_Conn_01x06
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 803582d1-1649-5c49-969a-be3515f61a77
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: cache:Connector_Generic_Conn_01x06
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: f2cdf3be-5e84-5c97-bf1b-629785c9be70
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: cache:Device_R_US
+  status: skipped
+  oomp_id: electronic_resistor_0805_4700_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: bfa71dfe-f579-5d4e-9432-0127e9725683
+  file: kicad_file.kicad_sch
+- references:
+  - TXB0104
+  source: cache:Logic_LevelTranslator_TXB0104PW
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 6
+  netlist_nets: 14
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly
