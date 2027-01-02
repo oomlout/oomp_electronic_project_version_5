@@ -1,0 +1,200 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "SOT23"
+		(layer "F.Cu")
+		(descr "DIODE")
+		(property "Reference" "REF**"
+			(at -1.905 -1.905 0)
+			(layer "F.SilkS")
+			(uuid "e4cfc5c8-fa74-498a-bb8c-89eff18e47f6")
+			(effects
+				(font
+					(size 1.1684 1.1684)
+					(thickness 0.1016)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "SOT23"
+			(at -1.905 3.175 0)
+			(layer "F.Fab")
+			(uuid "59a34ab6-f523-4d99-a689-75d9faba3ec5")
+			(effects
+				(font
+					(size 1.1684 1.1684)
+					(thickness 0.1016)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "63c3e4fc-f355-44e1-87f4-0ca8593a6cb3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3c785303-12ed-40e1-99d6-91ed8c82f7f0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.4224 -0.6604)
+			(end -0.8636 -0.6604)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "9d790ac0-1be8-46aa-89d4-745adc6c1df8")
+		)
+		(fp_line
+			(start -1.4224 0.1524)
+			(end -1.4224 -0.6604)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7f53fbc7-aa75-432d-bb19-4db51ff44b9a")
+		)
+		(fp_line
+			(start 0.8636 -0.6604)
+			(end 1.4224 -0.6604)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "cbc4e86d-57e3-4c93-ade2-998e0fb45106")
+		)
+		(fp_line
+			(start 1.4224 -0.6604)
+			(end 1.4224 0.1524)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "618107d2-d94a-403b-8e07-5952001691be")
+		)
+		(fp_line
+			(start -1.4224 -0.6604)
+			(end 1.4224 -0.6604)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "cb13f40a-a64a-4f60-b3b5-20993ec1038c")
+		)
+		(fp_line
+			(start -1.4224 0.6604)
+			(end -1.4224 -0.6604)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "06726b67-0b5d-4e93-8ef4-716bcf9204d0")
+		)
+		(fp_line
+			(start 1.4224 -0.6604)
+			(end 1.4224 0.6604)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "898ef7b6-b07e-487c-b073-42e76c03e43a")
+		)
+		(fp_line
+			(start 1.4224 0.6604)
+			(end -1.4224 0.6604)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "5b9876f9-6821-4503-9c4a-46b9de04e881")
+		)
+		(fp_poly
+			(pts
+				(xy -1.1684 1.2954) (xy -0.7112 1.2954) (xy -0.7112 0.7112) (xy -1.1684 0.7112)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "0e80e08c-3379-462a-ba6a-73b3d94aa650")
+		)
+		(fp_poly
+			(pts
+				(xy -0.2286 -0.7112) (xy 0.2286 -0.7112) (xy 0.2286 -1.2954) (xy -0.2286 -1.2954)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "8ea45434-67ba-45ed-beee-a9f98500a7c6")
+		)
+		(fp_poly
+			(pts
+				(xy 0.7112 1.2954) (xy 1.1684 1.2954) (xy 1.1684 0.7112) (xy 0.7112 0.7112)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "37f5f040-6140-4655-9c31-cfb045c6bfe0")
+		)
+		(pad "1" smd rect
+			(at -0.95 1.1)
+			(size 1 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "e941ba8c-3d64-4f70-ad8e-ba850f506d0d")
+		)
+		(pad "2" smd rect
+			(at 0.95 1.1)
+			(size 1 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "e65f0260-96e3-4f90-a801-ce7026821ddf")
+		)
+		(pad "3" smd rect
+			(at 0 -1.1)
+			(size 1 1.4)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "5cc8cf06-8b54-440a-ada1-78121f1579a7")
+		)
+		(embedded_fonts no)
+	)
+)

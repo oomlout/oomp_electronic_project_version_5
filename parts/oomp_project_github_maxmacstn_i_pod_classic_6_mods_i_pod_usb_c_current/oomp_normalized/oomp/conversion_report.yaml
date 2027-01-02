@@ -1,0 +1,61 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 48bb227ac26ea909371eeef643c2edd4bd7ee7493ddf141b7466d97bcf4e985b
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-eg9utbdt\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: bed257cf27c7545fe905c12a5958f8a12ac457df54f5056e722d803b47885157
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-eg9utbdt\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 0463280afd1b22eb1bb653fc3f019df567964f0f53162c766c0e4fcd11be9b28
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-eg9utbdt\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 391f04277afa6a74204f080ee43ed6cca20a910dba4d6b9baa7cf72f6056d94d
+  working.kicad_sch: bb9e834cc36c3c8610ddc060d51937eed21a7a09d875f843ae32650c908d91fa
+  working.kicad_pro: 0463280afd1b22eb1bb653fc3f019df567964f0f53162c766c0e4fcd11be9b28
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 3
+  symbols_converted: 0
+  symbols_skipped: 3
+footprints:
+- reference: J2
+  source: Connector_Molex:MOLEX_505070_1022
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: Connector:SolderPad_iPod_Dock
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J3
+  source: Connector:SolderPad_iPod_Dock
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - J3
+  source: Connector:conn_ipod_30pin
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: Connector:MOLEX_SlimStack_505070_1022
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector:conn_ipod_30pin
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 3
+  netlist_nets: 47
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

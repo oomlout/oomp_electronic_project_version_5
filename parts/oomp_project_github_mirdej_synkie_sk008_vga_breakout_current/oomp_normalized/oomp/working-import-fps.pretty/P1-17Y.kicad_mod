@@ -1,0 +1,90 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "P1-17Y"
+		(layer "F.Cu")
+		(descr "TEST PAD")
+		(property "Reference" "REF**"
+			(at -1.143 -2.286 0)
+			(layer "F.SilkS")
+			(uuid "159572be-4235-4adc-8399-d219e28490f7")
+			(effects
+				(font
+					(size 1.143 1.143)
+					(thickness 0.127)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "P1-17Y"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "023bc2b8-cccb-4db3-822a-0d4fd48dd0a1")
+			(effects
+				(font
+					(size 0.023368 0.023368)
+					(thickness 0.002032)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "febdc460-0485-4671-809b-c5978dfac20d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4f59e009-d622-4321-9ffa-c68902403a8a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 0 0)
+			(end 0.8128 0)
+			(stroke
+				(width 0.1524)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "1c379c9a-e25c-4a56-b3e3-6186eee2d40b")
+		)
+		(fp_poly
+			(pts
+				(xy -0.3302 0.3302) (xy 0.3302 0.3302) (xy 0.3302 -0.3302) (xy -0.3302 -0.3302)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "5e7d756c-58fa-43a4-99a6-2406274d7568")
+		)
+		(pad "TP" thru_hole oval
+			(at 0 0 90)
+			(size 4.2416 2.1208)
+			(drill 1.7018)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(solder_mask_margin 0.1016)
+			(thermal_bridge_angle 0)
+			(uuid "717cb79c-01fd-4738-8b44-477a837068c0")
+		)
+		(embedded_fonts no)
+	)
+)
