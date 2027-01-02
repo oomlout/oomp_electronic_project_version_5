@@ -1,0 +1,103 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: ec60efe915126db463912fde72ebfe10ce9d31b08f1a86244c531a907f09ca7e
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-k7t9n9g7\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 6cf981c131730ec4260b2b6518fdd3c0e12585e920b56ab35b3dfda60bdf0319
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-k7t9n9g7\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: d422015232b0d1706474988a6193fcb12531d7922c0b90c9702f71a7ca39dbd8
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-k7t9n9g7\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: f0de52227338900eb94c6d01a1b290501990cdbcf07739b47a1841051083d22c
+  working.kicad_sch: 7704ed10bfe3aa4ac7474fb7fbe7ab4748612222dba73744c6dead9d1740e8fd
+  working.kicad_pro: d422015232b0d1706474988a6193fcb12531d7922c0b90c9702f71a7ca39dbd8
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 5
+  symbols_converted: 0
+  symbols_skipped: 7
+footprints:
+- reference: C1
+  source: Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 855d1ae1-f4ac-471f-a6b6-7c1a2a172e3f
+- reference: C2
+  source: Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 8aecd3d0-5a7a-4b1d-bfeb-4fc668eb090e
+- reference: J1
+  source: Connector_PinHeader_2.54mm:PinHeader_2x15_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U2
+  source: Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U1
+  source: Package_SO:SOIC-20W_7.5x12.8mm_P1.27mm
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - U2
+  source: 74xx:74HC688
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C2
+  source: Device:C
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: 3b606acf-f037-4900-b860-a1d530be94bd
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: Device:C
+  status: skipped
+  oomp_id: electronic_capacitor_0805_100_nano_farad
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: 4876e4a6-c2f6-4443-9209-5fb49f7e7103
+  file: kicad_file.kicad_sch
+- references:
+  - '#FLG01'
+  source: power:PWR_FLAG
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#FLG02'
+  source: power:PWR_FLAG
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector_Generic:Conn_02x15_Odd_Even
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: 74xx:74HC688
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 5
+  netlist_nets: 27
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly
