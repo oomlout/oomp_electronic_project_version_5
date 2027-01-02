@@ -1,0 +1,141 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 912b21b1e73ffb1abb49fca983b81d29366a562fcb306116b3eb8d160fef0f3e
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-5mwig9o6\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 0f5ce5896f437ae2f49032786d33deb91790664533bbb7d58dc5443d8a4ac029
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-5mwig9o6\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 18c01f00ddc0120493c65c1e6c7f8dc5118a0cb3094079182af864df3f752db3
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-5mwig9o6\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 752e37b016bdebb30f8bf508d842527d22d30c25b87649c99ff8e0373e40b912
+  working.kicad_sch: 90bd2991d6879bc41940343fee1c9f2826a3d30dcc7629264f5f02682a173876
+  working.kicad_pro: 18c01f00ddc0120493c65c1e6c7f8dc5118a0cb3094079182af864df3f752db3
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 4
+  symbols_converted: 1
+  symbols_skipped: 13
+footprints:
+- reference: D1
+  source: LED_SMD:LED_0805_2012Metric
+  status: skipped
+  oomp_id: electronic_led_0805
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 2ca5b23f-8edd-42d1-92f0-643bec4b7b16
+- reference: J1
+  source: M2-2230-E:M2-2230-E
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U1
+  source: CUSTOM-LIBRARIES:ME16WS03
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: Resistor_SMD:R_0805_2012Metric
+  status: skipped
+  oomp_id: electronic_resistor_0805_510_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 6209a872-5002-4547-99e9-b0d48c198249
+symbols:
+- references:
+  - '#PWR06'
+  source: power:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - D1
+  source: Device:LED
+  status: converted
+  oomp_id: electronic_led_0805
+  target: OOMP:electronic_led_0805
+  linked_uuid: 07271499-dae3-4e34-9ab0-dda26d087615
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR04'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR011'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector:Bus_M.2_Socket_E
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: Custom:ME16WS03
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR03'
+  source: power:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#FLG03'
+  source: power:PWR_FLAG
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#FLG01'
+  source: power:PWR_FLAG
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#FLG02'
+  source: power:PWR_FLAG
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: Device:R
+  status: skipped
+  oomp_id: electronic_resistor_0805_510_ohm
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: dc0d2a13-e9d1-4dca-b71b-ef65fca0bbde
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR05'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: power:+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 4
+  netlist_nets: 64
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

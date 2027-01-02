@@ -1,0 +1,112 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "2e20b6614f73b860036fac42d60f2393669a72f468dd2df700bca121253ee381",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-6f2ge33y\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "9d76c1237575b07181a617b50363681ac5df30f5c4ab466074eded31bd90ce9b",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-6f2ge33y\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "d0eabd7c3dc6ef6d039451d38f210d56b9600a67f15847273f9189c9d0690db3",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-6f2ge33y\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    },
+    "source_eagle.sch": {
+      "sha256": "b623325db488c2798eeb848f9dd5849fee62814c0fd42737f24b83e4d07dd799",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-6f2ge33y\\oomp_project_input\\data\\source_eagle.sch"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "7d90c204a67baed26eaa59ca0c95dd599595a8d364fb71188a2ce8cc2b1bcb75",
+    "working.kicad_sch": "c804eb338bfa61be2c1aa004e0938c521c61c10d6884eaed8de836c3cea31e49",
+    "working.kicad_pro": "d0eabd7c3dc6ef6d039451d38f210d56b9600a67f15847273f9189c9d0690db3",
+    "sym-lib-table": "21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786",
+    "fp-lib-table": "01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 2,
+    "symbols_converted": 0,
+    "symbols_skipped": 6
+  },
+  "footprints": [
+    {
+      "reference": "U1",
+      "source": "footprints:ESP12_BASE",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "XS1",
+      "source": "footprints:Conn_uSDcard",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "U1"
+      ],
+      "source": "cache:ESP-12E",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR01"
+      ],
+      "source": "cache:+3.3V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR02"
+      ],
+      "source": "cache:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "XS1"
+      ],
+      "source": "cache:SD_ebay-uSD-push/push_SMD",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR03"
+      ],
+      "source": "cache:+3.3V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR04"
+      ],
+      "source": "cache:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 2,
+    "netlist_nets": 22,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}

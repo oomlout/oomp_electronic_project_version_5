@@ -1,0 +1,285 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "200930bf8112f1abcd9a69c662f800bbaa0ab18bac92bf1408fd1a1a425538f0",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-uws4ujfu\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "eb88398381ad1a4a3f27ba5ca474737a8cb5cc34c278e74239030c14a8fbb5eb",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-uws4ujfu\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "6bba294717138f14479bea23e7f03aca91cb9f8fffe21ba98f653199cfcafffe",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-uws4ujfu\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "bfd96a77942bb0a2ea5a740b8e26687d8f30df333e1b48fecae95dc78d782edd",
+    "working.kicad_sch": "6ba211fa867e710ccd9fc3087c212fb9a0cd4c719121354481cb5fa3fee4424d",
+    "working.kicad_pro": "6bba294717138f14479bea23e7f03aca91cb9f8fffe21ba98f653199cfcafffe",
+    "sym-lib-table": "21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786",
+    "fp-lib-table": "01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 7,
+    "symbols_converted": 1,
+    "symbols_skipped": 20
+  },
+  "footprints": [
+    {
+      "reference": "Y1",
+      "source": "Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "U1",
+      "source": "Package_QFP:LQFP-64_10x10mm_P0.5mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "D1",
+      "source": "LED_SMD:LED_0805_2012Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_led_0805",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "2cd3c9d6-ab2a-4e22-a840-c7338c8010d0"
+    },
+    {
+      "reference": "J1",
+      "source": "M2-2230-E:M2-2230-E",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R1",
+      "source": "Resistor_SMD:R_0805_2012Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0805_510_ohm",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "73f01d8f-37fb-47e5-a36a-029641d807a0"
+    },
+    {
+      "reference": "Y2",
+      "source": "Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C1",
+      "source": "Capacitor_SMD:C_0805_2012Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0805_4_7_micro_farad",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "efac33fd-33df-4481-acce-525b10dbf338"
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "#PWR06"
+      ],
+      "source": "power:+3.3V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "D1"
+      ],
+      "source": "Device:LED",
+      "status": "converted",
+      "oomp_id": "electronic_led_0805",
+      "target": "OOMP:electronic_led_0805",
+      "linked_uuid": "07271499-dae3-4e34-9ab0-dda26d087615",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR09"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR08"
+      ],
+      "source": "power:+3.3V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J1"
+      ],
+      "source": "Connector:Bus_M.2_Socket_E",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "U1"
+      ],
+      "source": "MCU_ST_STM32U5:STM32U575RITx",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR05"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "R1"
+      ],
+      "source": "Device:R",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0805_510_ohm",
+      "reason": "OOMP canonical symbol differs in graphics, pins or units.",
+      "linked_uuid": "52ea7d49-0bd6-412c-a74e-ae9288d81bfc",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR011"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "C1"
+      ],
+      "source": "Device:C",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0805_4_7_micro_farad",
+      "reason": "OOMP canonical symbol differs in graphics, pins or units.",
+      "linked_uuid": "6c67a2e1-8903-4d47-8960-9d73011893f6",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR04"
+      ],
+      "source": "power:+3.3V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR01"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#FLG03"
+      ],
+      "source": "power:PWR_FLAG",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR02"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#FLG01"
+      ],
+      "source": "power:PWR_FLAG",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR010"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "Y2"
+      ],
+      "source": "Oscillator:ASE-xxxMHz",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#FLG02"
+      ],
+      "source": "power:PWR_FLAG",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR03"
+      ],
+      "source": "power:+3.3V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "Y1"
+      ],
+      "source": "Oscillator:ASE-xxxMHz",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR07"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 7,
+    "netlist_nets": 87,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}
