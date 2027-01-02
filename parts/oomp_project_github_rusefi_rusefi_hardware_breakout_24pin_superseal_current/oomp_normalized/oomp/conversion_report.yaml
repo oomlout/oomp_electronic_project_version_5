@@ -1,0 +1,115 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 8814304c11a857dbba4a21d56916e61532e2fc671ce721c9f6dd1ce748957ad6
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-71ikrzn3\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 8e49c143629de1b00e23015d89fae59503955063ae783ed9ead95d5234d3c669
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-71ikrzn3\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 56b411e411beec351faff05a8bd382d8c42a7129c0d74cb883894caa3a9cb186
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-71ikrzn3\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 79b86d931c2e5076bd4fd751f6718a5d5ee611187c7ef7f0cec8fc07f5a6be69
+  working.kicad_sch: bfe3edac61de9240adfc2a2effbfdea1f7dd56f2b3d6635a09269f9c0da38477
+  working.kicad_pro: 56b411e411beec351faff05a8bd382d8c42a7129c0d74cb883894caa3a9cb186
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 8
+  symbols_converted: 0
+  symbols_skipped: 6
+footprints:
+- reference: H4
+  source: MountingHole:MountingHole_3.2mm_M3_DIN965_Pad
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 089f823d-655c-4205-9944-df29a7f42a13
+- reference: G?
+  source: rusefi_common:LOGO
+  status: skipped
+  reason: No approved OOMP match.
+- reference: P1
+  source: alphax-2ch:33311-24AW-2
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: Connectors:6473423-1
+  status: skipped
+  reason: No approved OOMP match.
+- reference: H1
+  source: MountingHole:MountingHole_3.2mm_M3_DIN965_Pad
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 99d8dd3d-f0f6-4c8e-924e-dbee661dccb0
+- reference: H3
+  source: MountingHole:MountingHole_3.2mm_M3_DIN965_Pad
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: cf204f15-451e-4ba0-a0a6-8bb7ba8c6635
+- reference: H2
+  source: MountingHole:MountingHole_3.2mm_M3_DIN965_Pad
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: fa52d60f-0dc0-4ffa-924e-c8468224d9a8
+- reference: G?
+  source: rusefi_common:LOGO
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - H2
+  source: Mechanical:MountingHole
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+  reason: Embedded symbol differs from the installed KiCad master.
+  linked_uuid: 59129e56-76d7-464b-94bf-78ab93016728
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: TE_6473423-1:6473423-1
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H4
+  source: Mechanical:MountingHole
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+  reason: Embedded symbol differs from the installed KiCad master.
+  linked_uuid: a9f766fd-0be3-48dc-8802-cc7da0504056
+  file: kicad_file.kicad_sch
+- references:
+  - P1
+  source: 33311-24AW-2:33311-24AW-2
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H1
+  source: Mechanical:MountingHole
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+  reason: Embedded symbol differs from the installed KiCad master.
+  linked_uuid: c20a47dc-1793-4d97-894a-5ae3f4bac3f3
+  file: kicad_file.kicad_sch
+- references:
+  - H3
+  source: Mechanical:MountingHole
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_plated
+  reason: Embedded symbol differs from the installed KiCad master.
+  linked_uuid: d6ab8030-3bba-4ad9-82fb-fbf8244c5492
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 6
+  netlist_nets: 26
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

@@ -1,0 +1,128 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 6c4e14e70445826055475a28922f443b5e0a435d2af86a459731a82014c8573b
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-g4ysr8dm\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 5b477ed6218215876446f3512a10534ba14b31bb46bebf88cb059b657256c191
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-g4ysr8dm\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 4960d515359c73fecbd0d86beb527b93d054b63c13df278316d336e014900e6c
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-g4ysr8dm\oomp_project_input\data\kicad_file.kicad_pro
+  fp-lib-table:
+    sha256: 0790e579a29bee77d74e7baea5ba953f74a537397261c4ee4903315c05131be0
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-g4ysr8dm\oomp_project_input\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: 7e8bb5baa1c93ae28a0b7e30651bbbd39acfafcf9391633b08fdbba375bf7166
+  working.kicad_sch: 24fa625257f2846f872d75907e6ca9fa31767db98fd62ecf87c721df26c79e33
+  working.kicad_pro: 4960d515359c73fecbd0d86beb527b93d054b63c13df278316d336e014900e6c
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: b1bb09dc58a28375f17b56cdbe5b954949ccc494cabef667124f0cd117931f8d
+summary:
+  footprints_converted: 0
+  footprints_skipped: 7
+  symbols_converted: 0
+  symbols_skipped: 7
+footprints:
+- reference: H2
+  source: fingerpunch-plates:MountingHole_2.2mm_M2_DIN965_Pad
+  status: skipped
+  oomp_id: mechanical_mounting_hole_2_2_mm_round_plated
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 502e3500-9958-4321-b58f-e0e18ea0d13a
+- reference: H5
+  source: fingerpunch-plates:MountingHole_2.2mm_M2_DIN965_Pad
+  status: skipped
+  oomp_id: mechanical_mounting_hole_2_2_mm_round_plated
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 5d676b56-af0b-4711-8a10-764e604a9881
+- reference: H1
+  source: fingerpunch-plates:MountingHole_2.2mm_M2_DIN965_Pad
+  status: skipped
+  oomp_id: mechanical_mounting_hole_2_2_mm_round_plated
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 60413351-8e59-41f2-b8ce-bf032c17f860
+- reference: H3
+  source: fingerpunch-plates:MountingHole_2.2mm_M2_DIN965_Pad
+  status: skipped
+  oomp_id: mechanical_mounting_hole_2_2_mm_round_plated
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: aef0b8a0-a10c-484a-bea8-74e5a02f11dd
+- reference: H4
+  source: fingerpunch-plates:MountingHole_2.2mm_M2_DIN965_Pad
+  status: skipped
+  oomp_id: mechanical_mounting_hole_2_2_mm_round_plated
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: b803c258-c962-48d2-a93f-eab396f7cefe
+- reference: SW50
+  source: fingerpunch-plates:MountingHole_2.5mm
+  status: skipped
+  oomp_id: mechanical_mounting_hole_2_5_mm_round_unplated
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 12d8cfb9-52c6-4f7d-ba37-047284c94451
+- reference: J2
+  source: fingerpunch-plates:USB_C_Receptacle_HRO_TYPE-C-31-M-12
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - H5
+  source: Mechanical:MountingHole
+  status: skipped
+  oomp_id: mechanical_mounting_hole_2_2_mm_round_plated
+  reason: Embedded symbol differs from the installed KiCad master.
+  linked_uuid: 0548a9e1-69a6-4b2b-8073-dd76d04d3e0b
+  file: kicad_file.kicad_sch
+- references:
+  - SW50
+  source: Switch:SW_Push
+  status: skipped
+  oomp_id: mechanical_mounting_hole_2_5_mm_round_unplated
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: 2e774240-3354-490e-a4c3-5f72dbe77999
+  file: kicad_file.kicad_sch
+- references:
+  - H2
+  source: Mechanical:MountingHole
+  status: skipped
+  oomp_id: mechanical_mounting_hole_2_2_mm_round_plated
+  reason: Embedded symbol differs from the installed KiCad master.
+  linked_uuid: 504d674f-9639-432d-8633-cf6c6968a07b
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: Connector:USB_C_Receptacle_USB2.0
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H4
+  source: Mechanical:MountingHole
+  status: skipped
+  oomp_id: mechanical_mounting_hole_2_2_mm_round_plated
+  reason: Embedded symbol differs from the installed KiCad master.
+  linked_uuid: 915de838-2993-487a-8f83-62d36ade277e
+  file: kicad_file.kicad_sch
+- references:
+  - H1
+  source: Mechanical:MountingHole
+  status: skipped
+  oomp_id: mechanical_mounting_hole_2_2_mm_round_plated
+  reason: Embedded symbol differs from the installed KiCad master.
+  linked_uuid: cf61b999-cf33-4ade-80af-db65a728812d
+  file: kicad_file.kicad_sch
+- references:
+  - H3
+  source: Mechanical:MountingHole
+  status: skipped
+  oomp_id: mechanical_mounting_hole_2_2_mm_round_plated
+  reason: Embedded symbol differs from the installed KiCad master.
+  linked_uuid: d4106b81-417c-4dcb-a18c-4ba1e33f0184
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 7
+  netlist_nets: 13
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

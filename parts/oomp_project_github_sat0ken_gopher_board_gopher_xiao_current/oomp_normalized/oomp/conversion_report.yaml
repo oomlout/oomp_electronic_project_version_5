@@ -1,0 +1,169 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 7fe01a79699481537739ab3f3c496397f5032351682fdabd010df036ff676412
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-geyst2xm\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: fdba3b3fec5be79b7712fe129b779fdbaf358415076de19e107819a505d75904
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-geyst2xm\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 8fcb12ea0b0a9620bd5bbdced6d6151559724b7a20525603f8e3a54b0a293bfe
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-geyst2xm\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 877dfe6468bbce2b3d59c62d86d4117fc0a9476d8ab45f4ef70eb4269f01b614
+  working.kicad_sch: 12865dc9ec519d0d010bee92490ce233b20d17d198cac84f83a803a06869b2d4
+  working.kicad_pro: 8fcb12ea0b0a9620bd5bbdced6d6151559724b7a20525603f8e3a54b0a293bfe
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 7
+  symbols_converted: 0
+  symbols_skipped: 17
+footprints:
+- reference: REF**
+  source: MountingHole:MountingHole_3.2mm_M3
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005d6e41fd
+- reference: D1
+  source: LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: D2
+  source: LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: G***
+  source: nanbuwks:gopher1
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U1
+  source: XIAO:Seeeduino XIAO-MOUDLE14P-2.54-21X17.8MM_PinSocket
+  status: skipped
+  reason: No approved OOMP match.
+- reference: Brd1
+  source: XIAO:128x64OLED
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R2
+  source: Resistor_SMD:R_0805_2012Metric
+  status: skipped
+  oomp_id: electronic_resistor_0805_330_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-00005d7e17c3
+symbols:
+- references:
+  - D1
+  source: LED:WS2812B
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - D2
+  source: LED:WS2812B
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R2
+  source: Device:R
+  status: skipped
+  oomp_id: electronic_resistor_0805_330_ohm
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: 00000000-0000-0000-0000-00005d7e30e8
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: gopher_xiao-rescue:VCC-power
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR011'
+  source: gopher_xiao-rescue:VCC-power
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR08'
+  source: gopher_xiao-rescue:GND-power
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR012'
+  source: gopher_xiao-rescue:GND-power
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: gopher_xiao-rescue:SeeeduinoXIAO-SeedXIAO
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: gopher_xiao-rescue:VCC-power
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - Brd1
+  source: gopher_xiao-rescue:SSD1306-SSD1306
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR03'
+  source: gopher_xiao-rescue:GND-power
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0102'
+  source: gopher_xiao-rescue:VCC-power
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0103'
+  source: gopher_xiao-rescue:GND-power
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0104'
+  source: gopher_xiao-rescue:GND-power
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0105'
+  source: gopher_xiao-rescue:VCC-power
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#FLG0101'
+  source: gopher_xiao-rescue:PWR_FLAG-power
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0101'
+  source: gopher_xiao-rescue:GND-power
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 5
+  netlist_nets: 20
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

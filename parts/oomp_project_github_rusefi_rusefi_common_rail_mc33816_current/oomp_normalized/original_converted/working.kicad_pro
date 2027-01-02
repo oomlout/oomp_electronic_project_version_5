@@ -1,0 +1,516 @@
+{
+  "meta": {
+    "filename": "working.kicad_pro",
+    "version": 1
+  },
+  "board": {
+    "design_settings": {
+      "rules": {
+        "min_track_width": 0.1524,
+        "min_via_diameter": 0.0,
+        "min_through_hole_diameter": 0.3302,
+        "min_hole_clearance": 0.25,
+        "min_microvia_diameter": 0.508,
+        "min_microvia_drill": 0.127
+      }
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.1524,
+        "track_width": 0.1524,
+        "via_diameter": 0.6858,
+        "via_drill": 0.3302,
+        "microvia_diameter": 0.508,
+        "microvia_drill": 0.127,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25
+      },
+      {
+        "name": "1A_external",
+        "clearance": 0.1778,
+        "track_width": 0.3048,
+        "via_diameter": 0.6858,
+        "via_drill": 0.3302,
+        "microvia_diameter": 0.508,
+        "microvia_drill": 0.127,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25
+      },
+      {
+        "name": "2.5A_external",
+        "clearance": 0.2159,
+        "track_width": 1.0668,
+        "via_diameter": 0.6858,
+        "via_drill": 0.3302,
+        "microvia_diameter": 0.508,
+        "microvia_drill": 0.127,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25
+      },
+      {
+        "name": "3.5A_external",
+        "clearance": 0.2159,
+        "track_width": 1.651,
+        "via_diameter": 1.0922,
+        "via_drill": 0.6858,
+        "microvia_diameter": 0.508,
+        "microvia_drill": 0.127,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25
+      },
+      {
+        "name": "3.5A_external_high_voltage",
+        "clearance": 1.016,
+        "track_width": 1.6764,
+        "via_diameter": 0.6858,
+        "via_drill": 0.3302,
+        "microvia_diameter": 0.508,
+        "microvia_drill": 0.127,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25
+      },
+      {
+        "name": "5A_external",
+        "clearance": 0.2159,
+        "track_width": 2.7178,
+        "via_diameter": 1.54178,
+        "via_drill": 1.18618,
+        "microvia_diameter": 0.508,
+        "microvia_drill": 0.127,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25
+      },
+      {
+        "name": "Supply_200V",
+        "clearance": 0.1778,
+        "track_width": 0.3048,
+        "via_diameter": 0.6858,
+        "via_drill": 0.3302,
+        "microvia_diameter": 0.508,
+        "microvia_drill": 0.127,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25
+      },
+      {
+        "name": "min2_extern_.188A",
+        "clearance": 0.1524,
+        "track_width": 0.1524,
+        "via_diameter": 0.6858,
+        "via_drill": 0.3302,
+        "microvia_diameter": 0.508,
+        "microvia_drill": 0.127,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25
+      },
+      {
+        "name": "min_extern_.241A",
+        "clearance": 0.2159,
+        "track_width": 0.2159,
+        "via_diameter": 0.6858,
+        "via_drill": 0.3302,
+        "microvia_diameter": 0.508,
+        "microvia_drill": 0.127,
+        "diff_pair_width": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "1A_external",
+        "pattern": "/3.3V"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/5V"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/BANK1_BAT"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/BANK2_BAT"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/CLK"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/CSB"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/DBG"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/DBG_EXT1"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/DBG_EXT2"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/DRVEN"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/EXT_CLK"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/FLAG_0"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/FLAG_1"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/FLAG_2"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/G_HB1_BAT"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/G_HB1_BST"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/G_HB2_BAT"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/G_HB2_BST"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/G_LS6"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/G_L_BOOST"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/G_L_INJ1"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/G_L_INJ2"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/G_L_INJ3"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/G_L_INJ4"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/G_PUMP"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/INJ1_LOW"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/INJ2_LOW"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/INJ3_LOW"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/INJ4_LOW"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/IRQB"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/MISO"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/MOSI"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/OA_1"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/OA_2"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/PUMP_HIGH"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/PUMP_LOW"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/P_B1_SENSE"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/P_B2_SENSE"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/P_SENSE_BOOST"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/P_SENSE_PUMP"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/RESETB"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/SCLK"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/START1"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/START2"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/START3"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/START4"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/START5"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/START6"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/VBAT_EXT"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/VCC2P5"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/VCCIO"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/VCCP"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/Vbat"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "/Vpwr"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(C23-Pad1)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(C24-Pad1)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(C26-Pad2)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(C35-Pad1)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(C36-Pad1)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(C37-Pad1)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(C38-Pad1)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(C39-Pad1)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(C40-Pad1)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(C41-Pad1)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(C42-Pad1)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(C55-Pad2)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(C56-Pad2)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(C57-Pad2)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(C58-Pad2)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(C63-Pad1)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(C64-Pad2)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(C71-Pad2)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(D1-Pad2)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(D18-Pad2)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(D19-Pad2)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(D2-Pad2)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(D20-Pad2)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(D21-Pad2)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(D22-Pad2)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(D23-Pad2)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(D24-Pad2)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(D25-Pad2)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(D26-Pad2)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(D27-Pad2)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(D29-Pad2)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(D3-Pad2)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(D4-Pad2)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(D5-Pad2)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(D6-Pad2)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(D7-Pad2)"
+      },
+      {
+        "netclass": "1A_external",
+        "pattern": "Net-(D8-Pad2)"
+      },
+      {
+        "netclass": "Supply_200V",
+        "pattern": "/INJ_B1_HIGH"
+      },
+      {
+        "netclass": "Supply_200V",
+        "pattern": "/INJ_B2_HIGH"
+      },
+      {
+        "netclass": "Supply_200V",
+        "pattern": "/Vboost"
+      },
+      {
+        "netclass": "Supply_200V",
+        "pattern": "/Vbuck"
+      }
+    ]
+  }
+}
