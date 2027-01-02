@@ -1,0 +1,181 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: a7241bf66dcca89c76c0ed3e244cbc423bab17fca52217004fe046f682833153
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-y_dcocgo\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: c97bb5f0fde3e308869d877991fbc632a6634edf9e180d8152733d5c51c04289
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-y_dcocgo\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: e8f8c6a131528de54f393b16f3e154965293bd214affbc7c82c2686a257973e9
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-y_dcocgo\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.brd:
+    sha256: 7ce0697bb0b07e671e36ea9d112d999d53a44ecfaeb7de8756367f99ea15150f
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-y_dcocgo\oomp_project_input\data\source_eagle.brd
+  source_eagle.sch:
+    sha256: 5b3bc88bd46891fc557212b344490715cc5a75f352f8b24b7505f5db36fe451b
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-y_dcocgo\oomp_project_input\data\source_eagle.sch
+  sym-lib-table:
+    sha256: 64fb876909fead6ca84e7668f6503dc8d722719f85eb874c353f51d76298a707
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-y_dcocgo\oomp_project_input\data\sym-lib-table
+  fp-lib-table:
+    sha256: 75ed56e69cc038af44b0007ff7b853adefba9fdbb00aab67d2637f470cf78561
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-y_dcocgo\oomp_project_input\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: 8026907a215eec3aecf35c610f6ab3204e7af1ae82095b47846a932e3f282de2
+  working.kicad_sch: e884286e01e54200dc839b52e325c6013972822bccdc7c5baacde6620872f9f1
+  working.kicad_pro: e8f8c6a131528de54f393b16f3e154965293bd214affbc7c82c2686a257973e9
+  sym-lib-table: ec94af13c8525fdaaf240960dc16ea715a0c9f03682afa2a9faee17843759b08
+  fp-lib-table: f96b0f674c7ebaf430c0ad16505048a8308ab9fd5728ef0f4e7f92e27bfaa502
+summary:
+  footprints_converted: 0
+  footprints_skipped: 12
+  symbols_converted: 0
+  symbols_skipped: 13
+footprints:
+- reference: R3
+  source: working-import-fps:0805
+  status: skipped
+  oomp_id: electronic_resistor_0805_68_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 2fac3e37-a6ee-4c64-a17e-7a90c9449f8b
+- reference: SJ1
+  source: working-import-fps:SJ_2
+  status: skipped
+  reason: No approved OOMP match.
+- reference: PWR0
+  source: working-import-fps:M2X2
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R2
+  source: working-import-fps:0805
+  status: skipped
+  oomp_id: electronic_resistor_0805_68_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 91a8c1a3-7789-4483-ad97-64ff0e6e0f66
+- reference: ZENER1
+  source: working-import-fps:SOD80C
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: working-import-fps:0805
+  status: skipped
+  oomp_id: electronic_resistor_0805_1500_ohm
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 99a2149e-2ff0-4ed5-98bc-766fe17e4815
+- reference: J2
+  source: working-import-fps:M1X5
+  status: skipped
+  reason: No approved OOMP match.
+- reference: ZENER2
+  source: working-import-fps:SOD80C
+  status: skipped
+  reason: No approved OOMP match.
+- reference: UUSB0
+  source: working-import-fps:USB-AB-MICRO-SMD
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C1
+  source: working-import-fps:C805
+  status: skipped
+  reason: No approved OOMP match.
+- reference: VREG0
+  source: working-import-fps:SOT223
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C2
+  source: working-import-fps:C805
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - PWR0
+  source: working-eagle-import:CON_HEADER_2X02-PTH
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R2
+  source: working-eagle-import:RESISTOR0805-RES
+  status: skipped
+  oomp_id: electronic_resistor_0805_68_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 07f41f66-85dc-4926-bfcb-9f8774f49498
+  file: kicad_file.kicad_sch
+- references:
+  - UUSB0
+  source: working-eagle-import:USB-AB
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R3
+  source: working-eagle-import:RESISTOR0805-RES
+  status: skipped
+  oomp_id: electronic_resistor_0805_68_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 42925d33-57d1-44f5-8017-738a5f2b7302
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: working-eagle-import:RESISTOR0805-RES
+  status: skipped
+  oomp_id: electronic_resistor_0805_1500_ohm
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 4ad95de5-b925-4a67-a36e-f0762a64fa57
+  file: kicad_file.kicad_sch
+- references:
+  - ZENER2
+  source: working-eagle-import:ZENER-DIODESOD80C
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: working-eagle-import:CAPACITOR_NPOL-0805
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - VREG0
+  source: working-eagle-import:V_REG_MIC2920
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: working-eagle-import:CON_HEADER_1X05-PTH
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#GND1'
+  source: working-eagle-import:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - SJ1
+  source: working-eagle-import:SJ2W
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - ZENER1
+  source: working-eagle-import:ZENER-DIODESOD80C
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C2
+  source: working-eagle-import:CAPACITOR_NPOL-0805
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 12
+  netlist_nets: 11
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

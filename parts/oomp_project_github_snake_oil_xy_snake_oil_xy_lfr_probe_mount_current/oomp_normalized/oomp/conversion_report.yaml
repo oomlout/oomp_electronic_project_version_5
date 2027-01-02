@@ -1,0 +1,68 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: ccc959ee1a41fa77044d7f9d970544c8f53ff89c754b09d224374108cdda539b
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-h6fvcegq\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 8296418f3b55bc85b648d002d668e7a3b14fd11f2329d159e972812aa8c1dbd2
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-h6fvcegq\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: fd8d3fc98e5510610bfcadc9ba8ff88fb8b2182410b34a0c9c73af82c4bade5f
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-h6fvcegq\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: d2f4dcdab8c0bc39d608c3c6e4ee86cd9da9de57f7d4f6e43f05f2586d4e6dbd
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-h6fvcegq\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 60ad0c757e67ef32488038b45cfec69dfb5fe1ae58185e7eefee6b1a5c664bc2
+  working.kicad_sch: f19277037172912633c692ee428f13a0047ce4f813900dfc0a2caa4404fc2a36
+  working.kicad_pro: fd8d3fc98e5510610bfcadc9ba8ff88fb8b2182410b34a0c9c73af82c4bade5f
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 4
+  symbols_converted: 0
+  symbols_skipped: 3
+footprints:
+- reference: J3
+  source: custom-footprints:Switch-limit-D2HW
+  status: skipped
+  reason: No approved OOMP match.
+- reference: G***
+  source: custom-footprints:snakeoilxy-text-logo-XM
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: custom-footprints:pogo-magnet-2p
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: custom-footprints:pogo-magnet-2p
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - J1
+  source: cache:Connector_Conn_01x02_Male
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: cache:Connector_Conn_01x02_Male
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J3
+  source: cache:Connector_Conn_01x03_Female
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 3
+  netlist_nets: 3
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

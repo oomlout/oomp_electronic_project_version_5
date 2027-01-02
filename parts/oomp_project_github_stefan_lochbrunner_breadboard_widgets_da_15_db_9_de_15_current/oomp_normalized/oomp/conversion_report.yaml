@@ -1,0 +1,109 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 9dff0f9ac007c0c44a886702520d009a747b98eecef789c36296e2ca5e5029b9
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-cs1dlsak\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: f4e5800af10f285a6968ca7e13bfb637c696016a56b337f0aeb739b42361b87e
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-cs1dlsak\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 581f882a2bf17188cb9ea4c67263760adc9f124c942d4586147b3f6c7cda9187
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-cs1dlsak\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.brd:
+    sha256: 44860dfe072de44111feb9123d5f7c38951ce2fc8e9df0791066a62f012a0356
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-cs1dlsak\oomp_project_input\data\source_eagle.brd
+  source_eagle.sch:
+    sha256: 4b8872bb1ddffcedb1af69d9b7febc26525578740564ff24a2b2ec9495be75c4
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-cs1dlsak\oomp_project_input\data\source_eagle.sch
+  sym-lib-table:
+    sha256: 64fb876909fead6ca84e7668f6503dc8d722719f85eb874c353f51d76298a707
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-cs1dlsak\oomp_project_input\data\sym-lib-table
+  fp-lib-table:
+    sha256: 75ed56e69cc038af44b0007ff7b853adefba9fdbb00aab67d2637f470cf78561
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-cs1dlsak\oomp_project_input\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: fb773015b8f61e4c1e19188d667ed73fbb43bd40c8c5914b7cdd54fb13d5d7fc
+  working.kicad_sch: 521129f2c2da49d81b8f13d3a1b674ae07ba6773731b90b5cc4aec50910dc158
+  working.kicad_pro: 581f882a2bf17188cb9ea4c67263760adc9f124c942d4586147b3f6c7cda9187
+  sym-lib-table: ec94af13c8525fdaaf240960dc16ea715a0c9f03682afa2a9faee17843759b08
+  fp-lib-table: f96b0f674c7ebaf430c0ad16505048a8308ab9fd5728ef0f4e7f92e27bfaa502
+summary:
+  footprints_converted: 0
+  footprints_skipped: 8
+  symbols_converted: 0
+  symbols_skipped: 5
+footprints:
+- reference: HEADER0
+  source: working-import-fps:1X15
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_15_pin
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 0ff7dfdc-776a-4632-a2c8-95a3fbfd54f8
+- reference: DA-15
+  source: working-import-fps:F15VB
+  status: skipped
+  reason: No approved OOMP match.
+- reference: UNK_HOLE_2
+  source: working-import-fps:dummyfp2
+  status: skipped
+  reason: No approved OOMP match.
+- reference: UNK_HOLE_0
+  source: working-import-fps:dummyfp0
+  status: skipped
+  reason: No approved OOMP match.
+- reference: RAIL2
+  source: working-import-fps:1X02
+  status: skipped
+  reason: No approved OOMP match.
+- reference: UNK_HOLE_1
+  source: working-import-fps:dummyfp1
+  status: skipped
+  reason: No approved OOMP match.
+- reference: DE-15
+  source: working-import-fps:HDF15H
+  status: skipped
+  reason: No approved OOMP match.
+- reference: RAIL1
+  source: working-import-fps:1X02
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - HEADER0
+  source: working-eagle-import:M15
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_15_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 0d11e17d-cd7b-4b2b-9514-0a32ee66bc53
+  file: kicad_file.kicad_sch
+- references:
+  - DE-15
+  source: working-eagle-import:HF15H
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - DA-15
+  source: working-eagle-import:F15VB
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - RAIL1
+  source: working-eagle-import:M02PTH
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - RAIL2
+  source: working-eagle-import:M02PTH
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 5
+  netlist_nets: 16
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

@@ -1,0 +1,90 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 79827f3b97cd6da44ab4528390f8a81f55e14f23621951e6d7b0e916363b3846
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-rirtw8sf\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 2b224deba16ded6643f7eceaf1760552701e042c351d68c4ca2473a4d3430e6b
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-rirtw8sf\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: dda30d8864184d509a91f97f1abda3657df4dbe0e8c3c9531a50de49dd85e7e5
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-rirtw8sf\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 092d1c8002e64a92d15548a1e8e6a4ad85454e785d2693e3837f4faa58e53a35
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-rirtw8sf\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 0a53ab992349fde41896ba453190d5b4c31e3a8c66ceaf629648bee9a0ae2c5b
+  working.kicad_sch: b26647788614ea16d9089c990380327241aaf9729fe6ba139e44e3ffcba4e7d9
+  working.kicad_pro: dda30d8864184d509a91f97f1abda3657df4dbe0e8c3c9531a50de49dd85e7e5
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 5
+  symbols_converted: 0
+  symbols_skipped: 6
+footprints:
+- reference: M1
+  source: mounting:M3_pin
+  status: skipped
+  reason: No approved OOMP match.
+- reference: M2
+  source: mounting:M3_pin
+  status: skipped
+  reason: No approved OOMP match.
+- reference: M3
+  source: mounting:M3_pin
+  status: skipped
+  reason: No approved OOMP match.
+- reference: M4
+  source: mounting:M3_pin
+  status: skipped
+  reason: No approved OOMP match.
+- reference: G***
+  source: artwork:ExModule
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - M1
+  source: cache:mounting_Mounting_Pin
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - M2
+  source: cache:mounting_Mounting_Pin
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - M3
+  source: cache:mounting_Mounting_Pin
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - M4
+  source: cache:mounting_Mounting_Pin
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0111'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#FLG0101'
+  source: cache:power_PWR_FLAG
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 4
+  netlist_nets: 1
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

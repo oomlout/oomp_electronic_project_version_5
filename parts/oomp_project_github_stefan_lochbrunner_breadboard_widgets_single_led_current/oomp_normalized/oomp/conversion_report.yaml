@@ -1,0 +1,95 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 1050f2f6f75e53f95f070cbe1783b76a65a11e70a3c4f2abc5cec77860da05b4
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-bl71sdim\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: cfd95e27b1e1a0c6811c89b43e8fa65e9f2efae8d0368f0a08dde956aea034b7
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-bl71sdim\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 3a3f22b0684517c70ae148f997ad8f611c708649b8f529f0d3877175b8cc57c2
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-bl71sdim\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.brd:
+    sha256: 8a0509acb0fea055f133340634e1d5616663c2be7e2389859e57f587fc5e34e4
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-bl71sdim\oomp_project_input\data\source_eagle.brd
+  source_eagle.sch:
+    sha256: 91592d3cd4e83a141cb26321e161e6158ed92cc00260eb3e12c407db520bb5ed
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-bl71sdim\oomp_project_input\data\source_eagle.sch
+  sym-lib-table:
+    sha256: 64fb876909fead6ca84e7668f6503dc8d722719f85eb874c353f51d76298a707
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-bl71sdim\oomp_project_input\data\sym-lib-table
+  fp-lib-table:
+    sha256: 75ed56e69cc038af44b0007ff7b853adefba9fdbb00aab67d2637f470cf78561
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-bl71sdim\oomp_project_input\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: fb59e90f473903378512de67de35760d7a6e2f6830b94cca2ffebf81aece8470
+  working.kicad_sch: 28023b77648a376464ad3690ad2baa1a0f126a05a0cc3567d49da0b27e33142d
+  working.kicad_pro: 3a3f22b0684517c70ae148f997ad8f611c708649b8f529f0d3877175b8cc57c2
+  sym-lib-table: ec94af13c8525fdaaf240960dc16ea715a0c9f03682afa2a9faee17843759b08
+  fp-lib-table: f96b0f674c7ebaf430c0ad16505048a8308ab9fd5728ef0f4e7f92e27bfaa502
+summary:
+  footprints_converted: 0
+  footprints_skipped: 4
+  symbols_converted: 0
+  symbols_skipped: 4
+footprints:
+- reference: LED1
+  source: working-import-fps:LED-805
+  status: skipped
+  oomp_id: electronic_led_0805
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 0addc43d-aa1a-4782-9f34-0333685fe42a
+- reference: OUT0
+  source: working-import-fps:1X01-CLEANBIG
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 6356baf2-1197-4789-9bad-76fa0082972e
+- reference: IN0
+  source: working-import-fps:1X01-CLEANBIG
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: eaab25e7-5495-4aaf-9a59-55c40d0ab2c6
+- reference: R1
+  source: working-import-fps:R805
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - R1
+  source: working-eagle-import:RESISTOR-0805R805
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - IN0
+  source: working-eagle-import:PINHD-1X1CB
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 95ffa11a-82e7-42a8-8b3d-0fc7a306e6b6
+  file: kicad_file.kicad_sch
+- references:
+  - OUT0
+  source: working-eagle-import:PINHD-1X1CB
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_1_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: dcd40a51-b69a-43f5-92ac-7d602a76b923
+  file: kicad_file.kicad_sch
+- references:
+  - LED1
+  source: working-eagle-import:LED-0805
+  status: skipped
+  oomp_id: electronic_led_0805
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: faff87f1-1875-442e-b13a-22395c7df8cf
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 4
+  netlist_nets: 3
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

@@ -1,0 +1,127 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 30518967b94a7b3babe2908561f1c70e76fdbb1abebcf8674370c064ecdacf41
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-52bpixn5\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: e3a864b4fafb8e2e5974953a095724acf74fd32e69f31910dacfe98e02d3a13f
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-52bpixn5\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 823b32c7894b6e43e773289d2ca09409acb1776ba2fa5e50f477d63a59a4b387
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-52bpixn5\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.brd:
+    sha256: 38103dc3b65e8ff0cf1d66e75b750e8875f3a067f189cd85256a8a8248d1be1c
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-52bpixn5\oomp_project_input\data\source_eagle.brd
+  source_eagle.sch:
+    sha256: dcce51d4a1bcd04a42d45b2996dc8dc6e67e61333c5c1cf538aba4f7694036fa
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-52bpixn5\oomp_project_input\data\source_eagle.sch
+  sym-lib-table:
+    sha256: 64fb876909fead6ca84e7668f6503dc8d722719f85eb874c353f51d76298a707
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-52bpixn5\oomp_project_input\data\sym-lib-table
+  fp-lib-table:
+    sha256: 75ed56e69cc038af44b0007ff7b853adefba9fdbb00aab67d2637f470cf78561
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-52bpixn5\oomp_project_input\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: e754d8a4fff8cc39f3ec000b15044288e2f796bd2b391284f61b251b9a4fa4e1
+  working.kicad_sch: a03120a4049d908b2bee5b3d39bbc2961a7e01287f88a732697cb5b7211675bf
+  working.kicad_pro: 823b32c7894b6e43e773289d2ca09409acb1776ba2fa5e50f477d63a59a4b387
+  sym-lib-table: ec94af13c8525fdaaf240960dc16ea715a0c9f03682afa2a9faee17843759b08
+  fp-lib-table: f96b0f674c7ebaf430c0ad16505048a8308ab9fd5728ef0f4e7f92e27bfaa502
+summary:
+  footprints_converted: 0
+  footprints_skipped: 13
+  symbols_converted: 0
+  symbols_skipped: 4
+footprints:
+- reference: UNK_HOLE_0
+  source: working-import-fps:dummyfp0
+  status: skipped
+  reason: No approved OOMP match.
+- reference: UNK_HOLE_3
+  source: working-import-fps:dummyfp3
+  status: skipped
+  reason: No approved OOMP match.
+- reference: UNK_HOLE_8
+  source: working-import-fps:dummyfp8
+  status: skipped
+  reason: No approved OOMP match.
+- reference: ADDPINS0
+  source: working-import-fps:1X02
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 31cc44c9-4af6-4e41-8965-d50c4a3ad66b
+- reference: UNK_HOLE_4
+  source: working-import-fps:dummyfp4
+  status: skipped
+  reason: No approved OOMP match.
+- reference: UNK_HOLE_6
+  source: working-import-fps:dummyfp6
+  status: skipped
+  reason: No approved OOMP match.
+- reference: UNK_HOLE_7
+  source: working-import-fps:dummyfp7
+  status: skipped
+  reason: No approved OOMP match.
+- reference: UNK_HOLE_2
+  source: working-import-fps:dummyfp2
+  status: skipped
+  reason: No approved OOMP match.
+- reference: UNK_HOLE_1
+  source: working-import-fps:dummyfp1
+  status: skipped
+  reason: No approved OOMP match.
+- reference: PWR0
+  source: working-import-fps:2X02
+  status: skipped
+  reason: No approved OOMP match.
+- reference: ISP0
+  source: working-import-fps:2X3
+  status: skipped
+  reason: No approved OOMP match.
+- reference: UNK_HOLE_5
+  source: working-import-fps:dummyfp5
+  status: skipped
+  reason: No approved OOMP match.
+- reference: BB0
+  source: working-import-fps:1X08_ROUND
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: f4d63b96-48dd-4a06-8474-65a92241b354
+symbols:
+- references:
+  - PWR0
+  source: working-eagle-import:PINHD-2X2
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - ADDPINS0
+  source: working-eagle-import:M02PTH
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_2_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 9f5723d6-7a9d-4ef7-8652-4b7160dcefaf
+  file: kicad_file.kicad_sch
+- references:
+  - ISP0
+  source: working-eagle-import:AVR_SPI_PRG_6PTH
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - BB0
+  source: working-eagle-import:M08
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_8_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: fce2f4f4-0999-49eb-807f-6afa351ce135
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 4
+  netlist_nets: 10
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

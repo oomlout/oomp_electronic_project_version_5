@@ -1,0 +1,78 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: eb8f6e0a32f5e347c180bc44c62caea58db4fdc87a78c37d1af84555a1e2bd2a
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-cdaq8dr2\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 315bc18fe581a8a1dbf3b818487a7edab529d52c4ba0b866d2f35e3d50402583
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-cdaq8dr2\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: fd8d3fc98e5510610bfcadc9ba8ff88fb8b2182410b34a0c9c73af82c4bade5f
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-cdaq8dr2\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: f1f9fa57e36871faf2f7851c1d7a4a7df2c99bf0c4b6818ff7bb461423615a78
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-cdaq8dr2\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: d107aad1984b1669f86a638d967f60a2fa9a60be854e52c7b996ac8aea67aea1
+  working.kicad_sch: 71fffb98b326d0340ef927d06ecb9705a3cc064fa1349e6fe23a99b9b00ca364
+  working.kicad_pro: fd8d3fc98e5510610bfcadc9ba8ff88fb8b2182410b34a0c9c73af82c4bade5f
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 4
+  symbols_converted: 0
+  symbols_skipped: 4
+footprints:
+- reference: ENC1
+  source: Rotary_Encoder:RotaryEncoder_Alps_EC11E-Switch_Vertical_H20mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Horizontal
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-0000620ecbf5
+- reference: JP1
+  source: Jumper:SolderJumper-3_P1.3mm_Open_Pad1.0x1.5mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: JP2
+  source: Jumper:SolderJumper-3_P1.3mm_Open_Pad1.0x1.5mm
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - ENC1
+  source: cache:Device_Rotary_Encoder_Switch
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: cache:Connector_Generic_Conn_01x04
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_4_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 3687f051-c787-5ab8-b1f1-98cd8c89d9fa
+  file: kicad_file.kicad_sch
+- references:
+  - JP1
+  source: cache:Jumper_SolderJumper_3_Bridged12
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - JP2
+  source: cache:Jumper_SolderJumper_3_Bridged12
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 4
+  netlist_nets: 6
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

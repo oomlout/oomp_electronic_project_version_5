@@ -1,0 +1,145 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 2347f93b14ff13a95b61342d6cbb97af2b750aba9cd0bda65a0f43ce46ce1326
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-ghiykzwp\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 5bfb2cee4d2956b293b78ef223c65dda7b8440b13bf5bf4d357282d1a4a561f5
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-ghiykzwp\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: b4c1e2ca795637a60a7ebaef434d43047b5dda6794b8a45a00be9bf9b10da1b3
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-ghiykzwp\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.brd:
+    sha256: 00dc543266852e38e2634fd8f9fc8bb69c11809c0c975749a62c64641afa8394
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-ghiykzwp\oomp_project_input\data\source_eagle.brd
+  source_eagle.sch:
+    sha256: f8004a8731b6fc2826eaea26b0861ac622e3d17d5cf1ceb5cfc490ea8a8b72c9
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-ghiykzwp\oomp_project_input\data\source_eagle.sch
+  sym-lib-table:
+    sha256: 64fb876909fead6ca84e7668f6503dc8d722719f85eb874c353f51d76298a707
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-ghiykzwp\oomp_project_input\data\sym-lib-table
+  fp-lib-table:
+    sha256: 75ed56e69cc038af44b0007ff7b853adefba9fdbb00aab67d2637f470cf78561
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-ghiykzwp\oomp_project_input\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: b74669b4094c2435f13577cc053531863c2939a5265f2dbca753110c174b20ab
+  working.kicad_sch: 2bb28b54a7fbb0f47463c4af13aa09ed1aea1638db88f4de15fab74f2af150ad
+  working.kicad_pro: b4c1e2ca795637a60a7ebaef434d43047b5dda6794b8a45a00be9bf9b10da1b3
+  sym-lib-table: ec94af13c8525fdaaf240960dc16ea715a0c9f03682afa2a9faee17843759b08
+  fp-lib-table: f96b0f674c7ebaf430c0ad16505048a8308ab9fd5728ef0f4e7f92e27bfaa502
+summary:
+  footprints_converted: 0
+  footprints_skipped: 7
+  symbols_converted: 0
+  symbols_skipped: 11
+footprints:
+- reference: RIGHT_OUTER0
+  source: working-import-fps:1X11
+  status: skipped
+  reason: No approved OOMP match.
+- reference: LEFT_INNER0
+  source: working-import-fps:1X11
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_11_pin
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 5d39d55f-acf4-47ca-bf01-c1dcaf95c341
+- reference: RIGHT_INNER0
+  source: working-import-fps:1X11
+  status: skipped
+  reason: No approved OOMP match.
+- reference: LEFT_OUTER0
+  source: working-import-fps:1X11
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_11_pin
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: d34f38ce-24c2-46f5-915b-f9c33fc5f84f
+- reference: TSOP-II-44
+  source: working-import-fps:TSOPII-44
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C2
+  source: working-import-fps:C603
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C1
+  source: working-import-fps:C603
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - C2
+  source: working-eagle-import:CAPACITOR_NPOL-0603
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - LEFT_OUTER0
+  source: working-eagle-import:M11PTH
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_11_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 538a34d6-8fb5-40f5-aeb2-fd109bc96f57
+  file: kicad_file.kicad_sch
+- references:
+  - RIGHT_INNER0
+  source: working-eagle-import:M11PTH
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - TSOP-II-44
+  source: working-eagle-import:FM22L16-TG
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: working-eagle-import:CAPACITOR_NPOL-0603
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#GND1'
+  source: working-eagle-import:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#SUPPLY2'
+  source: working-eagle-import:VDD
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#SUPPLY1'
+  source: working-eagle-import:VDD
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - LEFT_INNER0
+  source: working-eagle-import:M11PTH
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_11_pin
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: e827524c-246e-48fb-b3e8-539e8a0f8a3e
+  file: kicad_file.kicad_sch
+- references:
+  - RIGHT_OUTER0
+  source: working-eagle-import:M11PTH
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#GND2'
+  source: working-eagle-import:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 7
+  netlist_nets: 42
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

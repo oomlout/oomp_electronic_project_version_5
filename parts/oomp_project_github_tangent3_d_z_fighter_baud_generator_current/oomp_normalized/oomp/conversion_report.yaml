@@ -1,0 +1,141 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 3de031f829c128e6a73b7deaac61dd8d4ede22211f93e6488c0fcb8193a56e78
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-cwsxzism\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 172f568e4ecde680bf6d994445117e6de1b1da594064415644af94df8ba099ed
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-cwsxzism\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: fd8d3fc98e5510610bfcadc9ba8ff88fb8b2182410b34a0c9c73af82c4bade5f
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-cwsxzism\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 0839f770d1ddbc3448ae5007ef1d8159392f9d1f038a21263bc40c06644e64e9
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-cwsxzism\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: d16bcb88553c0cf3c05a02bfb4ffc6d61d09c4b2808383ad61cf5c863b6a3a56
+  working.kicad_sch: 974be546269a93f53fb9f0884356f0ccc4f3e1a871f6db9376bee2571fe263ff
+  working.kicad_pro: fd8d3fc98e5510610bfcadc9ba8ff88fb8b2182410b34a0c9c73af82c4bade5f
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 6
+  symbols_converted: 0
+  symbols_skipped: 13
+footprints:
+- reference: 0.1uF
+  source: Capacitor_THT:C_Disc_D7.5mm_W2.5mm_P5.00mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C2
+  source: Capacitor_THT:C_Disc_D7.5mm_W2.5mm_P5.00mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: Connector_PinHeader_2.54mm:PinHeader_2x07_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_14_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-0000618fda47
+- reference: U1
+  source: Package_DIP:DIP-14_W7.62mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: X1
+  source: Oscillator:Oscillator_DIP-8
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: Baud_Generator:ZF_CPU_Control_Header
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - '#PWR0101'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - X1
+  source: cache:Oscillator_CXO_DIP8
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: cache:4xxx_IEEE_4024
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0103'
+  source: cache:power_VCC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0104'
+  source: cache:power_VCC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0105'
+  source: cache:power_VCC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0102'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C2
+  source: cache:Device_C
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - 0.1uF
+  source: cache:Device_C
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: cache:Connector_Generic_Conn_02x04_Odd_Even
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: cache:Connector_Generic_Conn_02x07_Odd_Even
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_dual_row_14_pin
+  reason: OOMP symbol master unavailable.
+  linked_uuid: feab19cc-cd92-5917-b8ae-cf1da6941a62
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0106'
+  source: cache:power_VCC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0107'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 6
+  netlist_nets: 17
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

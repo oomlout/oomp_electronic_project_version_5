@@ -1,0 +1,138 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 1c4178bdda667f6c2e6671ea796b8bddd3e70a966715ca1857ed7b407b8c9242
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-zjhzx58b\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: eeee6b26497f404df2f743876c65a4d2abbbb226b3a96675d3d5febdab7280fe
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-zjhzx58b\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 64b7670ba681bd2db8d677b0f6190f77fd084eb968c4cf8260d69cd00285de9d
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-zjhzx58b\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: f61ecd3effcb01fa77be8003698c680bd03f204e77249a050a747b95891b6887
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-zjhzx58b\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 02ad1985fdf3cafec9652df6b9a81f1cd021c256be0e90a37f485a02bf1e3fcc
+  working.kicad_sch: 8035a2d08297b310e5cb22f15af0972dd2e294385054f3437137c4c7bc75798f
+  working.kicad_pro: 64b7670ba681bd2db8d677b0f6190f77fd084eb968c4cf8260d69cd00285de9d
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 11
+  symbols_converted: 0
+  symbols_skipped: 10
+footprints:
+- reference: M1
+  source: mounting:M3
+  status: skipped
+  reason: No approved OOMP match.
+- reference: M3
+  source: mounting:M3
+  status: skipped
+  reason: No approved OOMP match.
+- reference: M2
+  source: mounting:M3
+  status: skipped
+  reason: No approved OOMP match.
+- reference: M4
+  source: mounting:M3
+  status: skipped
+  reason: No approved OOMP match.
+- reference: SW1
+  source: BulkyMIDI-32:SW_Tactile_SPST_Angled_PTS645Vx39-2LFS_Underside
+  status: skipped
+  reason: No approved OOMP match.
+- reference: SW4
+  source: BulkyMIDI-32:SW_Tactile_SPST_Angled_PTS645Vx39-2LFS_Underside
+  status: skipped
+  reason: No approved OOMP match.
+- reference: G***
+  source: artwork:BulkyMIDI-32
+  status: skipped
+  reason: No approved OOMP match.
+- reference: REF**
+  source: BulkyMIDI-32:PWR_Specification
+  status: skipped
+  reason: No approved OOMP match.
+- reference: REF***
+  source: Symbols:KiCad-Logo2_6mm_SilkScreen
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J4
+  source: Connector_PinHeader_2.54mm:PinHeader_1x10_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: G***
+  source: artwork:BulkyMIDI-32
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - M1
+  source: cache:mounting_Mounting
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - M2
+  source: cache:mounting_Mounting
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - M3
+  source: cache:mounting_Mounting
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - M4
+  source: cache:mounting_Mounting
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J4
+  source: cache:BulkyMIDI_Conn_Faceplate_Male
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0102'
+  source: cache:power_+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - SW4
+  source: cache:Switch_SW_Push
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - SW1
+  source: cache:Switch_SW_Push
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0101'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 7
+  netlist_nets: 10
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

@@ -1,0 +1,103 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 2759b74ef7954cb5ed5ffc5be8a89651d2a081834a898bac2e1d9b36ab08fdf2
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-hf9e5cea\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 49c754af89175ae740abea59679c52cb3727c8b74a15331c6f2ab30116ae6516
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-hf9e5cea\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 5f2b91a0d33431a69d34a7d0a62c2718382e95bd1512f5442ecf8cd7042eed81
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-hf9e5cea\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.brd:
+    sha256: 339ad74a0396188558883e09ab42499be809bddce5bbab1a99b930598ac788ac
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-hf9e5cea\oomp_project_input\data\source_eagle.brd
+  source_eagle.sch:
+    sha256: 55b27f578521cb4f6da55d0806c6d770be3d6defa1ad655e1253391eb7cad738
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-hf9e5cea\oomp_project_input\data\source_eagle.sch
+  sym-lib-table:
+    sha256: 64fb876909fead6ca84e7668f6503dc8d722719f85eb874c353f51d76298a707
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-hf9e5cea\oomp_project_input\data\sym-lib-table
+  fp-lib-table:
+    sha256: 75ed56e69cc038af44b0007ff7b853adefba9fdbb00aab67d2637f470cf78561
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-hf9e5cea\oomp_project_input\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: 9549d412bbca2683d3e046e90b6a1acb61e65cfa4bcd36b4d05a823e1e816fc9
+  working.kicad_sch: 5f1102cdb9bed9c402de8a632126b00d5ee95edf3b093ac0cc353b79804f02b8
+  working.kicad_pro: 5f2b91a0d33431a69d34a7d0a62c2718382e95bd1512f5442ecf8cd7042eed81
+  sym-lib-table: ec94af13c8525fdaaf240960dc16ea715a0c9f03682afa2a9faee17843759b08
+  fp-lib-table: f96b0f674c7ebaf430c0ad16505048a8308ab9fd5728ef0f4e7f92e27bfaa502
+summary:
+  footprints_converted: 0
+  footprints_skipped: 6
+  symbols_converted: 0
+  symbols_skipped: 6
+footprints:
+- reference: SIG0
+  source: working-import-fps:M1X2_08_17
+  status: skipped
+  reason: No approved OOMP match.
+- reference: S1
+  source: working-import-fps:TACTILE-PTH
+  status: skipped
+  reason: No approved OOMP match.
+- reference: PWR____RAIL0
+  source: working-import-fps:M1X2
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R2
+  source: working-import-fps:R805
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: working-import-fps:R805
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C1
+  source: working-import-fps:C805
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - S1
+  source: working-eagle-import:SWITCH-MOMENTARY-2PTH
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: working-eagle-import:CAPACITOR_NPOL-0805
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: working-eagle-import:RESISTOR-0805R805
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R2
+  source: working-eagle-import:RESISTOR-0805R805
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - PWR____RAIL0
+  source: working-eagle-import:CON_HEADER_1X02-PTH
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - SIG0
+  source: working-eagle-import:CON_HEADER_1X01-PTH_08_17
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 6
+  netlist_nets: 4
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

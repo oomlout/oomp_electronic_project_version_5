@@ -1,0 +1,115 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: fc0c2684de45564ad804f5c07b0232675eb3b826c73b17ffe516bf721d483351
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-i526g8w_\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 37fee2e6d978ee492fb6bcb7590998c227d8fc433e6507a44db397b5cf57c6f4
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-i526g8w_\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: efb21a6a0e360bb4bf8b9bd7ae9440dcbd55e1334307ac644b605bd126d0c05b
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-i526g8w_\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 9fb8a40160a4a7e930b1e0888c49544dd02ca59269f9945b50e4335c30cad071
+  working.kicad_sch: c6ce0ef54a6fa7f4e7b998246b298460aa62b72bf37bdd119110c8f10b0382a8
+  working.kicad_pro: efb21a6a0e360bb4bf8b9bd7ae9440dcbd55e1334307ac644b605bd126d0c05b
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 11
+  symbols_converted: 2
+  symbols_skipped: 3
+footprints:
+- reference: REF**
+  source: Fiducial:Fiducial_0.5mm_Mask1.5mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: FlexyPin:FlexyPin_1x07_P1.50mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J3
+  source: FlexyPin:FlexyPin_1x07_P1.50mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J4
+  source: FlexyPin:FlexyPin_1x07_P1.50mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: G***
+  source: Symbols_Extra:SolderParty-New-Logo_3x2.5mm_SilkScreen
+  status: skipped
+  reason: No approved OOMP match.
+- reference: G***
+  source: LOGO
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J10
+  source: Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 01109662-12b4-48a3-b68d-624008909c2a
+- reference: G***
+  source: LOGO
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 42f10020-b50a-4739-a546-6b63e441c980
+- reference: G***
+  source: Symbols_Extra:SolderParty-New-Logo_7.5x6.4mm_SilkScreen
+  status: skipped
+  reason: No approved OOMP match.
+- reference: G***
+  source: Symbols_Extra:SolderParty-New-Logo_3x2.5mm_SilkScreen
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - J10
+  source: Connector_Generic:Conn_01x07
+  status: converted
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+  target: OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+  linked_uuid: 07e13863-bd02-4902-95bb-751411a906f0
+  file: kicad_file.kicad_sch
+- references:
+  - J3
+  source: Connector_Generic:Conn_01x07
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: Connector_Generic:Conn_01x07
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector_Generic:Conn_01x07
+  status: converted
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+  target: OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_7_pin
+  linked_uuid: 9397719b-4a3b-4984-a470-967198532930
+  file: kicad_file.kicad_sch
+- references:
+  - J4
+  source: Connector_Generic:Conn_01x07
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 5
+  netlist_nets: 16
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

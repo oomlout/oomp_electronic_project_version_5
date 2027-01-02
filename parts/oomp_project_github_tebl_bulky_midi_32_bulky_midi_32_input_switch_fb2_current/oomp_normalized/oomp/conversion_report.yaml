@@ -1,0 +1,90 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 432a1138f3349354d6604b2ed3c1a8b8ad21105411b4ac76d5556f59547baf44
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-mojiocmx\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 8650c1711a0f8d6ccb94081d0d55a8bfb2f4c518823f47c0460684225830cfb7
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-mojiocmx\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 64b7670ba681bd2db8d677b0f6190f77fd084eb968c4cf8260d69cd00285de9d
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-mojiocmx\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: d49f3df2585cea1e537e9e4808db6a7f4306677f42e84bb57ee4e8ab9e4f2426
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-mojiocmx\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 9a6f3994a17e9cde5450c2d49402ed15742e095a17590afcaadbca1002352d1f
+  working.kicad_sch: 7de11b10ef68dcb5d58aeec634e040a9e25665064adf36640c7472b6a8dfca84
+  working.kicad_pro: 64b7670ba681bd2db8d677b0f6190f77fd084eb968c4cf8260d69cd00285de9d
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 8
+  symbols_converted: 0
+  symbols_skipped: 4
+footprints:
+- reference: M1
+  source: mounting:M3_pin
+  status: skipped
+  reason: No approved OOMP match.
+- reference: M2
+  source: mounting:M3_pin
+  status: skipped
+  reason: No approved OOMP match.
+- reference: M3
+  source: mounting:M3_pin
+  status: skipped
+  reason: No approved OOMP match.
+- reference: M4
+  source: mounting:M3_pin
+  status: skipped
+  reason: No approved OOMP match.
+- reference: G***
+  source: artwork:BulkyMIDI-32_8bit
+  status: skipped
+  reason: No approved OOMP match.
+- reference: REF**
+  source: BulkyMIDI-32:PWR_Specification
+  status: skipped
+  reason: No approved OOMP match.
+- reference: REF***
+  source: Symbols:KiCad-Logo2_6mm_SilkScreen
+  status: skipped
+  reason: No approved OOMP match.
+- reference: G***
+  source: artwork:BulkyMIDI-32_8bit
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - M1
+  source: cache:Connector_Conn_01x01_Female
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - M2
+  source: cache:Connector_Conn_01x01_Female
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - M3
+  source: cache:Connector_Conn_01x01_Female
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - M4
+  source: cache:Connector_Conn_01x01_Female
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 4
+  netlist_nets: 1
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

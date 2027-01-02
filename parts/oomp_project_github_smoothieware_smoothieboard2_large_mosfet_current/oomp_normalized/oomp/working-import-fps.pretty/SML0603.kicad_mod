@@ -1,0 +1,179 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "SML0603"
+		(layer "F.Cu")
+		(descr "SML0603-XXX (HIGH INTENSITY) LED\n\nAG3KAQUA GREEN B1KSUPER BLUE R1KSUPER RED R3KULTRA RED O3KSUPER ORANGE O3KHSOFT ORANGE Y3KHSUPER YELLOW Y3KSUPER YELLOW 2CWWHITE  Source: http://www.ledtronics.com/ds/smd-0603/Dstr0092.pdf")
+		(property "Reference" "REF**"
+			(at -1 -1 0)
+			(layer "F.SilkS")
+			(uuid "3214b01a-9e57-4450-bab0-435dbb77bb96")
+			(effects
+				(font
+					(size 1.1684 1.1684)
+					(thickness 0.1016)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "SML0603"
+			(at -1 2 0)
+			(layer "F.Fab")
+			(uuid "9af1f379-8c8d-470f-b990-fbb75c50fea0")
+			(effects
+				(font
+					(size 1.1684 1.1684)
+					(thickness 0.1016)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "276ffcc4-8c68-4866-9411-cc501da8bdd3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "910fe7f8-ea51-4cbb-9757-e4cfdb8a90c0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -0.2 -0.35)
+			(end 0.2 -0.35)
+			(stroke
+				(width 0.1016)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ccb2c1b6-9b9c-496f-9e40-18a7bde9d9d0")
+		)
+		(fp_line
+			(start -0.2 0.35)
+			(end 0.2 0.35)
+			(stroke
+				(width 0.1016)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7f86f374-41ff-41c1-a7ed-a4a50b0a02ac")
+		)
+		(fp_poly
+			(pts
+				(xy -0.25 -0.175) (xy 0 -0.175) (xy 0 -0.4) (xy -0.25 -0.4)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "6b3792a4-13cc-4555-ac37-7b9958dc08f0")
+		)
+		(fp_line
+			(start -0.75 -0.35)
+			(end 0.75 -0.35)
+			(stroke
+				(width 0.1016)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "e5db8d2d-7ade-4af7-aada-cd46c33d6a29")
+		)
+		(fp_line
+			(start -0.75 0.35)
+			(end -0.75 -0.35)
+			(stroke
+				(width 0.1016)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "c0d8c6c5-ad20-448c-bff4-147324543c12")
+		)
+		(fp_line
+			(start -0.45 -0.3)
+			(end -0.45 0.3)
+			(stroke
+				(width 0.1016)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "30fc56b2-511c-487b-9c48-0d25ca4806e3")
+		)
+		(fp_line
+			(start 0.45 -0.3)
+			(end 0.45 0.3)
+			(stroke
+				(width 0.1016)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "59bb0460-bbfe-42e5-aed0-9d42c7e03635")
+		)
+		(fp_line
+			(start 0.75 -0.35)
+			(end 0.75 0.35)
+			(stroke
+				(width 0.1016)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "6ea06bce-47a7-4351-94ed-e66d5b019399")
+		)
+		(fp_line
+			(start 0.75 0.35)
+			(end -0.75 0.35)
+			(stroke
+				(width 0.1016)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "200a6225-2250-4db6-af6c-bf29f30020c2")
+		)
+		(fp_poly
+			(pts
+				(xy -0.4 -0.175) (xy 0 -0.175) (xy 0 -0.4) (xy -0.4 -0.4)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "85f81e13-ad9d-4082-bb0d-2e7e1778a190")
+		)
+		(pad "A" smd rect
+			(at 0.75 0)
+			(size 0.8 0.8)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.0762)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "b7398359-3af7-401c-bb57-10e58e18e259")
+		)
+		(pad "C" smd rect
+			(at -0.75 0)
+			(size 0.8 0.8)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.0762)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "85bbe4d4-e3e0-4284-b8a7-f021466dd5a1")
+		)
+		(embedded_fonts no)
+	)
+)
