@@ -1,0 +1,1386 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "364d54fc8a7a7642c8ef4b73c909bf296a0ced0ab5f9e8be70aa748f9abf2df1",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-2c4qh2vt\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "eeb15dca9e1e873a1d912ddaa7aa523cc7a6aedb5f1a498eef1679997e8f39b8",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-2c4qh2vt\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "a52e2e5f965846e17c9923e1ed9d939023284a641c4925801a5c08bd3fe42590",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-2c4qh2vt\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    },
+    "rp2040.kicad_sch": {
+      "sha256": "ccb34a9dc169f750b4499fd5436f2ab65dc1913931b841028c1844988e316f50",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-2c4qh2vt\\oomp_project_input\\data\\kicad_file_sheets\\rp2040.kicad_sch"
+    },
+    "sym-lib-table": {
+      "sha256": "1e5d67a284f6429fe80e3c409ee2f1e76cf8d89a521f25fb5b5287f0f519133d",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-2c4qh2vt\\oomp_project_input\\data\\sym-lib-table"
+    },
+    "fp-lib-table": {
+      "sha256": "ed3c88956b78aa90ff53876dfbaf474d678f467f22d004f670fd1aaeaebd654d",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-2c4qh2vt\\oomp_project_input\\data\\fp-lib-table"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "100a5d07858472b24c471927a49fb23b5d14771a9e67394b8cbe9d28cf0abc30",
+    "working.kicad_sch": "b8097dcd4577fe4893d8dbbd32be71f2f7eb2574fe09f9ce17a35b41902136b1",
+    "working.kicad_pro": "a52e2e5f965846e17c9923e1ed9d939023284a641c4925801a5c08bd3fe42590",
+    "rp2040.kicad_sch": "49d1596cc29496a8c79b74d1eb9f50464289a45eaa6c53ebf62aeaeb74e4f32c",
+    "sym-lib-table": "4b826bcb4a9abe17c2a54bcf5f49bd3fdbc1a2d95caded2e65818ba56e41c8d8",
+    "fp-lib-table": "2d4472677bec3d385e1ea46799baf26d4da30dc31200fb27e7106aa10d8e9a73"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 58,
+    "symbols_converted": 16,
+    "symbols_skipped": 77
+  },
+  "footprints": [
+    {
+      "reference": "H5",
+      "source": "adjustable_esc_mount:Adjustable_ESC_Mount",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C14",
+      "source": "Capacitor_SMD:C_0402_1005Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0402_1_micro_farad",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "0d5317ca-d15a-40d5-a22e-96f026e18003"
+    },
+    {
+      "reference": "U1",
+      "source": "Package_DFN_QFN:QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm_ThermalVias",
+      "status": "skipped",
+      "oomp_id": "electronic_ic_microcontroller_dual_core_arm_cortex_m0_plus_qfn_56_7_mm_x_7_mm_raspberry_pi_rp2040",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "16e60271-bb36-4ea9-a767-4a93a1af11ef"
+    },
+    {
+      "reference": "R8",
+      "source": "Resistor_SMD:R_0402_1005Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0402_10000_ohm",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "198c8f68-0feb-453d-946b-c046d56dd913"
+    },
+    {
+      "reference": "D4",
+      "source": "LED_SMD:LED_0603_1608Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_led_0603",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "1bd48c0b-29c4-4f57-a313-72e76442b92d"
+    },
+    {
+      "reference": "SW2",
+      "source": "SLIM_6MM_Switch:SW_PUSH_6mm_SLIM",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "mouse-bite-2mm-slot",
+      "source": "panelization:mouse-bite-2mm-slot",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C13",
+      "source": "Capacitor_SMD:C_0603_1608Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0603_30_pico_farad",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "20c6e746-c308-401f-8988-310cd23f9301"
+    },
+    {
+      "reference": "H5",
+      "source": "adjustable_esc_mount:Adjustable_ESC_Mount",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C5",
+      "source": "Capacitor_SMD:C_0402_1005Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0402_100_nano_farad",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "31963360-213d-4365-8e56-2fabc1ba2d10"
+    },
+    {
+      "reference": "H4",
+      "source": "adjustable_esc_mount:Adjustable_ESC_Mount",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C8",
+      "source": "Capacitor_SMD:C_0402_1005Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0402_100_nano_farad",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "3449e5dc-62f7-41c1-92e8-61c63558a830"
+    },
+    {
+      "reference": "D1",
+      "source": "LED_SMD:LED_0603_1608Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_led_0603",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "36cf8693-68ae-4e32-a4b2-c98ee60eaeb5"
+    },
+    {
+      "reference": "D3",
+      "source": "LED_SMD:LED_0603_1608Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_led_0603",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "3a46597f-7c3a-4bc1-9f51-eef99e4694a0"
+    },
+    {
+      "reference": "C2",
+      "source": "Capacitor_SMD:C_0402_1005Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0402_100_nano_farad",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "45d9ec03-09ed-47ff-9cdb-9a7bb26a9e13"
+    },
+    {
+      "reference": "R9",
+      "source": "Resistor_SMD:R_0402_1005Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0402_1000_ohm",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "519d50f4-1e1d-464f-bbf4-ba2f33d8dbc2"
+    },
+    {
+      "reference": "R3",
+      "source": "Resistor_SMD:R_0402_1005Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0402_5100_ohm",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "52104790-423e-486c-b852-2edad25f7bad"
+    },
+    {
+      "reference": "mouse-bite-2mm-slot",
+      "source": "panelization:mouse-bite-2mm-slot",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "J2",
+      "source": "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
+      "status": "skipped",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_4_pin",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "55f856e9-5e4d-46da-a68a-47fbb4f5b43a"
+    },
+    {
+      "reference": "U2",
+      "source": "W25Q64JVXGIQ:DFN_XGIQ TR_WIN-M",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C7",
+      "source": "Capacitor_SMD:C_0402_1005Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0402_100_nano_farad",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "5d6308be-7d93-40e1-bce3-a2d7849e95d5"
+    },
+    {
+      "reference": "R2",
+      "source": "Resistor_SMD:R_0402_1005Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0402_5100_ohm",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "5f4059a1-b8dc-4ed1-8731-fb3d94e084c0"
+    },
+    {
+      "reference": "R1",
+      "source": "Resistor_SMD:R_0402_1005Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0402_10000_ohm",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "608b9c2e-6606-43e2-93e5-032fd7425816"
+    },
+    {
+      "reference": "U3",
+      "source": "B-G431B-ESC1:B-G431B-ESC1_MOUNT",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R12",
+      "source": "Resistor_SMD:R_0402_1005Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0402_1000_ohm",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "66ccf81b-1199-4ebe-a670-b6e3e8191956"
+    },
+    {
+      "reference": "R7",
+      "source": "Resistor_SMD:R_0402_1005Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0402_1000_ohm",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "6788deaf-b3f6-4796-bacc-0f4cede937d7"
+    },
+    {
+      "reference": "TP3",
+      "source": "TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "mouse-bite-2mm-slot",
+      "source": "panelization:mouse-bite-2mm-slot",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R4",
+      "source": "Resistor_SMD:R_0603_1608Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0603_27_ohm",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "7b2d4de8-e2d7-4aa9-84af-a634ddbaebdb"
+    },
+    {
+      "reference": "R5",
+      "source": "Resistor_SMD:R_0603_1608Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0603_27_ohm",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "84005a42-a65b-4eeb-87d6-fd746c75d260"
+    },
+    {
+      "reference": "C6",
+      "source": "Capacitor_SMD:C_0402_1005Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0402_100_nano_farad",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "8c6debba-5e60-4540-821c-6eba8dc07aca"
+    },
+    {
+      "reference": "R10",
+      "source": "Resistor_SMD:R_0402_1005Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0402_1000_ohm",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "8ec14018-82ac-4629-9b4f-f52b425fd36e"
+    },
+    {
+      "reference": "C11",
+      "source": "Capacitor_SMD:C_0402_1005Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0402_1_micro_farad",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "917b0f07-4863-4d92-b06e-ddeb144c5b6f"
+    },
+    {
+      "reference": "Y1",
+      "source": "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm",
+      "status": "skipped",
+      "oomp_id": "electronic_crystal_3225_surface_mount_4_pin_12_mhz_20_pf",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "9864d429-bfb3-4398-8aed-c80221266ec8"
+    },
+    {
+      "reference": "mouse-bite-2mm-slot",
+      "source": "panelization:mouse-bite-2mm-slot",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R11",
+      "source": "Resistor_SMD:R_0402_1005Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0402_1000_ohm",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "a05c9e65-fed4-4145-b742-9de9d4463a94"
+    },
+    {
+      "reference": "TP2",
+      "source": "TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R13",
+      "source": "Resistor_SMD:R_0402_1005Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0402_1000_ohm",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "ae30beab-6377-46ce-a9e2-01d7e8a8bfc3"
+    },
+    {
+      "reference": "D2",
+      "source": "LED_SMD:LED_0603_1608Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_led_0603",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "b1db4bb4-2f36-4abc-931d-a54bfcabb612"
+    },
+    {
+      "reference": "mouse-bite-2mm-slot",
+      "source": "panelization:mouse-bite-2mm-slot",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "D5",
+      "source": "LED_SMD:LED_0603_1608Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_led_0603",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "b51e7721-2ae6-4525-b26d-958d6399c207"
+    },
+    {
+      "reference": "H6",
+      "source": "adjustable_esc_mount:Adjustable_ESC_Mount",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C12",
+      "source": "Capacitor_SMD:C_0603_1608Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0603_30_pico_farad",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "b97b781c-373a-45ac-a8eb-26900a41d174"
+    },
+    {
+      "reference": "J3",
+      "source": "5530843-7_PCB_Edge:TE_5530843-7_PCB_Edge",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "H4",
+      "source": "adjustable_esc_mount:Adjustable_ESC_Mount",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C3",
+      "source": "Capacitor_SMD:C_0402_1005Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0402_100_nano_farad",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "e13cf389-19a3-4854-a3e5-22b8622e6a77"
+    },
+    {
+      "reference": "C10",
+      "source": "Capacitor_SMD:C_0402_1005Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0402_100_nano_farad",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "e2f9aabd-717f-40ce-812b-477e3c3ab022"
+    },
+    {
+      "reference": "C1",
+      "source": "Capacitor_SMD:C_0402_1005Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0402_100_nano_farad",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "e44ebfc9-c3fd-4813-97d5-9cd20d6a939c"
+    },
+    {
+      "reference": "H6",
+      "source": "adjustable_esc_mount:Adjustable_ESC_Mount",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C9",
+      "source": "Capacitor_SMD:C_0402_1005Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0402_1_micro_farad",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "e7b6334f-1b21-40e0-8922-8f674b2a160c"
+    },
+    {
+      "reference": "SW1",
+      "source": "SLIM_6MM_Switch:SW_PUSH_6mm_SLIM",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R6",
+      "source": "Resistor_SMD:R_0402_1005Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0402_1000_ohm",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "ee5d23c0-276e-489e-95fb-14a3037dfbb2"
+    },
+    {
+      "reference": "J1",
+      "source": "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "TP1",
+      "source": "TestPoint:TestPoint_THTPad_D2.5mm_Drill1.2mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "C4",
+      "source": "Capacitor_SMD:C_0402_1005Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0402_100_nano_farad",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "fbfe45ed-87cb-404b-b112-d90121afe0a6"
+    },
+    {
+      "reference": "mouse-bite-2mm-slot",
+      "source": "panelization:mouse-bite-2mm-slot",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "JP2",
+      "source": "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "JP3",
+      "source": "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "TP2"
+      ],
+      "source": "Connector:TestPoint_Small",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "TP1"
+      ],
+      "source": "Connector:TestPoint_Small",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "JP3"
+      ],
+      "source": "Jumper:Jumper_2_Open",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "H4"
+      ],
+      "source": "Mechanical:MountingHole",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "R9"
+      ],
+      "source": "Device:R_Small",
+      "status": "converted",
+      "oomp_id": "electronic_resistor_0402_1000_ohm",
+      "target": "OOMP:electronic_resistor_0402_1000_ohm",
+      "linked_uuid": "307bc94c-0e05-4a46-b8ff-3b151d1c4bde",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR029"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J3"
+      ],
+      "source": "Card_Edge:5530843-7",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "H6"
+      ],
+      "source": "Mechanical:MountingHole",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "U3"
+      ],
+      "source": "B-G431B-ESC1:B-G431B-ESC1",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "D2"
+      ],
+      "source": "Device:LED",
+      "status": "converted",
+      "oomp_id": "electronic_led_0603",
+      "target": "OOMP:electronic_led_0603",
+      "linked_uuid": "4c95b71f-b335-42d1-bdb1-4dffd9d8b62e",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "TP3"
+      ],
+      "source": "Connector:TestPoint_Small",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR030",
+        "#PWR05"
+      ],
+      "source": "power:+3.3V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "H2"
+      ],
+      "source": "Mechanical:MountingHole",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR028"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "H1"
+      ],
+      "source": "Mechanical:MountingHole",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR033"
+      ],
+      "source": "power:+12V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR031",
+        "#PWR05"
+      ],
+      "source": "power:+3.3V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR041"
+      ],
+      "source": "power:+12V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "H3"
+      ],
+      "source": "Mechanical:MountingHole",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR035"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR036"
+      ],
+      "source": "power:+12V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR032"
+      ],
+      "source": "power:+12V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR027"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "D1"
+      ],
+      "source": "Device:LED",
+      "status": "converted",
+      "oomp_id": "electronic_led_0603",
+      "target": "OOMP:electronic_led_0603",
+      "linked_uuid": "d2d7e5b3-565c-4f59-a715-a6089e2a6655",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "R10"
+      ],
+      "source": "Device:R_Small",
+      "status": "converted",
+      "oomp_id": "electronic_resistor_0402_1000_ohm",
+      "target": "OOMP:electronic_resistor_0402_1000_ohm",
+      "linked_uuid": "d3612756-5c4d-4c6c-abd7-ff16c1b48d50",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "JP2"
+      ],
+      "source": "Jumper:Jumper_2_Open",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "H5"
+      ],
+      "source": "Mechanical:MountingHole",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR037"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR034",
+        "#PWR05"
+      ],
+      "source": "power:+3.3V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR011"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR025"
+      ],
+      "source": "PCM_4ms_Power-symbol:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "Y1"
+      ],
+      "source": "Device:Crystal_GND24_Small",
+      "status": "skipped",
+      "oomp_id": "electronic_crystal_3225_surface_mount_4_pin_12_mhz_20_pf",
+      "reason": "Embedded symbol differs from the installed KiCad master.",
+      "linked_uuid": "0a8747f1-6b69-49c3-87cb-d4e51258cbd6",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "D4"
+      ],
+      "source": "Device:LED_Small",
+      "status": "skipped",
+      "oomp_id": "electronic_led_0603",
+      "reason": "OOMP canonical symbol differs in graphics, pins or units.",
+      "linked_uuid": "0eab136a-ab4c-4dce-9fd4-e1d6903e35e5",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "D5"
+      ],
+      "source": "Device:LED_Small",
+      "status": "skipped",
+      "oomp_id": "electronic_led_0603",
+      "reason": "OOMP canonical symbol differs in graphics, pins or units.",
+      "linked_uuid": "0fbf34c4-3d25-4617-8f16-d3050ba7884f",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "R8"
+      ],
+      "source": "Device:R_Small",
+      "status": "converted",
+      "oomp_id": "electronic_resistor_0402_10000_ohm",
+      "target": "OOMP:electronic_resistor_0402_10000_ohm",
+      "linked_uuid": "117c8aba-5080-499a-bb15-26f550290b9c",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR023"
+      ],
+      "source": "PCM_4ms_Power-symbol:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR06"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR01"
+      ],
+      "source": "PCM_4ms_Power-symbol:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "C3"
+      ],
+      "source": "Device:C_Small",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0402_100_nano_farad",
+      "reason": "Embedded symbol differs from the installed KiCad master.",
+      "linked_uuid": "224624da-0bbe-4344-8e25-19423b1d9c0f",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR024"
+      ],
+      "source": "power:+3.3V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR017"
+      ],
+      "source": "PCM_4ms_Power-symbol:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR019"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "R4"
+      ],
+      "source": "Device:R_Small",
+      "status": "converted",
+      "oomp_id": "electronic_resistor_0603_27_ohm",
+      "target": "OOMP:electronic_resistor_0603_27_ohm",
+      "linked_uuid": "31f88176-5b56-46ed-b327-cfc0443b39f9",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR013"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR012",
+        "#PWR038"
+      ],
+      "source": "PCM_4ms_Power-symbol:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "J2"
+      ],
+      "source": "Connector_Generic:Conn_01x04",
+      "status": "converted",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_4_pin",
+      "target": "OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_4_pin",
+      "linked_uuid": "3fca0789-2902-43ec-ab52-ad0c9d87fef9",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "C8"
+      ],
+      "source": "Device:C_Small",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0402_100_nano_farad",
+      "reason": "Embedded symbol differs from the installed KiCad master.",
+      "linked_uuid": "40a7edd4-c973-428a-8c46-cd57e442e3ee",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "C1"
+      ],
+      "source": "Device:C_Small",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0402_100_nano_farad",
+      "reason": "Embedded symbol differs from the installed KiCad master.",
+      "linked_uuid": "440153d3-f045-4465-a9b9-eafdd77bb311",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR09"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR012",
+        "#PWR039"
+      ],
+      "source": "PCM_4ms_Power-symbol:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "U1"
+      ],
+      "source": "2022-10-24_20-36-00:RP2040",
+      "status": "skipped",
+      "oomp_id": "electronic_ic_microcontroller_dual_core_arm_cortex_m0_plus_qfn_56_7_mm_x_7_mm_raspberry_pi_rp2040",
+      "reason": "OOMP symbol master unavailable.",
+      "linked_uuid": "46262607-491a-426f-b913-c7f8e77884e8",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR08"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "J1"
+      ],
+      "source": "Connector:USB_C_Receptacle_USB2.0",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "C7"
+      ],
+      "source": "Device:C_Small",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0402_100_nano_farad",
+      "reason": "Embedded symbol differs from the installed KiCad master.",
+      "linked_uuid": "52c105f5-3884-4cf8-9e43-6a01af83125a",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "R5"
+      ],
+      "source": "Device:R_Small",
+      "status": "converted",
+      "oomp_id": "electronic_resistor_0603_27_ohm",
+      "target": "OOMP:electronic_resistor_0603_27_ohm",
+      "linked_uuid": "597c7147-4483-4b75-aeaf-336650121b26",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "C2"
+      ],
+      "source": "Device:C_Small",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0402_100_nano_farad",
+      "reason": "Embedded symbol differs from the installed KiCad master.",
+      "linked_uuid": "5ee174db-c841-40ae-acf7-4aaf5b16f078",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "C4"
+      ],
+      "source": "Device:C_Small",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0402_100_nano_farad",
+      "reason": "Embedded symbol differs from the installed KiCad master.",
+      "linked_uuid": "601cf76d-47e0-46ba-b3a6-52da463db5a3",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "R12"
+      ],
+      "source": "Device:R_Small",
+      "status": "converted",
+      "oomp_id": "electronic_resistor_0402_1000_ohm",
+      "target": "OOMP:electronic_resistor_0402_1000_ohm",
+      "linked_uuid": "6779780a-d8c5-4e92-8ab3-f85bb5b987d1",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR014"
+      ],
+      "source": "power:+3.3V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "R13"
+      ],
+      "source": "Device:R_Small",
+      "status": "converted",
+      "oomp_id": "electronic_resistor_0402_1000_ohm",
+      "target": "OOMP:electronic_resistor_0402_1000_ohm",
+      "linked_uuid": "735f0c83-128d-40d9-a34b-783bac2ae1ec",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR026"
+      ],
+      "source": "PCM_4ms_Power-symbol:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR020"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "R11"
+      ],
+      "source": "Device:R_Small",
+      "status": "converted",
+      "oomp_id": "electronic_resistor_0402_1000_ohm",
+      "target": "OOMP:electronic_resistor_0402_1000_ohm",
+      "linked_uuid": "78653b23-d7d0-4cf4-96ee-4d5277252242",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR03"
+      ],
+      "source": "power:+3.3V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "R2"
+      ],
+      "source": "Device:R_Small",
+      "status": "converted",
+      "oomp_id": "electronic_resistor_0402_5100_ohm",
+      "target": "OOMP:electronic_resistor_0402_5100_ohm",
+      "linked_uuid": "7f121530-41f4-43fc-b1c1-27a127e115f0",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR012"
+      ],
+      "source": "PCM_4ms_Power-symbol:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR05"
+      ],
+      "source": "power:+3.3V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "C6"
+      ],
+      "source": "Device:C_Small",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0402_100_nano_farad",
+      "reason": "Embedded symbol differs from the installed KiCad master.",
+      "linked_uuid": "978b8d64-4cfc-4b47-be8c-f602cdb3cb50",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "R3"
+      ],
+      "source": "Device:R_Small",
+      "status": "converted",
+      "oomp_id": "electronic_resistor_0402_5100_ohm",
+      "target": "OOMP:electronic_resistor_0402_5100_ohm",
+      "linked_uuid": "978f122c-e194-440a-bb0e-1c253c284ad7",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR018"
+      ],
+      "source": "power:+3.3V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "R6"
+      ],
+      "source": "Device:R_Small",
+      "status": "converted",
+      "oomp_id": "electronic_resistor_0402_1000_ohm",
+      "target": "OOMP:electronic_resistor_0402_1000_ohm",
+      "linked_uuid": "a22f8ef1-8ce6-4193-9afa-09469976b3a9",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "U2"
+      ],
+      "source": "Memory_Flash:W25Q32JVSS",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "R1"
+      ],
+      "source": "Device:R_Small",
+      "status": "converted",
+      "oomp_id": "electronic_resistor_0402_10000_ohm",
+      "target": "OOMP:electronic_resistor_0402_10000_ohm",
+      "linked_uuid": "a8a11ffa-2d41-4bca-8358-8cf009070c1d",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR022"
+      ],
+      "source": "power:+3.3V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR015"
+      ],
+      "source": "power:+3.3V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "C12"
+      ],
+      "source": "Device:C_Small",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0603_30_pico_farad",
+      "reason": "Embedded symbol differs from the installed KiCad master.",
+      "linked_uuid": "b136c626-7246-4297-96a5-11990b02ba5b",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR07"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR04"
+      ],
+      "source": "power:+3.3V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR02"
+      ],
+      "source": "power:+3.3V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR012",
+        "#PWR040"
+      ],
+      "source": "PCM_4ms_Power-symbol:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "SW2"
+      ],
+      "source": "Switch:SW_Push",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "C9"
+      ],
+      "source": "Device:C_Small",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0402_1_micro_farad",
+      "reason": "Embedded symbol differs from the installed KiCad master.",
+      "linked_uuid": "d0a0c156-9cc6-4175-aed4-d11b1603b54f",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "D3"
+      ],
+      "source": "Device:LED_Small",
+      "status": "skipped",
+      "oomp_id": "electronic_led_0603",
+      "reason": "OOMP canonical symbol differs in graphics, pins or units.",
+      "linked_uuid": "db9f2635-d58e-487d-971a-bb934f2c1305",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "C5"
+      ],
+      "source": "Device:C_Small",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0402_100_nano_farad",
+      "reason": "Embedded symbol differs from the installed KiCad master.",
+      "linked_uuid": "ddeb4e7f-277e-45a2-8985-4604cf9df9c1",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR021"
+      ],
+      "source": "PCM_4ms_Power-symbol:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR016"
+      ],
+      "source": "power:+3.3V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "C13"
+      ],
+      "source": "Device:C_Small",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0603_30_pico_farad",
+      "reason": "Embedded symbol differs from the installed KiCad master.",
+      "linked_uuid": "e518cda8-cdfd-44ff-9b02-dccf91b62226",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "C11"
+      ],
+      "source": "Device:C_Small",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0402_1_micro_farad",
+      "reason": "Embedded symbol differs from the installed KiCad master.",
+      "linked_uuid": "eb3a3c94-a24e-4499-b568-3d937fea9027",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "SW1"
+      ],
+      "source": "Switch:SW_Push",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "C14"
+      ],
+      "source": "Device:C_Small",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0402_1_micro_farad",
+      "reason": "Embedded symbol differs from the installed KiCad master.",
+      "linked_uuid": "f49879fd-1a41-4201-befa-d8d0288a351a",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "C10"
+      ],
+      "source": "Device:C_Small",
+      "status": "skipped",
+      "oomp_id": "electronic_capacitor_0402_100_nano_farad",
+      "reason": "Embedded symbol differs from the installed KiCad master.",
+      "linked_uuid": "f74dd231-9ce4-41e0-a8c0-cf7a330b6eb8",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "R7"
+      ],
+      "source": "Device:R_Small",
+      "status": "converted",
+      "oomp_id": "electronic_resistor_0402_1000_ohm",
+      "target": "OOMP:electronic_resistor_0402_1000_ohm",
+      "linked_uuid": "f86043ea-d8b6-46bb-8e40-6d25b971bb83",
+      "file": "rp2040.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR010"
+      ],
+      "source": "power:+3.3V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "rp2040.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 52,
+    "netlist_nets": 66,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}

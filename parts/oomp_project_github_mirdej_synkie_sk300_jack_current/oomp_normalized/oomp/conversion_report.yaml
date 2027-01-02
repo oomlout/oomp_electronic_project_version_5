@@ -1,0 +1,121 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 85cac68b4d96a8f6bbdb3ca3dea9656c5dbbdaa3aa28e4d182fff4c4dcfbf601
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-5qspqiun\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 5cf56f0e8460431766b0833fc9e2b376282ff12725473ae4f20bc73f2bf884c4
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-5qspqiun\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: a0815efa99c5efb96daff67f83edb97623aff6fb782142cef4ef18a143b708c9
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-5qspqiun\oomp_project_input\data\kicad_file.kicad_pro
+  channel.kicad_sch:
+    sha256: dffcf6a89ef7675e772e701ae8f8d3c71edb04f10ac92a05e76658df3093437a
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-5qspqiun\oomp_project_input\data\kicad_file_sheets\channel.kicad_sch
+output_sha256:
+  working.kicad_pcb: 9a1d5871a039a5cef7644146ac672716bf848b3aa3150a3def317b8550b75642
+  working.kicad_sch: c019b986d65042e78d8608d291eecf7fbe8a5c58cc3df9d40844d433342201d6
+  working.kicad_pro: a0815efa99c5efb96daff67f83edb97623aff6fb782142cef4ef18a143b708c9
+  channel.kicad_sch: 6d6779dfa9f5b7c9e471f567296b78f881316491cd069a3882083f0f57014951
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 10
+  symbols_converted: 0
+  symbols_skipped: 6
+footprints:
+- reference: J6
+  source: synkie_frontplate_footprints:Banana2mm-Löthülse
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J14
+  source: synkie_footprints:MiniJack-PJ301M_1
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J17
+  source: synkie_footprints:MiniJack-PJ301M_1
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J15
+  source: synkie_footprints:MiniJack-PJ301M_1
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J12
+  source: synkie_footprints:MiniJack-PJ301M_1
+  status: skipped
+  reason: No approved OOMP match.
+- reference: N1
+  source: synkie_frontplate_footprints:Frontplate_15mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J16
+  source: synkie_footprints:MiniJack-PJ301M_1
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J13
+  source: synkie_footprints:MiniJack-PJ301M_1
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J8
+  source: synkie_frontplate_footprints:Banana2mm-Löthülse
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J7
+  source: synkie_frontplate_footprints:Banana2mm-Löthülse
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - N1
+  source: Mechanical:Housing
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR033'
+  - '#PWR030'
+  - '#PWR031'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: channel.kicad_sch
+- references:
+  - J16
+  - J13
+  - J14
+  source: Connector_Generic:Conn_01x02
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: channel.kicad_sch
+- references:
+  - '#PWR034'
+  - '#PWR029'
+  - '#PWR032'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: channel.kicad_sch
+- references:
+  - J17
+  - J12
+  - J15
+  source: Connector_Generic:Conn_01x02
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: channel.kicad_sch
+- references:
+  - J8
+  - J6
+  - J7
+  source: Connector_Generic:Conn_01x01
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: channel.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 10
+  netlist_nets: 4
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

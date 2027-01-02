@@ -1,0 +1,113 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "C1206"
+		(layer "F.Cu")
+		(descr "Description: Standard 1206 Package for Capacitors")
+		(property "Reference" "REF**"
+			(at -2.2 -1.3 0)
+			(layer "F.SilkS")
+			(uuid "e06c29aa-15d4-4474-8ded-94eea3165e9b")
+			(effects
+				(font
+					(size 0.85344 0.85344)
+					(thickness 0.16256)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "9485160a-cc6b-4675-ae99-48f257e1b862")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c49eaa60-ea2d-43c8-a27f-eb9841ac2f7e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9268f687-eb34-4f7a-b78a-164b0fe9aff0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -2.2 -1.1)
+			(end -2.2 1.1)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "2b6eba9b-051a-4aa2-a914-d7bea7eab25a")
+		)
+		(fp_line
+			(start -2.2 1.1)
+			(end 2.2 1.1)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8fc36aaa-4b91-45d0-8430-3295b1fbdb2d")
+		)
+		(fp_line
+			(start 2.2 -1.1)
+			(end -2.2 -1.1)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "272d5f0f-a191-44c0-921e-88515fcb5c22")
+		)
+		(fp_line
+			(start 2.2 1.1)
+			(end 2.2 -1.1)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "0ece2cb3-058b-4664-a443-40ff4bf94eb5")
+		)
+		(pad "P$1" smd rect
+			(at -1.45 0 180)
+			(size 0.9 1.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.0508)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "59333164-0684-4445-875d-3ddf798c0eae")
+		)
+		(pad "P$2" smd rect
+			(at 1.45 0 180)
+			(size 0.9 1.6)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.0508)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "bf7b707c-76e7-4c8d-b413-f4c31e1ff569")
+		)
+		(embedded_fonts no)
+	)
+)

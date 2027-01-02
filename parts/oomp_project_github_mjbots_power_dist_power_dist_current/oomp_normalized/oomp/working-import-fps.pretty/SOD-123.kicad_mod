@@ -1,0 +1,142 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "SOD-123"
+		(layer "F.Cu")
+		(descr "Description: Footprint for Diodes in SOD-123 Standard.")
+		(property "Reference" "REF**"
+			(at -2.96 0.4 90)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "7787b886-fcd8-4d07-9bf6-b50e3b8f2e85")
+			(effects
+				(font
+					(size 0.514656 0.514656)
+					(thickness 0.085344)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "MF-DIO-SOD123-1N4148"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "943e6e71-2aaa-407a-88ef-d6bebaa98c18")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "462f3576-a0d8-4ecf-843f-b77a02979b06")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e6d7325d-d3e5-4c7e-8d9e-b9c0c1dd41e3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -2.4 -0.85)
+			(end 2.4 -0.85)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8bc354a5-beed-4681-88fb-a06baed98d47")
+		)
+		(fp_line
+			(start -2.4 0.85)
+			(end -2.4 -0.85)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "c03ee256-4250-4eb9-8147-053354974162")
+		)
+		(fp_line
+			(start 2.4 -0.85)
+			(end 2.4 0.85)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "253a6e32-850a-4c53-8d52-ac89db0061a4")
+		)
+		(fp_line
+			(start 2.4 0.85)
+			(end -2.4 0.85)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b7f0cb8f-db89-4549-90b1-a9f89973ef9a")
+		)
+		(fp_poly
+			(pts
+				(xy -0.35 0) (xy 0.15 -0.3) (xy 0.15 0.3)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "ca545ad9-b514-4b63-905f-a18c35307aeb")
+		)
+		(fp_poly
+			(pts
+				(xy -2.8 -0.85) (xy -2.4 -0.85) (xy -2.4 0.85) (xy -2.8 0.85)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "542d0378-bfcf-489e-8dab-edd347cb87cb")
+		)
+		(pad "ANODE" smd rect
+			(at 1.675 0 180)
+			(size 0.85 1.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.0508)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "d22ad5e2-19c3-43ec-9460-0949edeb8132")
+		)
+		(pad "CATHODE" smd rect
+			(at -1.675 0 180)
+			(size 0.85 1.2)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.0508)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "cbf01f49-8c9e-4a0a-b97f-c410475b38d1")
+		)
+		(embedded_fonts no)
+	)
+)

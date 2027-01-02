@@ -1,0 +1,216 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: f0ff3c2e50a6ea988862f47c6bf39f8a03bd2434990844098006f753a3df4edf
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-qd43k3vt\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 16daebe6319ef6ae0e9bd0cc8754547e2457cc318af91a9c318ac9923d266f94
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-qd43k3vt\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 374c8da036227263c881f57f2c36275fdad74d00ff217816b092950720b9be03
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-qd43k3vt\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 0288e63fa714c5a0062f6ad030eb902f262f733cdc5a1cbfc0cb5f1ba7bdb0ae
+  working.kicad_sch: a781780f821b26c941db07c3497fdd6aff04f7c21d2723bc9ff6f862a1fcee3a
+  working.kicad_pro: 374c8da036227263c881f57f2c36275fdad74d00ff217816b092950720b9be03
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 12
+  symbols_converted: 1
+  symbols_skipped: 19
+footprints:
+- reference: J6
+  source: synkie_frontplate_footprints:Banana2mm-Löthülse
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: synkie_frontplate_footprints:Banana2mm-Löthülse
+  status: skipped
+  reason: No approved OOMP match.
+- reference: N1
+  source: synkie_frontplate_footprints:Frontplate_10mm
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_mm_x_5_mm_slot_unplated
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 9a3b610e-c41e-41d2-b203-67be0fd5ac45
+- reference: J4
+  source: synkie_frontplate_footprints:Banana2mm-Löthülse
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J5
+  source: synkie_frontplate_footprints:Banana2mm-Löthülse
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J3
+  source: synkie_frontplate_footprints:Banana2mm-Löthülse
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J7
+  source: Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical
+  status: skipped
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: f7617036-2d41-4218-a46d-48b1d578daeb
+- reference: FB1
+  source: synkie_footprints:L_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U1
+  source: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C1
+  source: synkie_footprints:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder
+  status: skipped
+  oomp_id: electronic_capacitor_0603_100_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 9b9f6462-eb8e-410a-b4cf-c701802109a9
+- reference: J2
+  source: synkie_footprints:Molex_KK-254_AE-6410-03A_1x03_P2.54mm_Vertical_SMD
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C3
+  source: synkie_footprints:C_0805_2012Metric_Pad1.15x1.40mm_HandSolder
+  status: skipped
+  oomp_id: electronic_capacitor_0805_10_micro_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: ff42ea39-f05b-4abc-97d7-2a09248441b6
+symbols:
+- references:
+  - J2
+  source: synkie_symbols:Conn_01x03
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C3
+  source: synkie_symbols:CP_Small
+  status: skipped
+  oomp_id: electronic_capacitor_0805_10_micro_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 00000000-0000-0000-0000-00005dcabc45
+  file: kicad_file.kicad_sch
+- references:
+  - FB1
+  source: synkie_symbols:Ferrite_Bead
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR05'
+  source: synkie_symbols:+5V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: synkie_symbols:C_Small
+  status: skipped
+  oomp_id: electronic_capacitor_0603_100_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 00000000-0000-0000-0000-00005fc7f951
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR07'
+  source: synkie_symbols:+5V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR019'
+  source: nime2020-library:+5V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J7
+  source: Connector_Generic:Conn_01x03
+  status: converted
+  oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+  target: OOMP:electronic_connector_header_2_54_mm_pitch_through_hole_3_pin
+  linked_uuid: 3557aabd-f609-4707-9eaf-1f294bb5d5b2
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR04'
+  source: synkie_symbols:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J5
+  source: Connector:Conn_01x01_Pin
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector:Conn_01x01_Pin
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J6
+  source: Connector:Conn_01x01_Pin
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: MCU_Microchip_ATtiny:ATtiny412-SS
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J3
+  source: Connector:Conn_01x01_Pin
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0101'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR03'
+  source: synkie_symbols:+5V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: synkie_symbols:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J4
+  source: Connector:Conn_01x01_Pin
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: synkie_symbols:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - N1
+  source: Mechanical:Housing
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_mm_x_5_mm_slot_unplated
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: e7fed25c-affc-4e2d-a76d-30c0107443ad
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 12
+  netlist_nets: 10
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly
