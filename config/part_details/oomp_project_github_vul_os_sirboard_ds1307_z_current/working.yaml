@@ -60,3 +60,390 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 196b83090c2de5584edc6fdbc693a38bb9daa6a3d951fa5c0fd2ec54942ed828
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: a3c776b9cd1a4a073f99c6a3a78a5bc3ab33c41280f28486ff40738f318dd11b
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: R1
+    value: 4K7
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: R2
+    value: 4K7
+    footprint: Resistor_SMD:R_0603_1608Metric
+    side: front
+    status: matched
+    oomp_id: electronic_resistor_0603_4700_ohm
+    candidate: null
+  - reference: U1
+    value: DS1307ZN+
+    footprint: Package_SO:SOIC-8_3.9x4.9mm_P1.27mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: Y1
+    value: SMD31327681252090
+    footprint: Crystal:Crystal_SMD_EuroQuartz_EQ161-2Pin_3.2x1.5mm
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: C1
+    value: 1uF
+    footprint: Capacitor_SMD:C_0805_2012Metric
+    side: front
+    status: matched
+    oomp_id: electronic_capacitor_0805_1_micro_farad
+    candidate: null
+  - reference: CR1220
+    value: Battery_Cell
+    footprint: Battery:BatteryHolder_Keystone_3000_1x12mm
+    side: back
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: J1
+    value: Conn_01x06
+    footprint: Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical
+    side: back
+    status: matched
+    oomp_id: electronic_connector_header_2_54_mm_pitch_through_hole_6_pin
+    candidate: null
+  status: ready
+  width: 23.876
+  height: 17.018
+  thickness: 1.6
+  origin:
+  - 57.531
+  - 29.083
+  outline:
+  - - - 0.0
+      - 2.413
+    - - 0.0
+      - 14.605
+  - - - 0.0
+      - 2.413
+    - - 0.0
+      - 2.413
+    - - 0.0082
+      - 2.2137
+    - - 0.0329
+      - 2.0158
+    - - 0.0738
+      - 1.8206
+    - - 0.1307
+      - 1.6295
+    - - 0.2032
+      - 1.4437
+    - - 0.2908
+      - 1.2645
+    - - 0.3929
+      - 1.0932
+    - - 0.5088
+      - 0.9309
+    - - 0.6377
+      - 0.7787
+    - - 0.7787
+      - 0.6377
+    - - 0.9309
+      - 0.5088
+    - - 1.0932
+      - 0.3929
+    - - 1.2645
+      - 0.2908
+    - - 1.4437
+      - 0.2032
+    - - 1.6295
+      - 0.1307
+    - - 1.8206
+      - 0.0738
+    - - 2.0158
+      - 0.0329
+    - - 2.2137
+      - 0.0082
+    - - 2.413
+      - 0.0
+    - - 2.413
+      - 0.0
+  - - - 2.413
+      - 0.0
+    - - 7.239
+      - 0.0
+  - - - 2.413
+      - 17.018
+    - - 2.413
+      - 17.018
+    - - 2.2137
+      - 17.0098
+    - - 2.0158
+      - 16.9851
+    - - 1.8206
+      - 16.9442
+    - - 1.6295
+      - 16.8873
+    - - 1.4437
+      - 16.8148
+    - - 1.2645
+      - 16.7272
+    - - 1.0932
+      - 16.6251
+    - - 0.9309
+      - 16.5092
+    - - 0.7787
+      - 16.3803
+    - - 0.6377
+      - 16.2393
+    - - 0.5088
+      - 16.0871
+    - - 0.3929
+      - 15.9248
+    - - 0.2908
+      - 15.7535
+    - - 0.2032
+      - 15.5743
+    - - 0.1307
+      - 15.3885
+    - - 0.0738
+      - 15.1974
+    - - 0.0329
+      - 15.0022
+    - - 0.0082
+      - 14.8043
+    - - 0.0
+      - 14.605
+    - - 0.0
+      - 14.605
+  - - - 16.637
+      - 0.0
+    - - 16.2936
+      - 0.3768
+    - - 15.9202
+      - 0.7238
+    - - 15.5192
+      - 1.0385
+    - - 15.0934
+      - 1.3189
+    - - 14.6458
+      - 1.5629
+    - - 14.1795
+      - 1.7688
+    - - 13.6976
+      - 1.9353
+    - - 13.2036
+      - 2.0612
+    - - 12.7009
+      - 2.1456
+    - - 12.1929
+      - 2.188
+    - - 11.938
+      - 2.1933
+    - - 11.6831
+      - 2.188
+    - - 11.1751
+      - 2.1456
+    - - 10.6723
+      - 2.0612
+    - - 10.1784
+      - 1.9353
+    - - 9.6965
+      - 1.7688
+    - - 9.2302
+      - 1.5629
+    - - 8.7826
+      - 1.3189
+    - - 8.3568
+      - 1.0385
+    - - 7.9558
+      - 0.7238
+    - - 7.5824
+      - 0.3768
+    - - 7.239
+      - 0.0
+  - - - 16.637
+      - 0.0
+    - - 21.463
+      - 0.0
+  - - - 21.463
+      - 0.0
+    - - 21.463
+      - 0.0
+    - - 21.6623
+      - 0.0082
+    - - 21.8602
+      - 0.0329
+    - - 22.0554
+      - 0.0738
+    - - 22.2465
+      - 0.1307
+    - - 22.4323
+      - 0.2032
+    - - 22.6115
+      - 0.2908
+    - - 22.7828
+      - 0.3929
+    - - 22.9451
+      - 0.5088
+    - - 23.0973
+      - 0.6377
+    - - 23.2383
+      - 0.7787
+    - - 23.3672
+      - 0.9309
+    - - 23.4831
+      - 1.0932
+    - - 23.5852
+      - 1.2645
+    - - 23.6728
+      - 1.4437
+    - - 23.7453
+      - 1.6295
+    - - 23.8022
+      - 1.8206
+    - - 23.8431
+      - 2.0158
+    - - 23.8678
+      - 2.2137
+    - - 23.876
+      - 2.413
+    - - 23.876
+      - 2.413
+  - - - 21.463
+      - 17.018
+    - - 2.413
+      - 17.018
+  - - - 23.876
+      - 2.413
+    - - 23.876
+      - 14.605
+  - - - 23.876
+      - 14.605
+    - - 23.876
+      - 14.605
+    - - 23.8678
+      - 14.8043
+    - - 23.8431
+      - 15.0022
+    - - 23.8022
+      - 15.1974
+    - - 23.7453
+      - 15.3885
+    - - 23.6728
+      - 15.5743
+    - - 23.5852
+      - 15.7535
+    - - 23.4831
+      - 15.9248
+    - - 23.3672
+      - 16.0871
+    - - 23.2383
+      - 16.2393
+    - - 23.0973
+      - 16.3803
+    - - 22.9451
+      - 16.5092
+    - - 22.7828
+      - 16.6251
+    - - 22.6115
+      - 16.7272
+    - - 22.4323
+      - 16.8148
+    - - 22.2465
+      - 16.8873
+    - - 22.0554
+      - 16.9442
+    - - 21.8602
+      - 16.9851
+    - - 21.6623
+      - 17.0098
+    - - 21.463
+      - 17.018
+    - - 21.463
+      - 17.018
+  holes:
+  - reference: H1
+    role: mounting
+    x: 2.413
+    y: 2.413
+    drill_x: 2.7
+    drill_y: 2.7
+    plating: plated
+  - reference: H2
+    role: mounting
+    x: 2.413
+    y: 14.605
+    drill_x: 2.7
+    drill_y: 2.7
+    plating: plated
+  - reference: H3
+    role: mounting
+    x: 21.463
+    y: 2.413
+    drill_x: 2.7
+    drill_y: 2.7
+    plating: plated
+  - reference: H4
+    role: mounting
+    x: 21.486
+    y: 14.574
+    drill_x: 2.7
+    drill_y: 2.7
+    plating: plated
+  pins:
+  - reference: J1
+    pin: '1'
+    name: VBAT
+    net: VBAT
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 18.288
+    y: 15.748
+  - reference: J1
+    pin: '2'
+    name: SDA
+    net: SDA
+    description: I2C data (inferred)
+    side: back
+    x: 15.748
+    y: 15.748
+  - reference: J1
+    pin: '3'
+    name: SCL
+    net: SCL
+    description: I2C clock (inferred)
+    side: back
+    x: 13.208
+    y: 15.748
+  - reference: J1
+    pin: '4'
+    name: SQW
+    net: SQW
+    description: PCB net, function unverified
+    side: back
+    x: 10.668
+    y: 15.748
+  - reference: J1
+    pin: '5'
+    name: GND
+    net: GND
+    description: Ground reference
+    side: back
+    x: 8.128
+    y: 15.748
+  - reference: J1
+    pin: '6'
+    name: VCC
+    net: VCC
+    description: Supply rail, verify voltage and direction
+    side: back
+    x: 5.588
+    y: 15.748
+# END generated CAD

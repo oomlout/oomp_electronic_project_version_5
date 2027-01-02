@@ -1,0 +1,224 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "20950cea12649eb133df748dbd67a2ccfa689f94c3f46ea975d92e3cf1fbe13d",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-9dl0uyw7\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "0287fc5576e5bdc4e90e59dd6a3d5cc82e6184e4417f99c6b42cd88524fd058f",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-9dl0uyw7\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "de37b175232101495625a3619c809ce9c174e28fccdaed87f715f68f978d298f",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-9dl0uyw7\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "8aa4b08e8c1e1f4d3d65aa83825ea3274b8202bb2f2065fba00abee0885c88cf",
+    "working.kicad_sch": "91ab1325b615ef32563fc8e6859d905c8490fcb645ee5b6166284d12cbd71e7b",
+    "working.kicad_pro": "de37b175232101495625a3619c809ce9c174e28fccdaed87f715f68f978d298f",
+    "sym-lib-table": "21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786",
+    "fp-lib-table": "01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 5,
+    "symbols_converted": 1,
+    "symbols_skipped": 15
+  },
+  "footprints": [
+    {
+      "reference": "Y1",
+      "source": "Oscillator:Oscillator_SMD_Abracon_ASE-4Pin_3.2x2.5mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "D1",
+      "source": "LED_SMD:LED_0805_2012Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_led_0805",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "20d0517c-2f3e-4a36-ac46-6b0209bb7d11"
+    },
+    {
+      "reference": "WROOM32-UE",
+      "source": "RF_Module:ESP32-WROOM-32UE",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R1",
+      "source": "Resistor_SMD:R_0805_2012Metric",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0805_510_ohm",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "631679a5-9dce-4815-a1d2-9e9401a45892"
+    },
+    {
+      "reference": "J1",
+      "source": "M2-2230-E:M2-2230-E",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "Y1"
+      ],
+      "source": "Oscillator:ASE-xxxMHz",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J1"
+      ],
+      "source": "Connector:Bus_M.2_Socket_E",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "D1"
+      ],
+      "source": "Device:LED",
+      "status": "converted",
+      "oomp_id": "electronic_led_0805",
+      "target": "OOMP:electronic_led_0805",
+      "linked_uuid": "300e372e-e17a-4778-9bbf-893247c5e5fa",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR09"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR05"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR07"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR02"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "U1"
+      ],
+      "source": "RF_Module:ESP32-WROOM-32UE",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR08"
+      ],
+      "source": "power:+3.3V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "R1"
+      ],
+      "source": "Device:R",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_0805_510_ohm",
+      "reason": "OOMP canonical symbol differs in graphics, pins or units.",
+      "linked_uuid": "7d88bc02-81cf-458e-bb2f-1532921be1fb",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR06"
+      ],
+      "source": "power:+3.3V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR01"
+      ],
+      "source": "power:+3.3V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR04"
+      ],
+      "source": "power:GND",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#FLG01"
+      ],
+      "source": "power:PWR_FLAG",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#FLG02"
+      ],
+      "source": "power:PWR_FLAG",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "#PWR03"
+      ],
+      "source": "power:+3.3V",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 5,
+    "netlist_nets": 69,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}

@@ -61,3 +61,67 @@ hardware_intake:
   notices: 2
   licence_inferred: false
 
+# BEGIN generated CAD (edit connector_overrides above this line)
+cad:
+  input_sha256: 127dc4acc4efb91669b2ff7f48d59f0ea873e8890f8cb9f357b877253b486fc6
+  pcb: original_converted/working.kicad_pcb
+  pcb_sha256: 2e20b6614f73b860036fac42d60f2393669a72f468dd2df700bca121253ee381
+  units: mm
+  coordinates: Front view, origin at upper left of Edge.Cuts bounds, X right and Y down
+  match_source: current
+  components:
+  - reference: U1
+    value: ESP-12E
+    footprint: footprints:ESP12_BASE
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  - reference: XS1
+    value: SD_ebay-uSD-push/push_SMD
+    footprint: footprints:Conn_uSDcard
+    side: front
+    status: unmatched
+    oomp_id: null
+    candidate: null
+  status: ready
+  width: 16.0
+  height: 24.0
+  thickness: 1.6
+  origin:
+  - 140.5011
+  - 93.0036
+  outline:
+  - - - 0.0
+      - 0.0
+    - - 16.0
+      - 0.0
+  - - - 0.0
+      - 24.0
+    - - 0.0
+      - 0.0
+  - - - 16.0
+      - 0.0
+    - - 16.0
+      - 24.0
+  - - - 16.0
+      - 24.0
+    - - 0.0
+      - 24.0
+  holes:
+  - reference: XS1
+    role: locating
+    x: 12.8939
+    y: 9.755
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  - reference: XS1
+    role: locating
+    x: 4.9139
+    y: 9.755
+    drill_x: 1.0
+    drill_y: 1.0
+    plating: unplated
+  pins: []
+# END generated CAD

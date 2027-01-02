@@ -1,0 +1,114 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: fda1c9e07e3c67845616498d60f09ae64c54d642a23ccfe65b4b2f32ef88ac6a
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-ypqjfil6\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 695b013a06e0ec8e50f56b7156c2197150d48eeb10f02d16270aebc0e5ff3988
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-ypqjfil6\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: fd8d3fc98e5510610bfcadc9ba8ff88fb8b2182410b34a0c9c73af82c4bade5f
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-ypqjfil6\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: 44b53883e8bff1fce7519e05f34f4dff24e95d56afa1039052a16560cf6d75b1
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-ypqjfil6\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: a680cbdbc61776a67b5843c92cde1fcde16bf976f44b3028f404f12daff8837e
+  working.kicad_sch: 5bd3498693c77fea8e214717ac434decfa4e21f00ee5477ff343522a671fcf51
+  working.kicad_pro: fd8d3fc98e5510610bfcadc9ba8ff88fb8b2182410b34a0c9c73af82c4bade5f
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 8
+  symbols_converted: 0
+  symbols_skipped: 8
+footprints:
+- reference: J2
+  source: Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: N1
+  source: vumeter:fixed-IN-13-footprint
+  status: skipped
+  reason: No approved OOMP match.
+- reference: N2
+  source: vumeter:fixed-IN-13-footprint
+  status: skipped
+  reason: No approved OOMP match.
+- reference: N4
+  source: vumeter:fixed-IN-13-footprint
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J4
+  source: Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: N3
+  source: vumeter:fixed-IN-13-footprint
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J3
+  source: Connector_PinSocket_2.54mm:PinSocket_1x04_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - J1
+  source: cache:Connector_Conn_01x04_Male
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: cache:Connector_Conn_01x04_Female
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J4
+  source: cache:Connector_Conn_01x04_Male
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J3
+  source: cache:Connector_Conn_01x04_Female
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - N1
+  source: cache:nixies-us_IN-13
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - N2
+  source: cache:nixies-us_IN-13
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - N3
+  source: cache:nixies-us_IN-13
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - N4
+  source: cache:nixies-us_IN-13
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 8
+  netlist_nets: 16
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

@@ -1,0 +1,117 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: cc08b3b96a2fba0306b32c91d81481d2dfd6b94fd887cbd66c4151daf92d9945
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-hzbghblo\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: d963b9e80af9a4ba4870312d22032a1f81aa689f4c222a47cbf7631618ceca6b
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-hzbghblo\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: f906e95482c9a8340cc138849dda144e52f9f4013672367250c940b53c832ed6
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-hzbghblo\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 062718087f23d594877ecc5f3ff2143d86119cdc282710cbcf2a3271bb4d119e
+  working.kicad_sch: 432065414ecb69fafb1a0b79d293dfecb658641d71afcd1aa8bbc2534ae30b19
+  working.kicad_pro: f906e95482c9a8340cc138849dda144e52f9f4013672367250c940b53c832ed6
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 5
+  symbols_converted: 0
+  symbols_skipped: 9
+footprints:
+- reference: C1
+  source: Capacitor_SMD:C_01005_0402Metric
+  status: skipped
+  oomp_id: electronic_capacitor_0402_10_micro_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 0e88d688-cffd-4fa4-9f5e-ef2cda12c519
+- reference: C3
+  source: Capacitor_SMD:C_01005_0402Metric
+  status: skipped
+  oomp_id: electronic_capacitor_0402_4_7_micro_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 15221f92-92bd-42ef-bea9-1a286c7eee55
+- reference: C2
+  source: Capacitor_SMD:C_01005_0402Metric
+  status: skipped
+  oomp_id: electronic_capacitor_0402_4_7_micro_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 79b0693d-7d1c-4883-ac82-5cdbe7be1b28
+- reference: J1
+  source: Package_DIP:DIP-16_W10.16mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U1
+  source: Package_DFN_QFN:QFN-20-1EP_4x4mm_P0.5mm_EP2.5x2.5mm
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - C2
+  source: Device:C
+  status: skipped
+  oomp_id: electronic_capacitor_0402_4_7_micro_farad
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: 0c3243b8-3f8c-4f3a-ae7d-62399629909a
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector_Generic:Conn_02x08_Counter_Clockwise
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR04'
+  source: power:Earth
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: Device:C
+  status: skipped
+  oomp_id: electronic_capacitor_0402_10_micro_farad
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: 98c01d31-4768-4fa7-92e6-48ee98e1c3ad
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: power:Earth
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR03'
+  source: power:Earth
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: Battery_Management:MCP73871-1CC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C3
+  source: Device:C
+  status: skipped
+  oomp_id: electronic_capacitor_0402_4_7_micro_farad
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: c4d2a048-4b5b-4f0a-906a-3ae34a2614f6
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR01'
+  source: power:Earth
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 5
+  netlist_nets: 15
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly
