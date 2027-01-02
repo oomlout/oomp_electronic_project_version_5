@@ -1,0 +1,86 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: fce6cc9755e687594e3b78b4ff68eb856792ff047ca3c623cfcacf3cca87fdad
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-zi6aay33\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 9b5074e92bf52756d2e6d103bae2a2b6b8952f64d933b6b28a08df287b8c4a14
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-zi6aay33\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: fa292bdf4a28c1377af67332df99620c798f2c5af3f5eebaa7213344ddff8e33
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-zi6aay33\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: 9c29219117a7396033fecabb601f8753689205d6d5df034ee325456a0ae2f988
+  working.kicad_sch: 3e536dc6a1face9566fc8c94ba37a56355ee1a8ff35591ef4206d4435c6362ce
+  working.kicad_pro: fa292bdf4a28c1377af67332df99620c798f2c5af3f5eebaa7213344ddff8e33
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 5
+  symbols_converted: 0
+  symbols_skipped: 5
+footprints:
+- reference: J2
+  source: TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J3
+  source: TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R1
+  source: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+  status: skipped
+  oomp_id: electronic_resistor_quarter_watt_through_hole_1000_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: dc1da28b-13f3-4d4f-80a8-87a881b777ed
+- reference: Q1
+  source: Package_TO_SOT_THT:TO-220-3_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - R1
+  source: Device:R_US
+  status: skipped
+  oomp_id: electronic_resistor_quarter_watt_through_hole_1000_ohm
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: 1715b116-31e4-4c5f-b3b7-2cb6a198e20c
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector:Conn_01x02_Socket
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - Q1
+  source: Simulation_SPICE:PNP
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: Connector:Conn_01x02_Socket
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J3
+  source: Connector:Conn_01x03_Socket
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 5
+  netlist_nets: 5
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

@@ -1,0 +1,155 @@
+{
+  "format_version": 1,
+  "kicad_version": "10.99",
+  "originals": {
+    "kicad_file.kicad_pcb": {
+      "sha256": "2059d9ca877bb27b9fa15a373ff98e68583f8a3b1def4309d964ce914b054b1b",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-fp4hbs2z\\oomp_project_input\\data\\kicad_file.kicad_pcb"
+    },
+    "kicad_file.kicad_sch": {
+      "sha256": "ca12f4070d2d37183d0596b9e7dc10b36790503b6c3ae2fe8e2e9502c452813e",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-fp4hbs2z\\oomp_project_input\\data\\kicad_file.kicad_sch"
+    },
+    "kicad_file.kicad_pro": {
+      "sha256": "e2967c8e8349c75ed69b1c8a42864115d928977d13c3edc1d29293492f79fdb4",
+      "source": "C:\\Users\\aaron\\AppData\\Local\\Temp\\oomplink-fp4hbs2z\\oomp_project_input\\data\\kicad_file.kicad_pro"
+    }
+  },
+  "output_sha256": {
+    "working.kicad_pcb": "fcb86469adf6147b21da10815868b89375eff7b0fa459acd57394a55a5673c85",
+    "working.kicad_sch": "4e709ac8ef04e604df7dbff1acac01bb021ff3657c470b6c2f922610a570d733",
+    "working.kicad_pro": "e2967c8e8349c75ed69b1c8a42864115d928977d13c3edc1d29293492f79fdb4",
+    "sym-lib-table": "21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786",
+    "fp-lib-table": "01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634"
+  },
+  "summary": {
+    "footprints_converted": 0,
+    "footprints_skipped": 7,
+    "symbols_converted": 0,
+    "symbols_skipped": 7
+  },
+  "footprints": [
+    {
+      "reference": "J2",
+      "source": "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "D1",
+      "source": "LED_THT:LED_D5.0mm",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "R1",
+      "source": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_1000_ohm",
+      "reason": "KiCad pcbnew Python is unavailable (C:\\Program Files\\KiCad\\10.99\\bin\\python.exe); footprint identity and annotation conversion was skipped.",
+      "linked_uuid": "4acd57f5-e73a-4dcd-a219-8c972f05d856"
+    },
+    {
+      "reference": "J1",
+      "source": "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Horizontal",
+      "status": "skipped",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_1_pin",
+      "reason": "Source is not an available official master for this OOMP part.",
+      "linked_uuid": "4c13084a-29d2-4ffa-9f81-13e2c908a5f7"
+    },
+    {
+      "reference": "Q2",
+      "source": "Package_TO_SOT_THT:TO-220-3_Vertical",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "Q3",
+      "source": "Package_TO_SOT_THT:TO-220-3_Vertical",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    },
+    {
+      "reference": "Q1",
+      "source": "Package_TO_SOT_THT:TO-220-3_Vertical",
+      "status": "skipped",
+      "reason": "No approved OOMP match."
+    }
+  ],
+  "symbols": [
+    {
+      "references": [
+        "J1"
+      ],
+      "source": "Connector:Conn_01x01_Pin",
+      "status": "skipped",
+      "oomp_id": "electronic_connector_header_2_54_mm_pitch_through_hole_1_pin",
+      "reason": "OOMP canonical symbol differs in graphics, pins or units.",
+      "linked_uuid": "0a1a6bc5-9fc3-4745-91b2-b0393fdaa1e2",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "D1"
+      ],
+      "source": "Device:LED",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "J2"
+      ],
+      "source": "Connector:Conn_01x02_Socket",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "Q2"
+      ],
+      "source": "Simulation_SPICE:NPN",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "Q3"
+      ],
+      "source": "Simulation_SPICE:NPN",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "R1"
+      ],
+      "source": "Device:R_US",
+      "status": "skipped",
+      "oomp_id": "electronic_resistor_quarter_watt_through_hole_1000_ohm",
+      "reason": "OOMP canonical symbol differs in graphics, pins or units.",
+      "linked_uuid": "eabc00a4-d829-4f9e-8881-05408959fe4d",
+      "file": "kicad_file.kicad_sch"
+    },
+    {
+      "references": [
+        "Q1"
+      ],
+      "source": "Simulation_SPICE:NPN",
+      "status": "skipped",
+      "reason": "No single approved OOMP part for every instance of this symbol.",
+      "file": "kicad_file.kicad_sch"
+    }
+  ],
+  "validation": {
+    "status": "passed",
+    "pcb_invariants": "unchanged except approved IDs and added annotations",
+    "netlist_components": 7,
+    "netlist_nets": 7,
+    "netlist_comparison": "component values/UUIDs and named-net pin memberships match exactly"
+  }
+}

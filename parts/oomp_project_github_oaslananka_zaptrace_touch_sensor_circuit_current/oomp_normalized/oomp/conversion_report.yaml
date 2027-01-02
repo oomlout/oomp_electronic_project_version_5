@@ -1,0 +1,71 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 70112d19e7eb999feee754c6383320dae977537bc6f77e994f7c2875b9483c86
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-0sr6tsrc\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 456fc1e1bec6778ef8a86b0b4640624018b4fdef23c0540e512f04768f54c476
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-0sr6tsrc\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: cbba58e0ec8e268976c50f04a559d61a81deba2893dc2124c06c39a635801048
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-0sr6tsrc\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: eaf3c09fd0a4046f3d44a5bf33c2b35f8c114f066a3040ebf654fa10424d79da
+  working.kicad_sch: d92f87e022ba24111096e137de3cd04339bb0b7d6dc03736bd7414ce1cc577d9
+  working.kicad_pro: cbba58e0ec8e268976c50f04a559d61a81deba2893dc2124c06c39a635801048
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 4
+  symbols_converted: 0
+  symbols_skipped: 4
+footprints:
+- reference: J1
+  source: TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+- reference: LA1
+  source: LED_THT:LED_D3.0mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: U1
+  source: Package_TO_SOT_THT:TO-92_Inline
+  status: skipped
+  reason: No approved OOMP match.
+- reference: Q1
+  source: Package_TO_SOT_THT:TO-92_Inline
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - Q1
+  source: Transistor_BJT:BC547
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector:Conn_01x02_Socket
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - LA1
+  source: Device:Lamp
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: Sensor_Magnetic:DRV5055A4xLPGxQ1
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 4
+  netlist_nets: 4
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

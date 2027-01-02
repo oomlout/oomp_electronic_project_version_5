@@ -1,0 +1,133 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: b7d3baaca855579f1375429fc642f71fed23c036591903fe8ef617fa64d1c84a
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-bbpxwpy2\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: df10129c3c7c6f2baa1acdcc1dbcc5d188805e79207f6d9c8c8b7e80174aef64
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-bbpxwpy2\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: 4ab0f8e52110f2dcfa14869680df82e82c9fcfc50c9609375632606574181436
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-bbpxwpy2\oomp_project_input\data\kicad_file.kicad_pro
+output_sha256:
+  working.kicad_pcb: db19795a7a32910663beb557a6c0af932133fe51718f8f13f8270ea9cf60d81d
+  working.kicad_sch: 8ea40064f2cb84e7be6c2ea0b2637c975d8889f3fdda693881eae3748d27af2a
+  working.kicad_pro: 4ab0f8e52110f2dcfa14869680df82e82c9fcfc50c9609375632606574181436
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 8
+  symbols_converted: 0
+  symbols_skipped: 10
+footprints:
+- reference: D2
+  source: LED_THT:LED_D5.0mm_IRBlack
+  status: skipped
+  reason: No approved OOMP match.
+- reference: Q2
+  source: Package_TO_SOT_THT:TO-92_Inline
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2_1x02_P5.00mm_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+- reference: R2
+  source: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+  status: skipped
+  oomp_id: electronic_resistor_quarter_watt_through_hole_56000_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 474b4200-2d2d-4e53-8953-601c0994ef54
+- reference: R1
+  source: Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+  status: skipped
+  oomp_id: electronic_resistor_quarter_watt_through_hole_100_ohm
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 4e699468-2497-4194-88eb-aae863492c82
+- reference: D1
+  source: LED_THT:LED_D5.0mm_Clear
+  status: skipped
+  reason: No approved OOMP match.
+- reference: Q1
+  source: Package_TO_SOT_THT:TO-92_Inline
+  status: skipped
+  reason: No approved OOMP match.
+- reference: LS1
+  source: Buzzer_Beeper:Buzzer_12x9.5RM7.6
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - LS1
+  source: Device:Speaker
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR03'
+  source: power:GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - Q2
+  source: Transistor_BJT:BC547
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR02'
+  source: power:VCC
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: Device:R_US
+  status: skipped
+  oomp_id: electronic_resistor_quarter_watt_through_hole_100_ohm
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: 94fac381-fd4f-4241-8be6-ca8d7ab91ddb
+  file: kicad_file.kicad_sch
+- references:
+  - D2
+  source: Device:D_Photo
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - D1
+  source: Device:LED
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R2
+  source: Device:R_US
+  status: skipped
+  oomp_id: electronic_resistor_quarter_watt_through_hole_56000_ohm
+  reason: OOMP canonical symbol differs in graphics, pins or units.
+  linked_uuid: a26e3405-1ae4-4df1-bcc4-e69a1a7863cf
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector:Conn_01x02_Socket
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - Q1
+  source: Transistor_BJT:BC547
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 8
+  netlist_nets: 6
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly
