@@ -1,0 +1,201 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "WS2812B"
+		(layer "F.Cu")
+		(property "Reference" "REF**"
+			(at 3.4925 -1.5875 270)
+			(layer "F.SilkS")
+			(uuid "8d27e891-c3d6-4efa-90b5-fa6dc4a4fd78")
+			(effects
+				(font
+					(size 0.73152 0.73152)
+					(thickness 0.08128)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(uuid "9f88501c-e949-49ce-a176-a8d4ab590dd2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5416735a-ddcc-4b91-a235-29a7586feab0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "982bc48f-a19f-4b3b-aa60-149134ebe741")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -2.5 -2.5)
+			(end -1.6 -2.5)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "e4c15a94-4b07-40bd-a63d-92cacf23bdc4")
+		)
+		(fp_line
+			(start -2.5 -1.6)
+			(end -2.5 -2.5)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "517cfa1e-ffab-4b36-9c29-0599067a8956")
+		)
+		(fp_line
+			(start -2.5 -1.6)
+			(end -1.6 -2.5)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "445d200c-2c67-4e3f-b2ba-5f60047cbe44")
+		)
+		(fp_line
+			(start -2.5 2.5)
+			(end -2.5 -1.6)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "4cb00d4d-9b5e-4c4f-86cc-1df32340be9b")
+		)
+		(fp_line
+			(start -1.7 -3.2)
+			(end -2.5 -2.5)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7dfbce6a-98af-4dfc-bebe-e90bb99d89ed")
+		)
+		(fp_line
+			(start -1.6 -2.5)
+			(end -1.3 -2.8)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "64674940-8751-4202-99f0-d9d1c299ac77")
+		)
+		(fp_line
+			(start -1.6 -2.5)
+			(end 2.5 -2.5)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "da6429df-3d67-4cfd-b69d-f271f2ba5b47")
+		)
+		(fp_line
+			(start -1.3 -2.8)
+			(end -1.7 -3.2)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b9e393e3-ba4f-4fbb-bbb7-87faf65172b0")
+		)
+		(fp_line
+			(start 2.5 -2.5)
+			(end 2.5 2.5)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "c9605965-2f9f-489b-9701-86288ed45d83")
+		)
+		(fp_line
+			(start 2.5 2.5)
+			(end -2.5 2.5)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ca896b4e-fc4e-4c1e-a113-2cbb1c85a3f6")
+		)
+		(fp_circle
+			(center 0 0)
+			(end 1.720462 0)
+			(stroke
+				(width 0.127)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "faf53707-0697-4fec-9fae-15391448f652")
+		)
+		(pad "1-VDD" smd rect
+			(at 2.45 1.65 180)
+			(size 1.5 0.9)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "ae7afe05-8a8b-4ade-b1ad-bb363d03b19f")
+		)
+		(pad "2-DOUT" smd rect
+			(at 2.45 -1.65 180)
+			(size 1.5 0.9)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "06df9ba0-69c1-40fe-be99-bb78aa4ff958")
+		)
+		(pad "3-GND" smd rect
+			(at -2.45 -1.65 180)
+			(size 1.5 0.9)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "c6ce8db8-7935-4afe-9b2d-a355eb499969")
+		)
+		(pad "4-DIN" smd rect
+			(at -2.45 1.65 180)
+			(size 1.5 0.9)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "2191628c-5f1d-4e86-956b-c8e79448fbc4")
+		)
+		(embedded_fonts no)
+	)
+)
