@@ -1,0 +1,88 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 1225177e8d2673344fbc72a532cb0583a3089d95afbce4309d5217d0835dd341
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-3cda2jte\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: cfafc0f1f3ee9c201018eefb9ad4e329bfd39359c297fa062ddd1de252577f7e
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-3cda2jte\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: a2158f2e3a8771bdb4e0073315ba9f88fad4ffa5cc2d78007ca942009d5fd501
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-3cda2jte\oomp_project_input\data\kicad_file.kicad_pro
+  fp-lib-table:
+    sha256: 120b0521add419c486ea286920a68574da9e359d745b3014f051118d3d7ad793
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-3cda2jte\oomp_project_input\data\fp-lib-table
+output_sha256:
+  working.kicad_pcb: ae68b363b2e2d4ed58f8bedbe8cadf66c7cdd115eb0eb13f242c2e802fa4891f
+  working.kicad_sch: abce58faa80c44039467c6d83ea6599f7d2eec911f8ff5c1ba1e201c855a1417
+  working.kicad_pro: a2158f2e3a8771bdb4e0073315ba9f88fad4ffa5cc2d78007ca942009d5fd501
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 28e747625e87269b4e815bc61e7e20605759ccc8a60fb4cfab9cba914e1788a5
+summary:
+  footprints_converted: 0
+  footprints_skipped: 6
+  symbols_converted: 0
+  symbols_skipped: 5
+footprints:
+- reference: J3
+  source: Library:Shrouded_2x5_pin_header
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J4
+  source: Library:Shrouded_2x5_pin_header
+  status: skipped
+  reason: No approved OOMP match.
+- reference: JP1
+  source: Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J1
+  source: Connector_PinSocket_2.54mm:PinSocket_2x05_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: Connector_PinSocket_2.54mm:PinSocket_2x04_P2.54mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: G***
+  source: TRA_KiCad_Footprints:VoronLogo_6pt5mm_silkScreen
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - J4
+  source: Connector_Generic:Conn_02x05_Odd_Even
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J3
+  source: Connector_Generic:Conn_02x05_Odd_Even
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J1
+  source: Connector_Generic:Conn_02x05_Odd_Even
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: Connector_Generic:Conn_02x04_Odd_Even
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - JP1
+  source: Device:Jumper_NC_Small
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 5
+  netlist_nets: 22
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

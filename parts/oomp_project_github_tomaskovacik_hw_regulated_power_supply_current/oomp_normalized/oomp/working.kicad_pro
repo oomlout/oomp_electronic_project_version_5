@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "filename": "working.kicad_pro",
+    "version": 1
+  },
+  "board": {
+    "design_settings": {
+      "rules": {}
+    }
+  },
+  "net_settings": {
+    "classes": [
+      {
+        "name": "Default",
+        "clearance": 0.2,
+        "track_width": 1.0,
+        "via_diameter": 0.6,
+        "via_drill": 0.4,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1
+      },
+      {
+        "name": "power",
+        "clearance": 0.2,
+        "track_width": 1.0,
+        "via_diameter": 0.6,
+        "via_drill": 0.4,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1
+      }
+    ],
+    "netclass_patterns": [
+      {
+        "netclass": "power",
+        "pattern": "/Vin"
+      },
+      {
+        "netclass": "power",
+        "pattern": "/Vout"
+      },
+      {
+        "netclass": "power",
+        "pattern": "GND"
+      },
+      {
+        "netclass": "power",
+        "pattern": "Net-(D1-Pad2)"
+      },
+      {
+        "netclass": "power",
+        "pattern": "Net-(D2-Pad2)"
+      },
+      {
+        "netclass": "power",
+        "pattern": "Net-(R11-Pad2)"
+      }
+    ]
+  }
+}

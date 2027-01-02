@@ -1,0 +1,156 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 4915cc3b643f31bedaf5596133a2cca48a88b13bd9d311b6df76924b84562467
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-_r5j0ynv\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: 76143adb36da970ebf2765af6a4e63cb8f06a26ee27002858de676712afb64f3
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-_r5j0ynv\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: fd8d3fc98e5510610bfcadc9ba8ff88fb8b2182410b34a0c9c73af82c4bade5f
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-_r5j0ynv\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: cc85f0e36fddd54e0e4a7941655fc7d72089f8f235784ce7763a6a613687a31e
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-_r5j0ynv\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: 8585eed87829842765b8182b9360728fd5715dc97e4f761dd6b4bd9d3fc957e1
+  working.kicad_sch: 9a61487f5fda5ffaac9fac29c8ea6b9ee9b8bd0e29daf67d4d1c031e7d90f84b
+  working.kicad_pro: fd8d3fc98e5510610bfcadc9ba8ff88fb8b2182410b34a0c9c73af82c4bade5f
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 10
+  symbols_converted: 0
+  symbols_skipped: 12
+footprints:
+- reference: J1
+  source: Toolhead_PCB:Molex_Micro-Fit_3.0_43045-1400_2x07_P3.00mm_Horizontal
+  status: skipped
+  reason: No approved OOMP match.
+- reference: H1
+  source: MountingHole:MountingHole_3.2mm_M3
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-000060b762bd
+- reference: H2
+  source: MountingHole:MountingHole_3.2mm_M3
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
+  reason: KiCad pcbnew Python is unavailable (C:\Program Files\KiCad\10.99\bin\python.exe);
+    footprint identity and annotation conversion was skipped.
+  linked_uuid: 00000000-0000-0000-0000-000060b762c5
+- reference: J7
+  source: Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J5
+  source: Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J3
+  source: Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J6
+  source: Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J4
+  source: Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J2
+  source: Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+- reference: J8
+  source: Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical
+  status: skipped
+  reason: No approved OOMP match.
+symbols:
+- references:
+  - J1
+  source: cache:Connector_Generic_Conn_02x07_Top_Bottom
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J2
+  source: cache:Connector_Generic_Conn_01x04
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J5
+  source: cache:Connector_Generic_Conn_01x02
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0101'
+  source: cache:Toolhead_PCB_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J7
+  source: cache:Connector_Generic_Conn_01x02
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J4
+  source: cache:Connector_Generic_Conn_01x02
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J3
+  source: cache:Connector_Generic_Conn_01x02
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J6
+  source: cache:Connector_Generic_Conn_01x02
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - H1
+  source: cache:Mechanical_MountingHole
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 03cfdad6-65d9-579e-80f7-a6a326b3e6d8
+  file: kicad_file.kicad_sch
+- references:
+  - H2
+  source: cache:Mechanical_MountingHole
+  status: skipped
+  oomp_id: mechanical_mounting_hole_3_2_mm_round_unplated
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 130d33d6-669d-5628-8389-5bb1b193fcff
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0102'
+  source: cache:Toolhead_PCB_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - J8
+  source: cache:Connector_Generic_Conn_01x02
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 10
+  netlist_nets: 14
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly

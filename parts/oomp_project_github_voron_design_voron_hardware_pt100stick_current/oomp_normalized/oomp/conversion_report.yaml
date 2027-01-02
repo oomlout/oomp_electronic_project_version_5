@@ -1,0 +1,314 @@
+format_version: 1
+kicad_version: '10.99'
+originals:
+  kicad_file.kicad_pcb:
+    sha256: 336d19f90b5853b089fc7b63885954bce738dc872059b4390dd311f29d4b8500
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-t24es8qj\oomp_project_input\data\kicad_file.kicad_pcb
+  kicad_file.kicad_sch:
+    sha256: ed08f561f46f360302994cf80e1af6ae7fd23dac92734763f213fb2b31fed58b
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-t24es8qj\oomp_project_input\data\kicad_file.kicad_sch
+  kicad_file.kicad_pro:
+    sha256: fd8d3fc98e5510610bfcadc9ba8ff88fb8b2182410b34a0c9c73af82c4bade5f
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-t24es8qj\oomp_project_input\data\kicad_file.kicad_pro
+  source_eagle.sch:
+    sha256: f06b9f902e834a79750f7b347887acf6afbcb866376fa553e15a0067b8b6bbb7
+    source: C:\Users\aaron\AppData\Local\Temp\oomplink-t24es8qj\oomp_project_input\data\source_eagle.sch
+output_sha256:
+  working.kicad_pcb: d2bae11596bea06e02832ba0e46d1fb423cc6a9c14975d1d2a8e216d392e48e4
+  working.kicad_sch: 554437def0e0748c7e4cdb28b2ea8fa622d7fbbdff496834d8a4f76e27f6304c
+  working.kicad_pro: fd8d3fc98e5510610bfcadc9ba8ff88fb8b2182410b34a0c9c73af82c4bade5f
+  sym-lib-table: 21866594f2adf0f962fad1f4c2490478f63373c892f02e5291f0ca136dc6c786
+  fp-lib-table: 01d1b0fbfffbb842c2a7c4f8f99982fa54d14525d1388a5ea86bbef116b18634
+summary:
+  footprints_converted: 0
+  footprints_skipped: 13
+  symbols_converted: 0
+  symbols_skipped: 34
+footprints:
+- reference: U1
+  source: PT100Stick:TQFN-20-1EP_5x5mm_P0.65mm_EP3.1x3.1mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: JP3
+  source: PT100Stick:SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C1
+  source: PT100Stick:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder
+  status: skipped
+  oomp_id: electronic_capacitor_0603_100_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005ebd8d31
+- reference: R1
+  source: PT100Stick:R_0603_1608Metric_Pad1.05x0.95mm_HandSolder
+  status: skipped
+  reason: No approved OOMP match.
+- reference: JP1
+  source: PT100Stick:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: JP2
+  source: PT100Stick:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C3
+  source: PT100Stick:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder
+  status: skipped
+  oomp_id: electronic_capacitor_0603_100_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005ecffa5e
+- reference: C2
+  source: PT100Stick:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder
+  status: skipped
+  oomp_id: electronic_capacitor_0603_100_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005ef27680
+- reference: A1
+  source: PT100Stick:Pololu_Breakout-16_15.2x20.3mm
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C4
+  source: PT100Stick:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder
+  status: skipped
+  oomp_id: electronic_capacitor_0603_100_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-00005f64e4a4
+- reference: U2
+  source: Package_TO_SOT_SMD:SOT-23
+  status: skipped
+  reason: No approved OOMP match.
+- reference: C6
+  source: PT100Stick:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder
+  status: skipped
+  oomp_id: electronic_capacitor_0603_2_2_micro_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-000060b571f3
+- reference: C5
+  source: PT100Stick:C_0603_1608Metric_Pad1.05x0.95mm_HandSolder
+  status: skipped
+  oomp_id: electronic_capacitor_0603_100_nano_farad
+  reason: Source is not an available official master for this OOMP part.
+  linked_uuid: 00000000-0000-0000-0000-000060b572f5
+symbols:
+- references:
+  - '#PWR0101'
+  source: cache:PT100stick_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U1
+  source: cache:PT100stick_MAX31865ATP_
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0104'
+  source: cache:PT100stick_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0106'
+  source: cache:power_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - R1
+  source: cache:PT100stick_R_Small_US
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C1
+  source: cache:PT100stick_C_Small
+  status: skipped
+  oomp_id: electronic_capacitor_0603_100_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 2536cc6d-f195-5a93-abf0-d3c446e45600
+  file: kicad_file.kicad_sch
+- references:
+  - JP1
+  source: cache:PT100stick_SolderJumper_2_Bridged
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - JP2
+  source: cache:PT100stick_SolderJumper_2_Bridged
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - JP3
+  source: cache:Jumper_SolderJumper_3_Bridged12
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C2
+  source: cache:PT100stick_C_Small
+  status: skipped
+  oomp_id: electronic_capacitor_0603_100_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: c0926b04-e736-5815-a66d-988f7f6101cd
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0105'
+  source: cache:PT100stick_+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0107'
+  source: cache:PT100stick_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0109'
+  source: cache:PT100stick_+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0110'
+  source: cache:power_VDDA
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C3
+  source: cache:PT100stick_C_Small
+  status: skipped
+  oomp_id: electronic_capacitor_0603_100_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: f436337b-f9f1-5e34-a248-0d4a26f9165e
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0111'
+  source: cache:PT100stick_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0112'
+  source: cache:power_VDDA
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - A1
+  source: cache:PT100stick_Pololu_Breakout_A4988
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0113'
+  source: cache:power_+24V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - U2
+  source: cache:Regulator_Linear_MCP1700-3302E_SOT23
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0114'
+  source: cache:PT100stick_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0115'
+  source: cache:power_+24V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0116'
+  source: cache:PT100stick_+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C4
+  source: cache:PT100stick_C_Small
+  status: skipped
+  oomp_id: electronic_capacitor_0603_100_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: b9a5f09d-9abd-5c20-9493-af18bcf8fe41
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0117'
+  source: cache:PT100stick_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0118'
+  source: cache:power_+24V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C5
+  source: cache:PT100stick_C_Small
+  status: skipped
+  oomp_id: electronic_capacitor_0603_100_nano_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 8f870125-ace4-5665-a390-d51225bb793e
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0119'
+  source: cache:PT100stick_+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0120'
+  source: cache:PT100stick_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - C6
+  source: cache:PT100stick_C_Small
+  status: skipped
+  oomp_id: electronic_capacitor_0603_2_2_micro_farad
+  reason: Source is not a known official KiCad symbol.
+  linked_uuid: 873d354d-0d39-5c25-8b2b-9aa7c716eae6
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0102'
+  source: cache:PT100stick_+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR0121'
+  source: cache:PT100stick_GND
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR100149'
+  source: cache:power_VDDA
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+- references:
+  - '#PWR7013830'
+  source: cache:PT100stick_+3.3V
+  status: skipped
+  reason: No single approved OOMP part for every instance of this symbol.
+  file: kicad_file.kicad_sch
+validation:
+  status: passed
+  pcb_invariants: unchanged except approved IDs and added annotations
+  netlist_components: 13
+  netlist_nets: 22
+  netlist_comparison: component values/UUIDs and named-net pin memberships match exactly
