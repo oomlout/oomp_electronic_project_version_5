@@ -1,0 +1,111 @@
+(kicad_footprint_lib
+	(version 20261031)
+	(generator "kicad_footprint_editor")
+	(generator_version "10.99")
+	(footprint "R0201"
+		(layer "F.Cu")
+		(descr "RESISTOR chip\n\nSource: http://www.vishay.com/docs/20008/dcrcw.pdf")
+		(property "Reference" "REF**"
+			(at -0.635 -0.635 0)
+			(layer "F.SilkS")
+			(uuid "a14be79d-5d90-4e47-9a3f-1191d058288a")
+			(effects
+				(font
+					(size 1.1684 1.1684)
+					(thickness 0.1016)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Value" "R0201"
+			(at -0.635 1.905 0)
+			(layer "F.Fab")
+			(uuid "698220d5-32c6-4954-a4c4-f6bc4cfd6a39")
+			(effects
+				(font
+					(size 1.1684 1.1684)
+					(thickness 0.1016)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e2fd1f72-1362-4b54-b0a4-c9f6bd5e7453")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2959572b-be93-4c68-8bcb-94c561493afd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_poly
+			(pts
+				(xy -0.15 0.15) (xy 0.15 0.15) (xy 0.15 -0.15) (xy -0.15 -0.15)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "35d39f62-6f6c-4fa8-bcd1-c7affd40f156")
+		)
+		(fp_poly
+			(pts
+				(xy -0.3 0.15) (xy -0.15 0.15) (xy -0.15 -0.15) (xy -0.3 -0.15)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "87848374-6894-43f3-918e-3810d93b8fd0")
+		)
+		(fp_poly
+			(pts
+				(xy 0.15 0.15) (xy 0.3 0.15) (xy 0.3 -0.15) (xy 0.15 -0.15)
+			)
+			(stroke
+				(width 0)
+				(type default)
+			)
+			(fill yes)
+			(layer "F.Fab")
+			(uuid "c8937886-cd95-440b-b603-2e2b0d029d02")
+		)
+		(pad "1" smd rect
+			(at -0.255 0)
+			(size 0.28 0.43)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "52b8c49f-839b-49b6-94e2-bd829b60eb8d")
+		)
+		(pad "2" smd rect
+			(at 0.255 0)
+			(size 0.28 0.43)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(solder_mask_margin 0.1016)
+			(solder_paste_margin 0)
+			(thermal_bridge_angle 0)
+			(uuid "891d9ec7-5fc4-4dae-bf31-66672ff8289c")
+		)
+		(embedded_fonts no)
+	)
+)
